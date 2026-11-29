@@ -1,0 +1,165 @@
+{
+  "id": "el-greco-healing-the-blind",
+  "artist": "el-greco",
+  "title": "Christ Healing the Blind (Heilung des Blinden)",
+  "date": "1572",
+  "year": 1572,
+  "medium": "oil paint on panel",
+  "dimensions": "65.5 × 84 cm",
+  "museum": {
+    "name": "Staatliche Kunstsammlungen Dresden (Gal.-Nr. 276)",
+    "url": "https://www.wikidata.org/wiki/Q5393073"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/La_curacion_del_ciego_El_Greco_Dresde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 943,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (La curacion del ciego El Greco Dresde.jpg)"
+  },
+  "archive": {
+    "wd": "Q5393073"
+  },
+  "phase": {
+    "label": "Venice, c. 1567–70",
+    "source": {
+      "label": "Wikipedia: “most scholars agree that El Greco went to Venice around 1567 … He lived in Venice until 1570”",
+      "url": "https://en.wikipedia.org/wiki/El_Greco"
+    }
+  },
+  "tags": [
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: “It shows the marked influence of the Venetian painters Tintoretto, Titian and Veronese”",
+        "url": "https://en.wikipedia.org/wiki/Healing_of_the_Man_Born_Blind_(El_Greco,_Dresden)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Vistas of distant hills beyond the marble-paved piazzas and line of palaces give them a strong Venetian accent.",
+          "lead": "Carl Justi, who restored these Italian pictures to El Greco:",
+          "source": {
+            "author": "Carl Justi",
+            "title": "Diego Velasquez and His Times (excerpt in Masters in Art: El Greco)",
+            "publisher": "Bates and Guild, Boston (Internet Archive scan)",
+            "year": "1908",
+            "url": "https://archive.org/details/mastersinartelgr00bostrich",
+            "readAt": "https://archive.org/stream/mastersinartelgr00bostrich/mastersinartelgr00bostrich_djvu.txt",
+            "accessed": "2026-11-29",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on panel",
+        "url": "https://www.wikidata.org/wiki/Q5393073"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The two versions of “The Healing of the Blind Man” must, therefore, be regarded as the first pictures painted by the Greco.",
+        "lead": "Writing in 1909, long before his Cretan icons came to light:",
+        "source": {
+          "author": "Albert F. Calvert and C. Gasquoine Hartley",
+          "title": "El Greco: An Account of His Life and Works",
+          "publisher": "John Lane, London (Internet Archive scan)",
+          "year": "1909",
+          "url": "https://archive.org/details/elgrecoaccountof00calv",
+          "readAt": "https://archive.org/stream/elgrecoaccountof00calv/elgrecoaccountof00calv_djvu.txt",
+          "accessed": "2026-11-29",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "40–41"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It marks his first use of a space marked by perspective, abandoning the perspective-less Byzantine style in which he had been trained.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Healing of the Man Born Blind (El Greco, Dresden)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Healing_of_the_Man_Born_Blind_(El_Greco,_Dresden)",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "They are partly portraits, partly animated gospel scenes in bold lines, and in the attitudes resembling Tintoretto, but richer in individuality and more solid in the coloring.",
+        "source": {
+          "author": "Carl Justi",
+          "title": "Diego Velasquez and His Times (excerpt in Masters in Art: El Greco)",
+          "publisher": "Bates and Guild, Boston (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/mastersinartelgr00bostrich",
+          "readAt": "https://archive.org/stream/mastersinartelgr00bostrich/mastersinartelgr00bostrich_djvu.txt",
+          "accessed": "2026-11-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Though a pupil of Titian, Tintoretto and the Bassanos had a greater influence over him; the first in the drawing and modelling of the figures, in his sense of the dramatic, in the coldness of his colouring; the second in the use of light and shade.",
+        "source": {
+          "author": "Manuel B. Cossío",
+          "title": "El Greco: Forty-Eight Illustrations (introduction, trans. Royall Tyler)",
+          "publisher": "Internet Archive scan",
+          "year": "1910",
+          "url": "https://archive.org/details/elgrecofortyeigh00grec",
+          "readAt": "https://archive.org/stream/elgrecofortyeigh00grec/elgrecofortyeigh00grec_djvu.txt",
+          "accessed": "2026-11-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It was natural for the young El Greco to pursue his career in Venice, Crete having been a possession of the Republic of Venice since 1211.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "El Greco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/El_Greco",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "We owe the restoration of the pictures to Greco to Carl Justi. The Dresden picture had passed as the work of Leandro Bassano",
+        "source": {
+          "author": "Albert F. Calvert and C. Gasquoine Hartley",
+          "title": "El Greco: An Account of His Life and Works",
+          "publisher": "John Lane, London (Internet Archive scan)",
+          "year": "1909",
+          "url": "https://archive.org/details/elgrecoaccountof00calv",
+          "readAt": "https://archive.org/stream/elgrecoaccountof00calv/elgrecoaccountof00calv_djvu.txt",
+          "accessed": "2026-11-29",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "41"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

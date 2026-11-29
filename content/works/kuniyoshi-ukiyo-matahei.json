@@ -1,0 +1,161 @@
+{
+  "id": "kuniyoshi-ukiyo-matahei",
+  "artist": "utagawa-kuniyoshi",
+  "title": "The Strange Occurrence of Ukiyo Matahei and his Famous Paintings",
+  "date": "1853",
+  "year": 1853,
+  "medium": "diptych, color woodblock prints",
+  "dimensions": "Overall: 37.8 x 26.4 cm (14 7/8 x 10 3/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1916.1160.b"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1160.b/1916.1160.b_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1916.1160.b/1916.1160.b_print.jpg",
+    "width": 626,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade"
+  },
+  "archive": {
+    "cma": 95410
+  },
+  "phase": {
+    "label": "Late works of the 1850s",
+    "source": {
+      "label": "Cleveland Museum of Art: dated 1853",
+      "url": "https://clevelandart.org/art/1916.1160.b"
+    }
+  },
+  "tags": [
+    {
+      "id": "otsu-e",
+      "source": {
+        "label": "Cleveland Museum of Art: “otsu-e folk heroes have seemingly come to life”",
+        "url": "https://clevelandart.org/art/1916.1160.b"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Often, though, there was a satirical bite: demons were portrayed as monks on alms round, or as taking a bath with a comment inscribed such as \"Many wash the body but not the mind\".",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ōtsu-e",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Otsu-e",
+            "accessed": "2026-11-29",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yokai",
+      "source": {
+        "label": "Cleveland Museum of Art: a demon (oni) among the figures",
+        "url": "https://clevelandart.org/art/1916.1160.b"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Cleveland Museum of Art: color woodblock prints",
+        "url": "https://clevelandart.org/art/1916.1160.b"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this image, otsu-e folk heroes have seemingly come to life, leaving their shadowy figures in the paintings in front of the artist. Included among them are a demon (oni), a monkey, the wisteria maiden, and the bald, tall-headed God of Longevity, Fukurokuju.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Strange Occurrence of Ukiyo Matahei and his Famous Paintings",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1916.1160.b",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/95410",
+          "accessed": "2026-11-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "several artists in the Utagawa school incorporated Ōtsu-e elements into their prints. This is evident, for example, in Utagawa Kuniyoshi's composite triptych titled Ōtsu-e Paintings Coming Alive",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ōtsu-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Otsu-e",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "around the mid 19th century, the image may have been read as a satire on the declining power of the Tokugawa shogunate, with the blind man representing the government being caught unawares by aggressive foreign powers, symbolized by the dog.",
+        "lead": "On one favourite Ōtsu-e motif, the blind musician and the dog:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ōtsu-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Otsu-e",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In this way Kuniyoshi makes an appeal to the popular tradition of mass production at a time that his own more elegant version was replacing it.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ōtsu-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Otsu-e",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Like most celebrated painters, Matahei is credited with pictures which became alive: a devil from his brush caused so much trouble that one of its horns had to be deleted by a priest, and a host of his personages once rose from the paper, much to his astonishment.",
+        "source": {
+          "author": "Henri L. Joly",
+          "title": "Legend in Japanese Art",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/legendinjapanese00jolyuoft/legendinjapanese00jolyuoft_djvu.txt",
+          "url": "https://archive.org/details/legendinjapanese00jolyuoft",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It was dismissed by the sophisticated with cheerful insults, as in Yosa Buson's haiku \"Skywards a swallow / darts and targets with droppings / the Ōtsu-e below\". Only Matsuo Bashō, with his respectful appreciation of community culture, treated it more sympathetically",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ōtsu-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Otsu-e",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

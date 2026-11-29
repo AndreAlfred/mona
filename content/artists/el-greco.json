@@ -1,0 +1,122 @@
+{
+  "id": "el-greco",
+  "name": "El Greco",
+  "born": 1541,
+  "died": 1614,
+  "active": "c. 1563–1614",
+  "nationality": "Greek",
+  "period": "late-renaissance",
+  "movements": [
+    {
+      "id": "cretan-school",
+      "source": {
+        "label": "Wikipedia: “El Greco received his initial training as an icon painter of the Cretan school”",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
+      }
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: “El Greco enriched his style with elements of Mannerism and of the Venetian Renaissance”",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “Modern scholars characterize El Greco's theory as \"typically Mannerist\"”",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "titian",
+      "name": "Titian",
+      "source": {
+        "label": "Wikipedia: Clovio’s letter calls El Greco a “disciple” of Titian",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
+      }
+    },
+    {
+      "id": "paul-cezanne",
+      "name": "Paul Cézanne",
+      "source": {
+        "label": "Wikipedia: “Cézanne and El Greco are spiritual brothers despite the centuries which separate them”",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
+      }
+    },
+    {
+      "id": "pablo-picasso",
+      "name": "Pablo Picasso",
+      "source": {
+        "label": "Wikipedia: Picasso “studied El Greco's Opening of the Fifth Seal” while painting Les Demoiselles d'Avignon",
+        "url": "https://en.wikipedia.org/wiki/Opening_of_the_Fifth_Seal"
+      }
+    },
+    {
+      "id": "mary-cassatt",
+      "name": "Mary Cassatt",
+      "source": {
+        "label": "Wikipedia: “Mary Cassatt persuaded … Paul Durand–Ruel to purchase” El Greco’s Assumption",
+        "url": "https://en.wikipedia.org/wiki/Assumption_of_the_Virgin_(El_Greco)"
+      }
+    }
+  ],
+  "wikidata": "Q301",
+  "archive": {
+    "aic": 42134,
+    "cma": [
+      2391
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I hold the imitation of colour to be the greatest difficulty of art.",
+      "lead": "In one of the notes he wrote in the margins of his books:",
+      "source": {
+        "author": "El Greco",
+        "title": "Marginal note in one of his commentaries (as cited by Fernando Marías and Agustín Bustamante García, Las ideas artísticas de El Greco, 1981, p. 80)",
+        "publisher": "via Wikiquote",
+        "readAt": "https://en.wikiquote.org/wiki/El_Greco",
+        "accessed": "2026-11-29",
+        "tier": 1,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "El Greco's dramatic and expressionistic style was met with puzzlement by his contemporaries but found appreciation by the 20th century. … He is best known for tortuously elongated figures and often fantastic or phantasmagorical pigmentation, marrying Byzantine traditions with those of Western painting.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "El Greco",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/El_Greco",
+        "accessed": "2026-11-29",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Empty and useless are the attempts to explain his art; it will remain the most purely genial and complete effort ever made to transfuse life, with its dynamic force, its power to move, into a painted canvas.",
+      "lead": "Manuel B. Cossío, author of the first catalogue of his work, 1908:",
+      "source": {
+        "author": "Manuel B. Cossío",
+        "title": "El Greco: Forty-Eight Illustrations (introduction, trans. Royall Tyler)",
+        "publisher": "Internet Archive scan",
+        "year": "1910",
+        "url": "https://archive.org/details/elgrecofortyeigh00grec",
+        "readAt": "https://archive.org/stream/elgrecofortyeigh00grec/elgrecofortyeigh00grec_djvu.txt",
+        "accessed": "2026-11-29",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

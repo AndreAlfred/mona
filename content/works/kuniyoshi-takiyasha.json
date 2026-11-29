@@ -1,0 +1,171 @@
+{
+  "id": "kuniyoshi-takiyasha",
+  "artist": "utagawa-kuniyoshi",
+  "title": "Takiyasha the Witch and the Skeleton Spectre",
+  "date": "c. 1844",
+  "year": 1844,
+  "museum": {
+    "name": "British Museum (1915,0823,0.915-916)",
+    "url": "https://www.britishmuseum.org/collection/object/A_1915-0823-0-915-916"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Takiyasha_the_Witch_and_the_Skeleton_Spectre%2C_by_Utagawa_Kuniyoshi.jpg/1280px-Takiyasha_the_Witch_and_the_Skeleton_Spectre%2C_by_Utagawa_Kuniyoshi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Takiyasha_the_Witch_and_the_Skeleton_Spectre%2C_by_Utagawa_Kuniyoshi.jpg/2560px-Takiyasha_the_Witch_and_the_Skeleton_Spectre%2C_by_Utagawa_Kuniyoshi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 597,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Takiyasha the Witch and the Skeleton Spectre, by Utagawa Kuniyoshi.jpg)"
+  },
+  "archive": {
+    "wd": "Q7678417"
+  },
+  "phase": {
+    "label": "Heroic and supernatural triptychs of the 1840s",
+    "source": {
+      "label": "Wikipedia: wide compositions of this period, e.g. princess Takiyasha at the old Soma palace",
+      "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+    }
+  },
+  "tags": [
+    {
+      "id": "yokai",
+      "source": {
+        "label": "Wikipedia (Gashadokuro): the skeleton yōkai summoned by Takiyasha",
+        "url": "https://en.wikipedia.org/wiki/Gashadokuro"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Ghost stories and legends was another popular subject, particularly with Kuniyoshi, who designed a large number of prints of this nature.",
+          "source": {
+            "author": "Basil Stewart",
+            "title": "Japanese Colour-Prints and the Subjects They Illustrate",
+            "year": "1920",
+            "readAt": "https://archive.org/stream/japanesecolourpr00stew/japanesecolourpr00stew_djvu.txt",
+            "url": "https://archive.org/details/japanesecolourpr00stew",
+            "tier": 2,
+            "accessed": "2026-11-29"
+          }
+        }
+      ]
+    },
+    {
+      "id": "musha-e",
+      "source": {
+        "label": "Wikipedia: Kuniyoshi's warrior prints with ghostly apparitions",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "British Museum description (via Wikimedia Commons): colour woodblock print, triptych",
+        "url": "https://commons.wikimedia.org/wiki/File:Takiyasha_the_Witch_and_the_Skeleton_Spectre,_by_Utagawa_Kuniyoshi.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His colours, though sometimes weak, are never the crude and hideous colours of Kunisada, while he frequently makes a very effective use of masses of black.",
+        "source": {
+          "author": "Basil Stewart",
+          "title": "Japanese Colour-Prints and the Subjects They Illustrate",
+          "year": "1920",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stew/japanesecolourpr00stew_djvu.txt",
+          "url": "https://archive.org/details/japanesecolourpr00stew",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He is also known during this time to have experimented with wide composition, magnifying visual elements in the image for a dramatic, exaggerated effect (ex. Masakado's daughter the princess Takiyasha, at the old Soma palace).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kuniyoshi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although originally described as many life-sized skeletons, Kuniyoshi depicted it as a single giant skeleton, as is characteristic of his work.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gashadokuro",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gashadokuro",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His warrior prints were unique in that they depicted legendary popular figures with an added stress on dreams, ghostly apparitions, omens, and superhuman feats. … These new thematic styles satisfied the public's interest in the ghastly, exciting, and bizarre that was growing during the time.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kuniyoshi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Both the illustrations in Sato's writings and Mizuki's are both based on the appearance of the Gashadokuro on the giant skeleton in Utagawa Kuniyoshi's ukiyo-e print, Takiyasha the Witch and the Skeleton Spectre.",
+        "lead": "Its afterlife in modern yōkai lore:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gashadokuro",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gashadokuro",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Taira no Masakado formed a court at Sashima, in Shimosa, and called himself Heishin No (Taira Prince) in open revolt against the Kioto [government] of the Fujiwara Shoguns … [Masakado's] castle (Sowa no furugosho) was for a long time believed to be haunted by the ghosts of his soldiers.",
+        "source": {
+          "author": "Henri L. Joly",
+          "title": "Legend in Japanese Art",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/legendinjapanese00jolyuoft/legendinjapanese00jolyuoft_djvu.txt",
+          "url": "https://archive.org/details/legendinjapanese00jolyuoft",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the image, the princess recites a spell written on a handscroll, summoning a giant skeleton. It rears out of a black void, crashing its way through the tattered palace blinds with its bony fingers to menace Mitsukuni and his companion.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Takiyasha the Witch and the Skeleton Spectre",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Takiyasha_the_Witch_and_the_Skeleton_Spectre",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

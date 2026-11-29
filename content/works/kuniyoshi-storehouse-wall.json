@@ -1,0 +1,159 @@
+{
+  "id": "kuniyoshi-storehouse-wall",
+  "artist": "utagawa-kuniyoshi",
+  "title": "Scribbling on the Storehouse Wall (Nitakaragura kabe no mudagaki, 荷宝蔵壁のむだ書)",
+  "date": "c. 1848",
+  "year": 1848,
+  "museum": {
+    "name": "British Museum (2008,3037.12401)",
+    "url": "https://www.britishmuseum.org/collection/object/A_2008-3037-12401"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Nitakara-gura_kabe_no_mudagaki_%E8%8D%B7%E5%AE%9D%E8%94%B5%E5%A3%81%E3%81%AE%E3%82%80%E3%81%A0%E6%9B%B8%28Storehouse_of_Treasured_Goods-_Scribblings_on_the_Wall%29_%28BM_2008%2C3037.12401%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1744,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Nitakara-gura kabe no mudagaki 荷宝蔵壁のむだ書(Storehouse of Treasured Goods- Scribblings on the Wall) (BM 2008,3037.12401).jpg)"
+  },
+  "archive": {
+    "wd": "Q71626443"
+  },
+  "phase": {
+    "label": "Late 1840s: dodging the Tenpō censorship",
+    "source": {
+      "label": "Wikipedia: actor caricatures of the late 1840s evading censorship",
+      "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+    }
+  },
+  "tags": [
+    {
+      "id": "caricature",
+      "source": {
+        "label": "Wikipedia: “childish, cartoon-like portraits of famous kabuki actors”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "He was adept at landscapes and satirical scenes—the latter an area rarely explored in the dictatorial atmosphere of the Edo period; that Kuniyoshia could dare tackle such subjects was a sign of the weakening of the shogunate at the time.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ukiyo-e",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+            "accessed": "2026-11-29",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yakusha-e",
+      "source": {
+        "label": "British Museum description (via Wikimedia Commons): caricatures of seven kabuki actors",
+        "url": "https://commons.wikimedia.org/wiki/File:Nitakara-gura_kabe_no_mudagaki_%E8%8D%B7%E5%AE%9D%E8%94%B5%E5%A3%81%E3%81%AE%E3%82%80%E3%81%A0%E6%9B%B8(Storehouse_of_Treasured_Goods-_Scribblings_on_the_Wall)_(BM_2008,3037.12401).jpg"
+      }
+    },
+    {
+      "id": "satire",
+      "source": {
+        "label": "Wikipedia: giga that “symbolically and humorously criticized the shogunate”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Kuniyoshi made a set of remarkable prints imitating sketches such as are scribbled on the walls by idle people, and the Museum possesses three of them.",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum",
+          "year": "1931 (6th ed.; first published 1904)",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the late 1840s, Kuniyoshi began again to illustrate actor prints, this time evading censorship (or simply evoking creativity) through childish, cartoon-like portraits of famous kabuki actors, the most notable being \"Scribbling on the storehouse wall\" (Nitakaragurakabe no mudagaki). Here he creatively used elementary, childlike script sloppily written in kana under the actor faces.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kuniyoshi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Tenpō Reforms of 1841–1843 aimed to alleviate economic crisis by controlling public displays of luxury and wealth, and the illustration of courtesans and actors in ukiyō-e was officially banned at that time. This may have had some influence on Kuniyoshi's production of caricature prints or comic pictures (giga), which were used to disguise actual actors and courtesans.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kuniyoshi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Comic scenes and caricatures are not common, and rarely well executed.",
+        "lead": "The V&A keeper on comic prints in general:",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum",
+          "year": "1931 (6th ed.; first published 1904)",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Grafitti caricatures of seven kabuki actors: Bando Hikosaburo IV (top right), Bando Mitsugoro IV (bottom right), Onoe Matsusuke III (top centre), Fujikawa Kayu III (centre), Otani Tomoemon IV (top left), Nakamura Gennosuke II (centre left), Azuma Tozo V (bottom left).",
+        "source": {
+          "author": "British Museum",
+          "title": "Nitakara-gura kabe no mudagaki (Storehouse of Treasured Goods: Scribblings on the Wall), museum description via Wikimedia Commons",
+          "publisher": "Wikimedia Commons",
+          "readAt": "https://commons.wikimedia.org/wiki/File:Nitakara-gura_kabe_no_mudagaki_%E8%8D%B7%E5%AE%9D%E8%94%B5%E5%A3%81%E3%81%AE%E3%82%80%E3%81%A0%E6%9B%B8(Storehouse_of_Treasured_Goods-_Scribblings_on_the_Wall)_(BM_2008,3037.12401).jpg",
+          "accessed": "2026-11-29",
+          "tier": 4,
+          "url": "https://www.britishmuseum.org/collection/object/A_2008-3037-12401"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Timothy Clark, curator of Japanese art at the British Museum, asserts that the repressive conventions of the day produced unintended consequences. The government-created limitations became a kind of artistic challenge which actually encouraged Kuniyoshi's creative resourcefulness by forcing him to find ways to veil criticism of the shogunate allegorically.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kuniyoshi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

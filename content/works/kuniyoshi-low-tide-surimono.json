@@ -1,0 +1,162 @@
+{
+  "id": "kuniyoshi-low-tide-surimono",
+  "artist": "utagawa-kuniyoshi",
+  "title": "A Low Tide Pentaptych",
+  "date": "c. 1830",
+  "year": 1830,
+  "medium": "Pentaptych of color woodblock prints",
+  "dimensions": "Each: 21.2 x 18.4 cm (8 3/8 x 7 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1916.1108"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1108/1916.1108_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1916.1108/1916.1108_print.jpg",
+    "width": 900,
+    "height": 209,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade"
+  },
+  "archive": {
+    "cma": 95343
+  },
+  "phase": {
+    "label": "Rising reputation, c. 1830",
+    "source": {
+      "label": "Strange, Japanese Colour Prints: “At the beginning of the period Tempo (1830-1843) he was recognised as a master”",
+      "url": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "surimono",
+      "source": {
+        "label": "Cleveland Museum of Art: five surimono",
+        "url": "https://clevelandart.org/art/1916.1108"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "What they were will be best indicated by saying that they were like nothing so much as our Christmas, New Year, Birthday, or other form of greeting card",
+          "source": {
+            "author": "Basil Stewart",
+            "title": "Japanese Colour-Prints and the Subjects They Illustrate",
+            "year": "1920",
+            "readAt": "https://archive.org/stream/japanesecolourpr00stew/japanesecolourpr00stew_djvu.txt",
+            "url": "https://archive.org/details/japanesecolourpr00stew",
+            "tier": 2,
+            "accessed": "2026-11-29"
+          }
+        }
+      ]
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art: pentaptych of color woodblock prints",
+        "url": "https://clevelandart.org/art/1916.1108"
+      }
+    },
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Cleveland Museum of Art: “women collecting sea life at low tide”",
+        "url": "https://clevelandart.org/art/1916.1108"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Five surimono 刷物, privately commissioned prints known literally as \"printed things,\" make up this image of women collecting sea life at low tide.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "A Low Tide Pentaptych",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1916.1108",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/95343",
+          "accessed": "2026-11-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Kuniyoshi was renowned among his fellows for his skill in making comic poetry, which is signed Wafutei Kuniyoshi — using, to represent the last two syllables, a character different from that of his artist signature.",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum",
+          "year": "1931 (6th ed.; first published 1904)",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "They were, as a rule, only printed on commission, and the regular designers of colour-prints were often requested by their patrons to supply the drawing for them",
+        "source": {
+          "author": "Basil Stewart",
+          "title": "Japanese Colour-Prints and the Subjects They Illustrate",
+          "year": "1920",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stew/japanesecolourpr00stew_djvu.txt",
+          "url": "https://archive.org/details/japanesecolourpr00stew",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In most cases, surimono were commissioned by poetry societies to illustrate the winning poem in a poetry contest judged by the master of the society.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Surimono",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Surimono",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Ten poems written by members of a poetry salon appear across the upper part of the composition. All but one contain the words \"low tide,\" with the remaining poem describing abalone as a sought-after jewel.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "A Low Tide Pentaptych",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1916.1108",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/95343",
+          "accessed": "2026-11-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Being produced in small numbers for a mostly educated audience of literati, surimono were often more experimental in subject matter and treatment, and extravagant in printing technique, than commercial prints.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Surimono",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Surimono",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

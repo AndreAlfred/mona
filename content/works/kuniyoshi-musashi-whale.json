@@ -1,0 +1,159 @@
+{
+  "id": "kuniyoshi-musashi-whale",
+  "artist": "utagawa-kuniyoshi",
+  "title": "Musashi on the back of a whale",
+  "date": "c. 1847–50",
+  "year": 1847,
+  "museum": {
+    "name": "Unknown collection",
+    "url": "https://www.wikidata.org/wiki/Q71675266"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Miyamoto-Musashi-Attacking-Giant-Whale-Utagawa-Kuniyoshi.png/1280px-Miyamoto-Musashi-Attacking-Giant-Whale-Utagawa-Kuniyoshi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Miyamoto-Musashi-Attacking-Giant-Whale-Utagawa-Kuniyoshi.png/2560px-Miyamoto-Musashi-Attacking-Giant-Whale-Utagawa-Kuniyoshi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 585,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Miyamoto-Musashi-Attacking-Giant-Whale-Utagawa-Kuniyoshi.png)"
+  },
+  "archive": {
+    "wd": "Q71675266"
+  },
+  "phase": {
+    "label": "Heroic triptychs of the Kōka and Kaei years (1844–54)",
+    "source": {
+      "label": "Binyon & Sexton, Japanese Colour Prints: Kuniyoshi's heroic triptychs “produced during Kōkwa and Kayei”",
+      "url": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "musha-e",
+      "source": {
+        "label": "Wikipedia (Miyamoto Musashi): Kuniyoshi's prints of the swordsman",
+        "url": "https://en.wikipedia.org/wiki/Miyamoto_Musashi"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In this realm of dramatic imagination only one man of Ukiyoye could match Kuniyoshi, and even he has not left us such splendid dramatic pages",
+          "source": {
+            "author": "Laurence Binyon",
+            "title": "Painting in the Far East",
+            "year": "1913",
+            "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+            "url": "https://archive.org/details/paintinginfareas00binyuoft",
+            "tier": 2,
+            "accessed": "2026-11-29"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Wikimedia Commons description: oban triptych woodblock print",
+        "url": "https://commons.wikimedia.org/wiki/File:Miyamoto-Musashi-Attacking-Giant-Whale-Utagawa-Kuniyoshi.png"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Kuniyoshi, one of the last great masters of ukiyo-e",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Always with a bent towards the melodramatic, Kuniyoshi's conceptions seem to be somewhat coloured by stage representations. But, if occasionally violent to grotesqueness, Kuniyoshi is sincere. You feel that his sympathies go out strongly to his heroes, and most when they are in desperate situations",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons",
+          "year": "1923",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "And then, at his best, Kuniyoshi is a master of dramatic design.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons",
+          "year": "1923",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His preferred subjects are heroic : the feats of old Chinese warriors, the deeds of the Forty-seven Ronins, above all the fierce combats, the sieges, the ambushes, of the … civil wars of the Middle Ages, the triumphs and disasters of Yoshitsune, of Nitta, of Masashige, of Takauji.",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "year": "1913",
+          "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+          "url": "https://archive.org/details/paintinginfareas00binyuoft",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "During the late Edo period, censorship laws passed by the Tokugawa Shogunate made the creation of musha-e more difficult. Artists and publishers therefore often changed the names of characters or events depicted.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Musha-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Musha-e",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "MIYAMATO MUSASHI … was the originator of the two-sword style of fencing (Nitoryu). He began the life of a ronin when he was fifteen years old",
+        "source": {
+          "author": "Henri L. Joly",
+          "title": "Legend in Japanese Art",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/legendinjapanese00jolyuoft/legendinjapanese00jolyuoft_djvu.txt",
+          "url": "https://archive.org/details/legendinjapanese00jolyuoft",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Miyamoto Musashi plunges his sword into a giant whale, from a 19th-century print by Utagawa Kuniyoshi. Its markings clearly identify it as a North Pacific right whale.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "North Pacific right whale",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/North_Pacific_right_whale",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}
