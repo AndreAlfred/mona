@@ -1,0 +1,186 @@
+{
+  "id": "el-greco-assumption",
+  "artist": "el-greco",
+  "title": "The Assumption of the Virgin",
+  "date": "1577–79",
+  "year": 1577,
+  "medium": "Oil on canvas",
+  "dimensions": "403.2 × 211.8 cm (158 3/4 × 83 7/16 in.); Framed: 461.6 × 256.5 × 14 cm (181 3/4 × 101 × 5 9/16 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/87479"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Domenikos_Theotok%C3%B3poulos%2C_called_El_Greco_-_The_Assumption_of_the_Virgin_-_Google_Art_Project.jpg/1280px-Domenikos_Theotok%C3%B3poulos%2C_called_El_Greco_-_The_Assumption_of_the_Virgin_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Domenikos_Theotok%C3%B3poulos%2C_called_El_Greco_-_The_Assumption_of_the_Virgin_-_Google_Art_Project.jpg/2560px-Domenikos_Theotok%C3%B3poulos%2C_called_El_Greco_-_The_Assumption_of_the_Virgin_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2344,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Domenikos Theotokópoulos, called El Greco - The Assumption of the Virgin - Google Art Project.jpg)"
+  },
+  "archive": {
+    "aic": 87479
+  },
+  "phase": {
+    "label": "First Toledo commission, 1577–79",
+    "source": {
+      "label": "Wikipedia: “The Assumption of the Virgin was El Greco's first work in Toledo”",
+      "url": "https://en.wikipedia.org/wiki/Assumption_of_the_Virgin_(El_Greco)"
+    }
+  },
+  "tags": [
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Art Institute of Chicago: “the central image of El Greco’s first major commission, an altarpiece”",
+        "url": "https://www.artic.edu/artworks/87479"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The Assumption of the Virgin was the central image of El Greco’s first major commission, an altarpiece for the Church of Santo Domingo el Antiguo, a convent in Toledo, Spain.",
+          "source": {
+            "author": "Art Institute of Chicago",
+            "title": "The Assumption of the Virgin (collection description)",
+            "publisher": "Art Institute of Chicago",
+            "url": "https://www.artic.edu/artworks/87479",
+            "readAt": "https://api.artic.edu/api/v1/artworks/87479?fields=id,title,description",
+            "accessed": "2026-11-29",
+            "tier": 4,
+            "license": "CC BY 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Art Institute of Chicago record: oil on canvas",
+        "url": "https://www.artic.edu/artworks/87479"
+      }
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: the composition “resembles Titian's Assumption in the Basilica dei Frari in Venice”",
+        "url": "https://en.wikipedia.org/wiki/Assumption_of_the_Virgin_(El_Greco)"
+      }
+    },
+    {
+      "id": "chiaroscuro",
+      "source": {
+        "label": "Justi: “thrown on the canvas with surprising power of chiaroscuro”",
+        "url": "https://archive.org/details/mastersinartelgr00bostrich"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The first indication of him is the signature and date on the Assumption in Santo Domingo el Antiguo in Toledo, 1577.",
+        "source": {
+          "author": "Manuel B. Cossío",
+          "title": "El Greco: Forty-Eight Illustrations (introduction, trans. Royall Tyler)",
+          "publisher": "Internet Archive scan",
+          "year": "1910",
+          "url": "https://archive.org/details/elgrecofortyeigh00grec",
+          "readAt": "https://archive.org/stream/elgrecofortyeigh00grec/elgrecofortyeigh00grec_djvu.txt",
+          "accessed": "2026-11-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "El Greco used broad, free brushwork, flickering hues, rich color harmonies, and bold figural arrangements to arouse devotional fervor in the viewer and impart a deep sense of faith.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Assumption of the Virgin (collection description)",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/87479",
+          "readAt": "https://api.artic.edu/api/v1/artworks/87479?fields=id,title,description",
+          "accessed": "2026-11-29",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The composition of El Greco's depiction of the Assumption of the Virgin resembles Titian's Assumption in the Basilica dei Frari in Venice with Virgin Mary and angels above and the apostles below.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Assumption of the Virgin (El Greco)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Assumption_of_the_Virgin_(El_Greco)",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Mary soars aloft with outstretched arms in ecstatic emotion. The Apostles are men from the Toledo mountains, who, like true Castilians, express their amazement still with dignity in a slow, solemn gesture-language.",
+        "source": {
+          "author": "Carl Justi",
+          "title": "Diego Velasquez and His Times (excerpt in Masters in Art: El Greco)",
+          "publisher": "Bates and Guild, Boston (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/mastersinartelgr00bostrich",
+          "readAt": "https://archive.org/stream/mastersinartelgr00bostrich/mastersinartelgr00bostrich_djvu.txt",
+          "accessed": "2026-11-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The painting’s subject, the raising of the Virgin Mary’s body into heaven, relates to the function of the church as the funerary monument of a wealthy noblewoman, Doña Maria de Silva; the iconography of the entire commission focuses on death and salvation.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Assumption of the Virgin (collection description)",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/87479",
+          "readAt": "https://api.artic.edu/api/v1/artworks/87479?fields=id,title,description",
+          "accessed": "2026-11-29",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By September 1579 he had completed nine paintings for Santo Domingo, including The Trinity and The Assumption of the Virgin. These works would establish the painter's reputation in Toledo.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "El Greco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/El_Greco",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1904, the American painter Mary Cassatt persuaded the renowned Parisian art dealer Paul Durand–Ruel to purchase the painting, with the financing provided by H. O. Havemeyer. In 1906, the painting was sold to the Art Institute of Chicago.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Assumption of the Virgin (El Greco)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Assumption_of_the_Virgin_(El_Greco)",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

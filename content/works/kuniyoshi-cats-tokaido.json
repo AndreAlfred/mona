@@ -1,0 +1,158 @@
+{
+  "id": "kuniyoshi-cats-tokaido",
+  "artist": "utagawa-kuniyoshi",
+  "title": "Cats Suggested as the Fifty-three Stations of the Tōkaidō (其のまま地口 猫飼好五十三疋)",
+  "date": "1850",
+  "year": 1850,
+  "museum": {
+    "name": "Unknown collection",
+    "url": "https://www.wikidata.org/wiki/Q97657363"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Cats_suggested_as_the_fifty-three_stations_of_the_Tokaido.jpg/1280px-Cats_suggested_as_the_fifty-three_stations_of_the_Tokaido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Cats_suggested_as_the_fifty-three_stations_of_the_Tokaido.jpg/2560px-Cats_suggested_as_the_fifty-three_stations_of_the_Tokaido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 596,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Cats suggested as the fifty-three stations of the Tokaido.jpg)"
+  },
+  "archive": {
+    "wd": "Q97657363"
+  },
+  "phase": {
+    "label": "Around 1850: cats in place of people",
+    "source": {
+      "label": "Wikipedia (The Fifty-three Stations of the Tōkaidō): “In 1850, Utagawa Kuniyoshi created …”",
+      "url": "https://en.wikipedia.org/wiki/The_Fifty-three_Stations_of_the_T%C5%8Dkaid%C5%8D"
+    }
+  },
+  "tags": [
+    {
+      "id": "mitate-e",
+      "source": {
+        "label": "Wikipedia: each station shown “with ‘cat puns’” in place of Hiroshige's landscapes",
+        "url": "https://en.wikipedia.org/wiki/The_Fifty-three_Stations_of_the_T%C5%8Dkaid%C5%8D"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In Japanese art, mitate-e (見立絵) is a subgenre of ukiyo-e that employs allusions, puns, and incongruities, often to parody classical art or events.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Mitate-e",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Mitate-e",
+            "accessed": "2026-11-29",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "caricature",
+      "source": {
+        "label": "Wikipedia: cats used in place of humans in Kuniyoshi's satirical prints",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    },
+    {
+      "id": "yokai",
+      "source": {
+        "label": "Joly, Legend in Japanese Art: the Neko Bake of Okasaki on the Tokaido road",
+        "url": "https://archive.org/stream/legendinjapanese00jolyuoft/legendinjapanese00jolyuoft_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Reflecting his love for felines, Kuniyoshi also began to use cats in the place of humans in kabuki and satirical prints.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kuniyoshi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "while his figure studies are strongly drawn, often with a humorous touch.",
+        "source": {
+          "author": "Basil Stewart",
+          "title": "Japanese Colour-Prints and the Subjects They Illustrate",
+          "year": "1920",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stew/japanesecolourpr00stew_djvu.txt",
+          "url": "https://archive.org/details/japanesecolourpr00stew",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In 1850, Utagawa Kuniyoshi created his woodblock print inspired by the Hiroshige's, called Cats Suggested As The Fifty-three Stations of the Tōkaidō. Unlike Hiroshige, Kuniyoshi showed every station not with a landscape, but with \"cat puns\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Fifty-three Stations of the Tōkaidō",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Fifty-three_Stations_of_the_T%C5%8Dkaid%C5%8D",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the writer Champfleury unknowingly reproduced a Kuniyoshi cat caricature in his 1869 book Les chats: histoire, mœurs, observations, anecdotes.",
+        "lead": "The cats travelled to Paris:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kuniyoshi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Japanese cats are like Manx cats, with stumps instead of tails, and a long tailed one is accordingly credited with supernatual powers",
+        "source": {
+          "author": "Henri L. Joly",
+          "title": "Legend in Japanese Art",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/legendinjapanese00jolyuoft/legendinjapanese00jolyuoft_djvu.txt",
+          "url": "https://archive.org/details/legendinjapanese00jolyuoft",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Neko Bake was an old cannibal woman haunting the old houses of Okasaki on the Tokaido road.",
+        "source": {
+          "author": "Henri L. Joly",
+          "title": "Legend in Japanese Art",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/legendinjapanese00jolyuoft/legendinjapanese00jolyuoft_djvu.txt",
+          "url": "https://archive.org/details/legendinjapanese00jolyuoft",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

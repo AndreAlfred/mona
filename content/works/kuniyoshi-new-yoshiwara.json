@@ -1,0 +1,163 @@
+{
+  "id": "kuniyoshi-new-yoshiwara",
+  "artist": "utagawa-kuniyoshi",
+  "title": "New Yoshiwara (Shin Yoshiwara), from the series Famous Places in the Eastern Capital",
+  "date": "early 1830s",
+  "year": 1832,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 24.5 x 36.9 cm (9 5/8 x 14 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1930.202"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1930.202/1930.202_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1930.202/1930.202_print.jpg",
+    "width": 900,
+    "height": 602,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Edward L. Whittemore"
+  },
+  "archive": {
+    "cma": 111672
+  },
+  "phase": {
+    "label": "Landscapes of the early 1830s: Famous Places in the Eastern Capital",
+    "source": {
+      "label": "Wikipedia: Famous views of the eastern capital in the early 1830s",
+      "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: Kuniyoshi's landscape prints (fūkeiga) of the 1830s",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "it is to be regretted that Kuniyoshi did not make more landscape [prints]. [The few] that he produced are so fine that they are comparable with Hiroshige's best.",
+          "source": {
+            "author": "Laurence Binyon and J. J. O'Brien Sexton",
+            "title": "Japanese Colour Prints",
+            "publisher": "Charles Scribner's Sons",
+            "year": "1923",
+            "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+            "url": "https://archive.org/details/japanesecolourpr00biny_1",
+            "tier": 2,
+            "accessed": "2026-11-29"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nocturne",
+      "source": {
+        "label": "Cleveland Museum of Art: “this dramatic night scene”",
+        "url": "https://clevelandart.org/art/1930.202"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Cleveland Museum of Art: color woodblock print",
+        "url": "https://clevelandart.org/art/1930.202"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His landscapes are his greatest claim to fame. Among them are some of extraordinary quality. They have hardly been sufficiently appreciated as yet by collectors.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "year": "1915",
+          "readAt": "https://archive.org/stream/cu31924023335247/cu31924023335247_djvu.txt",
+          "url": "https://archive.org/details/cu31924023335247",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In this dramatic night scene, Kuniyoshi emphasized the moon and its huge glowing halo. He employed Western-style shadows beneath the figures and the palanquin.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "New Yoshiwara (Shin Yoshiwara), from the series Famous Places in the Eastern Capital",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1930.202",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/111672",
+          "accessed": "2026-11-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Later in life he studied from Dutch prints, and European influence is strongly visible in much of his work.",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum",
+          "year": "1931 (6th ed.; first published 1904)",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "tier": 2,
+          "accessed": "2026-11-29"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "During the decade leading up to the reforms, Kuniyoshi also produced landscape prints (fūkeiga), which were outside the bounds of censorship and catered to the rising popularity of personal travel in late Edo Japan. … Famous views of the Eastern capital in the early 1830s, which was certainly influenced by Hokusai's early-1830s Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kuniyoshi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The man at the center is singing with his mouth wide open. Perhaps he is headed home after drinking in New Yoshiwara, the pleasure quarter, visible only as a series of low rooflines in the background beyond the rice paddies.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "New Yoshiwara (Shin Yoshiwara), from the series Famous Places in the Eastern Capital",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1930.202",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/111672",
+          "accessed": "2026-11-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the original Yoshiwara district burned down, along with much of the city, in the Great fire of Meireki of 1657; it was then rebuilt in its new location, named 'Shin Yoshiwara' ('New Yoshiwara')",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Yoshiwara",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Yoshiwara",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

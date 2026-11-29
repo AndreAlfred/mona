@@ -1,0 +1,143 @@
+{
+  "id": "el-greco-giulio-clovio",
+  "artist": "el-greco",
+  "title": "Portrait of Giulio Clovio (Ritratto di Giulio Clovio)",
+  "date": "1571",
+  "year": 1571,
+  "medium": "oil paint on canvas",
+  "dimensions": "56 × 86 cm",
+  "museum": {
+    "name": "Museo di Capodimonte (Q 191)",
+    "url": "https://web.archive.org/web/20100919104603/http://www.artehistoria.jcyl.es/genios/cuadros/1684.htm"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mus%C3%A9e_de_Capodimonte_-_Le_Gr%C3%A9co%2C_portrait_de_Giulio_Clovio%2C_en_1571-572_-01.jpg/1280px-Mus%C3%A9e_de_Capodimonte_-_Le_Gr%C3%A9co%2C_portrait_de_Giulio_Clovio%2C_en_1571-572_-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mus%C3%A9e_de_Capodimonte_-_Le_Gr%C3%A9co%2C_portrait_de_Giulio_Clovio%2C_en_1571-572_-01.jpg/2560px-Mus%C3%A9e_de_Capodimonte_-_Le_Gr%C3%A9co%2C_portrait_de_Giulio_Clovio%2C_en_1571-572_-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 878,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Musée de Capodimonte - Le Gréco, portrait de Giulio Clovio, en 1571-572 -01.jpg)"
+  },
+  "archive": {
+    "wd": "Q3937561"
+  },
+  "phase": {
+    "label": "Rome, 1570–c. 1576",
+    "source": {
+      "label": "Wikipedia: “In 1570, El Greco moved to Rome, where he executed a series of works strongly marked by his Venetian apprenticeship”",
+      "url": "https://en.wikipedia.org/wiki/El_Greco"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “In the portrait of Clovio … the first evidence of El Greco's gifts as a portraitist are apparent”",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "That he was at that time an eminent portraitist is evident from the half-length of the miniature-painter Giulio Clovio, in the Naples Studj, which in Parma passed as a portrait of himself.",
+          "source": {
+            "author": "Carl Justi",
+            "title": "Diego Velasquez and His Times (excerpt in Masters in Art: El Greco)",
+            "publisher": "Bates and Guild, Boston (Internet Archive scan)",
+            "year": "1908",
+            "url": "https://archive.org/details/mastersinartelgr00bostrich",
+            "readAt": "https://archive.org/stream/mastersinartelgr00bostrich/mastersinartelgr00bostrich_djvu.txt",
+            "accessed": "2026-11-29",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q3937561"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Portrait of Giorgio Giulio Clovio, the earliest surviving portrait from El Greco … In the portrait of Clovio, friend and supporter in Rome of the young Cretan artist, the first evidence of El Greco's gifts as a portraitist are apparent.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "El Greco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/El_Greco",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Its subject Giulio Clovio (Julije Klović, born 1498 in Croatia) was a noted miniaturist, called \"the Michelangelo of the miniature\" by Giorgio Vasari. He had helped El Greco settle in Rome. Clovio is shown holding his masterpiece work, the Farnese Hours.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Giulio Clovio",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Giulio_Clovio",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In Rome, on the recommendation of Giulio Clovio, El Greco was received as a guest at the Palazzo Farnese, which Cardinal Alessandro Farnese had made a center of the artistic and intellectual life of the city.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "El Greco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/El_Greco",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "There has arrived in Rome a young man [El Greco] from Candia [Crete], a disciple of Titian, who in my opinion is a painter of rare talent; among other things he has painted a portrait of himself, which causes wonderment to all the painters in Rome.",
+        "lead": "Clovio, recommending the young painter to Cardinal Farnese in 1570:",
+        "source": {
+          "author": "Giulio Clovio",
+          "title": "Letter to Cardinal Alessandro Farnese, November 1570 (trans. in Calvert and Hartley, El Greco, 1909, p. 27)",
+          "publisher": "via Wikiquote",
+          "year": "1570",
+          "readAt": "https://en.wikiquote.org/wiki/El_Greco",
+          "accessed": "2026-11-29",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Because of his unconventional artistic beliefs (such as his dismissal of Michelangelo's technique) and personality, El Greco soon acquired enemies in Rome. Architect and writer Pirro Ligorio called him a \"foolish foreigner\", and newly discovered archival material reveals a skirmish with Farnese, who obliged the young artist to leave his palace.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "El Greco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/El_Greco",
+          "accessed": "2026-11-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}

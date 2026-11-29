@@ -1,0 +1,137 @@
+{
+  "id": "utagawa-kuniyoshi",
+  "name": "Utagawa Kuniyoshi",
+  "born": 1798,
+  "died": 1861,
+  "active": "1814–1861",
+  "nationality": "Japanese",
+  "period": "romantic",
+  "movements": [
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “one of the last great masters of the Japanese ukiyo-e style”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    },
+    {
+      "id": "musha-e",
+      "source": {
+        "label": "Wikipedia (Musha-e): Kuniyoshi “specialized in warrior images”",
+        "url": "https://en.wikipedia.org/wiki/Musha-e"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "utagawa-toyokuni-i",
+      "name": "Utagawa Toyokuni I",
+      "source": {
+        "label": "Wikipedia: admitted to Toyokuni's studio in 1811",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    },
+    {
+      "id": "utagawa-kunisada-i-toyokuni-iii",
+      "name": "Utagawa Kunisada I (Toyokuni III)",
+      "source": {
+        "label": "Wikipedia: fellow pupil Kunisada, with whom he later collaborated",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    },
+    {
+      "id": "utagawa-hiroshige",
+      "name": "Utagawa Hiroshige",
+      "source": {
+        "label": "Wikipedia (Utagawa Hiroshige): a member of the Utagawa school, along with Kunisada and Kuniyoshi",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Hiroshige"
+      }
+    },
+    {
+      "id": "katsushika-hokusai",
+      "name": "Katsushika Hokusai",
+      "source": {
+        "label": "Wikipedia: Famous Views of the Eastern Capital “certainly influenced by Hokusai”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    },
+    {
+      "id": "tsukioka-yoshitoshi",
+      "name": "Tsukioka Yoshitoshi",
+      "source": {
+        "label": "Wikipedia: “His most important student was Yoshitoshi”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    },
+    {
+      "id": "kawanabe-kyosai",
+      "name": "Kawanabe Kyōsai",
+      "source": {
+        "label": "Wikipedia (Kawanabe Kyōsai): worked for a short time as a boy with Kuniyoshi",
+        "url": "https://en.wikipedia.org/wiki/Kawanabe_Ky%C5%8Dsai"
+      }
+    },
+    {
+      "id": "utagawa-yoshiiku",
+      "name": "Utagawa Yoshiiku",
+      "source": {
+        "label": "Wikipedia: Yoshiiku among Kuniyoshi's most notable pupils",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi"
+      }
+    }
+  ],
+  "wikidata": "Q317736",
+  "archive": {
+    "aic": 14488,
+    "cma": [
+      23331
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Ukiyo-ye had been the mirror of a people's daily life. Enlarging its range, it drew into its scope all the beauty of that people's native land, [with] Hiroshige's landscapes ; and finally it absorbed, with Kuniyoshi's triptychs, the consciousness of an heroic past.",
+      "source": {
+        "author": "Laurence Binyon and J. J. O'Brien Sexton",
+        "title": "Japanese Colour Prints",
+        "publisher": "Charles Scribner's Sons",
+        "year": "1923",
+        "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+        "url": "https://archive.org/details/japanesecolourpr00biny_1",
+        "tier": 2,
+        "accessed": "2026-11-29"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The range of Kuniyoshi's subjects included many genres: landscapes, women, Kabuki actors, cats, and mythical animals. He is known for depictions of the battles of legendary samurai heroes. His artwork incorporated aspects of Western representation in landscape painting and caricature.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Utagawa Kuniyoshi",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kuniyoshi",
+        "accessed": "2026-11-29",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "At the present time, Hiroshige, Kunisada, and Kuniyoshi — are considered the three great masters of Ukiyoye; no others equal them.",
+      "lead": "From the inscription on Kunisada's 1858 memorial portrait of Hiroshige, as quoted by Basil Stewart:",
+      "source": {
+        "author": "Basil Stewart",
+        "title": "Japanese Colour-Prints and the Subjects They Illustrate",
+        "year": "1920",
+        "readAt": "https://archive.org/stream/japanesecolourpr00stew/japanesecolourpr00stew_djvu.txt",
+        "url": "https://archive.org/details/japanesecolourpr00stew",
+        "tier": 2,
+        "accessed": "2026-11-29"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-11-29",
+    "by": "claude-routine"
+  }
+}
