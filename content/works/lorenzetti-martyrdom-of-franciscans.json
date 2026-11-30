@@ -1,0 +1,127 @@
+{
+  "id": "lorenzetti-martyrdom-of-franciscans",
+  "artist": "ambrogio-lorenzetti",
+  "title": "The Martyrdom of the Franciscans",
+  "date": "c. 1331 (date debated)",
+  "year": 1331,
+  "medium": "fresco painting",
+  "museum": {
+    "name": "San Francesco, Siena",
+    "url": "https://www.wikidata.org/wiki/Q117101706"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ambrogio_Lorenzetti%2C_Martirio_di_cinque_frati_francescani%2C_1336-37_circa%2C_dalla_sala_capitolare%2C_00%2C0.jpg/1280px-Ambrogio_Lorenzetti%2C_Martirio_di_cinque_frati_francescani%2C_1336-37_circa%2C_dalla_sala_capitolare%2C_00%2C0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ambrogio_Lorenzetti%2C_Martirio_di_cinque_frati_francescani%2C_1336-37_circa%2C_dalla_sala_capitolare%2C_00%2C0.jpg/2560px-Ambrogio_Lorenzetti%2C_Martirio_di_cinque_frati_francescani%2C_1336-37_circa%2C_dalla_sala_capitolare%2C_00%2C0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1211,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ambrogio Lorenzetti, Martirio di cinque frati francescani, 1336-37 circa, dalla sala capitolare, 00,0.jpg)"
+  },
+  "archive": {
+    "wd": "Q117101706"
+  },
+  "phase": {
+    "label": "Siena, San Francesco frescoes, c. 1331",
+    "source": {
+      "label": "Crowe & Cavalcaselle: his earliest productions were frescoes in San Francesco at Siena, executed, according to Tizio, in 1331",
+      "url": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Douglas: the frescoes now in one of the choir chapels of San Francesco at Siena",
+        "url": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt"
+      }
+    },
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Vasari: Ambrogio showed great invention in placing his figures thoughtfully in historical scenes",
+        "url": "https://archive.org/stream/livesofmostemine01vasauoft/livesofmostemine01vasauoft_djvu.txt"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the brothers Pietro and Ambrogio Lorenzetti are among the Sienese school's most important artists",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The earliest works of Ambrogio Lorenzetti, the date of which we know with any certainty, are the frescoes, now in one of the choir chapels of San Francesco at Siena, which were once in the chapter-house of the adjoining convent",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "A History of Siena",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The other fresco in the same chapel, the subject of which is a martyrdom of Franciscans, is not so well composed; but it contains two admirable figures, the Sultan and the Executioner. In it Ambrogio reveals … a power of rendering movement which his brother Pietro may well have envied",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "A History of Siena",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In this picture, with much art and dexterity, he counterfeited in the travailing of the figures the turmoil of the air and the fury of the rain and of the wind, wherefrom the modern masters have learnt the method and the principle of this invention, by reason of which, since it was unknown before, he deserved infinite commendation.",
+        "lead": "Vasari, on the storm that once raged in the cloister scenes:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors & Architects, vol. 1 (trans. Gaston du C. de Vere): Life of Ambrogio Lorenzetti",
+          "year": "1568; trans. 1912",
+          "readAt": "https://archive.org/stream/livesofmostemine01vasauoft/livesofmostemine01vasauoft_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "wherein there is represented in what manner a youth becomes a friar, and how he and certain others go to the Soldan, and are there beaten and sentenced to the gallows and hanged on a tree, and finally beheaded, with the addition of a terrible tempest.",
+        "lead": "Vasari describes the story told on the walls of the Friars Minor:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors & Architects, vol. 1 (trans. Gaston du C. de Vere): Life of Ambrogio Lorenzetti",
+          "year": "1568; trans. 1912",
+          "readAt": "https://archive.org/stream/livesofmostemine01vasauoft/livesofmostemine01vasauoft_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Three others have already been decapitated, and very ugly children throw stones at their corpses. On the extreme right, an executioner restores his sword to the scabbard.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

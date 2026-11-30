@@ -1,0 +1,37 @@
+{
+  "id": "sumizuri-e",
+  "kind": "technique",
+  "name": "Sumizuri-e (ink-printed pictures)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "While colour printing in Japan dates to the 1640s, early ukiyo-e prints used only black ink. Colour was sometimes added by hand, using a red lead ink in tan-e prints, or later in a pink safflower ink in beni-e prints.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Ukiyo-e",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-30"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "About 1673, he began to design ichimai-ye or single-sheet pictures, which were printed in ink from engraved wood-blocks and were termed sumi-ye or ink pictures.",
+      "lead": "Binyon and Sexton, on Moronobu's first single sheets:",
+      "source": {
+        "author": "Laurence Binyon and J. J. O'Brien Sexton",
+        "title": "Japanese Colour Prints",
+        "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+        "year": "1923",
+        "url": "https://archive.org/details/japanesecolourpr01biny",
+        "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-11-30",
+        "page": "3"
+      }
+    }
+  ],
+  "archiveTerm": "sumizuri-e"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "lorenzetti-presentation-in-the-temple",
+  "artist": "ambrogio-lorenzetti",
+  "title": "Presentation in the Temple",
+  "date": "1342",
+  "year": 1342,
+  "medium": "tempera on panel",
+  "dimensions": "257 × 168 cm",
+  "museum": {
+    "name": "Uffizi Gallery (00284616)",
+    "url": "https://www.wikidata.org/wiki/Q3910903"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ambrogio_Lorenzetti_-_Presentazione_di_Ges%C3%B9_al_tempio_-_Google_Art_Project.jpg/1280px-Ambrogio_Lorenzetti_-_Presentazione_di_Ges%C3%B9_al_tempio_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ambrogio_Lorenzetti_-_Presentazione_di_Ges%C3%B9_al_tempio_-_Google_Art_Project.jpg/2560px-Ambrogio_Lorenzetti_-_Presentazione_di_Ges%C3%B9_al_tempio_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1717,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ambrogio Lorenzetti - Presentazione di Gesù al tempio - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q3910903"
+  },
+  "phase": {
+    "label": "Late Siena years, 1342",
+    "source": {
+      "label": "Wikipedia: signed and dated 1342, painted for the altar of St. Crescentius in Siena Cathedral",
+      "url": "https://en.wikipedia.org/wiki/Presentation_at_the_Temple_(Ambrogio_Lorenzetti)"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Wikipedia: tempera on panel",
+        "url": "https://en.wikipedia.org/wiki/Presentation_at_the_Temple_(Ambrogio_Lorenzetti)"
+      }
+    },
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Wikipedia: originally decorated the altar of St. Crescentius in the Cathedral of Siena",
+        "url": "https://en.wikipedia.org/wiki/Presentation_at_the_Temple_(Ambrogio_Lorenzetti)"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the brothers Pietro and Ambrogio Lorenzetti are among the Sienese school's most important artists",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is one of the largest works by the Italian medieval painter, as well as one of the five which he signed and dated.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Presentation at the Temple (Ambrogio Lorenzetti)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Presentation_at_the_Temple_(Ambrogio_Lorenzetti)",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "a picture altered by restoring and varnish, and quite unsuited to give a fair idea of the master's talent as a colourist and draughtsman.",
+        "lead": "Crowe and Cavalcaselle saw it under old varnish:",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The painting originally decorated the altar of St. Crescentius in the Cathedral of Siena, and had been commissioned as part of a cycle of four altarpieces dedicated to the city's patrons saints",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Presentation at the Temple (Ambrogio Lorenzetti)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Presentation_at_the_Temple_(Ambrogio_Lorenzetti)",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "All the paintings should represent stories of the Life of the Madonna, and were crowned by Duccio di Buoninsegna's Maestà.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Presentation at the Temple (Ambrogio Lorenzetti)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Presentation_at_the_Temple_(Ambrogio_Lorenzetti)",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Within two central, slender columns are the Madonna (holding the cloth in which the child was kept), the child (with moving feet and a finger in the mouth), and Simeon the Righteous, who is speaking and taking the child in his arms.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Presentation at the Temple (Ambrogio Lorenzetti)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Presentation_at_the_Temple_(Ambrogio_Lorenzetti)",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

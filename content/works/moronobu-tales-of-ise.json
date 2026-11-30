@@ -1,0 +1,153 @@
+{
+  "id": "moronobu-tales-of-ise",
+  "artist": "hishikawa-moronobu",
+  "title": "Tales of Ise with Annotations",
+  "date": "1679",
+  "year": 1679,
+  "medium": "Set of 3 woodblock printed books; ink on paper",
+  "museum": {
+    "name": "Metropolitan Museum of Art",
+    "url": "https://www.wikidata.org/wiki/Q67864429"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/%E4%BC%8A%E5%8B%A2%E7%89%A9%E8%AA%9E%E9%A0%AD%E6%9B%B8%E6%8A%84-Tales_of_Ise_with_Annotations_%28Ise_Monogatari_t%C5%8Dsho_sh%C5%8D%29_MET_JIB85_1_005_crd.jpg/1280px-%E4%BC%8A%E5%8B%A2%E7%89%A9%E8%AA%9E%E9%A0%AD%E6%9B%B8%E6%8A%84-Tales_of_Ise_with_Annotations_%28Ise_Monogatari_t%C5%8Dsho_sh%C5%8D%29_MET_JIB85_1_005_crd.jpg",
+    "width": 1200,
+    "height": 932,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (伊勢物語頭書抄-Tales of Ise with Annotations (Ise Monogatari tōsho shō) MET JIB85 1 005 crd.jpg)"
+  },
+  "archive": {
+    "wd": "Q67864429"
+  },
+  "phase": {
+    "label": "Early book illustration, 1670s",
+    "source": {
+      "label": "Binyon & Sexton: Moronobu confined himself “at first to painting and book illustration”",
+      "url": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "ehon",
+      "source": {
+        "label": "Wikidata: picture book by Hishikawa Moronobu",
+        "url": "https://www.wikidata.org/wiki/Q67864429"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikimedia Commons): “Set of 3 woodblock printed books; ink on paper”",
+        "url": "https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E5%8B%A2%E7%89%A9%E8%AA%9E%E9%A0%AD%E6%9B%B8%E6%8A%84-Tales_of_Ise_with_Annotations_(Ise_Monogatari_t%C5%8Dsho_sh%C5%8D)_MET_JIB85_1_005_crd.jpg"
+      }
+    },
+    {
+      "id": "sumizuri-e",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikimedia Commons): printed in ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:%E4%BC%8A%E5%8B%A2%E7%89%A9%E8%AA%9E%E9%A0%AD%E6%9B%B8%E6%8A%84-Tales_of_Ise_with_Annotations_(Ise_Monogatari_t%C5%8Dsho_sh%C5%8D)_MET_JIB85_1_005_crd.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Moronobu's first books appeared about 1660, and from that date to the time of his retirement he brought out more than a hundred books and albums and an unknown number of broadsheets.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "T. Fisher Unwin, London (Internet Archive scan)",
+          "year": "1915",
+          "url": "https://archive.org/details/chatsonjapanesep00fick",
+          "readAt": "https://archive.org/stream/chatsonjapanesep00fick/chatsonjapanesep00fick_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30",
+          "page": "73"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "You feel the living presence in his men and women, and in the relation of the figures to each other Moronobu often shows a keen sense of drama.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-11-30",
+          "page": "6"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The first book with wood-block plates in outline was an edition of the Ise Monogatari, with Japanese figures of Tosa costume of course, yet drawn with landscape accompaniment in the pure Kano style of the Yeitoku branch.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30",
+          "page": "185"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The woodcuts in the Ise Monogatari of 1608 are mere journeyman's work … What a contrast with the typical picture books of Moronobu!",
+        "lead": "Binyon and Sexton, comparing that first printed Ise with Moronobu's books:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-11-30",
+          "page": "6"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The work has had decisive impact on later Japanese literature, and it is indeed considered (together with Kokin wakashū and Genji Monogatari) as one of the three fundamental works of the Heian period — if not of all of pre-modern Japanese literary history.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Tales of Ise",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Tales_of_Ise",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The poems themselves explore nature, the court society, culture, and love and relationships.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Tales of Ise",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Tales_of_Ise",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "lorenzetti-small-maesta",
+  "artist": "ambrogio-lorenzetti",
+  "title": "Small Maestà",
+  "date": "c. 1337",
+  "year": 1337,
+  "medium": "tempera on panel",
+  "dimensions": "49 × 32.5 cm",
+  "museum": {
+    "name": "Pinacoteca Nazionale, Siena",
+    "url": "https://www.wikidata.org/wiki/Q125406855"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ambrogio_Lorenzetti_-_Small_Maest%C3%A0_-_WGA13477.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1744,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ambrogio Lorenzetti - Small Maestà - WGA13477.jpg)"
+  },
+  "archive": {
+    "wd": "Q125406855"
+  },
+  "phase": {
+    "label": "Siena, the 1330s",
+    "source": {
+      "label": "Wikidata: Small Maestà, Pinacoteca Nazionale, Siena, inception 1337",
+      "url": "https://www.wikidata.org/wiki/Q125406855"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Wikidata: tempera on panel",
+        "url": "https://www.wikidata.org/wiki/Q125406855"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Ambrogio was a practised colourist in fresco, and he handled colours in distemper with great dexterity and facility",
+          "source": {
+            "author": "Giorgio Vasari",
+            "title": "Lives of the Most Eminent Painters, Sculptors & Architects, vol. 1 (trans. Gaston du C. de Vere): Life of Ambrogio Lorenzetti",
+            "year": "1568; trans. 1912",
+            "readAt": "https://archive.org/stream/livesofmostemine01vasauoft/livesofmostemine01vasauoft_djvu.txt",
+            "accessed": "2026-11-30",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Berenson: Ambrogio's portable altarpiece at Siena",
+        "url": "https://archive.org/stream/cu31924015697331/cu31924015697331_djvu.txt"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the brothers Pietro and Ambrogio Lorenzetti are among the Sienese school's most important artists",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The younger Lorenzetti, Ambrogio, is represented by three masterpieces. The smallest of these (9) is a perfect gem of early Sienese art; the Madonna is enthroned with both her arms folded round the Divine Child",
+        "lead": "Gardner, walking through the Siena gallery in 1902:",
+        "source": {
+          "author": "Edmund G. Gardner",
+          "title": "The Story of Siena and San Gimignano",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/storyofsienasang00garduoft/storyofsienasang00garduoft_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "What fascination they can give to figures … we see in Ambrogio's portable altar[piece] at Siena, wherein the Madonna, hieratic, Egyptian, sits enthroned in the midst of [Virgins], glowing like flames, and ancient saints yearning toward her.",
+        "source": {
+          "author": "Bernard Berenson",
+          "title": "The Central Italian Painters of the Renaissance",
+          "year": "1897",
+          "readAt": "https://archive.org/stream/cu31924015697331/cu31924015697331_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Unlike Florentine art, Sienese art opted for a more decorative style and rich colors, with \"thinner, elegant, and courtly figures\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sienese School",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Sienese_School",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "the four Latin Doctors kneeling in adoration, each receiving His doctrine with a wonderful expression of rapt devotion, ecstasy and yearning — but each in a totally different way; the golden haired Virgin Martyrs, Catherine with her wheel, Dorothy with her flowers, are standing in attendance on the Queen",
+        "source": {
+          "author": "Edmund G. Gardner",
+          "title": "The Story of Siena and San Gimignano",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/storyofsienasang00garduoft/storyofsienasang00garduoft_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

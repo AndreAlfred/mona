@@ -1,0 +1,165 @@
+{
+  "id": "lorenzetti-annunciation",
+  "artist": "ambrogio-lorenzetti",
+  "title": "Annunciation",
+  "date": "1344",
+  "year": 1344,
+  "medium": "tempera on panel",
+  "dimensions": "127 × 120 cm",
+  "museum": {
+    "name": "Pinacoteca Nazionale, Siena",
+    "url": "http://pinacotecanazionalesiena.it/opere/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ambrogio_Lorenzetti_Annunciation.jpg/1280px-Ambrogio_Lorenzetti_Annunciation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ambrogio_Lorenzetti_Annunciation.jpg/2560px-Ambrogio_Lorenzetti_Annunciation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1307,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ambrogio Lorenzetti Annunciation.jpg)"
+  },
+  "archive": {
+    "wd": "Q3618171"
+  },
+  "phase": {
+    "label": "Last dated work, Siena, 1344",
+    "source": {
+      "label": "Wikipedia: Lorenzetti's final work, signed and dated 1344",
+      "url": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Wikipedia: tempera and gold on panel",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_(Lorenzetti)"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Wikipedia: tempera and gold on panel; the gold ground traditional for the time",
+        "url": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Although it is not perfect, and the gold ground that is traditional for the time, renders a flat feeling, the diagonals created on the floor do create depth.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ambrogio Lorenzetti",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+            "accessed": "2026-11-30",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "civic-painting",
+      "source": {
+        "label": "Wikipedia: painted for the Ufficio della Gabella of the commune of Siena",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_(Lorenzetti)"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the brothers Pietro and Ambrogio Lorenzetti are among the Sienese school's most important artists",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "[The Annunciation] appears to be Ambrogio's last extant work; it was painted for the Palazzo del Comune and, in addition to the painter's name, is inscribed with those of the Camarlingo — Don Francesco, monk of St Galganus — the three Esecutori and the Scrittore or scribe.",
+        "source": {
+          "author": "Edmund G. Gardner",
+          "title": "The Story of Siena and San Gimignano",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/storyofsienasang00garduoft/storyofsienasang00garduoft_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The angel with a laurel crown kneeling and pointing backwards with his thumb, the Virgin with a highly ornamented head-dress listening to the message, have the qualities and characteristic plump forms and features of all those by Ambrogio.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The rather realistic use of geometrical perspective in the pavement is similar to that in the Presentation of Jesus at the Temple (1342). The use of chiaroscuro in the faces and the drapes shows the influence of Giotto, which he had acquired during his stay in Florence",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annunciation (Lorenzetti)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annunciation_(Lorenzetti)",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Lorenzetti's final work, telling the story of the Virgin Mary receiving the news from the Angel about the coming of baby Jesus, contains one of the first uses of clear linear perspective.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Lorenzetti chose for his painting an unusual moment of the Annunciation of Mary: the moment in which the angel (according to the Gospel of Luke) explains her how the conception could happen, and in which the conception itself occurs.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annunciation (Lorenzetti)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annunciation_(Lorenzetti)",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Both he and his brother are believed to have died of bubonic plague in 1348. His will is dated as the ninth of August 1348.",
+        "lead": "Four years later the Black Death reached Siena:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

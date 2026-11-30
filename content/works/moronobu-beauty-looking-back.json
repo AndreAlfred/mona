@@ -1,0 +1,142 @@
+{
+  "id": "moronobu-beauty-looking-back",
+  "artist": "hishikawa-moronobu",
+  "title": "Beauty Looking Back",
+  "date": "1690",
+  "year": 1690,
+  "medium": "Color on silk",
+  "dimensions": "63 × 31.2 cm",
+  "museum": {
+    "name": "Tokyo National Museum (A-60)",
+    "url": "https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=A60"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Hishikawa_Moronobu_-_Beauty_Looking_Back_-_Google_Art_Project.jpg/1280px-Hishikawa_Moronobu_-_Beauty_Looking_Back_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2432,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Hishikawa Moronobu - Beauty Looking Back - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q28797768"
+  },
+  "phase": {
+    "label": "Genroku maturity, c. 1688–94",
+    "source": {
+      "label": "Fenollosa: “Moronobu's style may be said to have come to its ripeness at the beginning of the famous period Genroku, 1688”",
+      "url": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "He was a prolific illustrator who worked in a wide variety of genres, and developed an influential style of portraying female beauties.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ukiyo-e",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+            "tier": 5,
+            "license": "CC BY-SA 4.0",
+            "accessed": "2026-11-30"
+          }
+        }
+      ],
+      "source": {
+        "label": "Tokyo National Museum record (via Wikimedia Commons): genre bijin-ga",
+        "url": "https://commons.wikimedia.org/wiki/File:Hishikawa_Moronobu_-_Beauty_Looking_Back_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia (Ukiyo-e): “Beauty Looking Back, Moronobu, late 17th century”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Moronobu was not only a designer of ink prints, but a painter also. In this line he took the traditions of the Matahei school as a starting point; but his early training as a designer for embroideries tended to enrich the sharp color details of his dress patterns.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As a draughtsman he ranks high for the peculiar animation of life which he could give to human figures, the energy and significance he could put into the turn of a head, the gesture of an arm, the glance of an eye.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-11-30",
+          "page": "8"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The earliest ukiyo-e works emerged in the 1670s, with Hishikawa Moronobu's paintings and monochromatic prints of beautiful women.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Torii Kiyonobu I and Kaigetsudō Ando became prominent emulators of Moronobu's style following the master's death, though neither was a member of the Hishikawa school.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This painting was completed around the 17th century, depicting a beautiful woman wearing a kimono turning around. It was adopted as a stamp design around 1948 and became popular.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hishikawa Moronobu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hishikawa_Moronobu",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "lorenzetti-good-government",
+  "artist": "ambrogio-lorenzetti",
+  "title": "Allegory of Good Government",
+  "date": "1338–1339",
+  "year": 1338,
+  "medium": "fresco",
+  "dimensions": "200 × 720 cm",
+  "museum": {
+    "name": "Palazzo Pubblico, Siena (Sala dei Nove)",
+    "url": "https://www.wikidata.org/wiki/Q67204103"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ambrogio_Lorenzetti_-_Allegory_of_Good_Government_-_Google_Art_Project.jpg/1280px-Ambrogio_Lorenzetti_-_Allegory_of_Good_Government_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ambrogio_Lorenzetti_-_Allegory_of_Good_Government_-_Google_Art_Project.jpg/2560px-Ambrogio_Lorenzetti_-_Allegory_of_Good_Government_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 649,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ambrogio Lorenzetti - Allegory of Good Government - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q67204103"
+  },
+  "phase": {
+    "label": "Siena, Sala dei Nove, 1338–39",
+    "source": {
+      "label": "Wikipedia: painted by Lorenzetti between February 1338 and May 1339 in the Sala dei Nove",
+      "url": "https://en.wikipedia.org/wiki/The_Allegory_of_Good_and_Bad_Government"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Wikipedia: a series of three fresco panels",
+        "url": "https://en.wikipedia.org/wiki/The_Allegory_of_Good_and_Bad_Government"
+      }
+    },
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia: allegorical figures of virtues in the Allegory of Good Government",
+        "url": "https://en.wikipedia.org/wiki/The_Allegory_of_Good_and_Bad_Government"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The virtues of Good Government are represented by six crowned, stately female figures: Peace, Fortitude, and Prudence on the left, and Magnanimity, Temperance, and Justice on the right.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "The Allegory of Good and Bad Government",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/The_Allegory_of_Good_and_Bad_Government",
+            "accessed": "2026-11-30",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "civic-painting",
+      "source": {
+        "label": "Wikipedia: unlike most art of the period, the subject matter is civic rather than religious",
+        "url": "https://en.wikipedia.org/wiki/The_Allegory_of_Good_and_Bad_Government"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the brothers Pietro and Ambrogio Lorenzetti are among the Sienese school's most important artists",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Considered Lorenzetti's \"undisputed masterpiece\", the series consists of six different scenes.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Allegory of Good and Bad Government",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Allegory_of_Good_and_Bad_Government",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "[Ambrogio] in this work represents the Sienese school at its zenith, and shows himself a far abler composer than Simone. In Assisi we saw Pietro grand in the energetic rendering of passion. Here is a calm and noble repose.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the figure of Justice is one of the noblest and finest of the school of Siena. It deserves to be classed amongst the greatest creations of the time.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Good Government of Siena is a huge allegory in fresco, painted by an artist who was a student of Aristotle's political philosophy.",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "A History of Siena",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Thus physical force is subordinated to moral. It is by moral force, Ambrogio contends, that the good governor mainly rules",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "A History of Siena",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Out of this hall we pass into the Sala della Pace, originally called the Sala dei Nove, where the Nine met during that most glorious epoch in Sienese history when they held sway. In 1337 they appointed Ambrogio Lorenzetti to decorate their meeting-place with allegorical frescoes.",
+        "source": {
+          "author": "Edmund G. Gardner",
+          "title": "The Story of Siena and San Gimignano",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/storyofsienasang00garduoft/storyofsienasang00garduoft_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This holy virtue [Justice], where she rules, induces to unity the many souls [of citizens], and they, gathered together for such a purpose, make the Common Good [ben comune] their Lord",
+        "lead": "The inscription beneath the fresco:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Allegory of Good and Bad Government",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Allegory_of_Good_and_Bad_Government",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

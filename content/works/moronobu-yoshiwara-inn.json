@@ -1,0 +1,141 @@
+{
+  "id": "moronobu-yoshiwara-inn",
+  "artist": "hishikawa-moronobu",
+  "title": "Early Evening at a Yoshiwara Inn",
+  "date": "late 17th century",
+  "year": 1685,
+  "museum": {
+    "name": "Harvard Art Museums (TL42147.2)",
+    "url": "https://www.wikidata.org/wiki/Q106857726"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hishikawa_Moronobu_%E8%8F%B1%E5%B7%9D%E5%B8%AB%E5%AE%A3_-_Early_Evening_at_a_Yoshiwara_Inn_-_TL42147.2_-_Harvard_Art_Museums.jpg/1280px-Hishikawa_Moronobu_%E8%8F%B1%E5%B7%9D%E5%B8%AB%E5%AE%A3_-_Early_Evening_at_a_Yoshiwara_Inn_-_TL42147.2_-_Harvard_Art_Museums.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 599,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Hishikawa Moronobu 菱川師宣 - Early Evening at a Yoshiwara Inn - TL42147.2 - Harvard Art Museums.jpg)"
+  },
+  "archive": {
+    "wd": "Q106857726"
+  },
+  "phase": {
+    "label": "Scenes of the pleasure quarters",
+    "source": {
+      "label": "Fenollosa: “Such were the scenes that Moronobu and his pupils painted and illustrated at first in Kioto, afterwards in Yedo”",
+      "url": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Harvard Art Museums record (via Wikimedia Commons): painting, Early Evening at a Yoshiwara Inn",
+        "url": "https://commons.wikimedia.org/wiki/File:Hishikawa_Moronobu_%E8%8F%B1%E5%B7%9D%E5%B8%AB%E5%AE%A3_-_Early_Evening_at_a_Yoshiwara_Inn_-_TL42147.2_-_Harvard_Art_Museums.jpg"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: ukiyo-e patrons “began to indulge in and patronize the entertainment of … courtesans of the pleasure districts”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The gilded youth of a couple of hundred years ago, adorned with the moustachios and mutton-chop whiskers of an ephemeral fashion; the habits and amusements of their picturesque but very questionable associates; and the curious entourage of their haunts of pleasure, all appear without disguise, but without indelicacy …",
+        "lead": "Anderson, on the world in Moronobu's pictures:",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As a recorder of the manner and costume of his period, his labours are of considerable interest to the student of Japan.",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The chōnin class (merchants, craftsmen and workers), positioned at the bottom of the social order, benefited the most from the city's rapid economic growth. They began to indulge in and patronize the entertainment of kabuki theatre, geisha, and courtesans of the pleasure districts. The term ukiyo ('floating world') came to describe this hedonistic lifestyle.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "… the Yoshiwara, the courtesan-city without the gates of Yedo, women who … were sometimes among the most accomplished of their day, versed in poetry and music.",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East (2nd edition)",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/paintinginfareas00binyuoft",
+          "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-11-30",
+          "page": "243"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Social classes were not strictly divided in Yoshiwara; a commoner with enough money would be served as an equal to a samurai, and though samurai were discouraged from entering Yoshiwara, they often did so, the only requirement being that their weapons be left at the town's entrance.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Yoshiwara",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Yoshiwara",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Despite the reputation of Yoshiwara and its highest-ranking courtesans, most prostitutes working in the area came from poor families, would be commonly exploited …",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Yoshiwara",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Yoshiwara",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

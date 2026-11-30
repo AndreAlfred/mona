@@ -1,0 +1,34 @@
+{
+  "id": "allegory",
+  "kind": "subject",
+  "name": "Allegory",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "As a literary device or artistic form, an allegory is any narrative or visual work of art intended as symbolism for moral or political ideas. Typically, the depicted events and characters serve as the symbols for such ideas.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Allegory",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Allegory",
+        "accessed": "2026-11-30",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Medieval thinking accepted allegory as having a reality underlying any rhetorical or fictional uses. The allegory was as true as the facts of surface appearances.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Allegory",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Allegory",
+        "accessed": "2026-11-30",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "allegory"
+}

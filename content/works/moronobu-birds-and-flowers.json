@@ -1,0 +1,138 @@
+{
+  "id": "moronobu-birds-and-flowers",
+  "artist": "hishikawa-moronobu",
+  "title": "Compendium of Birds and Flowers (花鳥絵づくし)",
+  "date": "1683",
+  "year": 1683,
+  "medium": "Woodblock printed book; ink and color on paper",
+  "museum": {
+    "name": "Metropolitan Museum of Art",
+    "url": "https://www.wikidata.org/wiki/Q122965012"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/MET_JIB66_009_crd.jpg/1280px-MET_JIB66_009_crd.jpg",
+    "width": 1200,
+    "height": 903,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (MET JIB66 009 crd.jpg)"
+  },
+  "archive": {
+    "wd": "Q122965012"
+  },
+  "phase": {
+    "label": "Mature picture books, 1680s",
+    "source": {
+      "label": "Binyon & Sexton: “Moronobu's books of the last fifteen years of his life (1680-95) are familiar to all collectors”",
+      "url": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "ehon",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikimedia Commons): “Japan; Illustrated book”",
+        "url": "https://commons.wikimedia.org/wiki/File:MET_JIB66_009_crd.jpg"
+      }
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Wikidata: Compendium of Birds and Flowers (花鳥絵づくし, Kachō e-zukushi)",
+        "url": "https://www.wikidata.org/wiki/Q122965012"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikimedia Commons): “Woodblock printed book; ink and color on paper”",
+        "url": "https://commons.wikimedia.org/wiki/File:MET_JIB66_009_crd.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His decorative treatment of flowers is singularly able, and his pattern — easily suggested and judiciously placed — often conveys a surprising effect of richness of [texture].",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+          "year": "1931 (6th edition; first published 1904)",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30",
+          "page": "11–12"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A certain diminution of force may be perceptible in the designs for the later books, but the complexity and richness of the arabesque of black and white are immensely increased.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-11-30",
+          "page": "6"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Artist manuals or model books (edehon) were treasured by art schools and became popular with the public.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "E-hon",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ehon",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The labours of Moronobu had scarcely ceased when the appearance of a number of albums of great utility to the cause of popular art proved that his example had borne good fruit.",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Gifted with a vigorous and original pencil, a rare judgment in colour, keen powers of observation, and untiring industry, he could not fail to attract notice …",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

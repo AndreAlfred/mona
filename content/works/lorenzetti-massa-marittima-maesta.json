@@ -1,0 +1,174 @@
+{
+  "id": "lorenzetti-massa-marittima-maesta",
+  "artist": "ambrogio-lorenzetti",
+  "title": "Maestà (Madonna and Child with Saints and Angels)",
+  "date": "c. 1335",
+  "year": 1335,
+  "medium": "tempera on panel",
+  "dimensions": "155 × 206 cm",
+  "museum": {
+    "name": "Museo d'Arte Sacra, Massa Marittima",
+    "url": "https://www.wikidata.org/wiki/Q3843028"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Ambrogio_lorenzetti%2C_maest%C3%A0_di_massa_marittima.jpg/1280px-Ambrogio_lorenzetti%2C_maest%C3%A0_di_massa_marittima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 928,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ambrogio lorenzetti, maestà di massa marittima.jpg)"
+  },
+  "archive": {
+    "wd": "Q3843028"
+  },
+  "phase": {
+    "label": "Mature years, c. 1335",
+    "source": {
+      "label": "Wikipedia: his Maestà, completed in 1335",
+      "url": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Wikidata: tempera on panel",
+        "url": "https://www.wikidata.org/wiki/Q3843028"
+      }
+    },
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Douglas (editor's note): the Madonna and Saints at Massa Marittima mentioned by Ghiberti and Vasari",
+        "url": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt"
+      }
+    },
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia: in his Maestà, his use of allegory prefigures Effects of Bad Government",
+        "url": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In the centre is the Virgin on a high throne, on the steps of which are seated Faith, Hope, and Charity. Below the throne kneels a choir of angels, and two attendant angels stand on either side.",
+          "source": {
+            "author": "Langton Douglas",
+            "title": "Editor's note in Crowe & Cavalcaselle, A History of Painting in Italy, vol. 3",
+            "year": "1908",
+            "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+            "accessed": "2026-11-30",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the brothers Pietro and Ambrogio Lorenzetti are among the Sienese school's most important artists",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In his Maestà, completed in 1335, his use of allegory prefigures Effects of Bad Government in the City.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In Maestà, Lorenzetti followed the artistic tradition set by other Sienese painters such as Simone Martini, but adds an intense maternal bonding scene to Maestà, which was unusual in contemporary Sienese art. In the painting, the Virgin gazes at her child with intense emotion as he grasps her dress, returning her gaze.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "At Massa Marittima is still to be found the Madonna and Saints mentioned by Ghiberti and Vasari",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "Editor's note in Crowe & Cavalcaselle, A History of Painting in Italy, vol. 3",
+          "year": "1908",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "And painting a chapel in fresco and a panel in distemper at Massa, in company with others, he gave them proof how great, both in judgment and in genius, was his worth in the art of painting",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors & Architects, vol. 1 (trans. Gaston du C. de Vere): Life of Ambrogio Lorenzetti",
+          "year": "1568; trans. 1912",
+          "readAt": "https://archive.org/stream/livesofmostemine01vasauoft/livesofmostemine01vasauoft_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Lorenzetti's interest in classical antiquity may be seen in Maestà, particularly in the depiction of Charity. In his memoirs, I Commentarii, the sculptor Lorenzo Ghiberti mentions Lorenzetti's interest in an antique statue uncovered during an excavation in Siena",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "By personalizing the Virgin Mary in this way, Lorenzetti has made her seem more human, thus creating a profound psychological effect on the viewer.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "There is evidence, too, to show that he made some independent study of the antique.",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "A History of Siena",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

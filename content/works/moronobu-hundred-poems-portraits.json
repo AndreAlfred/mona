@@ -1,0 +1,150 @@
+{
+  "id": "moronobu-hundred-poems-portraits",
+  "artist": "hishikawa-moronobu",
+  "title": "A Hundred Poems and Portraits (姿繪百人一首)",
+  "date": "1695",
+  "year": 1695,
+  "medium": "Woodblock printed book; ink on paper",
+  "museum": {
+    "name": "Metropolitan Museum of Art (JIB64)",
+    "url": "https://www.metmuseum.org/art/collection/search/57664"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/MET_JIB64_004_crd.jpg/1280px-MET_JIB64_004_crd.jpg",
+    "width": 1200,
+    "height": 897,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (MET JIB64 004 crd.jpg)"
+  },
+  "archive": {
+    "wd": "Q67862916"
+  },
+  "phase": {
+    "label": "Posthumous book, 1695",
+    "source": {
+      "label": "Binyon & Sexton: in this book, “published in May, 1695, Moronobu is referred to as already deceased”",
+      "url": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "ehon",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikimedia Commons): “Japan; Illustrated book”",
+        "url": "https://commons.wikimedia.org/wiki/File:MET_JIB64_004_crd.jpg"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikimedia Commons): “Woodblock printed book; ink on paper”",
+        "url": "https://commons.wikimedia.org/wiki/File:MET_JIB64_004_crd.jpg"
+      }
+    },
+    {
+      "id": "sumizuri-e",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikimedia Commons): printed in ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:MET_JIB64_004_crd.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "[In Sugata-ye hyakunin] isshu, published in May, 1695, Moronobu is referred to as already deceased.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-11-30",
+          "page": "3–4"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "These six books bear the name of Moronobu; but modern Japanese criticism declares them to be by Morofusa, who they believe was induced by the publishers to allow his father's name to appear as the designer in order thereby to secure a better sale.",
+        "lead": "Binyon and Sexton count this book among those now given to his eldest son, Morofusa:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-11-30",
+          "page": "4"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Hyakunin Isshu (百人一首) is a classical Japanese anthology of one hundred Japanese waka by one hundred poets.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ogura Hyakunin Isshu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hyakunin_Isshu",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Hishikawa Moronobu (1618–1694) provided woodblock portraits for each of the poets included in the anthology.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ogura Hyakunin Isshu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hyakunin_Isshu",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In his old age he became a professed recluse, shaving his head and taking the name of Yuchiku.",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+          "year": "1931 (6th edition; first published 1904)",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30",
+          "page": "12"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "… it can also refer to the card game of uta-garuta, which uses a deck composed of cards based on the Hyakunin Isshu.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ogura Hyakunin Isshu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hyakunin_Isshu",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}
