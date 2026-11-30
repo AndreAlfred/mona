@@ -1,0 +1,164 @@
+{
+  "id": "lorenzetti-vico-labate-madonna",
+  "artist": "ambrogio-lorenzetti",
+  "title": "Madonna and Child (Vico l'Abate Madonna)",
+  "date": "1319",
+  "year": 1319,
+  "medium": "tempera, gold on panel",
+  "dimensions": "150 × 78 cm",
+  "museum": {
+    "name": "Giuliano Ghelli Museum in San Casciano Val di Pesa",
+    "url": "https://www.wikidata.org/wiki/Q3842740"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lorenzetti_Amb._madonna-and-child-1319%D0%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2247,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lorenzetti Amb. madonna-and-child-1319г.jpg)"
+  },
+  "archive": {
+    "wd": "Q3842740"
+  },
+  "phase": {
+    "label": "Earliest dated work, Florentine countryside, 1319",
+    "source": {
+      "label": "Wikipedia: the earliest dated work of Lorenzetti is a Madonna and Child (1319, San Casciano); his presence in Florence is documented until 1321",
+      "url": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Wikidata: tempera and gold on panel",
+        "url": "https://www.wikidata.org/wiki/Q3842740"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Wikidata: tempera and gold on panel",
+        "url": "https://www.wikidata.org/wiki/Q3842740"
+      }
+    },
+    {
+      "id": "byzantine-art",
+      "source": {
+        "label": "Wikipedia: in Madonna and Child, there is a clear debt to Byzantine art",
+        "url": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Chiaroscuro was often used to subtle effect in Byzantine art to depict spatial depth. Ambrogio instead used color and patterns to move the figures forward, as seen in Madonna and Child.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ambrogio Lorenzetti",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+            "accessed": "2026-11-30",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the brothers Pietro and Ambrogio Lorenzetti are among the Sienese school's most important artists",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The earliest dated work of Lorenzetti is a Madonna and Child (1319, Museo Diocesano, San Casciano).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Even in this early work, there is evidence of Lorenzetti's talent for conveying the monumentality of figures, without the application of chiaroscuro.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In Madonna and Child, there is a clear debt to Byzantine art. The image of the Madonna is noted for its frontality that is a typical characteristic of Byzantine art.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His presence in Florence was documented up until 1321 and he would return there after spending a number of years again in his native city, Siena.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Of the personal history of Ambrogio Lorenzetti we know but little. We have no record of the date of his birth. … He probably began his artistic career as a pupil and assistant of his brother Pietro.",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "A History of Siena",
+          "year": "1902",
+          "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+          "accessed": "2026-11-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Madonna faces the viewer, as the Child gazes up at her. Although not so emotionally intense as subsequent Madonnas, in Lorenzetti's Madonna and Child, the Virgin Mary belies a subtle level of emotion as she confronts the viewer.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ambrogio Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "accessed": "2026-11-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

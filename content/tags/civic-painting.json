@@ -1,0 +1,32 @@
+{
+  "id": "civic-painting",
+  "kind": "subject",
+  "name": "Civic painting",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Throughout the period, civic commissions were also important. Local government buildings were decorated with frescoes and other works both secular, such as Ambrogio Lorenzetti's The Allegory of Good and Bad Government, and religious, such as Simone Martini's fresco of the Maestà, in the Palazzo Pubblico, Siena.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Italian Renaissance painting",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Proto-Renaissance",
+        "accessed": "2026-11-30",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Ambrogio, as we have already seen, set himself to express through the medium of fresco-painting the civic ideal",
+      "source": {
+        "author": "Langton Douglas",
+        "title": "A History of Siena",
+        "year": "1902",
+        "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+        "accessed": "2026-11-30",
+        "tier": 2
+      }
+    }
+  ]
+}
