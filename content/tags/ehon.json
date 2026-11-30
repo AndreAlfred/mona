@@ -1,0 +1,34 @@
+{
+  "id": "ehon",
+  "kind": "material",
+  "name": "Ehon (illustrated woodblock book)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "E-hon (絵本; or ehon) is the Japanese term for picture books. It may be applied in the general sense, or may refer specifically to a type of woodblock printed illustrated volume published in the Edo period (1603–1867).",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "E-hon",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Ehon",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-30"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "A distinctive element of Tokugawa Japanese book culture, e-hon were intended as much for viewing as for reading. Covering an array of subjects, they combined images with brief captions, poems or short essays depicted in elegant calligraphy.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "E-hon",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Ehon",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-30"
+      }
+    }
+  ],
+  "archiveTerm": "illustrated book"
+}

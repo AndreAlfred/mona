@@ -1,0 +1,156 @@
+{
+  "id": "moronobu-yamato-e-painting-themes",
+  "artist": "hishikawa-moronobu",
+  "title": "Compendium of Yamato-e Painting Themes (大和絵つくし)",
+  "date": "1680",
+  "year": 1680,
+  "museum": {
+    "name": "National Diet Library, Tokyo (WA32-15)",
+    "url": "https://www.wikidata.org/wiki/Q67865098"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/NDL-DC_1288363_Yamato-e_tsukushi_0005_0000crd.jpg/1280px-NDL-DC_1288363_Yamato-e_tsukushi_0005_0000crd.jpg",
+    "width": 1200,
+    "height": 934,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (NDL-DC 1288363 Yamato-e tsukushi 0005 0000crd.jpg)"
+  },
+  "archive": {
+    "wd": "Q67865098"
+  },
+  "phase": {
+    "label": "Mature picture books, 1680s",
+    "source": {
+      "label": "Binyon & Sexton: “Moronobu's books of the last fifteen years of his life (1680-95) are familiar to all collectors”",
+      "url": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "ehon",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Moronobu's innovation was the issue of picture-books … in which the text was quite subsidiary to the illustration, and of single-sheet prints.",
+          "source": {
+            "author": "Laurence Binyon",
+            "title": "Painting in the Far East (2nd edition)",
+            "publisher": "Edward Arnold, London (Internet Archive scan)",
+            "year": "1913",
+            "url": "https://archive.org/details/paintinginfareas00binyuoft",
+            "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+            "tier": 2,
+            "accessed": "2026-11-30",
+            "page": "242"
+          }
+        }
+      ],
+      "source": {
+        "label": "Wikidata: picture book by Hishikawa Moronobu",
+        "url": "https://www.wikidata.org/wiki/Q67865098"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "National Diet Library record (via Wikimedia Commons): genre ukiyo-e",
+        "url": "https://commons.wikimedia.org/wiki/File:NDL-DC_1288363_Yamato-e_tsukushi_0005_0000crd.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Moronobu claimed to be the originator of a school, and styled himself Yamato artist.",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East (2nd edition)",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/paintinginfareas00binyuoft",
+          "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-11-30",
+          "page": "242"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "[In his books] he enlarged the figures … and in very vigorous outline (purely Tanyu-ish) placed them in complicated groups, like the paintings of his makimono.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30",
+          "page": "186"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Japanese art since the Heian period (794–1185) had followed two principal paths: the nativist Yamato-e tradition, focusing on Japanese themes, best known by the works of the Tosa school; and Chinese-inspired kara-e in a variety of styles …",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By 1672, Moronobu's success was such that he began to sign his work—the first of the book illustrators to do so.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A distinctive element of Tokugawa Japanese book culture, e-hon were intended as much for viewing as for reading.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "E-hon",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ehon",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Their visual richness and narrative versatility made them accessible to a wide audience, helping to bridge elite artistic traditions with the tastes of an expanding urban readership.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "E-hon",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ehon",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "moronobu-kimono-patterns",
+  "artist": "hishikawa-moronobu",
+  "title": "Contemporary Kimono Patterns (當世雛形)",
+  "date": "1677",
+  "year": 1677,
+  "medium": "Woodblock printed book; ink on paper",
+  "museum": {
+    "name": "Metropolitan Museum of Art",
+    "url": "https://www.wikidata.org/wiki/Q123027840"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/%E3%80%8E%E7%95%B6%E4%B8%96%E9%9B%9B%E5%BD%A2%E3%80%8F-Contemporary_Kimono_Patterns_%28T%C5%8Dsei_hiinagata%29_MET_2013_887_04.jpg/1280px-%E3%80%8E%E7%95%B6%E4%B8%96%E9%9B%9B%E5%BD%A2%E3%80%8F-Contemporary_Kimono_Patterns_%28T%C5%8Dsei_hiinagata%29_MET_2013_887_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/%E3%80%8E%E7%95%B6%E4%B8%96%E9%9B%9B%E5%BD%A2%E3%80%8F-Contemporary_Kimono_Patterns_%28T%C5%8Dsei_hiinagata%29_MET_2013_887_04.jpg/2560px-%E3%80%8E%E7%95%B6%E4%B8%96%E9%9B%9B%E5%BD%A2%E3%80%8F-Contemporary_Kimono_Patterns_%28T%C5%8Dsei_hiinagata%29_MET_2013_887_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 801,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (『當世雛形』-Contemporary Kimono Patterns (Tōsei hiinagata) MET 2013 887 04.jpg)"
+  },
+  "archive": {
+    "wd": "Q123027840"
+  },
+  "phase": {
+    "label": "Early book illustration, 1670s",
+    "source": {
+      "label": "Binyon & Sexton: Moronobu confined himself “at first to painting and book illustration”",
+      "url": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "ehon",
+      "source": {
+        "label": "Wikidata: picture book by Hishikawa Moronobu",
+        "url": "https://www.wikidata.org/wiki/Q123027840"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikimedia Commons): “Woodblock printed book; ink on paper”",
+        "url": "https://commons.wikimedia.org/wiki/File:%E3%80%8E%E7%95%B6%E4%B8%96%E9%9B%9B%E5%BD%A2%E3%80%8F-Contemporary_Kimono_Patterns_(T%C5%8Dsei_hiinagata)_MET_2013_887_04.jpg"
+      }
+    },
+    {
+      "id": "sumizuri-e",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikimedia Commons): printed in ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:%E3%80%8E%E7%95%B6%E4%B8%96%E9%9B%9B%E5%BD%A2%E3%80%8F-Contemporary_Kimono_Patterns_(T%C5%8Dsei_hiinagata)_MET_2013_887_04.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "… Hishikawa Moronobu, a designer for Kioto dress patterns, who was well versed in the light, nervous crumbly line and the gay thin colouring of the new Kano.",
+        "lead": "Fenollosa, on the man who renewed ukiyo-e:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30",
+          "page": "186"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "[He worked] at the trade of his father during his youth, obtaining thus a training in decorative invention that is [traceable] in all his later work.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "T. Fisher Unwin, London (Internet Archive scan)",
+          "year": "1915",
+          "url": "https://archive.org/details/chatsonjapanesep00fick",
+          "readAt": "https://archive.org/stream/chatsonjapanesep00fick/chatsonjapanesep00fick_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30",
+          "page": "69–70"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The designs were commonly drawn upon the fabric by artists especially engaged for the purpose, and amongst the few men of note who contributed to this work were Ogata Korin, Hishigawa Moronobu, and Nishigawa Sukenobu.",
+        "lead": "Anderson, on painted kimono designs:",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "… the highest ranking oiran (courtesans) came to be emblematic of the height of Edo period fashion, wearing colourful and expensive silk kimono alongside elaborate hairstyles and a number of hair accessories; these outfits frequently dictated the contemporary trends of fashion in Japan of the time.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Yoshiwara",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Yoshiwara",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "[Moronobu was] the son of a celebrated embroiderer … from whom in youth he learned both his father's handicraft and the art of designing for it.",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+          "year": "1931 (6th edition; first published 1904)",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30",
+          "page": "11"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}

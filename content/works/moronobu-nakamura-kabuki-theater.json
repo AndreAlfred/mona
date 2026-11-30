@@ -1,0 +1,127 @@
+{
+  "id": "moronobu-nakamura-kabuki-theater",
+  "artist": "hishikawa-moronobu",
+  "title": "Scenes from the Nakamura Kabuki Theater",
+  "date": "1684–1704",
+  "year": 1694,
+  "medium": "One from a pair of six-panel folding screens; ink and color on gold-leafed paper",
+  "dimensions": "1580 × 3840 mm",
+  "museum": {
+    "name": "Museum of Fine Arts Boston (79.468)",
+    "url": "https://www.mfa.org/collections/object/scenes-from-the-nakamura-kabuki-theater-24010"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Hishikawa_Moronobu_-_Scenes_from_the_Nakamura_Kabuki_Theater_-_Google_Art_Project.jpg/1280px-Hishikawa_Moronobu_-_Scenes_from_the_Nakamura_Kabuki_Theater_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Hishikawa_Moronobu_-_Scenes_from_the_Nakamura_Kabuki_Theater_-_Google_Art_Project.jpg/2560px-Hishikawa_Moronobu_-_Scenes_from_the_Nakamura_Kabuki_Theater_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 473,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Hishikawa Moronobu - Scenes from the Nakamura Kabuki Theater - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q28797769"
+  },
+  "phase": {
+    "label": "Last manner, early 1690s",
+    "source": {
+      "label": "Fenollosa (on a painting of about 1694): “a typical specimen of Moronobu's last manner”",
+      "url": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Museum of Fine Arts, Boston record (via Wikimedia Commons): “One from a pair of six-panel folding screens”",
+        "url": "https://commons.wikimedia.org/wiki/File:Hishikawa_Moronobu_-_Scenes_from_the_Nakamura_Kabuki_Theater_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Museum of Fine Arts, Boston record (via Wikimedia Commons): “ink and color on gold-leafed paper”",
+        "url": "https://commons.wikimedia.org/wiki/File:Hishikawa_Moronobu_-_Scenes_from_the_Nakamura_Kabuki_Theater_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Museum of Fine Arts, Boston record (via Wikimedia Commons): genre ukiyo-e",
+        "url": "https://commons.wikimedia.org/wiki/File:Hishikawa_Moronobu_-_Scenes_from_the_Nakamura_Kabuki_Theater_-_Google_Art_Project.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He delighted in long panoramic rows of street scenes crowded with [figures]. The effect is always refined and brilliant, even if a little hard. It is this style which became the most common with his many [followers], and is often reproduced on screens as late as 1715.",
+        "lead": "Fenollosa, on Moronobu's last manner:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "An event which was of enormous consequence as a factor in the productions of this popular school was the establishment of the regular theatre … In the theatre, to which Japan's first great actor, Danjuro, ancestor of a line of actors still flourishing to-day, gave lustre, the Ukiyoye artists found endless material, not only in scenes from famous plays, but in the portraits of famous actors.",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East (2nd edition)",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/paintinginfareas00binyuoft",
+          "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-11-30",
+          "page": "242"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Nakamura-za … was one of the three main kabuki theatres of Edo alongside the Morita-za and Ichimura-za.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nakamura-za",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nakamura-za",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-11-30"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "… the samurai must keep to their yashiki, eschew the vulgar theatre … buy no more of the tempting sheet prints, not go out skylarking at night, but devote themselves solely to military exercises and the study of Confucius.",
+        "lead": "Fenollosa, on the restrictions that followed the free-for-all of these years:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-11-30",
+          "page": "187"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-11-30",
+    "by": "claude-routine"
+  }
+}
