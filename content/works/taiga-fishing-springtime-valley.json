@@ -1,0 +1,161 @@
+{
+  "id": "taiga-fishing-springtime-valley",
+  "artist": "ike-taiga",
+  "title": "Fishing in a Springtime Valley",
+  "date": "1700s",
+  "year": 1700,
+  "medium": "Hanging scroll; ink and color on silk",
+  "dimensions": "Painting: 108.3 x 49.5 cm (42 5/8 x 19 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1961.47"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1961.47/1961.47_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1961.47/1961.47_print.jpg",
+    "width": 418,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Edward L. Whittemore Fund"
+  },
+  "archive": {
+    "cma": 137044
+  },
+  "phase": {
+    "label": "Leading Kyoto literatus, mid-1700s",
+    "source": {
+      "label": "Cleveland Museum of Art: he “found a place within Kyoto's bunjin community and became one of its leading figures”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/137044"
+    }
+  },
+  "tags": [
+    {
+      "id": "nanga",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "While the Chinese literati were, for the most part, academics aspiring to be painters, the Japanese literati were professionally trained painters aspiring to be academics and intellectuals.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Nanga (Japanese painting)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)",
+            "tier": 5,
+            "license": "CC BY-SA 4.0",
+            "accessed": "2026-12-01"
+          }
+        }
+      ],
+      "source": {
+        "label": "Wikipedia (Nanga): illustrated with Ike no Taiga's “Fishing in Spring”",
+        "url": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: hanging scroll; ink and color on silk",
+        "url": "https://clevelandart.org/art/1961.47"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Cleveland Museum of Art: “a river flows from a Chinese mountain village”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/137044"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He may be said to have firmly established the style of bunjin-gwa among his countrymen, painting in a style distinctively his own.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-01",
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In this colorful work, a river flows from a Chinese mountain village, passing through farms on its way to the fishing town nestled in trees and bamboo along the banks in the foreground. Two people set out in a boat on the calm water where the river expands.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Fishing in a Springtime Valley",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/137044",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Nanga (南画, \"Southern painting\"), also known as Bunjinga (文人画, \"literati painting\"), was a school of Japanese painting which flourished in the late Edo period among artists who considered themselves literati, or intellectuals.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nanga (Japanese painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Together with Yosa Buson, he perfected the bunjinga (or nanga) genre.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Though Ike Taiga first made a living after his father's early death by selling paintings on fans, he found a place within Kyoto's bunjin community and became one of its leading figures.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Fishing in a Springtime Valley",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/137044",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Though the bunjin lifestyle dictated an avoidance of commercialism, Taiga had no other source of income and so he continued to sell his works and various artistic services, much like his contemporary and friend Yosa Buson.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

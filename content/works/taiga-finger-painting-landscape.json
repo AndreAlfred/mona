@@ -1,0 +1,152 @@
+{
+  "id": "taiga-finger-painting-landscape",
+  "artist": "ike-taiga",
+  "title": "Finger Painting of a Landscape",
+  "date": "1749",
+  "year": 1749,
+  "museum": {
+    "name": "Metropolitan Museum of Art (1975.268.93)",
+    "url": "https://www.metmuseum.org/art/collection/search/48989"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ike_Taiga_-_Finger_Painting_of_a_Landscape_-_1975.268.93_-_Metropolitan_Museum_of_Art.jpg/1280px-Ike_Taiga_-_Finger_Painting_of_a_Landscape_-_1975.268.93_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 3468,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ike Taiga - Finger Painting of a Landscape - 1975.268.93 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78832460"
+  },
+  "phase": {
+    "label": "Kyoto and first journeys, 1740s",
+    "source": {
+      "label": "Wikipedia: Taiga returned to Kyoto and his fan shop in the early 1740s, married in 1746 and two years later set off on a series of journeys",
+      "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+    }
+  },
+  "tags": [
+    {
+      "id": "finger-painting",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Taiga studied painting and calligraphy under Kien beginning in 1738. He became quite fond of the eccentric, but ancient, practice of painting with fingertips and fingernails, and became close friends with two other bunjin students, Kan Tenju and Kō Fuyō.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ike no Taiga",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+            "tier": 5,
+            "license": "CC BY-SA 4.0",
+            "accessed": "2026-12-01"
+          }
+        }
+      ],
+      "source": {
+        "label": "Metropolitan Museum of Art title (via Wikidata): Finger Painting of a Landscape",
+        "url": "https://www.wikidata.org/wiki/Q78832460"
+      }
+    },
+    {
+      "id": "nanga",
+      "source": {
+        "label": "Wikipedia: Taiga perfected the bunjinga (or nanga) genre",
+        "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Indeed, a close examination of any good Taigado will show the extraordinary power which informed his technique, that seems at first sight so wild and indeterminate.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-01",
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The majority of his works reflected his passion for classical Chinese culture and painting techniques, though he also incorporated revolutionary and modern techniques into his otherwise very traditional paintings.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He grew his fingernails long to make them more effective instruments, and used his entire hand to create a highly individualized style.",
+        "lead": "On the Chinese finger painter Gao Qipei (1660–1734):",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gao Qipei",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gao_Qipei",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Bunjinga grew, therefore, out of what did come to Japan from China, including Chinese woodblock-printed painting manuals and an assortment of paintings widely ranging in quality.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nanga (Japanese painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It was an encounter with Yanagisawa Kien, a major social and artistic figure of the time, that initiated Taiga's introduction to the world of the bunjin.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By the age of twenty (1743), Taiga fully considered himself a member of the literati, and took the name \"Ike,\" shortened from his family name \"Ikeno\" (池野), in emulation of the Chinese tendency for single-character names.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "ike-taiga",
+  "name": "Ike no Taiga",
+  "born": 1723,
+  "died": 1776,
+  "active": "1737–1776",
+  "nationality": "Japanese",
+  "period": "eighteenth-century",
+  "movements": [
+    {
+      "id": "nanga",
+      "source": {
+        "label": "Wikipedia: “Together with Yosa Buson, he perfected the bunjinga (or nanga) genre”",
+        "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Wikipedia (Southern School): “Ike no Taiga's style was directly inspired by the Southern School of Chinese painting”",
+        "url": "https://en.wikipedia.org/wiki/Southern_School"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "soga-shohaku",
+      "name": "Soga Shōhaku",
+      "source": {
+        "label": "Morrison: “A friend of Shohaku, and a man in his own way as eccentric, was Ike Taiga”",
+        "url": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt"
+      }
+    },
+    {
+      "id": "tani-buncho",
+      "name": "Tani Bunchō",
+      "source": {
+        "label": "Wikipedia (Nanga): Tani Bunchō listed with Ike no Taiga among notable nanga artists",
+        "url": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)"
+      }
+    },
+    {
+      "id": "ito-jakuchu",
+      "name": "Itō Jakuchū",
+      "source": {
+        "label": "Binyon: Taigado and Jakuchiu among the principal painters of the eighteenth-century “New Movements”",
+        "url": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt"
+      }
+    },
+    {
+      "id": "maruyama-okyo",
+      "name": "Maruyama Ōkyo",
+      "source": {
+        "label": "Fenollosa: Goshun, “a follower of Buson and Taigado”, went over to Okio",
+        "url": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt"
+      }
+    }
+  ],
+  "wikidata": "Q2661041",
+  "archive": {
+    "aic": 25418,
+    "cma": [
+      7625
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Together with Yosa Buson, he perfected the bunjinga (or nanga) genre. The majority of his works reflected his passion for classical Chinese culture and painting techniques, though he also incorporated revolutionary and modern techniques into his otherwise very traditional paintings.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Ike no Taiga",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-01"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "As calligraphist, poet, and especially as landscape artist, Taigado holds a great place in the esteem of the Japanese, and in the peculiar excellences proper to the literary picture he has few rivals either in China or Japan.",
+      "source": {
+        "author": "Arthur Morrison",
+        "title": "The Painters of Japan, vol. 2",
+        "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/paintersjapan2morr",
+        "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-12-01",
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "It is known that at the age of fifteen he had opened a little shop in Kyoto in which to sell fans of his own painting.",
+      "lead": "On his beginnings:",
+      "source": {
+        "author": "Arthur Morrison",
+        "title": "The Painters of Japan, vol. 2",
+        "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/paintersjapan2morr",
+        "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-12-01",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

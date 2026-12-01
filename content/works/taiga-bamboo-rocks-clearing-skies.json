@@ -1,0 +1,150 @@
+{
+  "id": "taiga-bamboo-rocks-clearing-skies",
+  "artist": "ike-taiga",
+  "title": "Bamboo and Rocks in Clearing Skies",
+  "date": "mid-1700s",
+  "year": 1740,
+  "medium": "Two-panel folding screen; ink on paper",
+  "dimensions": "Image: 163.2 x 182.6 cm (64 1/4 x 71 7/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1958.337"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1958.337/1958.337_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1958.337/1958.337_print.jpg",
+    "width": 900,
+    "height": 808,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund"
+  },
+  "archive": {
+    "cma": 135333
+  },
+  "phase": {
+    "label": "Leading Kyoto literatus, mid-1700s",
+    "source": {
+      "label": "Cleveland Museum of Art: he “found a place within Kyoto's bunjin community and became one of its leading figures”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/137044"
+    }
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Cleveland Museum of Art record: two-panel folding screen; ink on paper",
+        "url": "https://clevelandart.org/art/1958.337"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art record: ink on paper",
+        "url": "https://clevelandart.org/art/1958.337"
+      }
+    },
+    {
+      "id": "nanga",
+      "source": {
+        "label": "Wikipedia: Taiga perfected the bunjinga (or nanga) genre",
+        "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "a single line, sixteen feet long, without break or lift of brush, is laid down to express the line of shore and a large part of the range of mountains which backs it",
+        "lead": "Arthur Morrison on a long scroll by Taiga in an Osaka collection:",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-01",
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The title written on this screen corresponds to one on a design in Taiga's Brush Methods (大雅堂画法). The concept conveyed is one of scenery and spirit refreshed by precipitation.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Bamboo and Rocks in Clearing Skies",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135333",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Such is the work of Taigado and Buson, to give conspicuous example. Great specimens of their work are valued to-day by countless Japanese at exorbitant sums. And yet from any universal point of view their art is hardly more than an awkward joke.",
+        "lead": "Not everyone was convinced — Ernest Fenollosa:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, vol. 2",
+          "publisher": "William Heinemann, London (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Ernest Fenollosa and Okakura Kakuzō, two of the first to introduce Japanese art in any major way to the West, are known to have criticized nanga as trivial and derivative. As a result, the style has only attracted academic attention in the West in recent decades, roughly 100 years later.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nanga (Japanese painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In the screen, a rain-filled stream rushes from the mountains into a river. A village is nestled amid giant bamboo in the distance. A platform-like flat rock in the foreground invites us to step into the scene.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Bamboo and Rocks in Clearing Skies",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135333",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Chinese literati painting focused on expressing the rhythm of nature, rather than the technical realistic depiction of it.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nanga (Japanese painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

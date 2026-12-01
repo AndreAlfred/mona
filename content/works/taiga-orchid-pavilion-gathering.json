@@ -1,0 +1,125 @@
+{
+  "id": "taiga-orchid-pavilion-gathering",
+  "artist": "ike-taiga",
+  "title": "Orchid Pavilion Gathering; Autumn Harvest Festival",
+  "date": "c. 1763",
+  "year": 1763,
+  "museum": {
+    "name": "Metropolitan Museum of Art (2015.300.163.1, .2)",
+    "url": "https://www.metmuseum.org/art/collection/search/53456"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ike_Taiga_-_Orchid_Pavilion_Gathering%2C_Autumn_Harvest_Festival_-_2015.300.163.1%2C_.2_-_Metropolitan_Museum_of_Art.jpg/1280px-Ike_Taiga_-_Orchid_Pavilion_Gathering%2C_Autumn_Harvest_Festival_-_2015.300.163.1%2C_.2_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ike_Taiga_-_Orchid_Pavilion_Gathering%2C_Autumn_Harvest_Festival_-_2015.300.163.1%2C_.2_-_Metropolitan_Museum_of_Art.jpg/2560px-Ike_Taiga_-_Orchid_Pavilion_Gathering%2C_Autumn_Harvest_Festival_-_2015.300.163.1%2C_.2_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 570,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ike Taiga - Orchid Pavilion Gathering, Autumn Harvest Festival - 2015.300.163.1, .2 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q126148580"
+  },
+  "phase": {
+    "label": "Pilgrim of the Three Peaks: travels and mountain climbing, 1760s",
+    "source": {
+      "label": "Wikipedia: Taiga continued to travel and climb mountains, taking the name Sangaku Dōja, “Pilgrim of the Three Peaks”",
+      "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+    }
+  },
+  "tags": [
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Wikipedia (Lantingji Xu): the Orchid Pavilion gathering of forty-two literati, a classic literati theme",
+        "url": "https://en.wikipedia.org/wiki/Lantingji_Xu"
+      }
+    },
+    {
+      "id": "nanga",
+      "source": {
+        "label": "Wikipedia: Taiga perfected the bunjinga (or nanga) genre",
+        "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "in the peculiar excellences proper to the literary picture he has few rivals either in China or Japan.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-01",
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Some of Taiga's works have been classified National Treasures by the Japanese government.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "During the event, forty-two literati gathered along the banks of a coursing stream and engaged in a \"winding stream\" drinking contest: cups of wine were floated on the water downstream, and whenever a cup stopped in front of a guest, he had to compose a poem or otherwise drink the wine.",
+        "lead": "The subject: a spring gathering of poets in 353 CE.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lantingji Xu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lantingji_Xu",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Nanga or bunjinga paintings almost always depicted traditional Chinese subjects.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nanga (Japanese painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The preface starts off with a delightful description of the pleasant surroundings and the joyful ceremony, but carries on to reveal melancholy feelings towards how the transient delights brought by the vast universe would soon turn into retrospection.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lantingji Xu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lantingji_Xu",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

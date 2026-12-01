@@ -1,0 +1,122 @@
+{
+  "id": "edgar-degas",
+  "name": "Edgar Degas",
+  "born": 1834,
+  "died": 1917,
+  "active": "1855–1912",
+  "nationality": "French",
+  "period": "modern-life",
+  "movements": [
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Wikipedia: Degas “is regarded as one of the founders of Impressionism”",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: Degas “rejected the term, preferring to be called a realist”",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "edouard-manet",
+      "name": "Édouard Manet",
+      "source": {
+        "label": "Wikipedia: the change in Degas's art “was influenced primarily by the example of Édouard Manet”",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+      }
+    },
+    {
+      "id": "mary-cassatt",
+      "name": "Mary Cassatt",
+      "source": {
+        "label": "Wikipedia: “Relationship with Mary Cassatt”",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+      }
+    },
+    {
+      "id": "camille-pissarro",
+      "name": "Camille Pissarro",
+      "source": {
+        "label": "Cleveland Museum of Art: Degas and his friends Mary Cassatt and Camille Pissarro were experimental printmakers",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/125526"
+      }
+    },
+    {
+      "id": "jean-louis-forain",
+      "name": "Jean-Louis Forain",
+      "source": {
+        "label": "Wikipedia: Degas “greatly influenced several important painters, most notably Jean-Louis Forain”",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+      }
+    },
+    {
+      "id": "henri-de-toulouse-lautrec",
+      "name": "Henri de Toulouse-Lautrec",
+      "source": {
+        "label": "Wikipedia: “his greatest admirer may have been Henri de Toulouse-Lautrec”",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+      }
+    }
+  ],
+  "wikidata": "Q46373",
+  "archive": {
+    "aic": 40543,
+    "cma": [
+      1759,
+      286012
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I assure you no art was ever less spontaneous than mine. What I do is the result of reflection and study of the great masters; of inspiration, spontaneity, temperament — temperament is the word — I know nothing.",
+      "source": {
+        "author": "Edgar Degas",
+        "title": "In conversation with George Moore, quoted in Impressions and Opinions (1891)",
+        "publisher": "Wikiquote",
+        "readAt": "https://en.wikiquote.org/wiki/Edgar_Degas",
+        "tier": 1,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-01"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "At the beginning of his career, Degas wanted to be a history painter, a calling for which he was well prepared by his rigorous academic training and close study of classical Western art. In his early thirties he changed course, and by bringing the traditional methods of a history painter to bear on contemporary subject matter, he became a classical painter of modern life.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Edgar Degas",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Edgar_Degas",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-01"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "at the root his drawing is as classical as Ingres', but by changing the subject-matter from antiquity to the boards of the opera-house, and taking curiosity for leading characteristic, he has created an art cognate and co-equal with Goncourt's",
+      "source": {
+        "author": "George Moore",
+        "title": "Impressions and Opinions",
+        "publisher": "David Nutt, London (Internet Archive scan)",
+        "year": "1891",
+        "url": "https://archive.org/details/impressionsandop00mooruoft",
+        "readAt": "https://archive.org/stream/impressionsandop00mooruoft/impressionsandop00mooruoft_djvu.txt",
+        "tier": 3,
+        "accessed": "2026-12-01",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

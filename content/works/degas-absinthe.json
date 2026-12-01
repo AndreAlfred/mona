@@ -1,0 +1,148 @@
+{
+  "id": "degas-absinthe",
+  "artist": "edgar-degas",
+  "title": "L'Absinthe (In a Café)",
+  "date": "1875–76",
+  "year": 1875,
+  "medium": "oil paint on canvas",
+  "dimensions": "920 × 680 mm",
+  "museum": {
+    "name": "Musée d'Orsay (RF 1984)",
+    "url": "https://www.musee-orsay.fr/fr/oeuvres/1147"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg/1280px-Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg/2560px-Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1646,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Edgar Degas - In a Café - Google Art Project 2.jpg)"
+  },
+  "archive": {
+    "wd": "Q1239950"
+  },
+  "phase": {
+    "label": "Café life, mid-1870s",
+    "source": {
+      "label": "Wikipedia: “Degas began to paint café life as well, in works such as L'Absinthe”",
+      "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+    }
+  },
+  "tags": [
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia (L'Absinthe): an everyday scene of a man and woman in a Paris café",
+        "url": "https://en.wikipedia.org/wiki/L%27Absinthe"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia (Edgar Degas): by the late 1860s he had shifted to “an original observation of contemporary life”",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: L'Absinthe, oil on canvas",
+        "url": "https://en.wikipedia.org/wiki/L%27Absinthe"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Look at the head of the old Bohemian — the engraver Deboutin — a man whom I have known all my life, and yet he never really existed for me until I saw this picture.",
+        "source": {
+          "author": "George Moore",
+          "title": "Modern Painting",
+          "publisher": "Walter Scott Publishing, London (Internet Archive scan)",
+          "year": "1906",
+          "url": "https://archive.org/details/modernpainting00moor",
+          "readAt": "https://archive.org/stream/modernpainting00moor/modernpainting00moor_djvu.txt",
+          "tier": 3,
+          "accessed": "2026-12-01",
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The beautiful, dissonant rhythm of that composition is like a page of Wagner — the figures crushed into the right of the canvas, the left filled up with a fragment of marble table running in sharp perspective into the foreground.",
+        "source": {
+          "author": "George Moore",
+          "title": "Modern Painting",
+          "publisher": "Walter Scott Publishing, London (Internet Archive scan)",
+          "year": "1906",
+          "url": "https://archive.org/details/modernpainting00moor",
+          "readAt": "https://archive.org/stream/modernpainting00moor/modernpainting00moor_djvu.txt",
+          "tier": 3,
+          "accessed": "2026-12-01",
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "At its first showing in 1876, the picture was panned by critics, who called it ugly and disgusting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "L'Absinthe",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/L'Absinthe",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painting was shown again at the Grafton Gallery in England in 1893, this time entitled L'Absinthe, where it sparked even greater controversy.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "L'Absinthe",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/L'Absinthe",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The models used in the painting are Ellen Andrée, an actress who also appeared in Édouard Manet's paintings Chez le père Lathuille and Plum Brandy, and Marcellin Desboutin, a painter and etcher. The café where they are taking their refreshment is the Café de la Nouvelle-Athènes in Paris.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "L'Absinthe",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/L'Absinthe",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "However, in his book Modern Painting, Moore regretted assigning a moral lesson to the work, claiming that \"the picture is merely a work of art, and has nothing to do with drink or sociology.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "L'Absinthe",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/L'Absinthe",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}
