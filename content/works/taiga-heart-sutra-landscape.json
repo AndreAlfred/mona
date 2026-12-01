@@ -1,0 +1,144 @@
+{
+  "id": "taiga-heart-sutra-landscape",
+  "artist": "ike-taiga",
+  "title": "Heart Sutra (Hannya Shingyō) and Landscape",
+  "date": "1749",
+  "year": 1749,
+  "dimensions": "107.6 × 27.6 cm",
+  "museum": {
+    "name": "Metropolitan Museum of Art (2009.233)",
+    "url": "https://www.metmuseum.org/art/collection/search/75347"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/MET_DP212424.jpg/1280px-MET_DP212424.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 3727,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (MET DP212424.jpg)"
+  },
+  "archive": {
+    "wd": "Q78668156"
+  },
+  "phase": {
+    "label": "Kyoto and first journeys, 1740s",
+    "source": {
+      "label": "Wikipedia: Taiga returned to Kyoto and his fan shop in the early 1740s, married in 1746 and two years later set off on a series of journeys",
+      "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+    }
+  },
+  "tags": [
+    {
+      "id": "calligraphy",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Ultimately, this style of painting was an outgrowth of the idea of the intellectual, or literati, as a master of all the core traditional arts – painting, calligraphy, and poetry.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Nanga (Japanese painting)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)",
+            "tier": 5,
+            "license": "CC BY-SA 4.0",
+            "accessed": "2026-12-01"
+          }
+        }
+      ],
+      "source": {
+        "label": "Metropolitan Museum of Art title: Heart Sutra (Hannya Shingyō) and Landscape",
+        "url": "https://www.metmuseum.org/art/collection/search/75347"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Metropolitan Museum of Art record via Wikimedia Commons: “Japan; Hanging scroll; Paintings”",
+        "url": "https://commons.wikimedia.org/wiki/File:MET_DP212424.jpg"
+      }
+    },
+    {
+      "id": "nanga",
+      "source": {
+        "label": "Wikipedia: Taiga perfected the bunjinga (or nanga) genre",
+        "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "By age fourteen, Taiga was a professional artist and distinguished calligrapher. He ran a small fan-painting shop in Kyoto, and engraved artists' and collectors' seals as well.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Ike no Taiga (池大雅; June 6, 1723, in Kyōto, Japan — May 30, 1776, in Kyōto) was a Japanese painter and calligrapher born in Kyoto during the Edo period.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Heart Sūtra is \"the single most commonly recited, copied, and studied scripture in East Asian Buddhism.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Heart Sutra",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Heart_Sutra",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Poetry or other inscriptions were also an important element of these paintings, and were often in fact added by friends of the artist, not by the painter himself.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nanga (Japanese painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nanga_(Japanese_painting)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "At age six, he began receiving instruction in calligraphy and religious matters at the Manpuku-ji Zen temple. He would continue to foster strong connections with this temple for the remainder of his life.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

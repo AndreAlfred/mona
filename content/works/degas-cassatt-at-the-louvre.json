@@ -1,0 +1,166 @@
+{
+  "id": "degas-cassatt-at-the-louvre",
+  "artist": "edgar-degas",
+  "title": "Mary Cassatt at the Louvre: The Paintings Gallery",
+  "date": "1879–80",
+  "year": 1879,
+  "medium": "etching, softground etching, aquatint, and drypoint",
+  "dimensions": "Platemark: 30.2 x 12.6 cm (11 7/8 x 4 15/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1947.459"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1947.459/1947.459_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1947.459/1947.459_print.jpg",
+    "width": 359,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 125526
+  },
+  "phase": {
+    "label": "Printmaking with Cassatt and Pissarro, 1879–80",
+    "source": {
+      "label": "Cleveland Museum of Art: in 1879–80 Degas, Cassatt and Pissarro planned the print journal Le Jour et la nuit",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/125526"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Degas and his friends Mary Cassatt and Camille Pissarro were all experimental printmakers who combined traditional printmaking techniques to create a black and white equivalent for the tonality and varied textures of paintings.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Mary Cassatt at the Louvre: The Paintings Gallery",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/125526",
+            "accessed": "2026-12-01",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ],
+      "source": {
+        "label": "Cleveland Museum of Art record: etching, softground etching, aquatint, and drypoint",
+        "url": "https://clevelandart.org/art/1947.459"
+      }
+    },
+    {
+      "id": "soft-ground-etching",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching, softground etching, aquatint, and drypoint",
+        "url": "https://clevelandart.org/art/1947.459"
+      }
+    },
+    {
+      "id": "aquatint",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching, softground etching, aquatint, and drypoint",
+        "url": "https://clevelandart.org/art/1947.459"
+      }
+    },
+    {
+      "id": "drypoint",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching, softground etching, aquatint, and drypoint",
+        "url": "https://clevelandart.org/art/1947.459"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "As a printmaker, Degas was ambivalent about when a plate was considered finished. What attracted him to printmaking was the variability. He thoroughly enjoyed reworking, retouching, and transforming plates, often progressing toward more subtle painterly effects.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Mary Cassatt at the Louvre: The Paintings Gallery",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/125526",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the mid-1870s, he also returned to the medium of etching, which he had neglected for ten years.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Edgar Degas",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Edgar_Degas",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "They were all so involved in printmaking that in 1879–80 they planned to publish a journal, Le Jour et la nuit (Day and Night), that would contain original etchings.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Mary Cassatt at the Louvre: The Paintings Gallery",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/125526",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "However, in April 1880, Degas abruptly withdrew from the prints journal they had been collaborating on, and without his support the project folded.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Edgar Degas",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Edgar_Degas",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "After Cassatt's parents and sister Lydia joined Cassatt in Paris in 1877, Degas, Cassatt, and Lydia were often to be seen at the Louvre studying artworks together. Degas produced two prints, notable for their technical innovation, depicting Cassatt at the Louvre looking at artworks while Lydia reads a guidebook.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Edgar Degas",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Edgar_Degas",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Degas introduced Cassatt to pastel and engraving, while for her part Cassatt was instrumental in helping Degas sell his paintings and promoting his reputation in the United States.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Edgar Degas",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Edgar_Degas",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

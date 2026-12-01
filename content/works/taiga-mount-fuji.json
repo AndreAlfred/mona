@@ -1,0 +1,121 @@
+{
+  "id": "taiga-mount-fuji",
+  "artist": "ike-taiga",
+  "title": "Mount Fuji",
+  "date": "1764",
+  "year": 1764,
+  "museum": {
+    "name": "Metropolitan Museum of Art (2020.396.31)",
+    "url": "https://www.metmuseum.org/art/collection/search/845155"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ike_Taiga_%E6%B1%A0%E5%A4%A7%E9%9B%85_-_Mount_Fuji_-_2020.396.31_-_Metropolitan_Museum_of_Art.jpg/1280px-Ike_Taiga_%E6%B1%A0%E5%A4%A7%E9%9B%85_-_Mount_Fuji_-_2020.396.31_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 3073,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ike Taiga 池大雅 - Mount Fuji - 2020.396.31 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q126119256"
+  },
+  "phase": {
+    "label": "Pilgrim of the Three Peaks: travels and mountain climbing, 1760s",
+    "source": {
+      "label": "Wikipedia: Taiga continued to travel and climb mountains, taking the name Sangaku Dōja, “Pilgrim of the Three Peaks”",
+      "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Metropolitan Museum of Art title (via Wikidata): Mount Fuji",
+        "url": "https://www.wikidata.org/wiki/Q126119256"
+      }
+    },
+    {
+      "id": "nanga",
+      "source": {
+        "label": "Wikipedia: Taiga perfected the bunjinga (or nanga) genre",
+        "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "After travels through Kanazawa, Nikkō, and Mount Fuji, Taiga stayed for a time in Edo. There, he produced paintings and calligraphic pieces, and also learned about Dutch art from a number of Rangaku (Dutch learning) scholars, including Noro Genjō.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It has been a frequent subject of Japanese art, especially after 1600, when Edo (now Tokyo) became the capital and people saw the mountain while traveling on the Tōkaidō road.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mount Fuji",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mount_Fuji",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "According to UNESCO, Mount Fuji has \"inspired artists and poets and been the object of pilgrimage for centuries\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mount Fuji",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mount_Fuji",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Taiga would continue to travel and to climb mountains for much of the rest of his life, often accompanied by bunjin colleagues. For a time, he took on the gō of Sangaku Dōja (三岳道者, \"Pilgrim of the Three Peaks\").",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Mount Fuji is one of Japan's \"Three Holy Mountains\" (三霊山, Sanreizan) along with Mount Tate and Mount Haku.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mount Fuji",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mount_Fuji",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

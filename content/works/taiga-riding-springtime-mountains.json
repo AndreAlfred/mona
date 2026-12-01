@@ -1,0 +1,133 @@
+{
+  "id": "taiga-riding-springtime-mountains",
+  "artist": "ike-taiga",
+  "title": "Riding in Springtime Mountains",
+  "date": "1700s",
+  "year": 1740,
+  "medium": "hanging scroll; ink and color on paper",
+  "dimensions": "Overall: 70.1 cm (27 5/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1997.114"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1997.114/1997.114_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1997.114/1997.114_print.jpg",
+    "width": 386,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Mrs. A. Dean Perry"
+  },
+  "archive": {
+    "cma": 159742
+  },
+  "phase": {
+    "label": "Leading Kyoto literatus, mid-1700s",
+    "source": {
+      "label": "Cleveland Museum of Art: he “found a place within Kyoto's bunjin community and became one of its leading figures”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/137044"
+    }
+  },
+  "tags": [
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Cleveland Museum of Art: “Images like this one are set in China”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/159742"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: hanging scroll; ink and color on paper",
+        "url": "https://clevelandart.org/art/1997.114"
+      }
+    },
+    {
+      "id": "nanga",
+      "source": {
+        "label": "Wikipedia: Taiga perfected the bunjinga (or nanga) genre",
+        "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this scene, a rider makes his way along a riverside path in a mountain valley, two attendants on foot behind him.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Riding in Springtime Mountains",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159742",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Images like this one are set in China and take Chinese paintings and woodblock-printed painting manuals as their models. They evoke the ideal of the scholar in nature.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Riding in Springtime Mountains",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159742",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Such instruction as he had seems to have come chiefly from study of the works of I-Fukyu and Chinese books of copies of old paintings, lent him by Ryurikyo",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-01",
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Chinese painter Yi Fujiu (J: I Fukyū or Yi Hai, 1698-1740?), whose main activity was selling horses in Nagasaki, taught Chinese literati painting that soon became the main model for Ike no Taiga",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Two years into his marriage, Taiga set off on a series of journeys, another major element of the bunjin lifestyle. He sought to commune with nature, to glean inspiration for his art, and most of all, to simply become a more cultured and experienced individual.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

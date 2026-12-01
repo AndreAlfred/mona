@@ -1,0 +1,161 @@
+{
+  "id": "taiga-west-lake",
+  "artist": "ike-taiga",
+  "title": "West Lake",
+  "date": "mid-1700s",
+  "year": 1740,
+  "medium": "Hanging scroll; ink and light color on paper",
+  "dimensions": "Painting: 58 x 133 cm (22 13/16 x 52 3/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1970.69"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1970.69/1970.69_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1970.69/1970.69_print.jpg",
+    "width": 1263,
+    "height": 561,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 145418
+  },
+  "phase": {
+    "label": "Leading Kyoto literatus, mid-1700s",
+    "source": {
+      "label": "Cleveland Museum of Art: he “found a place within Kyoto's bunjin community and became one of its leading figures”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/137044"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: hanging scroll; ink and light color on paper",
+        "url": "https://clevelandart.org/art/1970.69"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Cleveland Museum of Art: West Lake near Hangzhou, China, a classic Chinese landscape subject",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/145418"
+      }
+    },
+    {
+      "id": "nanga",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "his pupil, Ikeno Taigado, takes up the light, loose, faintly tinted style of the Southern school.",
+          "source": {
+            "author": "Laurence Binyon",
+            "title": "Painting in the Far East",
+            "publisher": "Edward Arnold, London (Internet Archive scan)",
+            "year": "1913",
+            "url": "https://archive.org/details/paintinginfareas00binyuoft",
+            "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+            "tier": 2,
+            "accessed": "2026-12-01",
+            "license": "Public domain"
+          }
+        }
+      ],
+      "source": {
+        "label": "Cleveland Museum of Art: Taiga “among the first generation of Japanese artists to emulate Chinese scholars who painted as amateurs”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/145418"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Landscape paintings of West Lake gained in popularity in Japan as early as the 1400s. The distinctive, arched bridges connecting small islands in the lake identify the subject.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "West Lake",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/145418",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Ike Taiga was among the first generation of Japanese artists to emulate Chinese scholars who painted as amateurs and gifted their work to friends and colleagues.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "West Lake",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/145418",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "As the Japanese literati … were forbidden to leave Japan, and had little access to original Chinese works (or to meeting the literati themselves), the lifestyle, attitude, and art changed considerably in Japan.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Southern School",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Southern_School",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Ike no Taiga's style was directly inspired by the Southern School of Chinese painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Southern School",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Southern_School",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "West Lake near Hangzhou, China, has been home to revered poets who immortalized it in their poetry. Tang dynasty poet Bai Juyi (772–846) lived in its vicinity, and Song dynasty poet Lin Bu (967–1028) led a reclusive life on Solitary Hill near the lake.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "West Lake",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/145418",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A tourist attraction since the Tang dynasty (618–907), the lake has influenced poets and painters throughout Chinese history for its natural beauty and historic relics.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "West Lake",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/West_Lake",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

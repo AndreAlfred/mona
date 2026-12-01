@@ -1,0 +1,162 @@
+{
+  "id": "taiga-night-mooring-maple-bridge",
+  "artist": "ike-taiga",
+  "title": "Night Mooring at Maple Bridge",
+  "date": "mid- to late 1700s",
+  "year": 1750,
+  "medium": "hanging scroll; ink and color on paper",
+  "dimensions": "Mounted: 210.1 x 53 cm (82 11/16 x 20 7/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1992.386"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1992.386/1992.386_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1992.386/1992.386_print.jpg",
+    "width": 265,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Maud Eells Corning"
+  },
+  "archive": {
+    "cma": 156792
+  },
+  "phase": {
+    "label": "Leading Kyoto literatus, mid-1700s",
+    "source": {
+      "label": "Cleveland Museum of Art: he “found a place within Kyoto's bunjin community and became one of its leading figures”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/137044"
+    }
+  },
+  "tags": [
+    {
+      "id": "three-perfections",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In the upper left corner of his painting, Ike Taiga has inscribed a poem by the Chinese poet Zhang Ji (張繼) (733?–779).",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Night Mooring at Maple Bridge",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/156792",
+            "accessed": "2026-12-01",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ],
+      "source": {
+        "label": "Cleveland Museum of Art: Taiga inscribed a poem by Zhang Ji on his painting",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/156792"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: hanging scroll; ink and color on paper",
+        "url": "https://clevelandart.org/art/1992.386"
+      }
+    },
+    {
+      "id": "nanga",
+      "source": {
+        "label": "Wikipedia: Taiga perfected the bunjinga (or nanga) genre",
+        "url": "https://en.wikipedia.org/wiki/Ike_no_Taiga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "For a while Taigado was neglected, but by the time he had reached his thirtieth year he was famous, and his pictures were eagerly sought by the public that never sought those of Shohaku.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-01",
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The traveler’s boat appears through dense foliage in the foreground. A maple and two fishing boats are in the middle ground. In the distance is Hanshan Temple, an important Buddhist monastery in eastern China.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Night Mooring at Maple Bridge",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/156792",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Hanshan Temple is famed in East Asia because of the poem \"A Night Mooring by Maple Bridge\" (楓橋夜泊), by Tang dynasty poet, Zhang Ji.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hanshan Temple",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hanshan_Temple",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "To this day, the poem is still often read in China, Japan and Korea, and is part of the Chinese literature curriculum in both China and Japan.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hanshan Temple",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hanshan_Temple",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The moon has set and crows caw as frost fills the sky. A riverside maple and fishing lights confront my uneasy sleep. Beyond the walls of Gusu lies Hanshan Temple. Its midnight bell reaches my traveler’s boat.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Night Mooring at Maple Bridge",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/156792",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        },
+        "lead": "The poem Taiga wrote on the painting, in the museum's translation:"
+      },
+      {
+        "kind": "quote",
+        "text": "The poem describes the melancholy scene of a dejected traveler, moored at night at Fengqiao, hearing the bells of Hanshan Temple",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hanshan Temple",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hanshan_Temple",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}

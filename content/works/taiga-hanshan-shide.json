@@ -1,0 +1,137 @@
+{
+  "id": "taiga-hanshan-shide",
+  "artist": "ike-taiga",
+  "title": "Hanshan and Shide",
+  "date": "c. 1745–76",
+  "year": 1745,
+  "medium": "hanging scroll; ink and light color on paper",
+  "dimensions": "Image: 121.5 x 41 cm (47 13/16 x 16 1/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1979.49"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1979.49/1979.49_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1979.49/1979.49_print.jpg",
+    "width": 302,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund"
+  },
+  "archive": {
+    "cma": 149656
+  },
+  "phase": {
+    "label": "Leading Kyoto literatus, mid-1700s",
+    "source": {
+      "label": "Cleveland Museum of Art: he “found a place within Kyoto's bunjin community and became one of its leading figures”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/137044"
+    }
+  },
+  "tags": [
+    {
+      "id": "buddhist-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: Hanshan and Shide, figures “associated with Chan, or Zen, Buddhism”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/149656"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: hanging scroll; ink and light color on paper",
+        "url": "https://clevelandart.org/art/1979.49"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Hanshan, whose name means “Cold Mountain,” was a monk-poet, shown reading out from a scroll of his poetry in this work. His close friend Shide, or “Foundling,” was a temple’s custodian. Here, Shide listens intently to Hanshan’s verses, his brush broom behind him.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Hanshan and Shide",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149656",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Though they met only briefly, Taiga began to use elements of Hakuin's personal style, and he soon afterwards sought out many of Hakuin's disciples, working with them and inscribing one another's works.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Hanshan and Shide are a pair of individuals associated with Chan, or Zen, Buddhism who lived on Mount Tiantai in China around the 700s to early 800s. In Japan, their names are read Kanzan and Jittoku.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Hanshan and Shide",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149656",
+          "accessed": "2026-12-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The poetry from Cold Mountain has influenced the poets of many generations and cultures. He is especially loved by the Japanese, who know him as Kanzan.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hanshan (poet)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hanshan_(poet)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Another artist who would have a dramatic influence on Taiga a little later in life, after his return to Kyoto, was Hakuin Ekaku, who stayed briefly at Taiga's home in 1752.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ike no Taiga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ike_no_Taiga",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Han-shan had written on rocks, bamboo bark, trees, and the walls of houses in neighboring villages, and Shide had written a 49-line poem on the wall of an Earth God temple.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hanshan (poet)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hanshan_(poet)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-01"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-01",
+    "by": "claude-routine"
+  }
+}
