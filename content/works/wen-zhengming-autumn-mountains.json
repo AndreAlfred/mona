@@ -1,0 +1,155 @@
+{
+  "id": "wen-zhengming-autumn-mountains",
+  "artist": "wen-zhengming",
+  "title": "Autumn Mountains 秋山圖",
+  "date": "Ming dynasty (1368–1644), early 16th century 明朝",
+  "year": 1510,
+  "medium": "Handscroll; ink on gold-flecked paper",
+  "dimensions": "32 × 489 cm (12 9/16 × 192 1/2 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/62536"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Wen_Zhengming_-_Autumn_Mountains_-_1948.103_-_Art_Institute_of_Chicago.jpg/1280px-Wen_Zhengming_-_Autumn_Mountains_-_1948.103_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Wen_Zhengming_-_Autumn_Mountains_-_1948.103_-_Art_Institute_of_Chicago.jpg/2560px-Wen_Zhengming_-_Autumn_Mountains_-_1948.103_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 289,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Wen Zhengming - Autumn Mountains - 1948.103 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 62536
+  },
+  "phase": {
+    "label": "Suzhou, before 1527",
+    "source": {
+      "label": "Art Institute of Chicago: “early 16th century”, with a colophon by Shao Bao (1460–1527) after the painting",
+      "url": "https://www.artic.edu/artworks/62536"
+    }
+  },
+  "tags": [
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Handscroll; ink on gold-flecked paper”",
+        "url": "https://www.artic.edu/artworks/62536"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Art Institute of Chicago: a steep mountain path, huts and groves; “mountain contours”",
+        "url": "https://www.artic.edu/artworks/62536"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Art Institute of Chicago: ink on paper, “disciplined but unassertive brushwork”",
+        "url": "https://www.artic.edu/artworks/62536"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The eminent scholar-painter Wen Zhengming mastered disciplined but unassertive brushwork to create subtly powerful and often poignant compositions.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Autumn Mountains (collection description)",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/62536",
+          "readAt": "https://api.artic.edu/api/v1/artworks/62536?fields=id,title,description",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By nature he was very fond of painting, but he refused to be bound by any set rules. Thus, when he came across any of the masterpieces of antiquity, he would examine them and try to seize their meaning",
+        "lead": "A Chinese account of Wen, in Herbert Giles’s 1918 translation:",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch, London (Internet Archive scan)",
+          "year": "1918",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Shen Chou, an artist of wide learning and great skill, was adopted as his model by Wen Cheng-ming. The latter succeeded in acquiring a similarity of style, but as regards vivid colouring he altogether surpassed his master",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch, London (Internet Archive scan)",
+          "year": "1918",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Wen Cheng-ming, whom the Japanese call Bun-chomei, is one of the great masters of Ming [landscape].",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/paintinginfareas00binyuoft",
+          "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Ascending a steep mountain path, a man with a walking staff is the solitary inhabitant of this landscape; desolate huts and clustered groves of thin trees are his only neighbors.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Autumn Mountains (collection description)",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/62536",
+          "readAt": "https://api.artic.edu/api/v1/artworks/62536?fields=id,title,description",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the Dao of painting, spring mountains are admired, But one can sympathize even more with autumn mountains. … Yet when winter follows this, The pine and cypress are just as before.",
+        "lead": "The poet Shao Bao’s colophon after the painting:",
+        "source": {
+          "author": "Shao Bao",
+          "title": "Colophon on Autumn Mountains, translated by Stephen Little",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/62536",
+          "readAt": "https://api.artic.edu/api/v1/artworks/62536?fields=id,title,description",
+          "accessed": "2026-12-02",
+          "tier": 3,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

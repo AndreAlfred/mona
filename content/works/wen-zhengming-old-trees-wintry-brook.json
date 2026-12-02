@@ -1,0 +1,151 @@
+{
+  "id": "wen-zhengming-old-trees-wintry-brook",
+  "artist": "wen-zhengming",
+  "title": "Old Trees by a Wintry Brook",
+  "date": "1551",
+  "year": 1551,
+  "medium": "hanging scroll, ink and light color on paper",
+  "dimensions": "Image: 114.3 x 47 cm (45 x 18 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1997.102"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1997.102/1997.102_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1997.102/1997.102_print.jpg",
+    "width": 364,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Mrs. A. Dean Perry"
+  },
+  "archive": {
+    "cma": 159727
+  },
+  "phase": {
+    "label": "Last years, aged eighty-two",
+    "source": {
+      "label": "Cleveland Museum of Art: Wen’s inscription, dated 1551, “at eighty-two [sui]”",
+      "url": "https://clevelandart.org/art/1997.102"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: “hanging scroll, ink and light color on paper”",
+        "url": "https://clevelandart.org/art/1997.102"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Wikipedia: Wen was one of the Ming dynasty literati artists",
+        "url": "https://en.wikipedia.org/wiki/Wen_Zhengming"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “the ink-dot leaves on some branches”; ink and light color on paper",
+        "url": "https://clevelandart.org/art/1997.102"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In the fifteenth day of the fifth month, the year of xinhai [1551], [I], Zhengming, playfully write this Old Trees by a Wintry Brook at eighty-two [sui].",
+        "lead": "Wen’s inscription, top left:",
+        "source": {
+          "author": "Wen Zhengming",
+          "title": "Inscription on Old Trees by a Wintry Brook",
+          "publisher": "translated in the Cleveland Museum of Art record for Old Trees by a Wintry Brook",
+          "url": "https://clevelandart.org/art/1997.102",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159727",
+          "accessed": "2026-12-02",
+          "tier": 1
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His inscription, gracefully written in small characters on the upper left corner, reveals Wen’s emotional mood at that moment of creation.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Old Trees by a Wintry Brook (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1997.102",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159727",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Wen's paintings were highly sought after by wealthy collectors throughout the 16th century, and counterfeits of his works were common during the late Ming.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wen Zhengming",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wen_Zhengming",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Wen said to him, I paint the real Wen Cheng-mings ; surely they ought to be as good as Chu Lang's imitations!",
+        "lead": "Giles retells how a buyer looking for Chu Lang, a pupil who forged Wen’s work, knocked on the master’s own door:",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch, London (Internet Archive scan)",
+          "year": "1918",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "How should we understand a wintery landscape painted in the middle of spring? Was it simply inspired by a surprisingly late spring snow? Or can it be that the “wintery” brook reflects the octogenarian’s feelings about aging and his inevitable, approaching mortality?",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Old Trees by a Wintry Brook (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1997.102",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159727",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The junipers’ gnarled forms are a poignant symbol of aging and suffering, yet the ink-dot leaves on some branches suggest that the trees are still alive, awaiting the warmth of spring.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Old Trees by a Wintry Brook (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1997.102",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159727",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}
