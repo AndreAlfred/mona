@@ -1,0 +1,122 @@
+{
+  "id": "wen-zhengming",
+  "name": "Wen Zhengming",
+  "born": 1470,
+  "died": 1559,
+  "active": "c. 1490–1559",
+  "nationality": "Chinese",
+  "period": "renaissance",
+  "movements": [
+    {
+      "id": "wu-school",
+      "source": {
+        "label": "Wikipedia: he studied under Shen Zhou, founder of the Wu school, “of which Wen himself later became a leading figure”",
+        "url": "https://en.wikipedia.org/wiki/Wen_Zhengming"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Wikipedia: “one of a number of Ming dynasty literati artists”",
+        "url": "https://en.wikipedia.org/wiki/Wen_Zhengming"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "shen-zhou",
+      "name": "Shen Zhou",
+      "source": {
+        "label": "Wikipedia: in 1489 Wen Zhengming began studying under Shen Zhou",
+        "url": "https://en.wikipedia.org/wiki/Wen_Zhengming"
+      }
+    },
+    {
+      "id": "tang-yin",
+      "name": "Tang Yin",
+      "source": {
+        "label": "Wikipedia: Wen Lin was a patron of Tang Yin, Wen Zhengming’s contemporary and fellow member of the Four Masters",
+        "url": "https://en.wikipedia.org/wiki/Wen_Zhengming"
+      }
+    },
+    {
+      "id": "qiu-ying",
+      "name": "Qiu Ying",
+      "source": {
+        "label": "Wikipedia: Shen Zhou, Wen Zhengming, Tang Yin and Qiu Ying, the Four Masters of the Ming dynasty",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Ming_dynasty"
+      }
+    },
+    {
+      "id": "wen-boren",
+      "name": "Wen Boren",
+      "source": {
+        "label": "Wikipedia: his nephew Wen Boren (son of Wen Gui) was also an artist",
+        "url": "https://en.wikipedia.org/wiki/Wen_Zhengming"
+      }
+    },
+    {
+      "id": "chen-chun",
+      "name": "Chen Chun",
+      "source": {
+        "label": "Giles: “another pupil of Wen Cheng-ming, named Ch’en Shun”",
+        "url": "https://archive.org/details/introductiontohi00gileuoft"
+      }
+    }
+  ],
+  "wikidata": "Q306673",
+  "archive": {
+    "aic": 28272,
+    "cma": [
+      31114
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Wen Zhengming (文徵明; 28 November 1470 – 28 March 1559), born Wen Bi (文璧), was a Chinese painter, calligrapher, and poet during the Ming dynasty. He was regarded as one of the Four Masters of Ming painting.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Wen Zhengming",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Wen_Zhengming",
+        "accessed": "2026-12-02",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "An unfortunate merchant once offered him ten ounces of silver for a picture. “I am not an artisan,” he [replied]; “do not insult me thus.”",
+      "source": {
+        "author": "Herbert A. Giles",
+        "title": "An Introduction to the History of Chinese Pictorial Art",
+        "publisher": "Bernard Quaritch, London (Internet Archive scan)",
+        "year": "1918",
+        "url": "https://archive.org/details/introductiontohi00gileuoft",
+        "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+        "accessed": "2026-12-02",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He had nothing of the recluse about his manner of life like Shén Chou and T’ang Yin, although he preserved the hauteur of a literary man by refusing to be patronized by the rich or powerful.",
+      "source": {
+        "author": "John C. Ferguson",
+        "title": "Chinese Painting",
+        "publisher": "University of Chicago Press (Internet Archive scan)",
+        "year": "1927",
+        "url": "https://archive.org/details/chinesepainting0000john",
+        "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+        "accessed": "2026-12-02",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

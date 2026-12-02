@@ -1,0 +1,147 @@
+{
+  "id": "vallotton-cogent-reason",
+  "artist": "felix-vallotton",
+  "title": "La Raison probante (The Cogent Reason), plate 4 of Intimités",
+  "date": "1898",
+  "year": 1898,
+  "medium": "woodcut",
+  "museum": {
+    "name": "Unknown collection",
+    "url": "https://www.wikidata.org/wiki/Q62111881"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/La-raison-probante-intimites-iv-1898.jpg/1280px-La-raison-probante-intimites-iv-1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/La-raison-probante-intimites-iv-1898.jpg/2560px-La-raison-probante-intimites-iv-1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 957,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (La-raison-probante-intimites-iv-1898.jpg)"
+  },
+  "archive": {
+    "wd": "Q62111881"
+  },
+  "phase": {
+    "label": "Intimités and La Revue blanche, 1897–98",
+    "source": {
+      "label": "Wikipedia: Intimités, a series of ten interiors published in 1898 by the Revue Blanche",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+    }
+  },
+  "tags": [
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Wikipedia: La raison probante (The Cogent Reason), a woodcut from the series Intimités (1898)",
+        "url": "https://en.wikipedia.org/wiki/Les_Nabis"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The curious thing about Vallotton's drawings is that we do not miss the half-tones ; the unbroken blacks are so skilfully managed that we do not feel the want of Nature's intervening tones between pure black and pure white.",
+          "lead": "Frank L. Emanuel, in 1904:",
+          "source": {
+            "author": "Frank L. Emanuel",
+            "title": "The Illustrators of Montmartre",
+            "publisher": "A. Siegle",
+            "year": "1904",
+            "url": "https://archive.org/details/illustratorsofmo00emmarich",
+            "readAt": "https://archive.org/stream/illustratorsofmo00emmarich/illustratorsofmo00emmarich_djvu.txt",
+            "accessed": "2026-12-02",
+            "tier": 3,
+            "license": "Public domain (Internet Archive scan)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Wikipedia: Intimités, a series of ten interiors",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Vallotton's graphic art reached its highest development in Intimités (Intimacies), a series of ten interiors published in 1898 by the Revue Blanche, which deal with tension between men and women.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "From the Nabis, Vallotton learned that flat, colored shapes and decorative outlines had the power to enrich the meaning of a work of art, but submitted their lesson to the stricter, black-and-white discipline of the knife-cut woodblock print.",
+        "lead": "The curator John Ittmann:",
+        "source": {
+          "author": "John Ittmann",
+          "title": "Post-Impressionist Prints: Paris in the 1890s",
+          "publisher": "Philadelphia Museum of Art",
+          "year": "1998",
+          "page": "63",
+          "url": "https://archive.org/details/postimpressionis00ittm",
+          "readAt": "https://archive.org/stream/postimpressionis00ittm/postimpressionis00ittm_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Short excerpt (in copyright), via Internet Archive"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Vallotton's woodcuts were widely disseminated in periodicals and books in Europe as well as in the United States, and have been suggested as a significant influence on the graphic art of Edvard Munch, Aubrey Beardsley, and Ernst Ludwig Kirchner.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He usually depicted types rather than individuals, eschewed the expression of strong emotion",
+        "lead": "On his woodcuts of the 1890s:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Many of Vallotton's paintings depicted interior apartment scenes, usually with men and women, sometimes hinting at scandal or adultery",
+        "lead": "The same charged encounters fill his paintings of these years:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

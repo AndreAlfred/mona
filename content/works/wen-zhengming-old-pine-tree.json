@@ -1,0 +1,151 @@
+{
+  "id": "wen-zhengming-old-pine-tree",
+  "artist": "wen-zhengming",
+  "title": "Old Pine Tree",
+  "date": "late 1530s",
+  "year": 1535,
+  "medium": "handscroll; ink on paper",
+  "dimensions": "Painting: 28 x 139.3 cm (11 x 54 13/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1964.43"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1964.43/1964.43_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1964.43/1964.43_print.jpg",
+    "width": 1263,
+    "height": 263,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund"
+  },
+  "archive": {
+    "cma": 141186
+  },
+  "phase": {
+    "label": "Suzhou, late 1530s",
+    "source": {
+      "label": "Cleveland Museum of Art record: dated “late 1530s”",
+      "url": "https://clevelandart.org/art/1964.43"
+    }
+  },
+  "tags": [
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: “handscroll; ink on paper”",
+        "url": "https://clevelandart.org/art/1964.43"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “a rhythmic abstraction of brushstrokes and ink tonalities”",
+        "url": "https://clevelandart.org/art/1964.43"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Here the natural appearance of a gnarled and vine-entangled pine has been transformed into a rhythmic abstraction of brushstrokes and ink tonalities, with unifying opposites—opening and closing, rising and falling—that provide the design across the horizontal scroll.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Old Pine Tree (collection description)",
+            "publisher": "Cleveland Museum of Art",
+            "url": "https://clevelandart.org/art/1964.43",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/141186",
+            "accessed": "2026-12-02",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Ferguson: Wen as “a conspicuous example” of “literary men’s paintings”",
+        "url": "https://archive.org/details/chinesepainting0000john"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The force of change beyond restraint; / The dragon's whiskers are likened to a forest of spears.",
+        "lead": "Wen’s own two lines, written beside the tree:",
+        "source": {
+          "author": "Wen Zhengming",
+          "title": "Inscription on Old Pine Tree",
+          "publisher": "translated in the Cleveland Museum of Art record for Old Pine Tree",
+          "url": "https://clevelandart.org/art/1964.43",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/141186",
+          "accessed": "2026-12-02",
+          "tier": 1
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He produced works in a number of styles, and has been called a \"chameleon\" whose works could easily be misidentified.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wen Zhengming",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wen_Zhengming",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Wén Chéng-ming is considered as a conspicuous example of a class of painters whose works are known as “literary men’s paintings” … These emphasize the quality of brushwork rather than composition or conception, and may be correctly characterized as “calligraphic paintings”",
+        "source": {
+          "author": "John C. Ferguson",
+          "title": "Chinese Painting",
+          "publisher": "University of Chicago Press (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/chinesepainting0000john",
+          "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "One finds in it nothing to criticize; it is perfect, but it is the perfection of workmanship, … not of conception. One admires and loves it but it fails to thrill one’s soul.",
+        "lead": "Ferguson, less won over, on the best Wen he had seen:",
+        "source": {
+          "author": "John C. Ferguson",
+          "title": "Chinese Painting",
+          "publisher": "University of Chicago Press (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/chinesepainting0000john",
+          "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Chinese celebrated the pine (松), bamboo (竹) and Chinese flowering plum (梅) together, for they observed that unlike many other plants these plants do not wither as the cold days deepen into the winter season.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Three Friends of Winter",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Three_Friends_of_Winter",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "vallotton-bathing-summer-evening",
+  "artist": "felix-vallotton",
+  "title": "Bathing on a Summer Evening (Bain au soir d'été)",
+  "date": "1893",
+  "year": 1893,
+  "medium": "oil paint on canvas",
+  "dimensions": "97 × 131 cm",
+  "museum": {
+    "name": "Kunsthaus Zürich (1965/0041)",
+    "url": "https://collection.kunsthaus.ch/en/collection/item/3031/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vallotton_Das_Bad_Sommerabend_1892.jpg/1280px-Vallotton_Das_Bad_Sommerabend_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vallotton_Das_Bad_Sommerabend_1892.jpg/2560px-Vallotton_Das_Bad_Sommerabend_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 898,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Vallotton Das Bad Sommerabend 1892.jpg)"
+  },
+  "archive": {
+    "wd": "Q62274515"
+  },
+  "phase": {
+    "label": "With the Nabis, 1892–1900",
+    "source": {
+      "label": "Wikipedia: With the Nabis (1892–1900); Bathers on a Summer Evening (1892–93) as an example of his Nabi style",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+    }
+  },
+  "tags": [
+    {
+      "id": "nabis",
+      "source": {
+        "label": "Wikipedia: examples of his Nabi style are the deliberately awkward Bathers on a Summer Evening",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      }
+    },
+    {
+      "id": "synthetism",
+      "source": {
+        "label": "Julius Meier-Graefe (1908): “His early Baignade is a purely synthetic picture”",
+        "url": "https://archive.org/details/modernartacontri02meieuoft"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Kunsthaus Zürich collection record (oil on canvas)",
+        "url": "https://collection.kunsthaus.ch/en/collection/item/3031/"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Vallotton's paintings in this period reflected the style of his woodcuts, with flat areas of color, hard edges, and simplification of detail. His subjects included genre scenes, portraits and nudes. Examples of his Nabi style are the deliberately awkward Bathers on a Summer Evening (1892–93), now in the Kunsthaus Zürich, and the symbolist Moonlight (1895), in the Musée d'Orsay.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "But foreign lands too partook of the banquet. We have seen that the Swiss artist Vallotton was a guest. His early Baignade is a purely synthetic picture, his woodcuts, beginning in 1891, were very happy attempts to popularise the school.",
+        "lead": "Julius Meier-Graefe in 1908, on the foreign painters drawn to Gauguin's Pont-Aven school:",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2",
+          "publisher": "William Heinemann",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartacontri02meieuoft",
+          "readAt": "https://archive.org/stream/modernartacontri02meieuoft/modernartacontri02meieuoft_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Public domain (Internet Archive scan)"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They believed that a work of art was not a depiction of nature, but a synthesis of metaphors and symbols created by the artist.",
+        "lead": "On the Nabis, the group Vallotton joined in 1892:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Les Nabis",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Les_Nabis",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His paintings began to be noticed by the public and critics; Bathers on a Summer Evening, presented at the Salon des Indépendants, was met with harsh criticism and laughter. But his woodcuts attracted attention and clients, and he became financially secure.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

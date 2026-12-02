@@ -1,0 +1,124 @@
+{
+  "id": "vallotton-artists-parents",
+  "artist": "felix-vallotton",
+  "title": "The Artist's Parents",
+  "date": "1886",
+  "year": 1886,
+  "museum": {
+    "name": "Cantonal Museum of Fine Arts",
+    "url": "https://www.wikidata.org/wiki/Q49019417"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/F%C3%A9lix_Vallotton%2C_1886_-_The_Artist%27s_Parents.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 932,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Félix Vallotton, 1886 - The Artist's Parents.jpg)"
+  },
+  "archive": {
+    "wd": "Q49019417"
+  },
+  "phase": {
+    "label": "Early realist portraits, 1885–1891",
+    "source": {
+      "label": "Wikipedia: Early career (1887–1891): Salon portraits of 1885 and 1887",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: in 1887 Vallotton presented two portraits at the Salon, … Les Parents de l'artiste",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: the Salon portraits of 1887 departed from tradition “by their extreme realism”",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "His earliest paintings were influenced by Holbein and Ingres.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Félix Vallotton",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+            "accessed": "2026-12-02",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In 1887 Vallotton presented two portraits at the Salon, the Portrait de Félix Jasinski and Les Parents de l'artiste, which demonstrated his skill but also, by their extreme realism, departed from the traditions of portrait painting. They were severely criticized by his professor, Jules Lefebvre.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He spent many hours in the Louvre, and he greatly admired the works of Leonardo da Vinci, Holbein, Dürer, and more modern painters, including Goya and Manet, and especially Ingres, whose works were models for Vallotton throughout his life.",
+        "lead": "On his student years at the Académie Julian in Paris:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Vallotton was born into a conservative middle-class family in Lausanne, the third of four children. His father owned a pharmacy, and later purchased a chocolate factory. His mother, Emma, was the daughter of a furniture craftsman. His family environment was warm but strict, in the Swiss Protestant tradition.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1883, Vallotton's father wrote to Lefebvre, questioning whether his son could make a living as a painter. Lefebvre responded that the young Vallotton had the talent and ability to succeed.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

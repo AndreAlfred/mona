@@ -1,0 +1,134 @@
+{
+  "id": "wen-zhengming-cassia-grove-studio",
+  "artist": "wen-zhengming",
+  "title": "The Cassia Grove Studio",
+  "date": "c. 1532",
+  "year": 1532,
+  "museum": {
+    "name": "Metropolitan Museum of Art (1989.303)",
+    "url": "https://www.metmuseum.org/art/collection/search/44601"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Wen_Zhengming_-_The_Cassia_Grove_Studio_-_1989.303_-_Metropolitan_Museum_of_Art.jpg/1280px-Wen_Zhengming_-_The_Cassia_Grove_Studio_-_1989.303_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Wen_Zhengming_-_The_Cassia_Grove_Studio_-_1989.303_-_Metropolitan_Museum_of_Art.jpg/2560px-Wen_Zhengming_-_The_Cassia_Grove_Studio_-_1989.303_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 678,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Wen Zhengming - The Cassia Grove Studio - 1989.303 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78852251"
+  },
+  "phase": {
+    "label": "Back in Suzhou, after 1527",
+    "source": {
+      "label": "Met: “In 1527, after an unhappy stay in Beijing, the artist Wen Zhengming returned to Suzhou”; the Met dates this scroll ca. 1532",
+      "url": "https://archive.org/metadata/mma_the_cassia_grove_studio_44601"
+    }
+  },
+  "tags": [
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "Met record: “Handscroll; ink and color on paper”",
+        "url": "https://archive.org/metadata/mma_the_cassia_grove_studio_44601"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Met: a portrait of “the pleasures of a scholarly life devoted to the arts and to the pursuit of learning”",
+        "url": "https://archive.org/metadata/mma_the_cassia_grove_studio_44601"
+      }
+    },
+    {
+      "id": "wu-school",
+      "source": {
+        "label": "Wikipedia: Wen Zhengming became a leading figure of the Wu school",
+        "url": "https://en.wikipedia.org/wiki/Wen_Zhengming"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Wen Zhengming painted The Cassia Grove Studio to celebrate the success of a fellow scholar, Zheng Zichong, at passing the civil-service examination. \"Plucking the cassia\" was a metaphor for such success.",
+        "source": {
+          "author": "Metropolitan Museum of Art",
+          "title": "The Cassia Grove Studio (collection description)",
+          "publisher": "Metropolitan Museum of Art (record mirrored on the Internet Archive)",
+          "url": "https://www.metmuseum.org/art/collection/search/44601",
+          "readAt": "https://archive.org/metadata/mma_the_cassia_grove_studio_44601",
+          "accessed": "2026-12-02",
+          "tier": 4
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As both a depiction of a garden studio and a portrait of its owner, Wen's gemlike painting portrays the pleasures of a scholarly life devoted to the arts and to the pursuit of learning.",
+        "source": {
+          "author": "Metropolitan Museum of Art",
+          "title": "The Cassia Grove Studio (collection description)",
+          "publisher": "Metropolitan Museum of Art (record mirrored on the Internet Archive)",
+          "url": "https://www.metmuseum.org/art/collection/search/44601",
+          "readAt": "https://archive.org/metadata/mma_the_cassia_grove_studio_44601",
+          "accessed": "2026-12-02",
+          "tier": 4
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His poems were as much sought for as his paintings. He had nothing of the recluse about his manner of life like Shén Chou and T’ang Yin, although he preserved the hauteur of a literary man by refusing to be patronized by the rich or powerful.",
+        "source": {
+          "author": "John C. Ferguson",
+          "title": "Chinese Painting",
+          "publisher": "University of Chicago Press (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/chinesepainting0000john",
+          "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A fall flower, the cassia was usually associated with the provincial examinations, traditionally held in the autumn. The red vine leaves identify this as an autumnal scene.",
+        "source": {
+          "author": "Metropolitan Museum of Art",
+          "title": "The Cassia Grove Studio (collection description)",
+          "publisher": "Metropolitan Museum of Art (record mirrored on the Internet Archive)",
+          "url": "https://www.metmuseum.org/art/collection/search/44601",
+          "readAt": "https://archive.org/metadata/mma_the_cassia_grove_studio_44601",
+          "accessed": "2026-12-02",
+          "tier": 4
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The painting presents Zheng Zichong in his garden. Half hidden by the wall of his studio, he appears in rapt contemplation of the scenery. The rustic structures and fence indicate the simple but elegant taste of the Ming scholar; a cabinet full of scrolls visible through the window shows his appreciation of the arts.",
+        "source": {
+          "author": "Metropolitan Museum of Art",
+          "title": "The Cassia Grove Studio (collection description)",
+          "publisher": "Metropolitan Museum of Art (record mirrored on the Internet Archive)",
+          "url": "https://www.metmuseum.org/art/collection/search/44601",
+          "readAt": "https://archive.org/metadata/mma_the_cassia_grove_studio_44601",
+          "accessed": "2026-12-02",
+          "tier": 4
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "A painting of someone else's exam success, by a man who never had one: Wen failed the provincial examination again and again, and reached his Beijing post only by recommendation, in his fifties."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

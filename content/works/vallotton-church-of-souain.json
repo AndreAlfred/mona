@@ -1,0 +1,114 @@
+{
+  "id": "vallotton-church-of-souain",
+  "artist": "felix-vallotton",
+  "title": "The Church of Souain",
+  "date": "1917",
+  "year": 1917,
+  "medium": "oil paint on canvas",
+  "dimensions": "96 × 130 cm",
+  "museum": {
+    "name": "National Gallery of Art, Washington (1990.30.1)",
+    "url": "https://www.nga.gov/collection/art-object-page.71458.html"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/The_Church_of_Souain_A18264.jpg/1280px-The_Church_of_Souain_A18264.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/The_Church_of_Souain_A18264.jpg/2560px-The_Church_of_Souain_A18264.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 895,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (The Church of Souain A18264.jpg)"
+  },
+  "archive": {
+    "wd": "Q20192100"
+  },
+  "phase": {
+    "label": "The First World War, 1914–1918",
+    "source": {
+      "label": "Wikipedia: The First World War and final years (1915–1925)",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: he recorded with cool detachment the ruined landscape",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "National Gallery of Art collection record (oil on canvas)",
+        "url": "https://www.nga.gov/collection/art-object-page.71458.html"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In June 1917, the Ministry of Fine Arts sent him, along with two other artists, for a three-week tour of the front lines. The sketches he produced became the basis for a group of paintings, The Church of Souain in Silhouette among them, in which he recorded with cool detachment the ruined landscape.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In 1915–16, he returned to the medium of woodcut for the first time since 1901 to express his feelings for his adopted country in the series, This is War, his last prints.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Rather has it taken the lead of that distinguished artist M. Felix Vallotton, who cannot help being interesting whatever his medium.",
+        "lead": "The critic Malcolm C. Salaman on French woodcuts, writing in 1919:",
+        "source": {
+          "author": "Malcolm C. Salaman",
+          "title": "“The Woodcut in France”, in Modern Woodcuts and Lithographs by British and French Artists, ed. Geoffrey Holme",
+          "publisher": "The Studio",
+          "year": "1919",
+          "url": "https://archive.org/details/cu31924020530824",
+          "readAt": "https://archive.org/stream/cu31924020530824/cu31924020530824_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 3,
+          "license": "Public domain (Internet Archive scan)"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Swiss Vallotton had been naturalized as a French citizen in 1900. When World War I began in August 1914, he volunteered for the army. He was rejected because of his age (forty-eight), but did what he could do for the war effort.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}
