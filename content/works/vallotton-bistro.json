@@ -1,0 +1,143 @@
+{
+  "id": "vallotton-bistro",
+  "artist": "felix-vallotton",
+  "title": "The Bistro",
+  "date": "c. 1895",
+  "year": 1895,
+  "medium": "oil on canvas",
+  "dimensions": "Unframed: 22.2 x 27 cm (8 3/4 x 10 5/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2020.114"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2020.114/2020.114_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2020.114/2020.114_print.jpg",
+    "width": 900,
+    "height": 732,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift"
+  },
+  "archive": {
+    "cma": 84370
+  },
+  "phase": {
+    "label": "With the Nabis, 1892–1900",
+    "source": {
+      "label": "Wikipedia: With the Nabis (1892–1900); Paris scenes",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+    }
+  },
+  "tags": [
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: a crowded bistro scene",
+        "url": "https://clevelandart.org/art/2020.114"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "His street scenes were filled with activity and movement, capturing small scenes that appealed to his sense of humor or irony.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Félix Vallotton",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+            "accessed": "2026-12-02",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art collection record (oil on canvas)",
+        "url": "https://clevelandart.org/art/2020.114"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Vallotton is sometimes referred to as a \"forgotten\" master painter, as his work as a printmaker, designer, art critic, novelist, and playwright detracted from his primary passion of painting.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Bistro",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/84370",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Cleveland Museum of Art",
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The hustle and bustle of eager customers in a crowded bistro is captured in this painting. One can almost hear the loud chatter and shouts of orders being called to the busy servers behind the countertop.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Bistro",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/84370",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Cleveland Museum of Art",
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Édouard Vuillard and Félix Vallotton were close friends and painted together in the 1890s, but Vuillard’s quiet café and Vallotton’s riotous Bistro (2020.114) could not be more different in mood.",
+        "lead": "From the label of a Vuillard café scene in the same museum:",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "At the Café (Édouard Vuillard)",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135518",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Cleveland Museum of Art",
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Vallotton adds a keen sense of humour to his great ability as a draughtsman.",
+        "lead": "The illustrator and critic Frank L. Emanuel, in 1904:",
+        "source": {
+          "author": "Frank L. Emanuel",
+          "title": "The Illustrators of Montmartre",
+          "publisher": "A. Siegle",
+          "year": "1904",
+          "url": "https://archive.org/details/illustratorsofmo00emmarich",
+          "readAt": "https://archive.org/stream/illustratorsofmo00emmarich/illustratorsofmo00emmarich_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 3,
+          "license": "Public domain (Internet Archive scan)"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "All in jackets, the men by the bar have rosy cheeks and noses, perhaps from the cold outdoors contrasting the warmth of their drinks.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Bistro",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/84370",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Cleveland Museum of Art",
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

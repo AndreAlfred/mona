@@ -1,0 +1,150 @@
+{
+  "id": "vallotton-jungfrau",
+  "artist": "felix-vallotton",
+  "title": "The Jungfrau",
+  "date": "1892",
+  "year": 1892,
+  "medium": "woodcut",
+  "dimensions": "Sheet: 25 x 32.2 cm (9 13/16 x 12 11/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2001.100"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2001.100/2001.100_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2001.100/2001.100_print.jpg",
+    "width": 1263,
+    "height": 806,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 161759
+  },
+  "phase": {
+    "label": "First woodcuts, 1891–92",
+    "source": {
+      "label": "Wikipedia: in 1891 … He executed his first woodcut, a portrait of Paul Verlaine",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+    }
+  },
+  "tags": [
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art collection record (woodcut)",
+        "url": "https://clevelandart.org/art/2001.100"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Vallotton’s style was based upon the stark contrast between black and white. In executing this view of the Jungfrau mountain in the Swiss Alps, he relied on the tight precision of his technique to convey the drama and mystery of the mountains.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "The Jungfrau",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161759",
+            "accessed": "2026-12-02",
+            "tier": 4,
+            "publisher": "Cleveland Museum of Art",
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nabis",
+      "source": {
+        "label": "Cleveland Museum of Art: “done by a Nabis artist at the close of the 19th century”",
+        "url": "https://clevelandart.org/art/2001.100"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The year 1891 … informed the French of a newly risen woodcutter, Felix Vallotton, a Swiss, living in Paris, who was then commencing a long activity with a series of woodcuts, beginning with a portrait of Verlaine, in a curiously novel, but uncertain, technique.",
+        "lead": "The print historian Herbert Furst, in 1924:",
+        "source": {
+          "author": "Herbert Furst",
+          "title": "The Modern Woodcut: A Study of the Evolution of the Craft",
+          "publisher": "John Lane, The Bodley Head",
+          "year": "1924",
+          "url": "https://archive.org/details/modernwoodcutstu0000herb",
+          "readAt": "https://archive.org/stream/modernwoodcutstu0000herb/modernwoodcutstu0000herb_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 3,
+          "license": "Short excerpt, via Internet Archive"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Although done by a Nabis artist at the close of the 19th century, this image harks back to the Romantic landscapes of the beginning of the century, in which wonders of the natural world, such as mountains, waterfalls, and volcanoes, were rendered as sublime and fearsome. Vallotton’s aim, however, was more decorative than sublime.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Jungfrau",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161759",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Cleveland Museum of Art",
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "his woodcuts, beginning in 1891, were very happy attempts to popularise the school.",
+        "lead": "Julius Meier-Graefe in 1908, on what Vallotton made of the lessons of Gauguin's circle:",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2",
+          "publisher": "William Heinemann",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartacontri02meieuoft",
+          "readAt": "https://archive.org/stream/modernartacontri02meieuoft/modernartacontri02meieuoft_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Public domain (Internet Archive scan)"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "My woodcuts appear to be making their small way in the world, and are making me well known. True, it doesn't earn much; the dealers refuse to give me a receipt and I am at their mercy.",
+        "lead": "Writing to his brother Paul in June 1892:",
+        "source": {
+          "author": "Félix Vallotton",
+          "title": "Letter to his brother Paul, June 1892, quoted in John Ittmann, Post-Impressionist Prints: Paris in the 1890s",
+          "publisher": "Philadelphia Museum of Art",
+          "year": "1892",
+          "page": "63",
+          "url": "https://archive.org/details/postimpressionis00ittm",
+          "readAt": "https://archive.org/stream/postimpressionis00ittm/postimpressionis00ittm_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 1,
+          "license": "Short excerpt of an English translation"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1889 he returned to Zermatt, Switzerland for several weeks to recover, and there painted several Alpine landscapes.",
+        "lead": "After typhoid fever and a bout of depression:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

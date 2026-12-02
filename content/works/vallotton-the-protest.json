@@ -1,0 +1,159 @@
+{
+  "id": "vallotton-the-protest",
+  "artist": "felix-vallotton",
+  "title": "The Protest",
+  "date": "1893",
+  "year": 1893,
+  "medium": "woodcut",
+  "dimensions": "Sheet: 22.9 x 33.5 cm (9 x 13 3/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1999.323"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1999.323/1999.323_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1999.323/1999.323_print.jpg",
+    "width": 1263,
+    "height": 867,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 161229
+  },
+  "phase": {
+    "label": "With the Nabis: woodcuts of the Paris street, 1892–1900",
+    "source": {
+      "label": "Wikipedia: his woodcut subjects included … several images of street crowds and demonstrations",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+    }
+  },
+  "tags": [
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art collection record (woodcut)",
+        "url": "https://clevelandart.org/art/1999.323"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "he employs it with dramatic intensity for the heightening of effect in subjects of Zolaesque realism, imparting to them not only a realistic and dramatic appeal, but also a purely aesthetic one.",
+          "lead": "Herbert Furst in 1924, on Vallotton's massed blacks in La Manifestation and other cuts:",
+          "source": {
+            "author": "Herbert Furst",
+            "title": "The Modern Woodcut: A Study of the Evolution of the Craft",
+            "publisher": "John Lane, The Bodley Head",
+            "year": "1924",
+            "url": "https://archive.org/details/modernwoodcutstu0000herb",
+            "readAt": "https://archive.org/stream/modernwoodcutstu0000herb/modernwoodcutstu0000herb_djvu.txt",
+            "accessed": "2026-12-02",
+            "tier": 3,
+            "license": "Short excerpt, via Internet Archive"
+          }
+        }
+      ]
+    },
+    {
+      "id": "japonisme",
+      "source": {
+        "label": "Cleveland Museum of Art: “Inspired by the flat space, tipped perspective, and use of pattern in Japanese color woodcuts”",
+        "url": "https://clevelandart.org/art/1999.323"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Inspired by the flat space, tipped perspective, and use of pattern in Japanese color woodcuts, Vallotton exploited the contrast of rich black ink and the white of the paper for a dynamic image of a mass of figures surging forward as the police break up a political demonstration.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Protest",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161229",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Cleveland Museum of Art",
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The blankness of the lower-right corner of the print—fully one-third of its surface area—is a bold and original concept.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Protest",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161229",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Cleveland Museum of Art",
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Vallatton frequently focused on social issues, especially during the 1890s when street riots were common in Paris.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Protest",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161229",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Cleveland Museum of Art",
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In his prints Vallotton combined a journalist's eye for telling detail with a caricaturist's gift for exaggeration … He was especially drawn to crowds and was fascinated by their unpredictable behavior.",
+        "lead": "The curator John Ittmann:",
+        "source": {
+          "author": "John Ittmann",
+          "title": "Post-Impressionist Prints: Paris in the 1890s",
+          "publisher": "Philadelphia Museum of Art",
+          "year": "1998",
+          "page": "63–64",
+          "url": "https://archive.org/details/postimpressionis00ittm",
+          "readAt": "https://archive.org/stream/postimpressionis00ittm/postimpressionis00ittm_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Short excerpt (in copyright), via Internet Archive"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Sympathetic to the anarchist movement in his youth, Vallotton was an intense critic of Parisian life and values of the Paris upper class in the Belle Époque.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Félix Vallotton",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+          "accessed": "2026-12-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As a terrified crowd rushes away from the authorities, Vallotton mitigated criticism of police violence with comic touches: the man who pauses to try to grab his top hat or the corpulent waddle of the figure with an umbrella.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Protest",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161229",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Cleveland Museum of Art",
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

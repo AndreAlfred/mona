@@ -1,0 +1,34 @@
+{
+  "id": "nude",
+  "kind": "subject",
+  "name": "The nude",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The nude, as a form of visual art that focuses on the unclothed human figure, is an enduring tradition in Western art.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Nude (art)",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Nude_(art)",
+        "accessed": "2026-12-02",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "One of the defining characteristics of the modern era in art was the blurring of the line between the naked and the nude.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Nude (art)",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Nude_(art)",
+        "accessed": "2026-12-02",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "nude"
+}

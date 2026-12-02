@@ -1,0 +1,136 @@
+{
+  "id": "vallotton-laziness",
+  "artist": "felix-vallotton",
+  "title": "La paresse (Laziness)",
+  "date": "1896",
+  "year": 1896,
+  "medium": "woodcut on wove paper",
+  "dimensions": "17.9 × 22.4 cm",
+  "museum": {
+    "name": "National Gallery of Art, Washington (1986.81.1)",
+    "url": "https://www.nga.gov/collection/art-object-page.69505.html"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/F%C3%A9lix_Vallotton%2C_La_paresse_%28Laziness%29%2C_1896%2C_NGA_69505.jpg/1280px-F%C3%A9lix_Vallotton%2C_La_paresse_%28Laziness%29%2C_1896%2C_NGA_69505.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/F%C3%A9lix_Vallotton%2C_La_paresse_%28Laziness%29%2C_1896%2C_NGA_69505.jpg/2560px-F%C3%A9lix_Vallotton%2C_La_paresse_%28Laziness%29%2C_1896%2C_NGA_69505.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 937,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Félix Vallotton, La paresse (Laziness), 1896, NGA 69505.jpg)"
+  },
+  "archive": {
+    "wd": "Q74875280"
+  },
+  "phase": {
+    "label": "With the Nabis, 1892–1900",
+    "source": {
+      "label": "Wikipedia: With the Nabis (1892–1900): woodcuts of domestic scenes and bathing women",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+    }
+  },
+  "tags": [
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Art Institute of Chicago record for another impression (woodcut printed in black)",
+        "url": "https://api.artic.edu/api/v1/artworks/60694"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The woodcut, the oldest printmaking technique in Europe, fell out of favor as an artistic practice by the mid-19th century. However, Vallotton revived the method, welcoming the woodcut’s potential to create pure, simplified forms using contrasts of only black and white to suggest pattern, depth, and shape.",
+          "source": {
+            "author": "Art Institute of Chicago",
+            "title": "Laziness",
+            "readAt": "https://api.artic.edu/api/v1/artworks/60694",
+            "accessed": "2026-12-02",
+            "tier": 4,
+            "publisher": "Art Institute of Chicago",
+            "license": "CC BY 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "John Ittmann: Laziness, Vallotton's last print of a nude",
+        "url": "https://archive.org/details/postimpressionis00ittm"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Taking his cue from Degas and Pissarro, in a dozen woodcuts of female nudes, Vallotton employed both the bathtub and the riverbank as settings where women could be found undressing. … Laziness … is a boldly executed emblem of sensuality as well as the artist's most famous woodcut.",
+        "lead": "The curator John Ittmann:",
+        "source": {
+          "author": "John Ittmann",
+          "title": "Post-Impressionist Prints: Paris in the 1890s",
+          "publisher": "Philadelphia Museum of Art",
+          "year": "1998",
+          "page": "64",
+          "url": "https://archive.org/details/postimpressionis00ittm",
+          "readAt": "https://archive.org/stream/postimpressionis00ittm/postimpressionis00ittm_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Short excerpt (in copyright), via Internet Archive"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In his lifetime Félix Vallotton was perhaps best known for his elegant woodcuts, which he designed, carved, and used to print inventive compositions of both exterior and interior Parisian life.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Laziness",
+          "readAt": "https://api.artic.edu/api/v1/artworks/60694",
+          "accessed": "2026-12-02",
+          "tier": 4,
+          "publisher": "Art Institute of Chicago",
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The dramatic and ephemeral, in subject, is thus wedded to the aesthetic and permanent in treatment.",
+        "lead": "Herbert Furst in 1924, comparing Vallotton's street dramas with L'Absoute and La Paresse:",
+        "source": {
+          "author": "Herbert Furst",
+          "title": "The Modern Woodcut: A Study of the Evolution of the Craft",
+          "publisher": "John Lane, The Bodley Head",
+          "year": "1924",
+          "url": "https://archive.org/details/modernwoodcutstu0000herb",
+          "readAt": "https://archive.org/stream/modernwoodcutstu0000herb/modernwoodcutstu0000herb_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 3,
+          "license": "Short excerpt, via Internet Archive"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In a bravura display of black and white, Vallotton presents the stark white bodies of a cat and its caresser against a dark ground animated with undulating patterns, creating an atmosphere of restless tension",
+        "source": {
+          "author": "John Ittmann",
+          "title": "Post-Impressionist Prints: Paris in the 1890s",
+          "publisher": "Philadelphia Museum of Art",
+          "year": "1998",
+          "page": "64",
+          "url": "https://archive.org/details/postimpressionis00ittm",
+          "readAt": "https://archive.org/stream/postimpressionis00ittm/postimpressionis00ittm_djvu.txt",
+          "accessed": "2026-12-02",
+          "tier": 2,
+          "license": "Short excerpt (in copyright), via Internet Archive"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}

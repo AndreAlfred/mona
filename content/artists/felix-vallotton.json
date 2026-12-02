@@ -1,0 +1,122 @@
+{
+  "id": "felix-vallotton",
+  "name": "Félix Vallotton",
+  "born": 1865,
+  "died": 1925,
+  "active": "1885–1925",
+  "nationality": "Swiss",
+  "period": "fin-de-siecle",
+  "movements": [
+    {
+      "id": "nabis",
+      "source": {
+        "label": "Wikipedia: in 1892, he became a member of Les Nabis",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      }
+    },
+    {
+      "id": "japonisme",
+      "source": {
+        "label": "Wikipedia: Vallotton, who was like many artists of his era an enthusiast of Japonisme, collected these prints",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "edouard-vuillard",
+      "name": "Édouard Vuillard",
+      "source": {
+        "label": "Cleveland Museum of Art: Vuillard and Vallotton were close friends and painted together in the 1890s",
+        "url": "https://clevelandart.org/art/1958.57"
+      }
+    },
+    {
+      "id": "pierre-bonnard",
+      "name": "Pierre Bonnard",
+      "source": {
+        "label": "Wikipedia: Les Nabis … included Pierre Bonnard, Ker-Xavier Roussel, Maurice Denis, and Édouard Vuillard",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      }
+    },
+    {
+      "id": "maurice-denis",
+      "name": "Maurice Denis",
+      "source": {
+        "label": "Wikipedia: Les Nabis … included Pierre Bonnard, Ker-Xavier Roussel, Maurice Denis, and Édouard Vuillard",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      }
+    },
+    {
+      "id": "henri-de-toulouse-lautrec",
+      "name": "Henri de Toulouse-Lautrec",
+      "source": {
+        "label": "Frank L. Emanuel (1904) groups Vallotton with Lautrec, Ibels and Hermann Paul among the illustrators of Montmartre",
+        "url": "https://archive.org/details/illustratorsofmo00emmarich"
+      }
+    },
+    {
+      "id": "edvard-munch",
+      "name": "Edvard Munch",
+      "source": {
+        "label": "Wikipedia: his woodcuts have been suggested as a significant influence on the graphic art of Edvard Munch",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
+      }
+    }
+  ],
+  "wikidata": "Q123740",
+  "archive": {
+    "cma": [
+      8972
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "More than ever the object amuses me; the perfection of an egg; the moisture on a tomato; the striking (martelage) of a hortensia flower; these are the problems for me to resolve.",
+      "lead": "In his journal, 1919:",
+      "source": {
+        "author": "Félix Vallotton",
+        "title": "Journal, 13 August 1919, quoted in “Félix Vallotton”",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+        "accessed": "2026-12-02",
+        "tier": 1,
+        "license": "Short excerpt of an English translation, via Wikipedia (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Félix Édouard Vallotton … was a Swiss and French painter and printmaker associated with the group of artists known as Les Nabis. He was an important figure in the development of the modern woodcut. He painted portraits, landscapes, nudes, still lifes, and other subjects in an unemotional, realistic style.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Félix Vallotton",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+        "accessed": "2026-12-02",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The year 1891 … informed the French of a newly risen woodcutter, Felix Vallotton, a Swiss, living in Paris, who was then commencing a long activity with a series of woodcuts, beginning with a portrait of Verlaine, in a curiously novel, but uncertain, technique.",
+      "lead": "Herbert Furst, historian of the modern woodcut, in 1924:",
+      "source": {
+        "author": "Herbert Furst",
+        "title": "The Modern Woodcut: A Study of the Evolution of the Craft",
+        "publisher": "John Lane, The Bodley Head",
+        "year": "1924",
+        "url": "https://archive.org/details/modernwoodcutstu0000herb",
+        "readAt": "https://archive.org/stream/modernwoodcutstu0000herb/modernwoodcutstu0000herb_djvu.txt",
+        "accessed": "2026-12-02",
+        "tier": 3,
+        "license": "Short excerpt, via Internet Archive"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-02",
+    "by": "claude-routine"
+  }
+}
