@@ -1,0 +1,79 @@
+{
+  "id": "bronzino",
+  "name": "Agnolo Bronzino",
+  "born": 1503,
+  "died": 1572,
+  "active": "1520s–1572",
+  "nationality": "Italian",
+  "period": "late-renaissance",
+  "movements": [
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “an Italian Mannerist painter from Florence”",
+        "url": "https://en.wikipedia.org/wiki/Bronzino"
+      }
+    },
+    {
+      "id": "florentine-school",
+      "source": {
+        "label": "Wikipedia (Florentine painting): “Bronzino (d.1572), a pupil of Pontormo, was mostly a court portraitist for the Medici court”",
+        "url": "https://en.wikipedia.org/wiki/Florentine_painting"
+      }
+    }
+  ],
+  "peers": [],
+  "wikidata": "Q7803",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Agnolo, then, having been many years with Pontormo, as has been told, caught his manner so well, and so imitated his works, that their pictures have been taken very often one for the other, so similar they were for a time.",
+      "lead": "Giorgio Vasari, his friend of more than forty years:",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+        "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+        "year": "1912–15",
+        "url": "https://archive.org/details/livesofmostemine10vasauoft",
+        "readAt": "https://archive.org/stream/livesofmostemine10vasauoft/livesofmostemine10vasauoft_djvu.txt",
+        "accessed": "2026-12-03",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "3"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He lived all his life in Florence, and from his late 30s was kept busy as the court painter of Cosimo I de' Medici, Grand Duke of Tuscany. He was mainly a portraitist, but also painted many religious subjects, and a few allegorical subjects",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Bronzino",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Bronzino",
+        "accessed": "2026-12-03",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "This master has delighted much, and still delights, in poetry … he has written many capitoli and sonnets, part of which have been printed.",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+        "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+        "year": "1912–15",
+        "url": "https://archive.org/details/livesofmostemine10vasauoft",
+        "readAt": "https://archive.org/stream/livesofmostemine10vasauoft/livesofmostemine10vasauoft_djvu.txt",
+        "accessed": "2026-12-03",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "11"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-03",
+    "by": "claude-routine"
+  }
+}
