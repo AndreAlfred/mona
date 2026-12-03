@@ -1,0 +1,147 @@
+{
+  "id": "cole-kaaterskill-falls",
+  "artist": "thomas-cole",
+  "title": "Kaaterskill Falls",
+  "date": "1826",
+  "year": 1826,
+  "medium": "oil paint on canvas",
+  "dimensions": "25.25 × 36.31 cm",
+  "museum": {
+    "name": "Wadsworth Atheneum Museum of Art (1848.15)",
+    "url": "https://www.wikidata.org/wiki/Q19900509"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Cole_Thomas_Kaaterskill_Falls_1826.jpg/1280px-Cole_Thomas_Kaaterskill_Falls_1826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 834,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Cole Thomas Kaaterskill Falls 1826.jpg)"
+  },
+  "archive": {
+    "wd": "Q19900509"
+  },
+  "phase": {
+    "label": "First Catskill landscapes and patrons, 1825–26",
+    "source": {
+      "label": "Wikipedia: “The painting was commissioned by Daniel Wadsworth in 1826.”",
+      "url": "https://en.wikipedia.org/wiki/Kaaterskill_Falls_(painting)"
+    }
+  },
+  "tags": [
+    {
+      "id": "hudson-river-school",
+      "source": {
+        "label": "Wikipedia: “Thomas Cole, founder of the Hudson River School. It depicts the Kaaterskill Falls”",
+        "url": "https://en.wikipedia.org/wiki/Kaaterskill_Falls_(painting)"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: “It depicts the Kaaterskill Falls in Upstate New York.”",
+        "url": "https://en.wikipedia.org/wiki/Kaaterskill_Falls_(painting)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an 1826 oil-on-canvas painting”",
+        "url": "https://en.wikipedia.org/wiki/Kaaterskill_Falls_(painting)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Beginning with Thomas Cole's first visit during 1825, they became a subject for painters of the Hudson River School, setting the wilderness ideal for American landscape painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Kaaterskill Falls",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kaaterskill_Falls",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Thomas Cole populated the falls with an occasional Indian in his earliest paintings.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Kaaterskill Falls",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kaaterskill_Falls",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Trumbull was especially impressed with the work of the young artist and sought him out, bought one of his paintings, and put him into contact with a number of his wealthy friends including Robert Gilmor Jr. of Baltimore and Daniel Wadsworth of Hartford, Connecticut, who became important patrons of the artist.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Thomas Cole",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Thomas_Cole",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Cole's influential paintings from that visit inspired the first real generation of truly American artists for whom a journey to the Clove, Kaaterskill Falls and Charles Beach's Catskill Mountain House became something of a pilgrimage.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Kaaterskill Falls",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kaaterskill_Falls",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "From the centre of the more distant or central part of the semi-circle, like a gush of living light from Heaven, the cataract leaps, and foaming into feathery spray, descends into a rocky basin one hundred and eighty feet below … yet a thing of light and motion is at all times sufficient to give expression to the scene, which is one of savage and silent grandeur.",
+        "lead": "Cole describing the falls in summer, in his journal:",
+        "source": {
+          "author": "Thomas Cole",
+          "title": "Journal, March 1843, in L. L. Noble, The Course of Empire, Voyage of Life, and Other Pictures of Thomas Cole, N.A.",
+          "publisher": "Cornish, Lamport & Co. (Internet Archive scan)",
+          "year": "1853",
+          "url": "https://archive.org/details/courseofempirevo00nobl",
+          "readAt": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt",
+          "accessed": "2026-12-03",
+          "tier": 1,
+          "license": "Public domain",
+          "page": "345"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painting was commissioned by Daniel Wadsworth in 1826. He bequeathed it to the Wadsworth Atheneum in 1848; it remains in its possession.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Kaaterskill Falls (painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kaaterskill_Falls_(painting)",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-03",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "thomas-cole",
+  "name": "Thomas Cole",
+  "born": 1801,
+  "died": 1848,
+  "active": "1822–1848",
+  "nationality": "American",
+  "period": "romantic",
+  "movements": [
+    {
+      "id": "hudson-river-school",
+      "source": {
+        "label": "Wikipedia: “an English-born American artist who founded the Hudson River School art movement”",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Cole"
+      }
+    },
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: “He painted romantic landscapes and history paintings.”",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Cole"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "frederic-edwin-church",
+      "name": "Frederic Edwin Church",
+      "source": {
+        "label": "Wikipedia (Hudson River School): “Cole's prize pupil Frederic Edwin Church”",
+        "url": "https://en.wikipedia.org/wiki/Hudson_River_School"
+      }
+    },
+    {
+      "id": "joseph-mallord-william-turner",
+      "name": "J. M. W. Turner",
+      "source": {
+        "label": "Wikipedia (The Titan's Goblet): “Cole visited England and its preeminent landscape painter, J. M. W. Turner”",
+        "url": "https://en.wikipedia.org/wiki/The_Titan%27s_Goblet"
+      }
+    },
+    {
+      "id": "claude-lorrain",
+      "name": "Claude Lorrain",
+      "source": {
+        "label": "Noble: in Rome Cole “painted in an apartment which tradition has consecrated as the studio of Claude”",
+        "url": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt"
+      }
+    }
+  ],
+  "archive": {
+    "aic": 34007,
+    "cma": [
+      2659
+    ]
+  },
+  "wikidata": "Q334001",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Thomas Cole (February 1, 1801 – February 11, 1848) was an English-born American artist who founded the Hudson River School art movement. He painted romantic landscapes and history paintings.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Thomas Cole",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Thomas_Cole",
+        "accessed": "2026-12-03",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The first three were spent amid the deepest privations and poverty. For some weeks I lived on bread and water, until a painful sickness came upon me ; this was in part in Philadelphia.",
+      "lead": "Cole, looking back on his first ten years as an artist:",
+      "source": {
+        "author": "Thomas Cole",
+        "title": "quoted in Henry T. Tuckerman, Book of the Artists",
+        "publisher": "G. P. Putnam & Son (Internet Archive scan)",
+        "year": "1867",
+        "url": "https://archive.org/details/bookofartistsame00tuck",
+        "readAt": "https://archive.org/stream/bookofartistsame00tuck/bookofartistsame00tuck_djvu.txt",
+        "accessed": "2026-12-03",
+        "tier": 1,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "His works, often seen as conservative, criticize the contemporary trends of industrialism, urbanism, and westward expansion.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Thomas Cole",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Thomas_Cole",
+        "accessed": "2026-12-03",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-03",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hudson-river-school",
+  "kind": "movement",
+  "name": "Hudson River School",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The Hudson River School was a mid-19th-century American art movement made by a group of landscape painters whose aesthetic vision was influenced by Romanticism. Early on, the paintings typically depicted the Hudson River Valley and the surrounding area, including the Catskill, Adirondack, and White Mountains.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Hudson River School",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Hudson_River_School",
+        "accessed": "2026-12-03",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In general, Hudson River School artists believed that nature in the form of the American landscape was a reflection of God, though they varied in the depth of their religious conviction.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Hudson River School",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Hudson_River_School",
+        "accessed": "2026-12-03",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "Hudson River School"
+}

@@ -1,0 +1,152 @@
+{
+  "id": "cole-schroon-mountain",
+  "artist": "thomas-cole",
+  "title": "View of Schroon Mountain, Essex County, New York, After a Storm",
+  "date": "1838",
+  "year": 1838,
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 132.5 x 193.5 x 13 cm (52 3/16 x 76 3/16 x 5 1/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1917.1335"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_print.jpg",
+    "width": 1263,
+    "height": 775,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Hinman B. Hurlbut Collection"
+  },
+  "archive": {
+    "cma": 93014
+  },
+  "phase": {
+    "label": "Adirondack and Catskill views, late 1830s",
+    "source": {
+      "label": "Cole to Durand, January 1838: “painting the sable pyramid from the sketch made in the clearing”",
+      "url": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "hudson-river-school",
+      "source": {
+        "label": "Wikipedia (Hudson River School): “the paintings typically depicted the Hudson River Valley and the surrounding area, including the Catskill, Adirondack, and White Mountains”",
+        "url": "https://en.wikipedia.org/wiki/Hudson_River_School"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “this view of the Adirondacks”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/93014"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art record: oil on canvas",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/93014"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "I took the notion, and got into a mountain fever, and nothing would do but that I must allay it by painting the sable pyramid from the sketch made in the clearing, before we dashed on to the Grisly Pond. I consider it our grandest view. I have taken the liberty of elevating myself a little, as though on a tree-top, to get a glimpse of the nearest pond by which we passed.",
+        "lead": "Writing to Asher Durand, his companion on the 1837 Schroon trip:",
+        "source": {
+          "author": "Thomas Cole",
+          "title": "Letter to Asher B. Durand, 4 January 1838, in L. L. Noble, The Course of Empire, Voyage of Life, and Other Pictures of Thomas Cole, N.A.",
+          "publisher": "Cornish, Lamport & Co. (Internet Archive scan)",
+          "year": "1853",
+          "url": "https://archive.org/details/courseofempirevo00nobl",
+          "readAt": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt",
+          "accessed": "2026-12-03",
+          "tier": 1,
+          "license": "Public domain",
+          "page": "248–249"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The artist sketched the scene in early summer, but when he created the painting in his studio, he rendered it in a dramatic blaze of fall colors.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Collection description",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/93014",
+          "accessed": "2026-12-03",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Championing the American wilderness, Cole declared, \"We are still in Eden,\" in his Essay on American Scenery, published two years before he painted this view of the Adirondacks.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Collection description",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/93014",
+          "accessed": "2026-12-03",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Such a choice likely had nationalistic overtones; he once proclaimed that autumn was \"one season where the American forest surpasses all the world in gorgeousness.\"",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Collection description",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/93014",
+          "accessed": "2026-12-03",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Two summits in particular attracted my attention : one of a serrated outline, and the other like a lofty pyramid. At the time I saw them, they stood in the midst of the wilderness like peaks of sapphire.",
+        "lead": "On his first visit to Schroon Lake, in October 1835, Cole noted in his journal:",
+        "source": {
+          "author": "Thomas Cole",
+          "title": "Journal, 7 October 1835, in L. L. Noble, The Course of Empire, Voyage of Life, and Other Pictures of Thomas Cole, N.A.",
+          "publisher": "Cornish, Lamport & Co. (Internet Archive scan)",
+          "year": "1853",
+          "url": "https://archive.org/details/courseofempirevo00nobl",
+          "readAt": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt",
+          "accessed": "2026-12-03",
+          "tier": 1,
+          "license": "Public domain",
+          "page": "206"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Cole included two Indigenous men in the painting’s right foreground foliage. At this time, the Adirondacks remained home to many Native Americans long after most had been forcibly removed from land east of the Mississippi River.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Collection description",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/93014",
+          "accessed": "2026-12-03",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-03",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "bronzino-nano-morgante",
+  "artist": "bronzino",
+  "title": "Portrait of the Dwarf Nano Morgante",
+  "date": "1553",
+  "year": 1553,
+  "medium": "oil paint",
+  "museum": {
+    "name": "Galleria Palatina",
+    "url": "https://www.uffizi.it/en/news/nano-morgante-pittien"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Nano_Morgante.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 900,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Nano Morgante.jpg)"
+  },
+  "archive": {
+    "wd": "Q108314527"
+  },
+  "phase": {
+    "label": "Later Medici commissions, 1550s",
+    "source": {
+      "label": "Vasari: “Bronzino then made for Duke Cosimo a full-length portrait of the dwarf Morgante”",
+      "url": "https://archive.org/stream/livesofmostemine10vasauoft/livesofmostemine10vasauoft_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “a 1552 double-sided painting … offering front and back views … of Nano Morgante”",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Nano_Morgante"
+      }
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Vasari: “a full-length portrait of the dwarf Morgante, nude”",
+        "url": "https://archive.org/stream/livesofmostemine10vasauoft/livesofmostemine10vasauoft_djvu.txt"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record via Wikidata: oil paint",
+        "url": "https://www.wikidata.org/wiki/Q108314527"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Bronzino then made for Duke Cosimo a full-length portrait of the dwarf Morgante, nude, and in two ways — namely, on one side of the picture the front, and on the other the back, with the bizarre and monstrous members which that dwarf has; which picture, of its kind, is beautiful and marvellous.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine10vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine10vasauoft/livesofmostemine10vasauoft_djvu.txt",
+          "accessed": "2026-12-03",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "9"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "At this time Bronzino was involved in the great Florentine debate laid down by Giorgio Vasari called \"Paragone\", sculpture versus painting. Bronzino came down on the side of painting, so he painted this two-sided front and back portrait of Morgante to retort the argument that a subject could be seen from more angles in sculpture.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of the Dwarf Nano Morgante",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Nano_Morgante",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Sculpture was typically claimed to be the only method of having several different and faithful views of the same figure by those who found it to be the superior medium.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paragone",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paragone",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "the famed court dwarf of Cosimo I de' Medici, Grand Duke of Tuscany who is also immortalized in Valerio Cioli's Fontana del Bacchino at the Boboli Gardens in Florence. The work was commissioned from Bronzino by Cosimo. It portrays Morgante on both sides as a bird-catcher, as he was not permitted to hunt bigger game, this being a pursuit reserved for persons of greater echelon.",
+        "lead": "Morgante was",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of the Dwarf Nano Morgante",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Nano_Morgante",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-03",
+    "by": "claude-routine"
+  }
+}
