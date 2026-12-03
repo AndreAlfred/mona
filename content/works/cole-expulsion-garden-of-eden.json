@@ -1,0 +1,142 @@
+{
+  "id": "cole-expulsion-garden-of-eden",
+  "artist": "thomas-cole",
+  "title": "Expulsion from the Garden of Eden",
+  "date": "1828",
+  "year": 1828,
+  "medium": "oil paint on canvas",
+  "dimensions": "100.96 × 138.43 cm",
+  "museum": {
+    "name": "Museum of Fine Arts Boston (47.1188)",
+    "url": "https://www.wikidata.org/wiki/Q19900658"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cole_Thomas_Expulsion_from_the_Garden_of_Eden_1828.jpg/1280px-Cole_Thomas_Expulsion_from_the_Garden_of_Eden_1828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cole_Thomas_Expulsion_from_the_Garden_of_Eden_1828.jpg/2560px-Cole_Thomas_Expulsion_from_the_Garden_of_Eden_1828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 867,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Cole Thomas Expulsion from the Garden of Eden 1828.jpg)"
+  },
+  "archive": {
+    "wd": "Q19900658"
+  },
+  "phase": {
+    "label": "Toward “a higher style of landscape”, 1828",
+    "source": {
+      "label": "Cole to Robert Gilmor, May 1828: “two attempts at a higher style of landscape than I have hitherto tried”",
+      "url": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "hudson-river-school",
+      "source": {
+        "label": "Wikipedia: “This landscape painting exemplifies the style of the Hudson River School”",
+        "url": "https://en.wikipedia.org/wiki/Expulsion_from_the_Garden_of_Eden_(Cole)"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: “Cole emphasized the landscape rather than the figures”",
+        "url": "https://en.wikipedia.org/wiki/Expulsion_from_the_Garden_of_Eden_(Cole)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “Medium: Oil on canvas”",
+        "url": "https://en.wikipedia.org/wiki/Expulsion_from_the_Garden_of_Eden_(Cole)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Amongst them are two attempts at a higher style of landscape than I have hitherto tried. The subject of one picture is The Garden of Eden. … The subject of the other is The Expulsion from the Garden. Here I have introduced the more terrible objects of nature, and have endeavoured to heighten the effect by giving a glimpse of the Garden of Eden in its tranquillity.",
+        "lead": "Writing to his patron Robert Gilmor about the 1828 Academy exhibition:",
+        "source": {
+          "author": "Thomas Cole",
+          "title": "Letter to Robert Gilmor, 21 May 1828, in L. L. Noble, The Course of Empire, Voyage of Life, and Other Pictures of Thomas Cole, N.A.",
+          "publisher": "Cornish, Lamport & Co. (Internet Archive scan)",
+          "year": "1853",
+          "url": "https://archive.org/details/courseofempirevo00nobl",
+          "readAt": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt",
+          "accessed": "2026-12-03",
+          "tier": 1,
+          "license": "Public domain",
+          "page": "94"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The circumstance of their tardy sale, especially that of the Expulsion, proved, however, that they marked the era when the swell of general applause began to subside",
+        "source": {
+          "author": "Louis Legrand Noble",
+          "title": "The Course of Empire, Voyage of Life, and Other Pictures of Thomas Cole, N.A.",
+          "publisher": "Cornish, Lamport & Co. (Internet Archive scan)",
+          "year": "1853",
+          "url": "https://archive.org/details/courseofempirevo00nobl",
+          "readAt": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt",
+          "accessed": "2026-12-03",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "91"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Traditionally, representations of the event usually have Adam and Eve as the focal point, with their despair at their expulsion conveyed through their figures. However, as an artist of the Hudson River School, Cole emphasized the landscape rather than the figures.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Expulsion from the Garden of Eden (Cole)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Expulsion_from_the_Garden_of_Eden_(Cole)",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "On the viewer's right is Paradise, from which Adam and Eve are forcibly thrust by a bright ray of light, which likely symbolizes God.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Expulsion from the Garden of Eden (Cole)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Expulsion_from_the_Garden_of_Eden_(Cole)",
+          "accessed": "2026-12-03",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "My Garden of Eden and Expulsion are not yet sold. May I venture to propose that you take them into your hands, and advance me a sum that shall enable me to visit Europe, which sum should be repaid in money or pictures, when and as you shall think best.",
+        "lead": "Still unsold months later, the pair became Cole's hope of reaching Europe:",
+        "source": {
+          "author": "Thomas Cole",
+          "title": "Letter to Robert Gilmor, 5 January 1829, in L. L. Noble, The Course of Empire, Voyage of Life, and Other Pictures of Thomas Cole, N.A.",
+          "publisher": "Cornish, Lamport & Co. (Internet Archive scan)",
+          "year": "1853",
+          "url": "https://archive.org/details/courseofempirevo00nobl",
+          "readAt": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt",
+          "accessed": "2026-12-03",
+          "tier": 1,
+          "license": "Public domain",
+          "page": "103"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-03",
+    "by": "claude-routine"
+  }
+}

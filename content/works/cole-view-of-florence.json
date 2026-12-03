@@ -1,0 +1,125 @@
+{
+  "id": "cole-view-of-florence",
+  "artist": "thomas-cole",
+  "title": "View of Florence",
+  "date": "1837",
+  "year": 1837,
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 125.4 x 186.7 x 9.2 cm (49 3/8 x 73 1/2 x 3 5/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1961.39"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1961.39/1961.39_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1961.39/1961.39_print.jpg",
+    "width": 900,
+    "height": 554,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund"
+  },
+  "archive": {
+    "cma": 136911
+  },
+  "phase": {
+    "label": "Italian subjects after the first European journey",
+    "source": {
+      "label": "Cleveland Museum of Art: “Cole visited Italy in 1831 … six years later, he transformed the drawing into this large oil painting”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/136911"
+    }
+  },
+  "tags": [
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Cleveland Museum of Art: “a small pencil sketch of this vista of Florence”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/136911"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “the very different landscapes of the Old and New Worlds”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/136911"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art record: oil on canvas",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/136911"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Cole visited Italy in 1831 and made a small pencil sketch of this vista of Florence shortly before sunset. In his New York studio six years later, he transformed the drawing into this large oil painting, adding picturesque humans and goats to the foreground.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Collection description",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/136911",
+          "accessed": "2026-12-03",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Exhibiting View of Florence alongside a painting of the Catskill Mountains in New York in 1837, Cole set out to prove that he had mastered the very different landscapes of the Old and New Worlds.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Collection description",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/136911",
+          "accessed": "2026-12-03",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I am delighted with what I have seen of Italy, — its scenery, and its works of art. … I have found, though, no natural scenery yet which has affected me so powerfully as that which I have seen in the wilderness places of America : and although there are a peculiar softness and beauty in Italian skies, ours are far more gorgeous.",
+        "lead": "Writing from Florence to Robert Gilmor, January 1832:",
+        "source": {
+          "author": "Thomas Cole",
+          "title": "Letter to Robert Gilmor, Florence, 29 January 1832, in L. L. Noble, The Course of Empire, Voyage of Life, and Other Pictures of Thomas Cole, N.A.",
+          "publisher": "Cornish, Lamport & Co. (Internet Archive scan)",
+          "year": "1853",
+          "url": "https://archive.org/details/courseofempirevo00nobl",
+          "readAt": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt",
+          "accessed": "2026-12-03",
+          "tier": 1,
+          "license": "Public domain",
+          "page": "142"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Next to home itself, Florence was to Cole the happiest place in which he ever lived. Its sweet-tempered, shining climate, its calm seclusion, its works of art, reflecting the truth and splendour of nature, made it, to use his own oft-repeated expression, the painter's paradise.",
+        "source": {
+          "author": "Louis Legrand Noble",
+          "title": "The Course of Empire, Voyage of Life, and Other Pictures of Thomas Cole, N.A.",
+          "publisher": "Cornish, Lamport & Co. (Internet Archive scan)",
+          "year": "1853",
+          "url": "https://archive.org/details/courseofempirevo00nobl",
+          "readAt": "https://archive.org/stream/courseofempirevo00nobl/courseofempirevo00nobl_djvu.txt",
+          "accessed": "2026-12-03",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "144"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-03",
+    "by": "claude-routine"
+  }
+}
