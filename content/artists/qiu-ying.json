@@ -1,0 +1,122 @@
+{
+  "id": "qiu-ying",
+  "name": "Qiu Ying",
+  "born": 1494,
+  "died": 1552,
+  "active": "c. 1520s–1552",
+  "nationality": "Chinese",
+  "period": "renaissance",
+  "movements": [
+    {
+      "id": "wu-school",
+      "source": {
+        "label": "Wikipedia: the Four Masters and their teachers “were part of the Wu School”",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Ming_dynasty"
+      }
+    },
+    {
+      "id": "blue-and-green-landscape",
+      "source": {
+        "label": "Wikipedia: “Qiu Ying also painted in the blue-and-green style”",
+        "url": "https://en.wikipedia.org/wiki/Qiu_Ying"
+      }
+    },
+    {
+      "id": "gongbi",
+      "source": {
+        "label": "Wikipedia: a Ming painter “who specialised in the gongbi brush technique”",
+        "url": "https://en.wikipedia.org/wiki/Qiu_Ying"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "wen-zhengming",
+      "name": "Wen Zhengming",
+      "source": {
+        "label": "Wikipedia: Shen Zhou, Wen Zhengming, Tang Yin and Qiu Ying, the Four Masters of the Ming dynasty",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Ming_dynasty"
+      }
+    },
+    {
+      "id": "tang-yin",
+      "name": "Tang Yin",
+      "source": {
+        "label": "Wikipedia: Tang Yin and Qiu Ying were both taught by Zhou Chen",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Ming_dynasty"
+      }
+    },
+    {
+      "id": "shen-zhou",
+      "name": "Shen Zhou",
+      "source": {
+        "label": "Wikipedia: Shen Zhou, Wen Zhengming, Tang Yin and Qiu Ying, the Four Masters of the Ming dynasty",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Ming_dynasty"
+      }
+    },
+    {
+      "id": "chen-hongshou",
+      "name": "Chen Hongshou",
+      "source": {
+        "label": "Cahill: “the indebtedness of Ch’en Hung-shou … to Ch’iu Ying”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "wikidata": "Q769372",
+  "archive": {
+    "aic": 33901,
+    "cma": [
+      22786
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "He was born to a peasant family in Taicang. His family moved to Suzhou (蘇州), where Qiu Ying apprenticed as a lacquer artisan, painting decorations on lacquer-ware. Despite his family's humble origins, he had natural talent and skill in painting. He later learned the art of painting from Zhou Chen",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Qiu Ying",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Qiu_Ying",
+        "accessed": "2026-12-04",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "His was not a case of the artistic talent growing alongside of literary excellence or beautiful penmanship; we must judge him only by the quality of his painting. In this respect he is different from other painters, not only of the Ming dynasty, but of all periods of Chinese pictorial art.",
+      "source": {
+        "author": "John C. Ferguson",
+        "title": "Chinese Painting",
+        "publisher": "University of Chicago Press (Internet Archive scan)",
+        "year": "1927",
+        "page": "158–59",
+        "url": "https://archive.org/details/chinesepainting0000john",
+        "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+        "accessed": "2026-12-04",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "By the end of the 16th century Ch’iu Ying was numbered among the “four masters of the Wu district” along with Shen Chou, Wen Cheng-ming, and T’ang Yin",
+      "source": {
+        "author": "M. W. Young",
+        "title": "Ch’iu Ying",
+        "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+        "year": "1976",
+        "page": "255–57",
+        "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+        "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+        "accessed": "2026-12-04",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

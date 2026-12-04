@@ -1,0 +1,145 @@
+{
+  "id": "qiu-ying-garden-solitary-enjoyment",
+  "artist": "qiu-ying",
+  "title": "Garden for Solitary Enjoyment",
+  "date": "1515–52",
+  "year": 1515,
+  "medium": "Handscroll; ink and light color on silk",
+  "dimensions": "Painting: 28 × 518.5 cm (11 × 204 1/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1978.67"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_print.jpg",
+    "width": 900,
+    "height": 21,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 149414
+  },
+  "phase": {
+    "label": "Mature years, painting for Suzhou’s collectors",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: “Handscroll; ink and light color on silk”",
+        "url": "https://clevelandart.org/art/1978.67"
+      }
+    },
+    {
+      "id": "three-perfections",
+      "source": {
+        "label": "Cleveland Museum of Art: the painting is joined to Sima Guang’s essay and poems written out by Wen Zhengming",
+        "url": "https://clevelandart.org/art/1978.67"
+      }
+    },
+    {
+      "id": "spirit-of-antiquity",
+      "source": {
+        "label": "Cleveland Museum of Art: “created after an 11th-century version of the same theme”; Xiang Yukui’s colophon: “in the style of Li Lung-mien”",
+        "url": "https://clevelandart.org/art/1978.67"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Qiu Ying’s painting, created after an 11th-century version of the same theme, must have appealed to garden owners of the Ming dynasty, since it became the template for numerous Suzhou workshop copies",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Garden for Solitary Enjoyment (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149414",
+          "accessed": "2026-12-04",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painting of The Garden for Self-enjoyment on the right by Shih-chou, Mr. Qiu [Qiu Ying] is in the style of Li Lung-mien. Its mood is peaceful, as if meeting the ancient gentlemen face to face among the brushes and silk; it lifts one above the sordid bustle of life.",
+        "lead": "The collector Xiang Yukui, in a colophon of 1644:",
+        "source": {
+          "author": "Xiang Yukui",
+          "title": "Colophon on Garden for Solitary Enjoyment, 1644 (trans. in the museum record)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149414",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Wen Cheng-ming, T'ang Yin, and Ch'iu Ying offer us the gardens of Soochow with an intimacy and specificity rarely suggested in earlier works.",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Peach Blossom Spring: Gardens and Flowers in Chinese Paintings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/PeachBlossomSpringGardensAndFlowersInChinesePainting",
+          "readAt": "https://archive.org/stream/PeachBlossomSpringGardensAndFlowersInChinesePainting/Peach_Blossom_Spring_Gardens_and_Flowers_in_Chinese_Painting_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Here the garden was all important, since it was the symbolic miniature model of and substitute for the world of nature so little [accessible] to urban dwellers. The Ming Soochow gardens were truly retreats within the city from the city.",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Peach Blossom Spring: Gardens and Flowers in Chinese Paintings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/PeachBlossomSpringGardensAndFlowersInChinesePainting",
+          "readAt": "https://archive.org/stream/PeachBlossomSpringGardensAndFlowersInChinesePainting/Peach_Blossom_Spring_Gardens_and_Flowers_in_Chinese_Painting_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Garden of Solitary Enjoyment refers to a site built in 1073 by the statesman Sima Guang (1019–1086) after he had retired to Luoyang, Henan province. Every spring, visitors would flock to his garden. Each of its seven structures references a historic figure.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Garden for Solitary Enjoyment (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149414",
+          "accessed": "2026-12-04",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I channel streams [like Du Mu], to water flowers [like Bai Juyi], or trim bamboo [like Wang Huizhi]. . . . I know of no joy between heaven and earth that could take its place.",
+        "lead": "Sima Guang, on his garden:",
+        "source": {
+          "author": "Sima Guang",
+          "title": "On the Garden for Solitary Enjoyment (quoted in the museum record)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149414",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}
