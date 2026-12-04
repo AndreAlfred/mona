@@ -1,0 +1,156 @@
+{
+  "id": "claude-italian-landscape",
+  "artist": "claude-lorrain",
+  "title": "Italian Landscape",
+  "date": "c. 1630",
+  "year": 1630,
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 126.5 x 162.5 x 5 cm (49 13/16 x 64 x 1 15/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1946.73"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1946.73/1946.73_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1946.73/1946.73_print.jpg",
+    "width": 1233,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund"
+  },
+  "archive": {
+    "cma": 125093
+  },
+  "phase": {
+    "label": "Early years in Rome, c. 1627–35",
+    "source": {
+      "label": "Cleveland Museum of Art: “Painted early in Lorrain's career”",
+      "url": "https://clevelandart.org/art/1946.73"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “He revolutionized the art of landscape painting”",
+        "url": "https://clevelandart.org/art/1946.73"
+      }
+    },
+    {
+      "id": "ideal-landscape",
+      "source": {
+        "label": "Cleveland Museum of Art: “his harmoniously ordered scenes (inspired by the campagna …)”",
+        "url": "https://clevelandart.org/art/1946.73"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art record: oil on canvas",
+        "url": "https://clevelandart.org/art/1946.73"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Painted early in Lorrain's career, Italian Landscape shows a wide, sweeping vista with a wooded hill topped by a structure resembling an ancient Roman temple. The left side of the picture is dark, but the foreground sweeps away in a curve to the right that leads off into an increasingly luminous distance.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Italian Landscape",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/125093",
+          "accessed": "2026-12-04",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "While I was seeking details of landscape for the background of my historical pictures … Claude was in the habit of painting, chiefly small pictures, concerned mostly with middle-distances and distances, of which he was a master.",
+        "lead": "Sandrart, the German painter who roamed the Campagna with Claude in these years:",
+        "source": {
+          "author": "Joachim von Sandrart",
+          "title": "Teutsche Academie (1675), quoted in A. M. Hind, The Drawings of Claude Lorrain",
+          "publisher": "Internet Archive scan",
+          "year": "1675",
+          "url": "https://archive.org/details/drawingsofclaude00hind",
+          "readAt": "https://archive.org/stream/drawingsofclaude00hind/drawingsofclaude00hind_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Claude, though one of the most isolated of all painters, was still legitimately connected with the chain of art. Elsheimer and Paul Bril opened the way to him, coming after the Caracci, with a softer and richer style than theirs.",
+        "lead": "John Constable, lecturing in 1836:",
+        "source": {
+          "author": "John Constable",
+          "title": "Second lecture at the Royal Institution (1836), in C. R. Leslie, Life and Letters of John Constable, R.A. (1896 ed.)",
+          "publisher": "Chapman and Hall (Internet Archive scan)",
+          "year": "1836",
+          "url": "https://archive.org/details/lifelettersofjoh00lesluoft",
+          "readAt": "https://archive.org/stream/lifelettersofjoh00lesluoft/lifelettersofjoh00lesluoft_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "Public domain",
+          "page": "381"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Agostino Tassi may have been a pupil of Paul Bril, and his influence is especially evident in Claude's earliest works, at a larger size, while some small works of about 1631 recall Elsheimer.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Claude Lorrain",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It was at Rome Claude became the real student of Nature. He came there a confirmed mannered painter. But he soon found it necessary to ' become as a little child,' and he devoted himself to study with an ardour and a patience of labour perhaps never before equalled. He lived in the fields all day, and drew at the Academy at night",
+        "source": {
+          "author": "John Constable",
+          "title": "Selections from Constable's papers, in C. R. Leslie, Life and Letters of John Constable, R.A. (1896 ed.)",
+          "publisher": "Chapman and Hall (Internet Archive scan)",
+          "url": "https://archive.org/details/lifelettersofjoh00lesluoft",
+          "readAt": "https://archive.org/stream/lifelettersofjoh00lesluoft/lifelettersofjoh00lesluoft_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "Public domain",
+          "page": "345"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He first met me … at Tivoli, my brush in hand, amid the rocks by the waterfalls; and seeing that I worked from nature, began to do the same himself, and in the end achieved works of great value.",
+        "lead": "Sandrart, remembering how their friendship began:",
+        "source": {
+          "author": "Joachim von Sandrart",
+          "title": "Teutsche Academie (1675), quoted in A. M. Hind, The Drawings of Claude Lorrain",
+          "publisher": "Internet Archive scan",
+          "year": "1675",
+          "url": "https://archive.org/details/drawingsofclaude00hind",
+          "readAt": "https://archive.org/stream/drawingsofclaude00hind/drawingsofclaude00hind_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "claude-cowherd",
+  "artist": "claude-lorrain",
+  "title": "The Cowherd (Le Bouvier)",
+  "date": "1636",
+  "year": 1636,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1942.742"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1942.742/1942.742_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1942.742/1942.742_print.jpg",
+    "width": 1263,
+    "height": 833,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of John L. Severance"
+  },
+  "archive": {
+    "cma": 122475
+  },
+  "phase": {
+    "label": "First etching period, 1630–37",
+    "source": {
+      "label": "Grahame: “he dedicated himself to this branch of art during two distinct periods of his life, the earlier from 1630 to 1637”",
+      "url": "https://archive.org/stream/claudelorrainpai00grah/claudelorrainpai00grah_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching",
+        "url": "https://clevelandart.org/art/1942.742"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In his earlier plates he employs the needle only, but soon learns to use the burnisher and the dry-point. The plate in question is an instance of Claude's conscientious and unobtrusive labour. A careful examination shows that there is scarcely any portion of it which has not been worked over two or three times.",
+          "source": {
+            "author": "George Grahame",
+            "title": "Claude Lorrain, Painter & Etcher",
+            "publisher": "Seeley and Co. (Internet Archive scan)",
+            "year": "1895",
+            "url": "https://archive.org/details/claudelorrainpai00grah",
+            "readAt": "https://archive.org/stream/claudelorrainpai00grah/claudelorrainpai00grah_djvu.txt",
+            "accessed": "2026-12-04",
+            "tier": 2,
+            "license": "Public domain",
+            "page": "79"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ideal-landscape",
+      "source": {
+        "label": "Grahame: “Claude has compressed into a few square inches all the charm of Virgil’s Eclogues”",
+        "url": "https://archive.org/stream/claudelorrainpai00grah/claudelorrainpai00grah_djvu.txt"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: Claude “is one of the earliest significant western artists … to concentrate on landscape painting”",
+        "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In 1636 Claude had reached the summit of his fame, and was constantly engaged on noble works. From this year dates his finest etching, 'The Herdsman,' wherein a river is seen, flowing along the foreground of a lovely sunset landscape, with ancient ruins and umbrageous trees on the left ; and on the opposite side a herdsman, playing on a cornet, while his cattle ford the stream.",
+        "source": {
+          "author": "M. F. Sweetser",
+          "title": "Claude Lorraine",
+          "publisher": "Houghton, Osgood and Company (Internet Archive scan)",
+          "year": "1878",
+          "url": "https://archive.org/details/claudelorraine00swee",
+          "readAt": "https://archive.org/stream/claudelorraine00swee/claudelorraine00swee_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "58"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "For technical quality of a certain delicate kind, this is the finest landscape etching in the world. Its transparency and gradation have never been [surpassed].",
+        "lead": "The etcher and critic P. G. Hamerton:",
+        "source": {
+          "author": "Philip Gilbert Hamerton",
+          "title": "Etching and Etchers, quoted in O. J. Dullea, Claude Gellée le Lorrain (1887)",
+          "publisher": "Internet Archive scan",
+          "page": "26",
+          "url": "https://archive.org/details/claudegellelelo01dullgoog",
+          "readAt": "https://archive.org/stream/claudegellelelo01dullgoog/claudegellelelo01dullgoog_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He produced over 40 etchings, often simplified versions of paintings, mainly before 1642. These served various purposes for him, but are now regarded as much less important than his drawings.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Claude Lorrain",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Many of them show an incomparable [talent] in the skilful showing-forth of aerial [perspective], and in depicting the fresh tints and changing effects of the different hours of the day.",
+        "source": {
+          "author": "M. F. Sweetser",
+          "title": "Claude Lorraine",
+          "publisher": "Houghton, Osgood and Company (Internet Archive scan)",
+          "year": "1878",
+          "url": "https://archive.org/details/claudelorraine00swee",
+          "readAt": "https://archive.org/stream/claudelorraine00swee/claudelorraine00swee_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "59"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "With the genius of a true poet Claude has compressed into a few square inches all the charm of Virgil's Eclogues, all the beauties of pastoral life. Stately trees, fragrant meadows, a serene sky and a silvery river combine to form an ideal home for man and bird and beast.",
+        "source": {
+          "author": "George Grahame",
+          "title": "Claude Lorrain, Painter & Etcher",
+          "publisher": "Seeley and Co. (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/claudelorrainpai00grah",
+          "readAt": "https://archive.org/stream/claudelorrainpai00grah/claudelorrainpai00grah_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "79"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

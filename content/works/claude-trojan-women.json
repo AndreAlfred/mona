@@ -1,0 +1,140 @@
+{
+  "id": "claude-trojan-women",
+  "artist": "claude-lorrain",
+  "title": "The Trojan Women Setting Fire to Their Fleet",
+  "date": "c. 1643",
+  "year": 1643,
+  "medium": "oil paint on canvas",
+  "dimensions": "105.1 × 152.1 cm",
+  "museum": {
+    "name": "Metropolitan Museum of Art (55.119)",
+    "url": "https://www.metmuseum.org/art/collection/search/435908"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Trojan_Women_Set_Fire_to_their_Flee.jpg/1280px-The_Trojan_Women_Set_Fire_to_their_Flee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Trojan_Women_Set_Fire_to_their_Flee.jpg/2560px-The_Trojan_Women_Set_Fire_to_their_Flee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 820,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (The Trojan Women Set Fire to their Flee.jpg)"
+  },
+  "archive": {
+    "wd": "Q19911726"
+  },
+  "phase": {
+    "label": "Leading landscapist in Italy, 1640s",
+    "source": {
+      "label": "Wikipedia: “By the end of the 1630s, he was established as the leading landscapist in Italy”",
+      "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
+    }
+  },
+  "tags": [
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: “Lorrain's take on a famed event in Book 5 of the Aeneid”",
+        "url": "https://en.wikipedia.org/wiki/The_Trojan_Women_Set_Fire_to_their_Fleet"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “a mid-17th century painting … in oils on canvas”",
+        "url": "https://en.wikipedia.org/wiki/The_Trojan_Women_Set_Fire_to_their_Fleet"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The scene is Lorrain's take on a famed event in Book 5 of the Aeneid in which the exiled women of Troy, spurred on by the Greek goddess Juno, burn the Trojan fleet to force their men to stop roaming and settle in Sicily.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Trojan Women Set Fire to their Fleet",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Trojan_Women_Set_Fire_to_their_Fleet",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Herein [numerous] ships are seen at anchor in a spacious bay, and the flames are already rising from their hulls, while a group of torch-bearing women is advancing along the shore.",
+        "source": {
+          "author": "M. F. Sweetser",
+          "title": "Claude Lorraine",
+          "publisher": "Houghton, Osgood and Company (Internet Archive scan)",
+          "year": "1878",
+          "url": "https://archive.org/details/claudelorraine00swee",
+          "readAt": "https://archive.org/stream/claudelorraine00swee/claudelorraine00swee_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "97"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Claude's lack of interest in avoiding anachronism is perhaps seen most clearly in the ships in his harbour scenes. Whether the subject, and the dress of the figures, is supposed to be contemporary, mythogical or from Roman or medieval history, the large ships are usually the same up-to-date merchant vessels.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Claude Lorrain",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "However, Aeneas prays to the god Jupiter to save the ships from the flames by summoning a rainstorm; this is alluded to by Lorrain via his inclusion of dark clouds in the top right of the painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Trojan Women Set Fire to their Fleet",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Trojan_Women_Set_Fire_to_their_Fleet",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Lorrain's choice of scene carries additional subtext, as his patron commissioned the painting after returning to Rome from an extensive period of work abroad, with Trojan Women thus evoking thoughts of an end to wandering.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Trojan Women Set Fire to their Fleet",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Trojan_Women_Set_Fire_to_their_Fleet",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "According to the Metropolitan, the painting later inspired the British artist J. M. W. Turner.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Trojan Women Set Fire to their Fleet",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Trojan_Women_Set_Fire_to_their_Fleet",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

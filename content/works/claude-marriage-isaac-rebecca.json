@@ -1,0 +1,175 @@
+{
+  "id": "claude-marriage-isaac-rebecca",
+  "artist": "claude-lorrain",
+  "title": "Landscape with the Marriage of Isaac and Rebecca (“The Mill”)",
+  "date": "1648",
+  "year": 1648,
+  "medium": "oil paint on canvas",
+  "dimensions": "149 × 197 cm",
+  "museum": {
+    "name": "National Gallery, London (NG12)",
+    "url": "https://www.wikidata.org/wiki/Q26503950"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_Mill%2C_or_Landscape_with_the_Marriage_of_Isaac_and_Rebecca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 906,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (The Mill, or Landscape with the Marriage of Isaac and Rebecca.jpg)"
+  },
+  "archive": {
+    "wd": "Q26503950"
+  },
+  "phase": {
+    "label": "Mature years: the Bouillon pair, 1648",
+    "source": {
+      "label": "Wikipedia: the Queen of Sheba was commissioned by the Duc de Bouillon “together with Claude's Landscape with the Marriage of Isaac and Rebecca”",
+      "url": "https://en.wikipedia.org/wiki/The_Embarkation_of_the_Queen_of_Sheba"
+    }
+  },
+  "tags": [
+    {
+      "id": "ideal-landscape",
+      "source": {
+        "label": "Constable on Claude’s landscape: “all is amenity and repose”",
+        "url": "https://archive.org/stream/lifelettersofjoh00lesluoft/lifelettersofjoh00lesluoft_djvu.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In Claude's landscape all is lovely — all amiable — all is amenity and repose ; the calm sunshine of the heart.",
+          "lead": "John Constable, 1836:",
+          "source": {
+            "author": "John Constable",
+            "title": "Second lecture at the Royal Institution (1836), in C. R. Leslie, Life and Letters of John Constable, R.A. (1896 ed.)",
+            "publisher": "Chapman and Hall (Internet Archive scan)",
+            "year": "1836",
+            "url": "https://archive.org/details/lifelettersofjoh00lesluoft",
+            "readAt": "https://archive.org/stream/lifelettersofjoh00lesluoft/lifelettersofjoh00lesluoft_djvu.txt",
+            "accessed": "2026-12-04",
+            "tier": 3,
+            "license": "Public domain",
+            "page": "381"
+          }
+        }
+      ]
+    },
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: “His landscapes often transitioned into the more prestigious genre of history paintings by addition of a few small figures”",
+        "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q26503950"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "[The Marriage Festival of Isaac and Rebecca] is the second of the Bouillon-Claudes, and is rich in variety of detail, chasteness of design, and breadth of effect. In the foreground is a group of musicians, with a youth and maiden dancing on the greensward, while a translucent river flows beyond, crossed by a bridge with seven arches.",
+        "source": {
+          "author": "M. F. Sweetser",
+          "title": "Claude Lorraine",
+          "publisher": "Houghton, Osgood and Company (Internet Archive scan)",
+          "year": "1878",
+          "url": "https://archive.org/details/claudelorraine00swee",
+          "readAt": "https://archive.org/stream/claudelorraine00swee/claudelorraine00swee_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "83"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Between the ages of forty and sixty he produced most of those works in which are seen his peculiar attribute, [brightness], in its greatest perfection.",
+        "lead": "Constable, on Claude’s best years:",
+        "source": {
+          "author": "John Constable",
+          "title": "Second lecture at the Royal Institution (1836), in C. R. Leslie, Life and Letters of John Constable, R.A. (1896 ed.)",
+          "publisher": "Chapman and Hall (Internet Archive scan)",
+          "year": "1836",
+          "url": "https://archive.org/details/lifelettersofjoh00lesluoft",
+          "readAt": "https://archive.org/stream/lifelettersofjoh00lesluoft/lifelettersofjoh00lesluoft_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "Public domain",
+          "page": "383"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Ruskin, in his \" Modern Painters,\" has made a fierce attack on the ' Isaac and Rebecca,' first proclaiming it to be a villanous and unworthy copy, and then arraigning Claude in this work for the total want of magnitude and aerial distance in his mountains.",
+        "source": {
+          "author": "M. F. Sweetser",
+          "title": "Claude Lorraine",
+          "publisher": "Houghton, Osgood and Company (Internet Archive scan)",
+          "year": "1878",
+          "url": "https://archive.org/details/claudelorraine00swee",
+          "readAt": "https://archive.org/stream/claudelorraine00swee/claudelorraine00swee_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "82"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I do not remember ever having met with either a city or a fortress entirely composed of round towers of various heights and sizes, all facsimiles of each other, and absolutely agreeing in the number of battlements. I have, indeed, some faint recollection of having delineated such an one in the first page of a spelling-book when I was four years old",
+        "lead": "Ruskin, on the distant city in this picture:",
+        "source": {
+          "author": "John Ruskin",
+          "title": "Modern Painters, Volume I (1843; Everyman's Library edition)",
+          "publisher": "J. M. Dent & Co. (Internet Archive scan)",
+          "year": "1843",
+          "url": "https://archive.org/details/2979979.0001.001.umich.edu",
+          "readAt": "https://archive.org/stream/2979979.0001.001.umich.edu/2979979.0001.001.umich.edu_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Although virtually every painting contains figures, even if only a shepherd, their weakness has always been recognised, not least by Claude himself; according to Baldinucci he joked that he charged for his landscapes, but gave the figures for free.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Claude Lorrain",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Perhaps to feed the public need for paintings with noble themes, his pictures include demigods, heroes and saints, even though his abundant drawings and sketchbooks prove that he was more interested in scenography.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Claude Lorrain",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

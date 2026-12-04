@@ -1,0 +1,166 @@
+{
+  "id": "claude-ascanius-stag",
+  "artist": "claude-lorrain",
+  "title": "Landscape with Ascanius Shooting the Stag of Sylvia",
+  "date": "1682",
+  "year": 1682,
+  "medium": "oil paint on canvas",
+  "dimensions": "120 × 150 cm",
+  "museum": {
+    "name": "Ashmolean Museum, Oxford (WA1926.1)",
+    "url": "https://www.wikidata.org/wiki/Q4803790"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ascanius_Shooting_the_Stag_of_Sylvia_1682_Claude_Lorrain.jpg/1280px-Ascanius_Shooting_the_Stag_of_Sylvia_1682_Claude_Lorrain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 954,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ascanius Shooting the Stag of Sylvia 1682 Claude Lorrain.jpg)"
+  },
+  "archive": {
+    "wd": "Q4803790"
+  },
+  "phase": {
+    "label": "Last painting, 1682",
+    "source": {
+      "label": "Wikipedia: “It was Claude's last painting, and is perhaps not quite finished”",
+      "url": "https://en.wikipedia.org/wiki/Ascanius_Shooting_the_Stag_of_Sylvia"
+    }
+  },
+  "tags": [
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia (Landscape painting): “Claude Lorrain, Ascanius Shooting the Stag of Sylvia, 1682. The landscape as history painting.”",
+        "url": "https://en.wikipedia.org/wiki/Landscape_painting"
+      }
+    },
+    {
+      "id": "glazing",
+      "source": {
+        "label": "Hind: “the repeated glazings and re-touches which Sandrart records”",
+        "url": "https://archive.org/stream/drawingsofclaude00hind/drawingsofclaude00hind_djvu.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "[The picture] shows great quality in its detail and the subtlest harmonies of blue-grey tones, characteristic of his later paintings, which could only have been achieved by the repeated glazings and re-touches which Sandrart records.",
+          "source": {
+            "author": "Arthur M. Hind",
+            "title": "The Drawings of Claude Lorrain",
+            "publisher": "Halton & Truscott Smith (Internet Archive scan)",
+            "year": "1925",
+            "url": "https://archive.org/details/drawingsofclaude00hind",
+            "readAt": "https://archive.org/stream/drawingsofclaude00hind/drawingsofclaude00hind_djvu.txt",
+            "accessed": "2026-12-04",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “a painting of 1682 in oil on canvas”",
+        "url": "https://en.wikipedia.org/wiki/Ascanius_Shooting_the_Stag_of_Sylvia"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It was Claude's last painting, and is perhaps not quite finished; it therefore does not appear in the Liber Veritatis, where he made drawings to record his finished works.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Landscape with Ascanius Shooting the Stag of Sylvia",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ascanius_Shooting_the_Stag_of_Sylvia",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "reveals all the qualities of the artist's last phase ... The range of colour is reduced to its utmost limits: silvery green trees, pale grey-blue sky, grey architecture, and neutral-coloured dresses for the figures. The trees are now so diaphanous and the portico is so open that they hardly interrupt the continuity of the air.",
+        "lead": "For the historian Anthony Blunt, the picture",
+        "source": {
+          "author": "Anthony Blunt",
+          "title": "Art and Architecture in France, 1500–1700, quoted in “Landscape with Ascanius Shooting the Stag of Sylvia”",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ascanius_Shooting_the_Stag_of_Sylvia",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Those of his latter time are cold, heavy, and dark, though stately — for he seemed as if trying to make up by grandeur of subject and [conception] for the loss of that excellence which, in the decline of life, and in the absence of his former habits of incessant observation of nature, was now departing from him.",
+        "lead": "Constable, less admiring of the late pictures:",
+        "source": {
+          "author": "John Constable",
+          "title": "Second lecture at the Royal Institution (1836), in C. R. Leslie, Life and Letters of John Constable, R.A. (1896 ed.)",
+          "publisher": "Chapman and Hall (Internet Archive scan)",
+          "year": "1836",
+          "url": "https://archive.org/details/lifelettersofjoh00lesluoft",
+          "readAt": "https://archive.org/stream/lifelettersofjoh00lesluoft/lifelettersofjoh00lesluoft_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "Public domain",
+          "page": "383"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painting therefore embraces the whole trajectory of Roman civilization across history, from its start to its end, and peoples an idealized landscape from Claude's time with figures from its early history.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Landscape with Ascanius Shooting the Stag of Sylvia",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ascanius_Shooting_the_Stag_of_Sylvia",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The moment shown is one of stillness, as Ascanius takes aim and the stag, too trusting in its special status, looks at him. Once the arrow is fired the tranquil coastal landscape spreading out behind them will very quickly be disrupted by the war that Virgil goes on to describe.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Landscape with Ascanius Shooting the Stag of Sylvia",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ascanius_Shooting_the_Stag_of_Sylvia",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is utterly personal and yet has that profound, tremulous and remote quality which characterizes the style of other great artists in their old age.",
+        "lead": "The Claude specialist Michael Kitson:",
+        "source": {
+          "author": "Michael Kitson",
+          "title": "The Art of Claude Lorrain (1969), quoted in “Landscape with Ascanius Shooting the Stag of Sylvia”",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ascanius_Shooting_the_Stag_of_Sylvia",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

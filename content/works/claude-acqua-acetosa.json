@@ -1,0 +1,176 @@
+{
+  "id": "claude-acqua-acetosa",
+  "artist": "claude-lorrain",
+  "title": "View of the Acqua Acetosa",
+  "date": "c. 1645",
+  "year": 1645,
+  "medium": "pen and brown ink and brush and brown wash over graphite, framing lines in brown ink",
+  "dimensions": "Sheet: 26 x 40.5 cm (10 1/4 x 15 15/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1928.15.a"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1928.15.a/1928.15.a_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1928.15.a/1928.15.a_print.jpg",
+    "width": 1263,
+    "height": 818,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. Edward B. Greene"
+  },
+  "archive": {
+    "cma": 109495
+  },
+  "phase": {
+    "label": "Drawing in the Campagna, c. 1635–65",
+    "source": {
+      "label": "Hind: “Probably the finest of his studies from nature fall between about 1635 and 1665”",
+      "url": "https://archive.org/stream/drawingsofclaude00hind/drawingsofclaude00hind_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "drawing",
+      "source": {
+        "label": "Cleveland Museum of Art record: Drawing",
+        "url": "https://clevelandart.org/art/1928.15.a"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "He was a prolific creator of drawings in pen and very often monochrome watercolour \"wash\", usually brown but sometimes grey.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Claude Lorrain",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+            "accessed": "2026-12-04",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "Firstly, there are numerous sketches, mostly of landscapes, often created on-site; these have been greatly admired, and influenced other artists.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Claude Lorrain",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+            "accessed": "2026-12-04",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pen-and-ink",
+      "source": {
+        "label": "Cleveland Museum of Art record: pen and brown ink and brush and brown wash over graphite",
+        "url": "https://clevelandart.org/art/1928.15.a"
+      }
+    },
+    {
+      "id": "ideal-landscape",
+      "source": {
+        "label": "Cleveland Museum of Art: “a vision of an imagined Arcadian world”",
+        "url": "https://clevelandart.org/art/1928.15.a"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Although topographically accurate, the sheet is not a plein-air study but a vision of an imagined Arcadian world carefully rendered by Gellée, one of the most original painters of the 17th century.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "View of the Acqua Acetosa (recto)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109495",
+          "accessed": "2026-12-04",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Sublimely beautiful pen-and-ink and wash drawings such as the example here reveal the artist's highly poetic response to the natural world and his unparalleled sensitivity to light.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "View of the Acqua Acetosa (recto)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109495",
+          "accessed": "2026-12-04",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "This drawing represents a view of the famous Acqua Acetosa, a mineral spring that until the 19th century provided the favored drinking water of Romans who believed in its healing powers.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "View of the Acqua Acetosa (recto)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109495",
+          "accessed": "2026-12-04",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the region of the Tiber above Rome appears to have been his favourite haunt. The Porta del Popolo would be his nearest egress into the country, and the road on the left bank of the Tiber by Acqua Acetosa … would offer those expanses of river perspective with distant [mountains], which are the recurrent motives of his compositions.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "The Drawings of Claude Lorrain",
+          "publisher": "Halton & Truscott Smith (Internet Archive scan)",
+          "year": "1925",
+          "url": "https://archive.org/details/drawingsofclaude00hind",
+          "readAt": "https://archive.org/stream/drawingsofclaude00hind/drawingsofclaude00hind_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Sandrart met Claude in the late 1620s and reported that by then the artist had a habit of sketching outdoors, particularly at dawn and at dusk, making oil studies on the spot.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Claude Lorrain",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Though I have greater affection for Claude's drawings from nature than for the best of his paintings, yet when it comes to studio work I would hold him more convincing as painter than draughtsman.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "The Drawings of Claude Lorrain",
+          "publisher": "Halton & Truscott Smith (Internet Archive scan)",
+          "year": "1925",
+          "url": "https://archive.org/details/drawingsofclaude00hind",
+          "readAt": "https://archive.org/stream/drawingsofclaude00hind/drawingsofclaude00hind_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}
