@@ -1,0 +1,143 @@
+{
+  "id": "claude-campo-vaccino",
+  "artist": "claude-lorrain",
+  "title": "The Campo Vaccino, Rome",
+  "date": "c. 1636",
+  "year": 1636,
+  "medium": "oil paint on canvas",
+  "dimensions": "56 × 72 cm",
+  "museum": {
+    "name": "Department of Paintings of the Louvre (INV 4713)",
+    "url": "https://www.wikidata.org/wiki/Q19820182"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Vue_du_Campo_Vaccino_-_Claude_Gell%C3%A9e_dit_le_Lorrain_-_Louvre_-_INV_4713_%3B_MR_1741.jpg/1280px-Vue_du_Campo_Vaccino_-_Claude_Gell%C3%A9e_dit_le_Lorrain_-_Louvre_-_INV_4713_%3B_MR_1741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Vue_du_Campo_Vaccino_-_Claude_Gell%C3%A9e_dit_le_Lorrain_-_Louvre_-_INV_4713_%3B_MR_1741.jpg/2560px-Vue_du_Campo_Vaccino_-_Claude_Gell%C3%A9e_dit_le_Lorrain_-_Louvre_-_INV_4713_%3B_MR_1741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 908,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Vue du Campo Vaccino - Claude Gellée dit le Lorrain - Louvre - INV 4713 ; MR 1741.jpg)"
+  },
+  "archive": {
+    "wd": "Q19820182"
+  },
+  "phase": {
+    "label": "Rising fame in Rome, mid-1630s",
+    "source": {
+      "label": "Wikipedia: “his reputation was growing steadily, as evidenced by commissions from the French ambassador in Rome (1633)”",
+      "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
+    }
+  },
+  "tags": [
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Sweetser: “Among the more carefully rendered transcripts of nature, are the pictures of the ‘Campo Vaccino’”",
+        "url": "https://archive.org/stream/claudelorraine00swee/claudelorraine00swee_djvu.txt"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: Claude “is one of the earliest significant western artists … to concentrate on landscape painting”",
+        "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q19820182"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The same date is given to an etching of the Campo Vaccino, or Roman Forum, as seen from the [Capitol], including the Arch of Septimius Severus, the ruins of the temples, the Coliseum, and the Arch of Titus. This was the only etching which Claude ever made from one of his paintings ; and the [picture] after which it was etched is now one of the … wonders of the Louvre.",
+        "source": {
+          "author": "M. F. Sweetser",
+          "title": "Claude Lorraine",
+          "publisher": "Houghton, Osgood and Company (Internet Archive scan)",
+          "year": "1878",
+          "url": "https://archive.org/details/claudelorraine00swee",
+          "readAt": "https://archive.org/stream/claudelorraine00swee/claudelorraine00swee_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "58–59"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Claude only rarely painted topographical scenes showing the Renaissance and Baroque Roman architecture still being created in his lifetime, but often borrowed from it to work up imaginary buildings.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Claude Lorrain",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Occasional rich effects in exact reproductions from the environs of Rome are found in Claude's pictures, although in most cases the landscapes are idealized beyond recognition. Among the more carefully rendered transcripts of nature, are the pictures of the ' Campo Vaccino '",
+        "source": {
+          "author": "M. F. Sweetser",
+          "title": "Claude Lorraine",
+          "publisher": "Houghton, Osgood and Company (Internet Archive scan)",
+          "year": "1878",
+          "url": "https://archive.org/details/claudelorraine00swee",
+          "readAt": "https://archive.org/stream/claudelorraine00swee/claudelorraine00swee_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "45"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "made for the Ambassador of France, M. de Bethune, Rome.",
+        "lead": "Claude’s own note on his record drawing of the picture:",
+        "source": {
+          "author": "Claude Lorrain",
+          "title": "Inscription on the Liber Veritatis drawing, quoted in M. F. Sweetser, Claude Lorraine (1878)",
+          "publisher": "Internet Archive scan",
+          "page": "59",
+          "url": "https://archive.org/details/claudelorraine00swee",
+          "readAt": "https://archive.org/stream/claudelorraine00swee/claudelorraine00swee_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 1,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This nobleman, a younger brother of the great Sully, added to his reputation as a soldier and a diplomat that of a connoisseur of art. During his residence in Rome he formed a collection of pictures by Italian masters.",
+        "lead": "On Philippe de Béthune, French ambassador at the papal court:",
+        "source": {
+          "author": "George Grahame",
+          "title": "Claude Lorrain, Painter & Etcher",
+          "publisher": "Seeley and Co. (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/claudelorrainpai00grah",
+          "readAt": "https://archive.org/stream/claudelorrainpai00grah/claudelorrainpai00grah_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

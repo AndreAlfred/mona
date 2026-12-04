@@ -1,0 +1,134 @@
+{
+  "id": "qiu-ying-plantain-shade",
+  "artist": "qiu-ying",
+  "title": "Whiling Away Summer in the Shade of Plantain",
+  "date": "c. 1530–50",
+  "year": 1540,
+  "medium": "Hanging scroll; ink and color on paper",
+  "dimensions": "279.1 × 99 cm",
+  "museum": {
+    "name": "National Palace Museum, Taipei",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=3601&Dept=P",
+    "accession": "故畫000892"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ch%27iu_Ying_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2396,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ch'iu Ying 003.jpg)"
+  },
+  "archive": {
+    "wd": "Q121363230"
+  },
+  "phase": {
+    "label": "Mature years: the “literary” manner",
+    "source": {
+      "label": "Cahill: “Close to the ‘literary’ pole within Ch’iu Ying’s œuvre are three huge figures-in-landscape compositions”",
+      "url": "https://archive.org/details/dli.ministry.27328"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cahill: “Section of a hanging scroll … Ink and colors on paper”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Cahill: the scroll lies close to the “literary” pole of his work; he signed it “Playfully drawn”, like the amateurs",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It portrays two scholars sitting on the ground, in the shade of banana palms and tall rocks, escaping … the heat. One plucks a kind of banjo, the other listens; a servant boy prepares flowers in a bronze vase nearby.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "141–47",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The brushwork in these paintings is bold and powerful, a distinct departure from the delicate refined touch evident in the coloristic works, and such a contrast in styles serves only to underline the range of Ch’iu’s talents.",
+        "lead": "M. W. Young, on this scroll and its companion of men talking under wutong trees:",
+        "source": {
+          "author": "M. W. Young",
+          "title": "Ch’iu Ying",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "255–57",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He came from a humble family, and had only an ordinary education. He was not at any time of his life recognized as belonging to the scholarly class and had nothing of its pedantic manner (shu-séng).",
+        "source": {
+          "author": "John C. Ferguson",
+          "title": "Chinese Painting",
+          "publisher": "University of Chicago Press (Internet Archive scan)",
+          "year": "1927",
+          "page": "158–59",
+          "url": "https://archive.org/details/chinesepainting0000john",
+          "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Qiu was solely a painter, while the other three developed distinct styles of Chinese painting, calligraphy, and poetry.",
+        "lead": "Wikipedia, on the Four Masters of the Ming:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Four Masters of the Ming dynasty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Ming_dynasty",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The painter has carried his scholarly pose to the point of signing “Playfully drawn by Ch’iu Ying,” a disclaimer of serious intent that was common among the amateurs … A composition on this scale, executed throughout with such absolute assurance, is the performance of a great painter, which Ch’iu Ying surely was.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "141–47",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

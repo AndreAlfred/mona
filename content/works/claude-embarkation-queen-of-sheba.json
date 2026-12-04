@@ -1,0 +1,169 @@
+{
+  "id": "claude-embarkation-queen-of-sheba",
+  "artist": "claude-lorrain",
+  "title": "Seaport with the Embarkation of the Queen of Sheba",
+  "date": "1648",
+  "year": 1648,
+  "medium": "oil paint on canvas",
+  "dimensions": "149.1 × 193.7 cm",
+  "museum": {
+    "name": "National Gallery, London (NG14)",
+    "url": "https://www.wikidata.org/wiki/Q7731855"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Claude_Lorrain_008.jpg/1280px-Claude_Lorrain_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Claude_Lorrain_008.jpg/2560px-Claude_Lorrain_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 913,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Claude Lorrain 008.jpg)"
+  },
+  "archive": {
+    "wd": "Q7731855"
+  },
+  "phase": {
+    "label": "Mature years: the Bouillon pair, 1648",
+    "source": {
+      "label": "Wikipedia: “signed and dated 1648 … commissioned by Frédéric Maurice de La Tour d'Auvergne, Duc de Bouillon”",
+      "url": "https://en.wikipedia.org/wiki/The_Embarkation_of_the_Queen_of_Sheba"
+    }
+  },
+  "tags": [
+    {
+      "id": "capriccio",
+      "source": {
+        "label": "Wikipedia: “Most of the buildings near the foreground of his paintings are grand imagined temples and palaces”",
+        "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Most of the buildings near the foreground of his paintings are grand imagined temples and palaces in a generally classical style, but without the attempt at archaeological rigour seen in Poussin's equivalents.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Claude Lorrain",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+            "accessed": "2026-12-04",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: “It depicts the departure of the Queen of Sheba to visit King Solomon”",
+        "url": "https://en.wikipedia.org/wiki/The_Embarkation_of_the_Queen_of_Sheba"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “The large oil-on-canvas painting”",
+        "url": "https://en.wikipedia.org/wiki/The_Embarkation_of_the_Queen_of_Sheba"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "But the great charm of the work is the treatment of the light. The sun appears a short distance above the horizon, and its rays are gradually piercing the morning mists, and gilding the crests of the peaceful ripples.",
+        "source": {
+          "author": "Owen J. Dullea",
+          "title": "Claude Gellée le Lorrain",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1887",
+          "url": "https://archive.org/details/claudegellelelo01dullgoog",
+          "readAt": "https://archive.org/stream/claudegellelelo01dullgoog/claudegellelelo01dullgoog_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "44"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A more usual subject would be their meeting; this is one of many harbour scenes painted by Claude. The Queen is departing from a city with classical buildings, with the early morning Sun lighting the sea, as vessels are loaded.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Embarkation of the Queen of Sheba",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Embarkation_of_the_Queen_of_Sheba",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "a gift was given to the world by Claude, for which we are perhaps hardly enough grateful … the sun in heaven, and was, I suppose, the first who attempted anything like the realization of actual [sunshine] in misty air. He gives the first example of the study of nature for her own sake",
+        "lead": "John Ruskin, otherwise Claude’s fiercest critic:",
+        "source": {
+          "author": "John Ruskin",
+          "title": "Modern Painters, Volume I (1843; Everyman's Library edition)",
+          "publisher": "J. M. Dent & Co. (Internet Archive scan)",
+          "year": "1843",
+          "url": "https://archive.org/details/2979979.0001.001.umich.edu",
+          "readAt": "https://archive.org/stream/2979979.0001.001.umich.edu/2979979.0001.001.umich.edu_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "Public domain",
+          "page": "81"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As seen in his painting The Embarkation of the Queen of Sheba, Claude was innovative in including the Sun itself as a source of light in his paintings.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Claude Lorrain",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This and similar works by Claude inspired J. M. W. Turner to paint Dido Building Carthage and The Decline of the Carthaginian Empire, which Turner left to the nation as part of the Turner Bequest on the condition that they were to be hung besides Claude's pair of works.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Embarkation of the Queen of Sheba",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Embarkation_of_the_Queen_of_Sheba",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "there fell upon Turner a baser spirit, that … of rivalry ; not the wish to paint like Claude, because Claude's manner sold, or because Claude often obtained a sincerity of air that was pure and exquisite, but because he was determined to show that he could paint better than Claude, with more grandeur and more thought",
+        "lead": "Turner’s biographer Walter Thornbury:",
+        "source": {
+          "author": "Walter Thornbury",
+          "title": "The Life of J. M. W. Turner, R.A., quoted in O. J. Dullea, Claude Gellée le Lorrain (1887)",
+          "publisher": "Internet Archive scan",
+          "page": "44–45",
+          "url": "https://archive.org/details/claudegellelelo01dullgoog",
+          "readAt": "https://archive.org/stream/claudegellelelo01dullgoog/claudegellelelo01dullgoog_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

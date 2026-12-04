@@ -1,0 +1,150 @@
+{
+  "id": "claude-enchanted-castle",
+  "artist": "claude-lorrain",
+  "title": "Landscape with Psyche Outside the Palace of Cupid (“The Enchanted Castle”)",
+  "date": "1664",
+  "year": 1664,
+  "medium": "oil paint on canvas",
+  "dimensions": "87.1 × 151.3 cm",
+  "museum": {
+    "name": "National Gallery, London (NG6471)",
+    "url": "https://www.wikidata.org/wiki/Q19574562"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Psych%C3%A9_devant_le_palais_de_l%E2%80%99Amour_-_Claude_Gell%C3%A9e.jpg/1280px-Psych%C3%A9_devant_le_palais_de_l%E2%80%99Amour_-_Claude_Gell%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 750,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Psyché devant le palais de l’Amour - Claude Gellée.jpg)"
+  },
+  "archive": {
+    "wd": "Q19574562"
+  },
+  "phase": {
+    "label": "Late years: Colonna patronage, 1660s–82",
+    "source": {
+      "label": "Grahame: “The chief patron of Claude’s latter years was the Constable … Colonna”",
+      "url": "https://archive.org/stream/claudelorrainpai00grah/claudelorrainpai00grah_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: “Its subject is taken from The Golden Ass (IV-VI), by Apuleius”",
+        "url": "https://en.wikipedia.org/wiki/Landscape_with_Psyche_Outside_the_Palace_of_Cupid"
+      }
+    },
+    {
+      "id": "ideal-landscape",
+      "source": {
+        "label": "Wikipedia (Landscape painting): compositional formulae “notably by Poussin and Claude Lorrain”",
+        "url": "https://en.wikipedia.org/wiki/Landscape_painting"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “a painting, oil on canvas, by Claude Lorrain”",
+        "url": "https://en.wikipedia.org/wiki/Landscape_with_Psyche_Outside_the_Palace_of_Cupid"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is a silvery twilight scene, in which the most prominent object is a noble pile of buildings raised high on a rock above the sea-shore.",
+        "source": {
+          "author": "Owen J. Dullea",
+          "title": "Claude Gellée le Lorrain",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1887",
+          "url": "https://archive.org/details/claudegellelelo01dullgoog",
+          "readAt": "https://archive.org/stream/claudegellelelo01dullgoog/claudegellelelo01dullgoog_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "66"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Its subject is taken from The Golden Ass (IV-VI), by Apuleius – the love story of Psyche the soul, and Cupid the god of love. It is not clear if Psyche sits in front of Cupid's castle before she meets him, or after he has abandoned her.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Landscape with Psyche Outside the Palace of Cupid",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Landscape_with_Psyche_Outside_the_Palace_of_Cupid",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "A perfectly genuine and untouched sky of Claude is indeed most … perfect, and beyond praise, in all qualities of air … I do not mean, however, to say a word against such skies as that of the Enchanted Castle",
+        "lead": "Even Ruskin made an exception:",
+        "source": {
+          "author": "John Ruskin",
+          "title": "Modern Painters, Volume I (1843; Everyman's Library edition)",
+          "publisher": "J. M. Dent & Co. (Internet Archive scan)",
+          "year": "1843",
+          "url": "https://archive.org/details/2979979.0001.001.umich.edu",
+          "readAt": "https://archive.org/stream/2979979.0001.001.umich.edu/2979979.0001.001.umich.edu_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painting's popular English title, The Enchanted Castle, was first used in an engraving after the picture of 1782.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Landscape with Psyche Outside the Palace of Cupid",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Landscape_with_Psyche_Outside_the_Palace_of_Cupid",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The doors all look as if they oped themselves, The windows as if latched by Fays and Elves, And from them comes a silver flash of light, As from the westward of a Summer's night",
+        "lead": "Keats, remembering the picture in a verse letter to a friend:",
+        "source": {
+          "author": "John Keats",
+          "title": "Epistle to J. H. Reynolds (1818), quoted in “Landscape with Psyche Outside the Palace of Cupid”",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Landscape_with_Psyche_Outside_the_Palace_of_Cupid",
+          "accessed": "2026-12-04",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Yet the melancholy of the picture suggests Psyche's grief after Cupid's abandonment when according to Apuleius she lamented and keened before throwing herself into the next running water where she drowned.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Landscape with Psyche Outside the Palace of Cupid",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Landscape_with_Psyche_Outside_the_Palace_of_Cupid",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

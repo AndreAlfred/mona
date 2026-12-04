@@ -1,0 +1,34 @@
+{
+  "id": "ideal-landscape",
+  "kind": "style",
+  "name": "Ideal landscape",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "One of the most influential landscape painters of the early modern era, Lorrain was a master of the “ideal landscape,” which combined lush foliage and a tranquil atmosphere with allusions to an idyllic, imaginary past. The intention was to create views more beautiful and harmonious than nature itself.",
+      "source": {
+        "author": "Cleveland Museum of Art",
+        "title": "Rest on the Flight into Egypt",
+        "publisher": "Cleveland Museum of Art",
+        "readAt": "https://openaccess-api.clevelandart.org/api/artworks/137195",
+        "accessed": "2026-12-04",
+        "tier": 4,
+        "license": "CC0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Compositional formulae using elements like the repoussoir were evolved which remain influential in modern photography and painting, notably by Poussin and Claude Lorrain, both French artists living in 17th century Rome and painting largely classical subject-matter, or Biblical scenes set in the same landscapes.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Landscape painting",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Landscape_painting",
+        "accessed": "2026-12-04",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "pastoral landscape"
+}

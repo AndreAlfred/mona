@@ -1,0 +1,149 @@
+{
+  "id": "qiu-ying-lady-bamboo-grove",
+  "artist": "qiu-ying",
+  "title": "Lady in a Bamboo Grove",
+  "date": "1495–1552",
+  "year": 1523,
+  "medium": "Ink and color on silk",
+  "museum": {
+    "name": "Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/art/collection/search/36013",
+    "accession": "13.220.15"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Qiu_Ying_-_Lady_in_a_Bamboo_Grove_-_13.220.15_-_Metropolitan_Museum_of_Art.jpg/1280px-Qiu_Ying_-_Lady_in_a_Bamboo_Grove_-_13.220.15_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Qiu_Ying_-_Lady_in_a_Bamboo_Grove_-_13.220.15_-_Metropolitan_Museum_of_Art.jpg/2560px-Qiu_Ying_-_Lady_in_a_Bamboo_Grove_-_13.220.15_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1600,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Qiu Ying - Lady in a Bamboo Grove - 13.220.15 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78999908"
+  },
+  "phase": {
+    "label": "Mature figure painting",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "gongbi",
+      "source": {
+        "label": "Wikipedia: Qiu Ying “specialised in the gongbi brush technique”",
+        "url": "https://en.wikipedia.org/wiki/Qiu_Ying"
+      }
+    },
+    {
+      "id": "spirit-of-antiquity",
+      "source": {
+        "label": "Cahill: Qiu’s pictures of women follow “the long tradition extending back … to the T’ang masters Chang Hsüan and Chou Fang”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Metropolitan Museum has a good example of his painting on silk. It represents a charming woman emerging from a bamboo grove, and is called a ‘‘Classic Gem’’ (Wén Yu T’u). This painting was formerly in the famous collection of Kéng Hsin-kung, eleven of whose seals are impressed upon it.",
+        "lead": "John C. Ferguson, describing a painting of this subject in the Metropolitan Museum in 1927:",
+        "source": {
+          "author": "John C. Ferguson",
+          "title": "Chinese Painting",
+          "publisher": "University of Chicago Press (Internet Archive scan)",
+          "year": "1927",
+          "page": "158–59",
+          "url": "https://archive.org/details/chinesepainting0000john",
+          "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Ch’iu’s paintings were beautiful and elegant, full of delicate and graceful detail. The brushwork was so refined that the pictures looked as though they had been carved in jade … If Chou Fang came back, he could not surpass Ch’iu Ying.",
+        "lead": "The standard Chinese biographical sketch of Qiu, as translated by James Cahill:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "141–47",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The art of Ch'iu Ying (Kiu Yei in Japanese) crystallises these tendencies. He is an extremely popular painter in China, and imitations of his work abound. His favourite subjects were taken from the life of the court or the illustration of romances, but he also painted landscapes.",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1913",
+          "page": "186–88",
+          "url": "https://archive.org/details/paintinginfareas00binyuoft",
+          "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Our admiration may stop short of agreement with this final remark; Ch’iu’s figures lack the naturalness of posture, and his faces the character, of Chou Fang’s. But delicate, graceful and jadelike they surely are, and the reasons for their popularity are easily apparent.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "141–47",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "No artist’s work has been so much forged and [imitated] as Ch’iu Ying’s, not even Chao Méng-fu. This is in itself a tribute to his work.",
+        "source": {
+          "author": "John C. Ferguson",
+          "title": "Chinese Painting",
+          "publisher": "University of Chicago Press (Internet Archive scan)",
+          "year": "1927",
+          "page": "158–59",
+          "url": "https://archive.org/details/chinesepainting0000john",
+          "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although there is no question that Ch’iu did execute paintings of this type, a study of older collectors’ catalogues indicates clearly that such paintings were relatively few and formed only a small part of the painter’s total oeuvre.",
+        "source": {
+          "author": "M. W. Young",
+          "title": "Ch’iu Ying",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "255–57",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

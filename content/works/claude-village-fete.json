@@ -1,0 +1,147 @@
+{
+  "id": "claude-village-fete",
+  "artist": "claude-lorrain",
+  "title": "Village Fête (La Fête villageoise)",
+  "date": "1639",
+  "year": 1639,
+  "medium": "oil paint on canvas",
+  "dimensions": "103 × 135 cm",
+  "museum": {
+    "name": "Department of Paintings of the Louvre (INV 4714)",
+    "url": "https://www.wikidata.org/wiki/Q24066"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/La_F%C3%AAte_villageoise_-_Claude_Gell%C3%A9e_dit_Le_Lorrain_-_Mus%C3%A9e_du_Louvre_Peintures_INV_4714_%3B_MR_1739.jpg/1280px-La_F%C3%AAte_villageoise_-_Claude_Gell%C3%A9e_dit_Le_Lorrain_-_Mus%C3%A9e_du_Louvre_Peintures_INV_4714_%3B_MR_1739.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/La_F%C3%AAte_villageoise_-_Claude_Gell%C3%A9e_dit_Le_Lorrain_-_Mus%C3%A9e_du_Louvre_Peintures_INV_4714_%3B_MR_1739.jpg/2560px-La_F%C3%AAte_villageoise_-_Claude_Gell%C3%A9e_dit_Le_Lorrain_-_Mus%C3%A9e_du_Louvre_Peintures_INV_4714_%3B_MR_1739.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 903,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (La Fête villageoise - Claude Gellée dit Le Lorrain - Musée du Louvre Peintures INV 4714 ; MR 1739.jpg)"
+  },
+  "archive": {
+    "wd": "Q24066"
+  },
+  "phase": {
+    "label": "Papal commissions, late 1630s",
+    "source": {
+      "label": "Wikipedia: the Liber Veritatis notes “that the picture had been painted for Urban VIII”",
+      "url": "https://en.wikipedia.org/wiki/Village_F%C3%AAte_(Claude_Lorrain)"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: its composition “was often used by Flemish landscape painters from the time of Bruegel”",
+        "url": "https://en.wikipedia.org/wiki/Village_F%C3%AAte_(Claude_Lorrain)"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas painting of a village fête”",
+        "url": "https://en.wikipedia.org/wiki/Village_F%C3%AAte_(Claude_Lorrain)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas painting”",
+        "url": "https://en.wikipedia.org/wiki/Village_F%C3%AAte_(Claude_Lorrain)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This particular painting, painted fairly early in the artist's career, reveals the influence of Flemish art. The composition, with a group of trees in the centre, and openings on either side through which the light appears, was often used by Flemish landscape painters from the time of Bruegel",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Village Fête (Claude Lorrain)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Village_F%C3%AAte_(Claude_Lorrain)",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Through the opening on the right can be seen a city bathed in a golden mist, more characteristic of the campagna romana (Roman countryside) than of the North.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Village Fête (Claude Lorrain)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Village_F%C3%AAte_(Claude_Lorrain)",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Baldinucci reported that a particularly important commission came from Cardinal Guido Bentivoglio, who was impressed by the two landscapes Claude painted for him, and recommended the artist to Pope Urban VIII. Four paintings were made for the Pope in 1635–1638, two large and two small on copper.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Claude Lorrain",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Claude's Liber Veritatis, a register in which he recorded and drew the paintings he had done, has a note on the back of the drawing for the Fête (No. 13) that the picture had been painted for Urban VIII.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Village Fête (Claude Lorrain)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Village_F%C3%AAte_(Claude_Lorrain)",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Claude told his biographer Filippo Baldinucci, to whom he showed it at the end of his life, that he kept the record as a defence against other painters passing their work off as his, as had already begun to happen when he started it.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Liber Veritatis",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Liber_Veritatis",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Having seen in Claude's studio a half-finished landscape, on which the artist had been engaged for a fortnight, Bourdon set to work, and in eight days produced a finished copy of it, executed with such maestria that it was hailed by the [connoisseurs] of Rome as a masterpiece of Claude.",
+        "lead": "On the painter Sébastien Bourdon, in Rome in the 1630s:",
+        "source": {
+          "author": "George Grahame",
+          "title": "Claude Lorrain, Painter & Etcher",
+          "publisher": "Seeley and Co. (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/claudelorrainpai00grah",
+          "readAt": "https://archive.org/stream/claudelorrainpai00grah/claudelorrainpai00grah_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}

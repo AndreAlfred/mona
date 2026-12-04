@@ -1,0 +1,138 @@
+{
+  "id": "qiu-ying-towers-mountains-immortals",
+  "artist": "qiu-ying",
+  "title": "Towers and Pavilions in Mountains of the Immortals",
+  "date": "1550",
+  "year": 1550,
+  "medium": "Hanging scroll; ink and light color on paper",
+  "museum": {
+    "name": "National Palace Museum, Taipei",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=1604&Dept=P",
+    "accession": "中畫000033"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Pavilions_in_the_Mountains_of_the_Immortals_by_Qiu_Ying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2383,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pavilions in the Mountains of the Immortals by Qiu Ying.jpg)"
+  },
+  "archive": {
+    "wd": "Q19937830"
+  },
+  "phase": {
+    "label": "Last years, 1550",
+    "source": {
+      "label": "Wikipedia (Jiajing Emperor): “Qiu Ying: Pavilions in the Mountains of the Immortals, 1550, National Palace Museum, Taipei”",
+      "url": "https://en.wikipedia.org/wiki/Jiajing_Emperor"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Wikimedia Commons record: “hanging scroll, ink and light colors on paper”",
+        "url": "https://commons.wikimedia.org/wiki/File:Pavilions_in_the_Mountains_of_the_Immortals_by_Qiu_Ying.jpg"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Wikimedia Commons record: pavilions in a mountain landscape of the Immortals",
+        "url": "https://commons.wikimedia.org/wiki/File:Pavilions_in_the_Mountains_of_the_Immortals_by_Qiu_Ying.jpg"
+      }
+    },
+    {
+      "id": "jiehua",
+      "source": {
+        "label": "Wikipedia (Jiehua): jiehua renders “architecture with shan shui … backgrounds”; Qiu Ying is discussed as a leading Ming jiehua painter",
+        "url": "https://en.wikipedia.org/wiki/Jiehua"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Ch’iu Ying did his best work in black and white on paper, but he also painted on silk, using colors. His manual dexterity was remarkable; he would have been a genial companion to John S. Sargent",
+        "source": {
+          "author": "John C. Ferguson",
+          "title": "Chinese Painting",
+          "publisher": "University of Chicago Press (Internet Archive scan)",
+          "year": "1927",
+          "page": "158–59",
+          "url": "https://archive.org/details/chinesepainting0000john",
+          "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Ming period oversaw shifts in jiehua technique, with artists favoring smaller, more delicate representations, instead of “structural clarity” of entire buildings juxtaposed with a mountainous landscape.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jiehua",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jiehua",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Qiu's works were more popular among the general public than the work of scholars and officials, known as literary painting. Merchants often signed paintings in his name, even if they were far from his style.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jiajing Emperor",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jiajing_Emperor",
+          "accessed": "2026-12-04",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Ch'iu Ying is a re-incarnation of Chao [Boju]; even Wen T'ung and Shen Chou have not covered all his ground.",
+        "lead": "Herbert Giles records the verdict a critic wrote beneath Qiu’s picture “Immortals at Chess”:",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch, London (Internet Archive scan)",
+          "year": "1918",
+          "page": "185–86",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Now when Ch'iu Ying was painting he would not have heard the beating of kettle-drums nor the din of horses' hoofs. He was like the legendary character who, when a lady was dressing behind a screen, [refrained] from peeping — that is to say, self-absorbed to an exaggerated extent.",
+        "lead": "Dong Qichang, half admiring, half mocking Qiu’s concentration:",
+        "source": {
+          "author": "Dong Qichang (Tung Ch‘i-ch‘ang)",
+          "title": "Writings on painting",
+          "publisher": "translated in Arthur Waley, An Introduction to the Study of Chinese Painting (Ernest Benn, 1923; Internet Archive scan)",
+          "page": "249–50",
+          "url": "https://archive.org/details/in.ernet.dli.2015.31219",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.31219/2015.31219.An-Introduction-To-The-Study-Of-Chinese-Painting_djvu.txt",
+          "accessed": "2026-12-04",
+          "tier": 3
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-04",
+    "by": "claude-routine"
+  }
+}
