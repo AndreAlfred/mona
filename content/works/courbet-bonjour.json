@@ -1,0 +1,186 @@
+{
+  "id": "courbet-bonjour",
+  "artist": "gustave-courbet",
+  "title": "The Meeting, or Bonjour, Monsieur Courbet! (La Rencontre, ou Bonjour Monsieur Courbet)",
+  "date": "1854",
+  "year": 1854,
+  "medium": "oil paint on canvas",
+  "dimensions": "132.4 × 151 cm",
+  "museum": {
+    "name": "Musée Fabre, Montpellier (868.1.23)",
+    "url": "https://www.wikidata.org/wiki/Q3642171"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gustave_Courbet_-_Bonjour_Monsieur_Courbet_-_Mus%C3%A9e_Fabre.jpg/1280px-Gustave_Courbet_-_Bonjour_Monsieur_Courbet_-_Mus%C3%A9e_Fabre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gustave_Courbet_-_Bonjour_Monsieur_Courbet_-_Mus%C3%A9e_Fabre.jpg/2560px-Gustave_Courbet_-_Bonjour_Monsieur_Courbet_-_Mus%C3%A9e_Fabre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1039,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Gustave Courbet - Bonjour Monsieur Courbet - Musée Fabre.jpg)"
+  },
+  "archive": {
+    "wd": "Q3642171"
+  },
+  "phase": {
+    "label": "With Bruyas in Montpellier, 1854",
+    "source": {
+      "label": "Bénédite: “IN 1854 Courbet paid a long visit to Bruyas's house at Montpellier”",
+      "url": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "plein-air",
+      "source": {
+        "label": "Wikipedia: “likely working off of a previous plein air sketch of the scene”",
+        "url": "https://en.wikipedia.org/wiki/Bonjour,_Monsieur_Courbet"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The painting signifies a departure from the darker, muted palette of color that was typical of Courbet's earlier work. The lighter tones adopted illustrate Courbet's effort to faithfully convey the bright, warm atmosphere of Montpellier",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "The Meeting (Courbet)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Bonjour,_Monsieur_Courbet",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "has painted, and painted admirably, the landscape of this meeting, a landscape full of the difficulties of a country unknown to him",
+          "source": {
+            "author": "Théophile Silvestre",
+            "title": "Histoire des artistes vivants (1856), quoted in Léonce Bénédite, Gustave Courbet (1913)",
+            "publisher": "Internet Archive scan",
+            "url": "https://archive.org/details/gustavecourbet00bndi",
+            "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+            "accessed": "2026-12-05",
+            "tier": 3,
+            "license": "Public domain",
+            "year": "1856"
+          }
+        }
+      ]
+    },
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Wikipedia: “It depicts the artist on his way to Montpellier meeting his patron Alfred Bruyas”",
+        "url": "https://en.wikipedia.org/wiki/Bonjour,_Monsieur_Courbet"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: “one of the artist's most emblematic contributions to the 19th-century movement of Realism”",
+        "url": "https://en.wikipedia.org/wiki/Bonjour,_Monsieur_Courbet"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas painting by Gustave Courbet, made in 1854”",
+        "url": "https://en.wikipedia.org/wiki/Bonjour,_Monsieur_Courbet"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "One of Courbet's most popular works, it also serves as one of the artist's most emblematic contributions to the 19th-century movement of Realism.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Meeting (Courbet)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Bonjour,_Monsieur_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the Rencontre the profiles of the three figures look as if they were cut out against the high horizon, notably the painter's magnificent head with the much ridiculed \"Assyrian\" profile",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 1 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco01meie",
+          "readAt": "https://archive.org/stream/modernartbeingco01meie/modernartbeingco01meie_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Meeting's composition takes direct inspiration from the Wandering Jew, the popular legend of a wanderer bound to trek for eternity for condemning Christ.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Meeting (Courbet)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Bonjour,_Monsieur_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "People never met in the street without saying: \"Bonjour, Monsieur Courbet.\"",
+        "source": {
+          "author": "Léonce Bénédite",
+          "title": "Gustave Courbet",
+          "publisher": "J. B. Lippincott / Arden Press (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/gustavecourbet00bndi",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Bruyas, who had come to meet him, took off his hat to him, while his faithful servant, Calas, bowed respectfully and his dog, Breton, stayed at a distance.",
+        "source": {
+          "author": "Léonce Bénédite",
+          "title": "Gustave Courbet",
+          "publisher": "J. B. Lippincott / Arden Press (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/gustavecourbet00bndi",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It was inevitable because it is not we who have encountered each other but our solutions",
+        "source": {
+          "author": "Gustave Courbet",
+          "title": "On his friendship with Alfred Bruyas, as quoted in Wikipedia, “The Meeting”",
+          "readAt": "https://en.wikipedia.org/wiki/Bonjour,_Monsieur_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 1
+        },
+        "lead": "Courbet on his bond with his patron:"
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

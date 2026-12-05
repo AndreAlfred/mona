@@ -1,0 +1,175 @@
+{
+  "id": "courbet-after-dinner-ornans",
+  "artist": "gustave-courbet",
+  "title": "After Dinner at Ornans (Une après-dinée à Ornans)",
+  "date": "1848–49",
+  "year": 1848,
+  "medium": "oil paint on canvas",
+  "dimensions": "195 × 257 cm",
+  "museum": {
+    "name": "Palais des Beaux-Arts de Lille (P 522)",
+    "url": "http://www.pba-lille.fr/Collections/Chefs-d-OEuvre/Peintures-XVI-sup-e-sup-XXI-sup-e-sup-siecles/L-Apres-dinee-a-Ornans"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Gustave_Courbet_031.jpg/1280px-Gustave_Courbet_031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 893,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Gustave Courbet 031.jpg)"
+  },
+  "archive": {
+    "wd": "Q12901580"
+  },
+  "phase": {
+    "label": "The great Ornans canvases, 1848–50",
+    "source": {
+      "label": "Wikipedia: “the first of Courbet's imposing paintings of Ornans subjects; others include The Stone Breakers and A Burial at Ornans”",
+      "url": "https://en.wikipedia.org/wiki/After_Dinner_at_Ornans"
+    }
+  },
+  "tags": [
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: “shows the influence of earlier French masters of genre painting”",
+        "url": "https://en.wikipedia.org/wiki/After_Dinner_at_Ornans"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "After Dinner at Ornans shows the influence of earlier French masters of genre painting such as Le Nain and Chardin.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "After Dinner at Ornans",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/After_Dinner_at_Ornans",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "It is a five-foot canvas representing a genre scene",
+          "source": {
+            "author": "F. de Lagenevais",
+            "title": "Revue des Deux Mondes, 1849, quoted in Léonce Bénédite, Gustave Courbet (1913)",
+            "publisher": "Internet Archive scan",
+            "url": "https://archive.org/details/gustavecourbet00bndi",
+            "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+            "accessed": "2026-12-05",
+            "tier": 3,
+            "license": "Public domain",
+            "year": "1849"
+          },
+          "lead": "A critic of 1849, meaning it as a complaint:"
+        }
+      ]
+    },
+    {
+      "id": "chiaroscuro",
+      "source": {
+        "label": "Wikipedia: “Courbet uses chiaroscuro to guide the eye across the painting”",
+        "url": "https://en.wikipedia.org/wiki/After_Dinner_at_Ornans"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas painting by the French Realist artist Gustave Courbet”",
+        "url": "https://en.wikipedia.org/wiki/After_Dinner_at_Ornans"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas painting”",
+        "url": "https://en.wikipedia.org/wiki/After_Dinner_at_Ornans"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This picture was exhibited in the Salon of 1849, and is the first in point of time of the great works of Courbet. It was also the first really to attract the attention of the public.",
+        "source": {
+          "author": "Léonce Bénédite",
+          "title": "Gustave Courbet",
+          "publisher": "J. B. Lippincott / Arden Press (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/gustavecourbet00bndi",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The gold medal meant that his works would no longer require jury approval for exhibition at the Salon—an exemption Courbet enjoyed until 1857 (when the rule changed).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustave Courbet",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustave_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Yesterday … nobody knew his name. To-day it is in every mouth. It is long since there has been such an immediate success.",
+        "source": {
+          "author": "Champfleury",
+          "title": "Review of the Salon of 1849, quoted in Léonce Bénédite, Gustave Courbet (1913)",
+          "publisher": "Internet Archive scan",
+          "url": "https://archive.org/details/gustavecourbet00bndi",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 3,
+          "license": "Public domain",
+          "year": "1849"
+        },
+        "lead": "His friend the critic Champfleury, after the Salon opened:"
+      },
+      {
+        "kind": "quote",
+        "text": "In their inability to feel that everyday life contains mightier and saner poetry than fabulous and historical scenes, Courbet's contemporaries no doubt drove him to emphasize his note in order to gain a better understanding.",
+        "source": {
+          "author": "Léonce Bénédite",
+          "title": "Gustave Courbet",
+          "publisher": "J. B. Lippincott / Arden Press (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/gustavecourbet00bndi",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The scene depicted is casual, set in Courbet's hometown, and featuring his friends and family. Some think the man with the glass is his father, his friend Marlet lights a pipe, and host Cuenot is lost in thought in the background.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "After Dinner at Ornans",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/After_Dinner_at_Ornans",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

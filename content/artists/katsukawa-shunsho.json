@@ -1,0 +1,124 @@
+{
+  "id": "katsukawa-shunsho",
+  "name": "Katsukawa Shunshō",
+  "born": 1726,
+  "died": 1792,
+  "active": "1760s–1792",
+  "nationality": "Japanese",
+  "period": "eighteenth-century",
+  "movements": [
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: a Japanese painter and printmaker in the ukiyo-e style",
+        "url": "https://en.wikipedia.org/wiki/Katsukawa_Shunsh%C5%8D"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "suzuki-harunobu",
+      "name": "Suzuki Harunobu",
+      "source": {
+        "label": "Ficke: the greatest of his rivals and contemporaries, Katsukawa Shunsho",
+        "url": "https://archive.org/details/chatsonjapanese00fick"
+      }
+    },
+    {
+      "id": "ippitsusai-buncho",
+      "name": "Ippitsusai Bunchō",
+      "source": {
+        "label": "Ficke: he and Shunsho jointly published in 1770 three volumes of actor-portraits enclosed in fans",
+        "url": "https://archive.org/details/chatsonjapanese00fick"
+      }
+    },
+    {
+      "id": "kitao-shigemasa",
+      "name": "Kitao Shigemasa",
+      "source": {
+        "label": "Binyon & Sexton: Shigemasa and Shunsho’s “Beauties of the Green Houses” appeared in 1776",
+        "url": "https://archive.org/details/japanesecolourpr01biny"
+      }
+    },
+    {
+      "id": "katsukawa-shunko",
+      "name": "Katsukawa Shunkō",
+      "source": {
+        "label": "Binyon & Sexton: Katsukawa Shunko, Shunsho’s first pupil",
+        "url": "https://archive.org/details/japanesecolourpr01biny"
+      }
+    },
+    {
+      "id": "katsushika-hokusai",
+      "name": "Katsushika Hokusai",
+      "source": {
+        "label": "Strange: at the age of eighteen he entered the studio of Katsukawa Shunsho",
+        "url": "https://archive.org/details/japanesecolourpr00stra"
+      }
+    },
+    {
+      "id": "torii-kiyonaga",
+      "name": "Torii Kiyonaga",
+      "source": {
+        "label": "Binyon & Sexton: during Anyei he seems to have left this field almost entirely to Shunsho",
+        "url": "https://archive.org/details/japanesecolourpr01biny"
+      }
+    }
+  ],
+  "wikidata": "Q1358636",
+  "archive": {
+    "aic": 36681,
+    "cma": [
+      32843
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Those actor-types which Harunobu and his school so scornfully cast aside became the chosen speciality of the greatest of his rivals and contemporaries, Katsukawa Shunsho. As one examines sheet after sheet of Shunsho's theatrical prints, Harunobu's contemptuous words concerning “this vulgar herd,” the actors, lose their significance; for here pass in gorgeous procession a series of lofty, intense, and unforgettable figures charged with the quintessence of heroic force.",
+      "source": {
+        "author": "Arthur Davison Ficke",
+        "title": "Chats on Japanese Prints",
+        "publisher": "Frederick A. Stokes, via Internet Archive",
+        "year": "1915",
+        "url": "https://archive.org/details/chatsonjapanese00fick",
+        "readAt": "https://archive.org/stream/chatsonjapanese00fick/chatsonjapanese00fick_djvu.txt",
+        "accessed": "2026-12-05",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Soon after his professional beginnings, Shunsho, like all of his time, fell under the influence of Harunobu, and as regards his female figures at least, the influence remained with him for some time. But ere long he ‘found himself,’ and in turn imposed his influence on his brilliant band of pupils.",
+      "source": {
+        "author": "Arthur Morrison",
+        "title": "The Painters of Japan, vol. II",
+        "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/paintersjapan2morr",
+        "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+        "accessed": "2026-12-05",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Shunshō first came to Edo to study haiku and painting. He became a noted printmaker of actors with his first works dating from 1760. Though originally a member of the Torii school, he soon broke away and began his own style, which would later be dubbed the Katsukawa school. Among his students were the famous ukiyo-e artists Shunchō, Shun'ei, and Hokusai.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Katsukawa Shunshō",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Katsukawa_Shunsh%C5%8D",
+        "accessed": "2026-12-05",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

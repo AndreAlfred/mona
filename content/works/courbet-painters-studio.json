@@ -1,0 +1,182 @@
+{
+  "id": "courbet-painters-studio",
+  "artist": "gustave-courbet",
+  "title": "The Painter's Studio (L'Atelier du peintre)",
+  "date": "1855",
+  "year": 1855,
+  "medium": "encaustic painting on canvas",
+  "dimensions": "361 × 598 cm",
+  "museum": {
+    "name": "Musée d'Orsay (RF 2257)",
+    "url": "https://www.wikidata.org/wiki/Q1167178"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Courbet_LAtelier_du_peintre.jpg/1280px-Courbet_LAtelier_du_peintre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Courbet_LAtelier_du_peintre.jpg/2560px-Courbet_LAtelier_du_peintre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 707,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Courbet LAtelier du peintre.jpg)"
+  },
+  "archive": {
+    "wd": "Q1167178"
+  },
+  "phase": {
+    "label": "The Pavilion of Realism, 1855",
+    "source": {
+      "label": "Wikipedia: “He displayed forty of his paintings, including The Artist's Studio, in his gallery called The Pavilion of Realism”",
+      "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+    }
+  },
+  "tags": [
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia: full title “A real allegory summing up seven years of my artistic and moral life”",
+        "url": "https://en.wikipedia.org/wiki/The_Painter%27s_Studio"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The work is an allegory of Courbet's life as a painter, seen as a heroic venture, in which he is flanked by friends and admirers on the right, and challenges and opposition to the left.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Gustave Courbet",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Gustave_Courbet",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "The meaning of the oxymoron \"real allegory\" in the subtitle of the painting, as well as Courbet's intent in conjuring this phrase, is debated.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "The Painter's Studio",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/The_Painter%27s_Studio",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Wikipedia: “In the center, Courbet works on a landscape”",
+        "url": "https://en.wikipedia.org/wiki/The_Painter%27s_Studio"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: “said Courbet of the Realist work”",
+        "url": "https://en.wikipedia.org/wiki/The_Painter%27s_Studio"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an 1855 oil-on-canvas painting by Gustave Courbet”",
+        "url": "https://en.wikipedia.org/wiki/The_Painter%27s_Studio"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is society at its best, its worst, its average. In short, it's my way of seeing society with all its interests and passions. It's the whole world coming to me to be painted",
+        "source": {
+          "author": "Gustave Courbet",
+          "title": "Letter to Champfleury, autumn 1854 (as quoted on Wikiquote)",
+          "readAt": "https://en.wikiquote.org/wiki/Gustave_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 1,
+          "year": "1854"
+        },
+        "lead": "Courbet to Champfleury while painting it:"
+      },
+      {
+        "kind": "quote",
+        "text": "The Atelier is the lyrical pendant to the Enterrement ; it is all sunny grace and loveliness, just as the other was all dark and weighty earnest.",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 1 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco01meie",
+          "readAt": "https://archive.org/stream/modernartbeingco01meie/modernartbeingco01meie_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He displayed forty of his paintings, including The Artist's Studio, in his gallery called The Pavilion of Realism (Pavillon du Réalisme) which was a temporary structure that he erected next door to the official Salon-like Exposition Universelle.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustave Courbet",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustave_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I stayed there alone for nearly one hour and discovered a masterpiece in the picture, they rejected … I simply could not tear myself away from the sight of it.",
+        "source": {
+          "author": "Eugène Delacroix",
+          "title": "Journal, 3 August 1855 (as quoted on Wikiquote)",
+          "publisher": "Wikiquote",
+          "readAt": "https://en.wikiquote.org/wiki/Gustave_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 3,
+          "year": "1855"
+        },
+        "lead": "Delacroix, after visiting Courbet's pavilion:"
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "On the right are friends and associates of Courbet, mainly elite Parisian society figures, including Charles Baudelaire, Champfleury, Pierre-Joseph Proudhon, and Courbet's most prominent patron, Alfred Bruyas.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Painter's Studio",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Painter%27s_Studio",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Courbet chose to paint the Loué River Valley on his canvas-within-a-canvas as an act of defiant provincialism.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Painter's Studio",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Painter%27s_Studio",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

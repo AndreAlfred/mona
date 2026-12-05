@@ -1,0 +1,168 @@
+{
+  "id": "shunsho-monnosuke-temple-page",
+  "artist": "katsukawa-shunsho",
+  "title": "Ichikawa Monnosuke II as a Temple Page",
+  "date": "early 1770s",
+  "year": 1770,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 30.6 x 15.3 cm (12 1/16 x 6 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1920.517"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1920.517/1920.517_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1920.517/1920.517_print.jpg",
+    "width": 444,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift from J. H. Wade"
+  },
+  "archive": {
+    "cma": 101855
+  },
+  "phase": {
+    "label": "Established actor-print designer, early 1770s",
+    "source": {
+      "label": "Binyon & Sexton: by 1770 his position as a designer of actor-prints was well established",
+      "url": "https://archive.org/details/japanesecolourpr01biny"
+    }
+  },
+  "tags": [
+    {
+      "id": "yakusha-e",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Shunshō's actor portraits gained particular recognition in 1768, when he published prints of five actors triumphing at the Nakamura-za theatre, a stylistic innovation that had a strong impact among kabuki enthusiasts in Edo.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Katsukawa school",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Katsukawa_school",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "source": {
+        "label": "Cleveland Museum of Art: Ichikawa Monnosuke II as a Temple Page",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/101855"
+      }
+    },
+    {
+      "id": "hosoban",
+      "source": {
+        "label": "Cleveland Museum of Art: sheet 30.6 x 15.3 cm, the narrow hoso-e format",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/101855"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Ficke: Shunsho brought the new technique of Harunobu … the fresh armament of full colour",
+        "url": "https://archive.org/details/chatsonjapanese00fick"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In that year he collaborated with Buncho in publishing one of the most important picture-books yet produced, the Yehon Butai Ogi, in which the actors' bust portraits are given in fan-shaped panels.",
+        "lead": "Binyon and Sexton, on 1770:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Soon after his professional beginnings, Shunsho, like all of his time, fell under the influence of Harunobu … In the matter of colour, Harunobu’s influence was visible when it had mostly disappeared from his drawing; but when he reached his full strength, drawing and colour alike were Shunsho’s own.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. II",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Together with Bunchō, Shunshō is regarded as co-creator of the nigao-e genre of individualized actor likenesses, which originated in 1770 with the publication of the Ehon butai ōgi.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Katsukawa school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Katsukawa_school",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1770 he produced the three-volume Ehon butai ōgi (絵本舞台扇, \"Picture-book of Stage Fans\") with Katsukawa Shunshō, which depicts the leading kabuki actors of the day on ōgi hand fans; Bunchō handled the onnagata—male actors who portray female characters.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ippitsusai Bunchō",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ippitsusai_Bunch%C5%8D",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Nothing so well illustrates their ostracism from any kind of society as the words used by one of the greatest of actor-painters, Shunsho, in the preface to a book of drawings representing actors: “To be sure, I love the theatre, and greatly enjoy being a spectator, but I have no connection with the actors …”",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes, via Internet Archive",
+          "year": "1915",
+          "url": "https://archive.org/details/chatsonjapanese00fick",
+          "readAt": "https://archive.org/stream/chatsonjapanese00fick/chatsonjapanese00fick_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Even Shunsho, who had created the heroic designs of these men in their great roles, dared not acknowledge himself as their familiar.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes, via Internet Archive",
+          "year": "1915",
+          "url": "https://archive.org/details/chatsonjapanese00fick",
+          "readAt": "https://archive.org/stream/chatsonjapanese00fick/chatsonjapanese00fick_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

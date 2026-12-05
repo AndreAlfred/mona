@@ -1,0 +1,185 @@
+{
+  "id": "courbet-stone-breakers",
+  "artist": "gustave-courbet",
+  "title": "The Stone Breakers (Les Casseurs de pierres)",
+  "date": "1849",
+  "year": 1849,
+  "medium": "oil paint on canvas",
+  "dimensions": "165 × 257 cm",
+  "museum": {
+    "name": "Staatliche Kunstsammlungen Dresden (Gal.-Nr. 2522; lost in 1945)",
+    "url": "https://www.wikidata.org/wiki/Q2914912"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gustave_Courbet_018.jpg/1280px-Gustave_Courbet_018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 732,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Gustave Courbet 018.jpg)"
+  },
+  "archive": {
+    "wd": "Q2914912"
+  },
+  "phase": {
+    "label": "The great Ornans canvases, 1848–50",
+    "source": {
+      "label": "Wikipedia: “the first of Courbet's imposing paintings of Ornans subjects; others include The Stone Breakers and A Burial at Ornans”",
+      "url": "https://en.wikipedia.org/wiki/After_Dinner_at_Ornans"
+    }
+  },
+  "tags": [
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: “an often-cited example of the artistic movement Realism”",
+        "url": "https://en.wikipedia.org/wiki/The_Stone_Breakers"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Now destroyed, the image remains an often-cited example of the artistic movement Realism.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "The Stone Breakers",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/The_Stone_Breakers",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "While other artists had depicted the plight of the rural poor, Courbet's peasants are not idealized like those in works such as Breton's 1854 painting, The Gleaners.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Gustave Courbet",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Gustave_Courbet",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "social-realism",
+      "source": {
+        "label": "Wikipedia: “an example of social realism that caused a sensation”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Bénédite: Courbet painted “old Gagey, the road-mender” as he had seen him on the road",
+        "url": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an 1849 oil painting on canvas”",
+        "url": "https://en.wikipedia.org/wiki/The_Stone_Breakers"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Considered to be the first of Courbet's great works, The Stone Breakers of 1849 is an example of social realism that caused a sensation when it was first exhibited at the Paris Salon of 1850.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustave Courbet",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustave_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Courbet painted his figures as strongly as possible … not with lines but surface, and not only with surface but with an effect of depth.",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 1 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco01meie",
+          "readAt": "https://archive.org/stream/modernartbeingco01meie/modernartbeingco01meie_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "There is a bitter, though healthy, savour in this picture, which may be disagreeable to weak palates: it leaves an altogether rustic taste of salt bread in your mouth.",
+        "source": {
+          "author": "Sabathier-Ungher",
+          "title": "Review of the Salon of 1850–51, quoted in Léonce Bénédite, Gustave Courbet (1913)",
+          "publisher": "Internet Archive scan",
+          "url": "https://archive.org/details/gustavecourbet00bndi",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 3,
+          "license": "Public domain",
+          "year": "1851"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Stone-breakers … Proudhon pronounced as precious morally as one of the Parables.",
+        "source": {
+          "author": "Bryson Burroughs",
+          "title": "Introduction, Loan Exhibition of the Works of Gustave Courbet",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1919",
+          "url": "https://archive.org/details/gri_33125008383040",
+          "readAt": "https://archive.org/stream/gri_33125008383040/gri_33125008383040_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Here is an old man of seventy, bending over his work, with his hammer raised, his body burned by the sun, his face shaded with a wide straw hat … Rarely can one find so complete an expression of poverty and wretchedness.",
+        "source": {
+          "author": "Gustave Courbet",
+          "title": "Letter to Francis Wey, November 1849, quoted in Léonce Bénédite, Gustave Courbet (1913)",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 1,
+          "year": "1849",
+          "publisher": "Internet Archive scan"
+        },
+        "lead": "Courbet to his friend Francis Wey, describing the two road-menders:"
+      },
+      {
+        "kind": "quote",
+        "text": "In describing the older worker he used the French word courbé (bent), which may have been a pun on his own last name Courbet.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Stone Breakers",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Stone_Breakers",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

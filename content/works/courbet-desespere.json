@@ -1,0 +1,187 @@
+{
+  "id": "courbet-desespere",
+  "artist": "gustave-courbet",
+  "title": "Le Désespéré",
+  "date": "c. 1843–45",
+  "year": 1843,
+  "medium": "oil paint on canvas",
+  "dimensions": "45 × 54 cm",
+  "museum": {
+    "name": "On deposit at the Musée d'Orsay (DO 2025 2)",
+    "url": "https://www.musee-orsay.fr/fr/oeuvres/272956"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Gustave_Courbet_-_Le_D%C3%A9sesp%C3%A9r%C3%A9_%281843%29.jpg/1280px-Gustave_Courbet_-_Le_D%C3%A9sesp%C3%A9r%C3%A9_%281843%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 982,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Gustave Courbet - Le Désespéré (1843).jpg)"
+  },
+  "archive": {
+    "wd": "Q3222585"
+  },
+  "phase": {
+    "label": "Early self-portraits in Paris, 1840s",
+    "source": {
+      "label": "Wikipedia: “Among his paintings of the early 1840s are several self-portraits, Romantic in conception”",
+      "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+    }
+  },
+  "tags": [
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas self-portrait by Gustave Courbet, produced from 1843 to 1845”",
+        "url": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The work is a self-portrait of Gustave Courbet who presents himself from the front, close-up, with his mouth half-open and his gaze plunging him into the spectator's.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Le Désespéré",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "Courbet adopts a landscape format in opposition to the more traditional portrait format for such subject matter.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Le Désespéré",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: “The romantic approach of portraiture was focused on emotion. This portrait follows that tendency”",
+        "url": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas self-portrait”",
+        "url": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Le Désespéré (The Desperate Man) is an oil-on-canvas self-portrait by Gustave Courbet, produced from 1843 to 1845, during his stay in Paris. It depicts Courbet as a young man staring in front of him with wide eyes, grasping his hair in desperation.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Le Désespéré",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was attached to Le Désespéré, taking it with him when he went into exile in Switzerland in 1873.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Le Désespéré",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The romantic approach of portraiture was focused on emotion. This portrait follows that tendency and Courbet, although he never defined himself as a romantic painter, made his first paintings under this influence.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Le Désespéré",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the beginning Courbet painted with the softest brush.",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 1 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco01meie",
+          "readAt": "https://archive.org/stream/modernartbeingco01meie/modernartbeingco01meie_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The great Romanticist [Delacroix] undoubtedly influenced him in his first period, as the copy of the Dante's Boat sufficiently shows.",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 1 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco01meie",
+          "readAt": "https://archive.org/stream/modernartbeingco01meie/modernartbeingco01meie_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Through this laughing mask that you know me with, I hide the sorrow, the bitterness, and the sadness that grips the heart like a vampire from within.",
+        "source": {
+          "author": "Gustave Courbet",
+          "title": "Letter to Alfred Bruyas, as quoted in Wikipedia, “Le Désespéré”",
+          "readAt": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9",
+          "accessed": "2026-12-05",
+          "tier": 1
+        },
+        "lead": "Courbet confided to his friend and patron Alfred Bruyas:"
+      },
+      {
+        "kind": "quote",
+        "text": "[T]here's nothing harder in the world than making art, particularly when no one understands it.",
+        "source": {
+          "author": "Gustave Courbet",
+          "title": "Letter from Paris, January 1846 (as quoted on Wikiquote)",
+          "readAt": "https://en.wikiquote.org/wiki/Gustave_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 1,
+          "year": "1846"
+        },
+        "lead": "Writing home from Paris in January 1846:"
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

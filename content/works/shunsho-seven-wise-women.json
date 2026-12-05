@@ -1,0 +1,151 @@
+{
+  "id": "shunsho-seven-wise-women",
+  "artist": "katsukawa-shunsho",
+  "title": "Seven Wise Women of the Pleasure Quarters",
+  "date": "c. mid-1780s",
+  "year": 1785,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 24.8 x 36.6 cm (9 3/4 x 14 7/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1940.1022"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1940.1022/1940.1022_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1940.1022/1940.1022_print.jpg",
+    "width": 623,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of James Parmelee"
+  },
+  "archive": {
+    "cma": 118823
+  },
+  "phase": {
+    "label": "Prints of beauties, 1770s–80s",
+    "source": {
+      "label": "Ficke: in 1776 the same pair of artists brought out … “Mirror of the Beauties of the Green Houses”",
+      "url": "https://archive.org/details/chatsonjapanese00fick"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Though he painted many revered paintings of bijin, he produced very few prints depicting them.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Katsukawa Shunshō",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Katsukawa_Shunsh%C5%8D",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "source": {
+        "label": "Cleveland Museum of Art: courtesans of the pleasure quarters",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/118823"
+      }
+    },
+    {
+      "id": "mitate-e",
+      "source": {
+        "label": "Cleveland Museum of Art: a play on the Chinese theme of the Seven Sages of the Bamboo Grove",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/118823"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (color woodblock print)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/118823"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In 1776 the same pair of artists brought out a series of book-illustrations called \"Mirror of the Beauties of the Green Houses,\" representing groups of courtesans occupied with the various activities of daily life — in the street, the house, the garden, and the temple.",
+        "lead": "Ficke, on Shunshō and Kitao Shigemasa:",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes, via Internet Archive",
+          "year": "1915",
+          "url": "https://archive.org/details/chatsonjapanese00fick",
+          "readAt": "https://archive.org/stream/chatsonjapanese00fick/chatsonjapanese00fick_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Shigemasa and Shunsho's [Seirō Bijin Awase Sugatami], or “Beauties of the Green Houses,” appeared in 1776, and is generally thought to be the most beautiful of all the coloured picture-books of Ukiyo-ye.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "This print is a play on the Chinese theme of the Seven Sages of the Bamboo Grove.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Seven Wise Women of the Pleasure Quarters",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/118823",
+          "accessed": "2026-12-05",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Seven Sages of the Bamboo Grove … were a group of Chinese scholars, writers, and musicians of the third century CE.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Seven Sages of the Bamboo Grove",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Seven_Sages_of_the_Bamboo_Grove",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The courtesan standing at the center of this print holds a writing brush. She is identified by the fan in her left hand, which has a poem signed Hanaōgi, or Flower-Fan.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Seven Wise Women of the Pleasure Quarters",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/118823",
+          "accessed": "2026-12-05",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}
