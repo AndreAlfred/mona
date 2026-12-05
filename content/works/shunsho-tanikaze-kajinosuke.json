@@ -1,0 +1,160 @@
+{
+  "id": "shunsho-tanikaze-kajinosuke",
+  "artist": "katsukawa-shunsho",
+  "title": "Tanikaze Kajinosuke",
+  "date": "c. mid-1780s",
+  "year": 1785,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 37.8 x 17.6 cm (14 7/8 x 6 15/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1930.209"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1930.209/1930.209_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1930.209/1930.209_print.jpg",
+    "width": 440,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Edward L. Whittemore"
+  },
+  "archive": {
+    "cma": 111679
+  },
+  "phase": {
+    "label": "Sumo prints, 1780s",
+    "source": {
+      "label": "Cleveland Museum of Art: dated c. mid-1780s",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/111679"
+    }
+  },
+  "tags": [
+    {
+      "id": "sumo-e",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Tanikaze was a very popular rikishi. Unlike other wrestlers of his day, many nishiki-e portraits and images of him participating in bouts still remain.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Tanikaze Kajinosuke",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Tanikaze_Kajinosuke",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "source": {
+        "label": "Cleveland Museum of Art: Tanikaze Kajinosuke, champion sumo wrestler",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/111679"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (color woodblock print)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/111679"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: ukiyo-e artists produced prints of kabuki actors and sumo wrestlers",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this print, Katsukawa Shunshō showed him as he may have appeared strolling the avenue, spied by his fans.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Tanikaze Kajinosuke",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/111679",
+          "accessed": "2026-12-05",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It specialized in paintings (nikuhitsu-ga) and prints of kabuki actors (yakusha-e), sumo wrestlers, and beautiful women (bijin-ga).",
+        "lead": "Wikipedia, on the Katsukawa school:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Katsukawa school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Katsukawa_school",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Portraits of celebrities were much in demand, in particular those from the kabuki and sumo worlds, two of the most popular entertainments of the era.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Tanikaze is the wrestler chosen to represent sumo in the popular nishiki-e 'The three pleasures of Edo', representing the three most popular entertainments at the time (sumo, kabuki and yoshiwara).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tanikaze Kajinosuke",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tanikaze_Kajinosuke",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Tanikaze Kajinosuke (1750–1795) was an extraordinary champion sumo wrestler who hailed from what is now Sendai, a city in northern Japan. Even at his death from influenza at age 44, he was dominating the ring and was one of the first to be given sumo’s highest rank, yokozuna (横綱), during his lifetime.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Tanikaze Kajinosuke",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/111679",
+          "accessed": "2026-12-05",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "From March 1778 to February 1782, Tanikaze scored 63 consecutive victories.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tanikaze Kajinosuke",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tanikaze_Kajinosuke",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

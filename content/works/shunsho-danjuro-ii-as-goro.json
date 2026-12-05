@@ -1,0 +1,151 @@
+{
+  "id": "shunsho-danjuro-ii-as-goro",
+  "artist": "katsukawa-shunsho",
+  "title": "The Kabuki Actor Ichikawa Danjûrô II (1689-1758)",
+  "date": "1788 (inscription 1829)",
+  "year": 1788,
+  "medium": "Hanging scroll; Ink and colors on silk",
+  "dimensions": "81.5 × 31 cm (32 1/8 × 12 3/16 in.); Overall with mount and knobs: 170.8 × 50.2 cm (67 1/4 × 19 3/4 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/35689"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Katsukawa_Shunsho_-_The_Kabuki_Actor_Ichikawa_Danj%C3%BBr%C3%B4_II_%281689-1758%29_-_1939.1947_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 3103,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Katsukawa Shunsho - The Kabuki Actor Ichikawa Danjûrô II (1689-1758) - 1939.1947 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 35689
+  },
+  "phase": {
+    "label": "Late paintings, c. 1785–92",
+    "source": {
+      "label": "Morrison: toward the end of his life he relinquished the production of colour-prints and painted solely",
+      "url": "https://archive.org/details/paintersjapan2morr"
+    }
+  },
+  "tags": [
+    {
+      "id": "yakusha-e",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Yakusha-e (役者絵), often referred to as \"actor prints\" in English, are Japanese woodblock prints or, rarely, paintings, of kabuki actors",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Yakusha-e",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Yakusha-e",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "source": {
+        "label": "Art Institute of Chicago: the Kabuki actor Ichikawa Danjūrō II performing in a revenge play",
+        "url": "https://api.artic.edu/api/v1/artworks/35689?fields=id,title,description"
+      }
+    },
+    {
+      "id": "nikuhitsu-ga",
+      "source": {
+        "label": "Art Institute of Chicago: hanging scroll, ink and colors on silk",
+        "url": "https://www.artic.edu/artworks/35689"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago: hanging scroll, ink and colors on silk",
+        "url": "https://www.artic.edu/artworks/35689"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This work depicts the Kabuki actor Ichikawa Danjūrō II (1689–1758) performing in a revenge play as Soga Gorō, the younger of two brothers. Here, he sharpens an arrow as he plots the death of the man who caused his father to commit ritual suicide (seppuku).",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Kabuki Actor Ichikawa Danjûrô II (1689-1758)",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/35689?fields=id,title,description",
+          "accessed": "2026-12-05",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His original paintings are rare, although toward the end of his life he relinquished the production of colour-prints and painted solely.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. II",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Japanese stage of to-day probably does not differ very much from what it was in Shunsho's time; and we still see on it that florid elaboration of gesture, bombastic delivery, and intensification of facial expression which the prints have perpetuated.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes, via Internet Archive",
+          "year": "1915",
+          "url": "https://archive.org/details/chatsonjapanese00fick",
+          "readAt": "https://archive.org/stream/chatsonjapanese00fick/chatsonjapanese00fick_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "We have seen already that the assumption generally made that Kiyonaga had driven Shunsho from the field is unfounded. Not only did Shunsho maintain his own style of actor-print to the end, but that style was continued into Kwansei by his pupils Shunkd and Shunyei.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Decades after the painting was completed, one of the actor’s descendants, Ichikawa Danjūrō VII, added an inscription of appreciation.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Kabuki Actor Ichikawa Danjûrô II (1689-1758)",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/35689?fields=id,title,description",
+          "accessed": "2026-12-05",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

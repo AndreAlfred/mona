@@ -1,0 +1,39 @@
+{
+  "id": "hosoban",
+  "kind": "material",
+  "name": "Hosoban (narrow print format)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Hoso-ye. — A small vertical print, size about 12x6.",
+      "source": {
+        "author": "Arthur Davison Ficke",
+        "title": "Chats on Japanese Prints",
+        "publisher": "Frederick A. Stokes, via Internet Archive",
+        "year": "1915",
+        "url": "https://archive.org/details/chatsonjapanese00fick",
+        "readAt": "https://archive.org/stream/chatsonjapanese00fick/chatsonjapanese00fick_djvu.txt",
+        "accessed": "2026-12-05",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The hoso-ye shape … was the established size for actor-prints.",
+      "lead": "Binyon and Sexton, on the early eighteenth century:",
+      "source": {
+        "author": "Laurence Binyon and J. J. O'Brien Sexton",
+        "title": "Japanese Colour Prints",
+        "publisher": "Charles Scribner's Sons, via Internet Archive",
+        "year": "1923",
+        "url": "https://archive.org/details/japanesecolourpr01biny",
+        "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+        "accessed": "2026-12-05",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "archiveTerm": "hosoban"
+}

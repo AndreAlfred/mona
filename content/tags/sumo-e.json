@@ -1,0 +1,37 @@
+{
+  "id": "sumo-e",
+  "kind": "subject",
+  "name": "Sumo-e (sumo wrestler prints)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Portraits of celebrities were much in demand, in particular those from the kabuki and sumo worlds, two of the most popular entertainments of the era.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Ukiyo-e",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+        "accessed": "2026-12-05",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "And much about the same time he published a series of prints of whole-length figures of wrestlers which are immensely forcible and effective. The huge burly figures fill the page, and the contrast of a few chosen colours tells to admiration.",
+      "lead": "Binyon and Sexton, on Shunshō’s pupil Shun’ei, about 1792:",
+      "source": {
+        "author": "Laurence Binyon and J. J. O'Brien Sexton",
+        "title": "Japanese Colour Prints",
+        "publisher": "Charles Scribner's Sons, via Internet Archive",
+        "year": "1923",
+        "url": "https://archive.org/details/japanesecolourpr01biny",
+        "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+        "accessed": "2026-12-05",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "archiveTerm": "sumo"
+}
