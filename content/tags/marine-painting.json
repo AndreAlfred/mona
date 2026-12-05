@@ -1,0 +1,34 @@
+{
+  "id": "marine-painting",
+  "kind": "subject",
+  "name": "Marine painting",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Marine art or maritime art is a form of figurative art (i.e. painting, drawing, printmaking, and sculpture) that portrays or draws its main inspiration from the sea.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Marine art",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Marine_art",
+        "accessed": "2026-12-05",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "With Romantic art, the sea and the coast was reclaimed from the specialists by many landscape painters, and works including no vessels became common for the first time.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Marine art",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Marine_art",
+        "accessed": "2026-12-05",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "seascape"
+}

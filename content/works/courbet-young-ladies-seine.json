@@ -1,0 +1,176 @@
+{
+  "id": "courbet-young-ladies-seine",
+  "artist": "gustave-courbet",
+  "title": "Young Ladies Beside the Seine (Les Demoiselles des bords de la Seine)",
+  "date": "1856–57",
+  "year": 1856,
+  "medium": "oil paint on canvas",
+  "dimensions": "174 × 206 cm",
+  "museum": {
+    "name": "Musée des Beaux-Arts de la ville de Paris (PPP377)",
+    "url": "https://www.petitpalais.paris.fr/oeuvre/les-demoiselles-des-bords-de-la-seine-%C3%A9t%C3%A9"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Gustave_Courbet_027.jpg/1280px-Gustave_Courbet_027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Gustave_Courbet_027.jpg/2560px-Gustave_Courbet_027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1009,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Gustave Courbet 027.jpg)"
+  },
+  "archive": {
+    "wd": "Q1293985"
+  },
+  "phase": {
+    "label": "Notoriety: the Salon of 1857",
+    "source": {
+      "label": "Wikipedia: “In the Salon of 1857, Courbet showed six paintings. These included Young Ladies on the Banks of the Seine (Summer)”",
+      "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+    }
+  },
+  "tags": [
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: “its unusual large format for a genre scene”",
+        "url": "https://en.wikipedia.org/wiki/Young_Ladies_Beside_the_Seine_(Summer)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "This work, singular for its modern subject and its unusual large format for a genre scene, upset the rules of the art of his time. Courbet, willingly provocative, triggered a critical scandal by exhibiting it at the Salon of 1857.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Young Ladies Beside the Seine (Summer)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Young_Ladies_Beside_the_Seine_(Summer)",
+            "accessed": "2026-12-05",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas painting by the French Realist Gustave Courbet”",
+        "url": "https://en.wikipedia.org/wiki/Young_Ladies_Beside_the_Seine_(Summer)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas painting”",
+        "url": "https://en.wikipedia.org/wiki/Young_Ladies_Beside_the_Seine_(Summer)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "one of Courbet's best-known paintings, exemplifying his \"uncompromising emphasis on density and weight\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustave Courbet",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustave_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This picture takes us to the neighbourhood of Bougival, though it was at Ornans, whither the artist went to forget all the worries of his exhibition, that the first sketches … were made in 1856.",
+        "source": {
+          "author": "Léonce Bénédite",
+          "title": "Gustave Courbet",
+          "publisher": "J. B. Lippincott / Arden Press (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/gustavecourbet00bndi",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "According to Jules-Antoine Castagnary, it echoes a previous painting by Courbet, Young Ladies of the Village (1852).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Young Ladies Beside the Seine (Summer)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Young_Ladies_Beside_the_Seine_(Summer)",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Art critics accustomed to conventional, \"timeless\" nude women in landscapes were shocked by Courbet's depiction of modern women casually displaying their undergarments.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustave Courbet",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustave_Courbet",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By way of establishing a harmony with his greenish foreground, M. Courbet has painted the Seine blue! A blue Seine! In the muddy outskirts of Paris!",
+        "source": {
+          "author": "Maxime du Camp",
+          "title": "Review of the Salon of 1857, quoted in Léonce Bénédite, Gustave Courbet (1913)",
+          "publisher": "Internet Archive scan",
+          "url": "https://archive.org/details/gustavecourbet00bndi",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 3,
+          "license": "Public domain",
+          "year": "1857"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "These two young ladies are city dwellers who have come to cool off one summer day at the water's edge.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Young Ladies Beside the Seine (Summer)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Young_Ladies_Beside_the_Seine_(Summer)",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The modernity of the subject announces the great pictorial fortune of the banks of the Seine, celebrated by the Impressionists, a generation later.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Young Ladies Beside the Seine (Summer)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Young_Ladies_Beside_the_Seine_(Summer)",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

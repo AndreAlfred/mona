@@ -1,0 +1,151 @@
+{
+  "id": "courbet-black-dog",
+  "artist": "gustave-courbet",
+  "title": "Self-Portrait with a Black Dog (Autoportrait dit Courbet au chien noir)",
+  "date": "1842",
+  "year": 1842,
+  "medium": "oil paint on canvas",
+  "dimensions": "46.5 × 55.5 cm",
+  "museum": {
+    "name": "Musée des Beaux-Arts de la ville de Paris (PPP731)",
+    "url": "https://www.petitpalais.paris.fr/en/oeuvre/courbet-black-dog"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Gustave_Courbet_-_Selbstportr%C3%A4t_mit_schwarzem_Hund.jpg/1280px-Gustave_Courbet_-_Selbstportr%C3%A4t_mit_schwarzem_Hund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Gustave_Courbet_-_Selbstportr%C3%A4t_mit_schwarzem_Hund.jpg/2560px-Gustave_Courbet_-_Selbstportr%C3%A4t_mit_schwarzem_Hund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 996,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Gustave Courbet - Selbstporträt mit schwarzem Hund.jpg)"
+  },
+  "archive": {
+    "wd": "Q48651005"
+  },
+  "phase": {
+    "label": "Early self-portraits in Paris, 1840s",
+    "source": {
+      "label": "Wikipedia: “Among his paintings of the early 1840s are several self-portraits, Romantic in conception”",
+      "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+    }
+  },
+  "tags": [
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Wikipedia: “an 1842 oil-on-canvas painting … retouched by the artist in 1844”; Courbet himself is the sitter",
+        "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_a_Black_Dog"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "COURBET was one of Courbet's favourite subjects. It has often been thrown up against him by men who forget that an artist has great difficulty in finding a model as convenient or as well-studied as himself.",
+          "source": {
+            "author": "Léonce Bénédite",
+            "title": "Gustave Courbet",
+            "publisher": "J. B. Lippincott / Arden Press (Internet Archive scan)",
+            "year": "1913",
+            "url": "https://archive.org/details/gustavecourbet00bndi",
+            "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+            "accessed": "2026-12-05",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: early self-portraits “Romantic in conception”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record (via Wikidata): oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q48651005"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "\"Courbet au Chien Noir\" is a self portrait painted in 1842, and it procured him his first official recognition.",
+        "source": {
+          "author": "Léonce Bénédite",
+          "title": "Gustave Courbet",
+          "publisher": "J. B. Lippincott / Arden Press (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/gustavecourbet00bndi",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This painting was one of the first by Courbet to be accepted at the Paris Salon. In the official catalog of the exhibition, opened in March 1844 at the Louvre Palace, it appears under number 414, with the title Portrait of the Author.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Self-Portrait with a Black Dog",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Self-Portrait_with_a_Black_Dog",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Courbet presents himself in the fashion of the time, with his bohemianism symbolized by his black cape hemmed in light, striped trousers, and long hair, in a landscape of his native land",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Self-Portrait with a Black Dog",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Self-Portrait_with_a_Black_Dog",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By settling in the open air, he follows the process of the English portrait painters of the 18th century, which was in vogue during the Romantic era.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Self-Portrait with a Black Dog",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Self-Portrait_with_a_Black_Dog",
+          "accessed": "2026-12-05",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I have been admitted to the Exhibition … and am highly delighted. It is not the picture I should have preferred them to take but it makes no matter. It is all I ask, for the picture they rejected was not finished.",
+        "source": {
+          "author": "Gustave Courbet",
+          "title": "Letter to his family, 1844, quoted in Léonce Bénédite, Gustave Courbet (1913)",
+          "readAt": "https://archive.org/stream/gustavecourbet00bndi/gustavecourbet00bndi_djvu.txt",
+          "accessed": "2026-12-05",
+          "tier": 1,
+          "year": "1844",
+          "publisher": "Internet Archive scan"
+        },
+        "lead": "Writing home after the Salon jury of 1844 accepted the picture:"
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}

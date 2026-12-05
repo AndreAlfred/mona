@@ -1,0 +1,130 @@
+{
+  "id": "gustave-courbet",
+  "name": "Gustave Courbet",
+  "born": 1819,
+  "died": 1877,
+  "active": "c. 1840–1877",
+  "nationality": "French",
+  "period": "modern-life",
+  "movements": [
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: “a French painter who led the Realism movement in 19th-century French painting”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "honore-daumier",
+      "name": "Honoré Daumier",
+      "source": {
+        "label": "Wikipedia: “His work, along with that of Honoré Daumier and Jean-François Millet, became known as Realism”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    },
+    {
+      "id": "jean-francois-millet",
+      "name": "Jean-François Millet",
+      "source": {
+        "label": "Wikipedia: “He and Jean-François Millet would find inspiration painting the life of peasants and workers”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    },
+    {
+      "id": "james-mcneill-whistler",
+      "name": "James McNeill Whistler",
+      "source": {
+        "label": "Wikipedia: “He was admired by the American James Abbott McNeill Whistler”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    },
+    {
+      "id": "edouard-manet",
+      "name": "Édouard Manet",
+      "source": {
+        "label": "Wikipedia: “an inspiration to the younger generation of French artists including Édouard Manet and the Impressionist painters”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    },
+    {
+      "id": "claude-monet",
+      "name": "Claude Monet",
+      "source": {
+        "label": "Wikipedia: “Claude Monet included a portrait of Courbet in his own version of Le Déjeuner sur l'herbe”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    },
+    {
+      "id": "paul-cezanne",
+      "name": "Paul Cézanne",
+      "source": {
+        "label": "Wikipedia: “Two 19th-century artists prepared the way for the emergence of Cubism in the 20th century: Courbet and Cézanne”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    },
+    {
+      "id": "henri-fantin-latour",
+      "name": "Henri Fantin-Latour",
+      "source": {
+        "label": "Wikipedia: “His pupils included Henri Fantin-Latour”",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    }
+  ],
+  "wikidata": "Q34618",
+  "archive": {
+    "aic": 34049,
+    "cma": [
+      1600
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "To know in order to do, that was my idea. To be in a position to translate the customs, the ideas, the appearance of my time, according to my own estimation; to be not only a painter, but a man as well; in short, to create living art – this is my goal.",
+      "source": {
+        "author": "Gustave Courbet",
+        "title": "Preface to the catalogue of his 1855 exhibition, the “Realist Manifesto” (as quoted on Wikiquote)",
+        "readAt": "https://en.wikiquote.org/wiki/Gustave_Courbet",
+        "accessed": "2026-12-05",
+        "tier": 1,
+        "year": "1855"
+      },
+      "lead": "From the manifesto he wrote for his own exhibition in 1855:"
+    },
+    {
+      "kind": "quote",
+      "text": "Committed to painting only what he could see, he rejected academic convention and the Romanticism of the previous generation of visual artists. His independence set an example that was important to later artists, such as the Impressionists and the Cubists.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Gustave Courbet",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Gustave_Courbet",
+        "accessed": "2026-12-05",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "No nineteenth-century painter has had a deeper or more wide-spread influence than Gustave Courbet, the founder of the Realistic School that has furnished so many of the greatest names to modern art.",
+      "source": {
+        "author": "Bryson Burroughs",
+        "title": "Introduction, Loan Exhibition of the Works of Gustave Courbet",
+        "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "1919",
+        "url": "https://archive.org/details/gri_33125008383040",
+        "readAt": "https://archive.org/stream/gri_33125008383040/gri_33125008383040_djvu.txt",
+        "accessed": "2026-12-05",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-05",
+    "by": "claude-routine"
+  }
+}
