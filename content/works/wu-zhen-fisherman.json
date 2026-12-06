@@ -1,0 +1,140 @@
+{
+  "id": "wu-zhen-fisherman",
+  "artist": "wu-zhen",
+  "title": "Fisherman",
+  "date": "c. 1350",
+  "year": 1350,
+  "medium": "Handscroll; ink on paper",
+  "museum": {
+    "name": "Metropolitan Museum of Art (1989.363.33)",
+    "url": "https://www.metmuseum.org/art/collection/search/41468"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Wu_Zhen_-_Fisherman_-_1989.363.33_-_Metropolitan_Museum_of_Art.jpg/1280px-Wu_Zhen_-_Fisherman_-_1989.363.33_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Wu_Zhen_-_Fisherman_-_1989.363.33_-_Metropolitan_Museum_of_Art.jpg/2560px-Wu_Zhen_-_Fisherman_-_1989.363.33_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 790,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Wu Zhen - Fisherman - 1989.363.33 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78854663"
+  },
+  "phase": {
+    "label": "Last years, c. 1350",
+    "source": {
+      "label": "Metropolitan Museum of Art record (via Wikidata): c. 1350",
+      "url": "https://www.wikidata.org/wiki/Q78854663"
+    }
+  },
+  "tags": [
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "Chaves: “Wu Chen's handscroll Fisherman … in the Crawford Collection”",
+        "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting"
+      }
+    },
+    {
+      "id": "three-perfections",
+      "source": {
+        "label": "Chaves: a “fully integrated poem-painting”, with the painter’s own poem calligraphed on the picture",
+        "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Chaves: “the picture itself is painted entirely in shades of black ink”",
+        "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The other class is formed by the smaller broadly sketched pictures, which are more like improvisations or spontaneous records, jotted down with a few touches of the brush. … They are vibrant with tone and atmosphere, intimate and strong, often with a touch of humour in the characterization of the figures, which are mostly placed in a boat.",
+        "lead": "Osvald Sirén, on Wu Zhen’s fisherman scrolls:",
+        "source": {
+          "author": "Osvald Sirén",
+          "title": "A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "1933",
+          "page": "144",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "This pattern is associated with the T'ang-dynasty hermit-poet Chang Chih-ho (ca. 742~ca. 782), who is said to have dubbed himself the Angler-Disciple of Misty Waves and to have fished without baiting his hook … Wu Chen's poem follows closely in the footsteps of Chang's original works on the fisherman theme",
+        "lead": "Jonathan Chaves, on the song form of Wu Zhen’s poem:",
+        "source": {
+          "author": "Jonathan Chaves",
+          "title": "“‘Meaning beyond the Painting’: The Chinese Painter as Poet”, in Words and Images: Chinese Poetry, Calligraphy, and Painting",
+          "publisher": "The Metropolitan Museum of Art / Princeton University Press (Internet Archive scan)",
+          "year": "1991",
+          "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting",
+          "readAt": "https://archive.org/stream/WordsandImagesChinesePoetryCalligraphyandPainting/WordsandImagesChinesePoetryCalligraphyandPainting_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They make us recall some of Daumier’s masterly sketches, though the figures in Wu Chen’s pictures form simply a minor element in the representation of the evening haze over the quiet beaches.",
+        "source": {
+          "author": "Osvald Sirén",
+          "title": "A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "1933",
+          "page": "144",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "West of the village, evening rays linger on red leaves … as the moon rises over yellow reeds on the sandbank. … The fisherman moves his paddle, thinking of home— his pole, lying in its rack, will catch no more fish today.",
+        "lead": "Wu Zhen’s poem on the scroll, in Jonathan Chaves’s translation:",
+        "source": {
+          "author": "Wu Zhen (Wu Chen)",
+          "title": "Poem on Fisherman, translated by Jonathan Chaves in Words and Images",
+          "publisher": "The Metropolitan Museum of Art / Princeton University Press (Internet Archive scan)",
+          "year": "c. 1350 (trans. 1991)",
+          "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting",
+          "readAt": "https://archive.org/stream/WordsandImagesChinesePoetryCalligraphyandPainting/WordsandImagesChinesePoetryCalligraphyandPainting_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 1
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the picture itself is painted entirely in shades of black ink, so that although the leaves and reeds are depicted, we learn their color from the words of the poem. If ever there was ''word-painting,'' this is it!",
+        "source": {
+          "author": "Jonathan Chaves",
+          "title": "“‘Meaning beyond the Painting’: The Chinese Painter as Poet”, in Words and Images: Chinese Poetry, Calligraphy, and Painting",
+          "publisher": "The Metropolitan Museum of Art / Princeton University Press (Internet Archive scan)",
+          "year": "1991",
+          "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting",
+          "readAt": "https://archive.org/stream/WordsandImagesChinesePoetryCalligraphyandPainting/WordsandImagesChinesePoetryCalligraphyandPainting_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

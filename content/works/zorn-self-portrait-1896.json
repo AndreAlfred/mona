@@ -1,0 +1,126 @@
+{
+  "id": "zorn-self-portrait-1896",
+  "artist": "anders-zorn",
+  "title": "Self-Portrait with Model",
+  "date": "1896",
+  "year": 1896,
+  "medium": "Oil on canvas",
+  "dimensions": "118 × 91 cm",
+  "museum": {
+    "name": "Nationalmuseum (NM 1510)",
+    "url": "https://www.wikidata.org/wiki/Q18574202"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Anders_Zorn_-_Self-Portrait_1896.jpg/1280px-Anders_Zorn_-_Self-Portrait_1896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Anders_Zorn_-_Self-Portrait_1896.jpg/2560px-Anders_Zorn_-_Self-Portrait_1896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1559,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Anders Zorn - Self-Portrait 1896.jpg)"
+  },
+  "archive": {
+    "wd": "Q18574202"
+  },
+  "phase": {
+    "label": "Back in Mora, from 1896",
+    "source": {
+      "label": "Wikipedia: “Zorn and his wife Emma moved back to Dalarna in 1896”",
+      "url": "https://en.wikipedia.org/wiki/Midsummer_Dance"
+    }
+  },
+  "tags": [
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Nationalmuseum record (via Wikidata): Self-portrait, 1896",
+        "url": "https://www.wikidata.org/wiki/Q18574202"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Nationalmuseum record (via Wikidata): oil on canvas",
+        "url": "https://www.wikidata.org/wiki/Q18574202"
+      }
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “It was primarily his skill as a portrait painter that gained Zorn international acclaim”",
+        "url": "https://en.wikipedia.org/wiki/Anders_Zorn"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "the artist has let his palette and brush sink down on his knee and gazes out of the canvas with a tired and reflective look. But beneath the tired eyelids there is a tense look of self-criticism and energy, ready to see the deficiencies in the work and to remedy them.",
+        "lead": "Karl Asplund, on the 1896 self-portrait with a model in the background:",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "42",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Zorn was known to use a basic color palette consisting of lead white (flake white), yellow ochre, vermilion, and ivory black. This limited color palette shows tremendous range in terms of color mixing.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Anders Zorn",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Anders_Zorn",
+          "accessed": "2026-12-06",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The distinguished Swedish artist, Zorn, uses but two colors—vermilion and yellow ochre; his two other pigments black and white, being the negation of color.",
+        "lead": "The American painter Birge Harrison, in 1909:",
+        "source": {
+          "author": "Birge Harrison",
+          "title": "Landscape Painting, quoted in Wikipedia: Anders Zorn",
+          "publisher": "Scribner",
+          "year": "1909",
+          "page": "118",
+          "readAt": "https://en.wikipedia.org/wiki/Anders_Zorn",
+          "accessed": "2026-12-06",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It seems to me that these two self-portraits of the same year give us the entire artistic spirit of Zorn, the calm penetration of his eyes and the energy of his figure, and that the two accessory figures, somewhat different in spirit, are there as the attendant genii of his art",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "42",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

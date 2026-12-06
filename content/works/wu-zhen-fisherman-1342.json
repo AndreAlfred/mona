@@ -1,0 +1,123 @@
+{
+  "id": "wu-zhen-fisherman-1342",
+  "artist": "wu-zhen",
+  "title": "Fisherman",
+  "date": "1342",
+  "year": 1342,
+  "dimensions": "176.1 × 95.6 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000276N000000000)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=689&Dept=P"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Wu_Zhen_-_Fisherman.jpg/1280px-Wu_Zhen_-_Fisherman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Wu_Zhen_-_Fisherman.jpg/2560px-Wu_Zhen_-_Fisherman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2222,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Wu Zhen - Fisherman.jpg)"
+  },
+  "archive": {
+    "wd": "Q121366754"
+  },
+  "phase": {
+    "label": "Hermit-fisherman landscapes, 1340s",
+    "source": {
+      "label": "Barnhart: “Wu Chen, as early as 1341, had created similar river landscapes … introduced in the form of a hermit-fisherman”",
+      "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "ai": true
+    },
+    {
+      "id": "shan-shui",
+      "ai": true
+    },
+    {
+      "id": "four-masters-of-yuan",
+      "source": {
+        "label": "Wikipedia: Wu Zhen was one of the Four Masters of the Yuan",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Wikipedia: the Four Masters were “major exponents of the tradition of ‘literati painting’ (wenrenhua)”",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Among the landscapes there are the large finished compositions with a background of high mountains and a foreground of water and tall trees. They are strong and imposing by their designs as well as by the firm and energetic brush-work.",
+        "lead": "Osvald Sirén, on Wu Zhen’s large landscapes:",
+        "source": {
+          "author": "Osvald Sirén",
+          "title": "A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "1933",
+          "page": "144",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The paintings of some of these men, like Kao K‘o-kung, Ni Tsan, and Wu Chen, represent a kind of plein-airism, or at least a movement in this direction.",
+        "source": {
+          "author": "Osvald Sirén",
+          "title": "A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "1933",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Huang Gongwang and Wu Zhen belonged to the earlier generation of artists in the Yuan period and consciously emulated the work of ancient masters, especially the pioneering artists of the Five Dynasties period, such as Dong Yuan and Juran, who rendered landscape in a broad, almost Impressionistic manner, with coarse brushstrokes and wet ink washes.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Four Masters of the Yuan dynasty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty",
+          "accessed": "2026-12-06",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Wu Chen's river landscapes generally focused upon himself, introduced in the form of a hermit-fisherman on the river and described in his autobiographical poems calling attention to his presence.",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Along the Border of Heaven: Sung and Yüan Paintings from the C. C. Wang Family Collection",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection",
+          "readAt": "https://archive.org/stream/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

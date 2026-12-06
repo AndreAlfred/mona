@@ -1,0 +1,122 @@
+{
+  "id": "zorn-omnibus",
+  "artist": "anders-zorn",
+  "title": "Omnibus",
+  "date": "1891",
+  "year": 1891,
+  "medium": "Oil on canvas",
+  "dimensions": "99.5 × 66 cm",
+  "museum": {
+    "name": "Nationalmuseum (NM 6810)",
+    "url": "https://www.wikidata.org/wiki/Q18601560"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Anders_Zorn_Omnibus.jpg/1280px-Anders_Zorn_Omnibus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1815,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Anders Zorn Omnibus.jpg)"
+  },
+  "archive": {
+    "wd": "Q18601560"
+  },
+  "phase": {
+    "label": "Paris years, early 1890s",
+    "source": {
+      "label": "Wikipedia: “During the 1890s in Paris, he spent much time with the Finn Albert Edelfelt”",
+      "url": "https://en.wikipedia.org/wiki/Anders_Zorn"
+    }
+  },
+  "tags": [
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Asplund: “one of the masterpieces of impression, which can be classed with similar pictures by Manet and Degas”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: “an impressionist painting representing contemporary urban life in Paris”",
+        "url": "https://en.wikipedia.org/wiki/Omnibus_(painting)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Nationalmuseum record (via Wikidata): oil on canvas",
+        "url": "https://www.wikidata.org/wiki/Q18601560"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In Omnibus he [concentrates] once more all his great apparatus of impressionist knowledge in order, like a skilful stage-manager, to [illuminate] with the rapidity of lightning a swiftly passing moment of life.",
+        "lead": "Karl Asplund:",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "38",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It is one of the masterpieces of impression, which can be classed with similar pictures by Manet and Degas.",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "38",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "There are two versions of the painting – the first one is exhibited at Nationalmuseum in Stockholm and the second in Isabella Stewart Gardner Museum in Boston.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Omnibus (painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Omnibus_(painting)",
+          "accessed": "2026-12-06",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Omnibus is an impressionist painting representing contemporary urban life in Paris. It depicts 4-5 people sitting in a public trolley. In the foreground there is a young woman with a square box. Behind her, a prostitute can be seen. Both women represent the modern life with its commercial attractions and dangers.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Omnibus (painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Omnibus_(painting)",
+          "accessed": "2026-12-06",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

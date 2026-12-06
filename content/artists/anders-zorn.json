@@ -1,0 +1,116 @@
+{
+  "id": "anders-zorn",
+  "name": "Anders Zorn",
+  "born": 1860,
+  "died": 1920,
+  "active": "1880–1920",
+  "nationality": "Swedish",
+  "period": "fin-de-siecle",
+  "movements": [
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Asplund: with his etchings of 1889 “he joins the band of the impressionists as an etcher”; Omnibus “can be classed with similar pictures by Manet and Degas”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "naturalism",
+      "source": {
+        "label": "Asplund: Our Daily Bread is “akin in conception to the work of an artist such as Bastien Lepage”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "edouard-manet",
+      "name": "Édouard Manet",
+      "source": {
+        "label": "Asplund: Omnibus “can be classed with similar pictures by Manet and Degas”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "edgar-degas",
+      "name": "Edgar Degas",
+      "source": {
+        "label": "Asplund: Omnibus “can be classed with similar pictures by Manet and Degas”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "james-mcneill-whistler",
+      "name": "James McNeill Whistler",
+      "source": {
+        "label": "Laurvik: “No one, not even Whistler, has realized more clearly than he that etching at its best is essentially an impressionistic art”",
+        "url": "https://archive.org/details/printstheirmaker00carr"
+      }
+    },
+    {
+      "id": "rembrandt-van-rijn",
+      "name": "Rembrandt van Rijn",
+      "source": {
+        "label": "Asplund: Zorn’s first etched self-portrait is “a modern equivalent of Rembrandt’s portrait of himself”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    }
+  ],
+  "wikidata": "Q206820",
+  "archive": {
+    "aic": 37424,
+    "cma": [
+      12438
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "without Egron Lundgren I should never have become an artist.",
+      "lead": "Zorn, on the Swedish watercolourist who first inspired him:",
+      "source": {
+        "author": "Anders Zorn",
+        "title": "Remark to Karl Asplund, quoted in Asplund, Anders Zorn: His Life and Work",
+        "publisher": "The Studio, London (Internet Archive scan)",
+        "year": "1921",
+        "url": "https://archive.org/details/anderszornhislif0000karl",
+        "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+        "accessed": "2026-12-06",
+        "tier": 1
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "It is said that even when quite small he used to amuse himself by drawing figures on his slate, and at the age of seven or eight he showed great skill in carving spoons and such things out of wood.",
+      "lead": "Karl Asplund, on Zorn’s Mora childhood:",
+      "source": {
+        "author": "Karl Asplund",
+        "title": "Anders Zorn: His Life and Work",
+        "publisher": "The Studio, London (Internet Archive scan)",
+        "year": "1921",
+        "page": "3",
+        "url": "https://archive.org/details/anderszornhislif0000karl",
+        "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+        "accessed": "2026-12-06",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "It was primarily his skill as a portrait painter that gained Zorn international acclaim, based principally upon his incisive ability to depict the individual character of his model.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Anders Zorn",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Anders_Zorn",
+        "accessed": "2026-12-06",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

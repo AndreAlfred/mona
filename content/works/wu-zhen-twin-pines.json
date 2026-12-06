@@ -1,0 +1,132 @@
+{
+  "id": "wu-zhen-twin-pines",
+  "artist": "wu-zhen",
+  "title": "Twin Pines",
+  "date": "1328",
+  "year": 1328,
+  "dimensions": "180.1 × 111.4 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000869N000000000)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=775&Dept=P"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Wu_Zhen._Twin_Pines._180x111%2C4_cm._1328._National_Palace_Museum%2C_Taipei.jpg/1280px-Wu_Zhen._Twin_Pines._180x111%2C4_cm._1328._National_Palace_Museum%2C_Taipei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1942,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Wu Zhen. Twin Pines. 180x111,4 cm. 1328. National Palace Museum, Taipei.jpg)"
+  },
+  "archive": {
+    "wd": "Q121366748"
+  },
+  "phase": {
+    "label": "Early dated landscapes, late 1320s",
+    "source": {
+      "label": "Sirén: “the wonderful large picture of two gnarled firs on a hilly slope in the Palace Museum … (dated 1329)”",
+      "url": "https://archive.org/details/in.ernet.dli.2015.103952"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "ai": true
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Sirén: executed “with a most sensitive modulation of the ink tones”",
+        "url": "https://archive.org/details/in.ernet.dli.2015.103952"
+      }
+    },
+    {
+      "id": "four-masters-of-yuan",
+      "source": {
+        "label": "Wikipedia: Wu Zhen was one of the Four Masters of the Yuan",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "To this class may also be counted the wonderful large picture of two gnarled firs on a hilly slope in the Palace Museum, which is executed in great detail and with a most sensitive modulation of the ink tones",
+        "lead": "Osvald Sirén, on Wu Zhen’s large finished landscapes:",
+        "source": {
+          "author": "Osvald Sirén",
+          "title": "A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "1933",
+          "page": "144",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Huang Gongwang and Wu Zhen belonged to the earlier generation of artists in the Yuan period and consciously emulated the work of ancient masters, especially the pioneering artists of the Five Dynasties period, such as Dong Yuan and Juran, who rendered landscape in a broad, almost Impressionistic manner, with coarse brushstrokes and wet ink washes.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Four Masters of the Yuan dynasty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty",
+          "accessed": "2026-12-06",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The paintings of some of these men, like Kao K‘o-kung, Ni Tsan, and Wu Chen, represent a kind of plein-airism, or at least a movement in this direction.",
+        "source": {
+          "author": "Osvald Sirén",
+          "title": "A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "1933",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Wu Chen was a complete recluse, a Taoist in the 4th-century style. He painted some landscapes, but chiefly rocks, bamboos, and pine-trees in ink.",
+        "source": {
+          "author": "Arthur Waley",
+          "title": "An Introduction to the Study of Chinese Painting",
+          "publisher": "Ernest Benn, London (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/in.ernet.dli.2015.31219",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.31219/2015.31219.An-Introduction-To-The-Study-Of-Chinese-Painting_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Like many great Chinese artists, he always refused to draw for exalted personages; but a good piece of paper and a brush set before him at the right moment would always secure a picture.",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch (Internet Archive scan)",
+          "year": "1918",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

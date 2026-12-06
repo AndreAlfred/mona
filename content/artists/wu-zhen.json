@@ -1,0 +1,109 @@
+{
+  "id": "wu-zhen",
+  "name": "Wu Zhen",
+  "born": 1280,
+  "died": 1354,
+  "active": "1320s–1354",
+  "nationality": "Chinese",
+  "period": "medieval",
+  "movements": [
+    {
+      "id": "four-masters-of-yuan",
+      "source": {
+        "label": "Wikipedia: one of the Four Masters of the Yuan dynasty",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Wikipedia: the Four Masters were “major exponents of the tradition of ‘literati painting’ (wenrenhua)”",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "ni-zan",
+      "name": "Ni Zan",
+      "source": {
+        "label": "Barnhart: “possibly Ni Tsan borrowed the basic structure and compositional idea from him”",
+        "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection"
+      }
+    },
+    {
+      "id": "zhao-mengfu",
+      "name": "Zhao Mengfu",
+      "source": {
+        "label": "Barnhart compares Wu’s Lofty Virtue Reaching the Sky with Chao Meng-fu’s painting of the same subject",
+        "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection"
+      }
+    },
+    {
+      "id": "shen-zhou",
+      "name": "Shen Zhou",
+      "source": {
+        "label": "Cleveland Museum of Art: Shen Zhou’s colophon on Poetic Feeling in a Thatched Pavilion, “I love the Old Man of the Plum-blossom”",
+        "url": "https://www.clevelandart.org/art/1963.259"
+      }
+    }
+  ],
+  "wikidata": "Q704735",
+  "archive": {
+    "cma": [
+      31504
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I might have taken up vegetable gardening, but taxes are oppressive and the foreigners [the Mongols] would only have confiscated my land.",
+      "lead": "Wu Zhen, on why he lived as a recluse (trans. James Cahill):",
+      "source": {
+        "author": "Wu Zhen (Wu Chen)",
+        "title": "Autobiographical passage, translated by James Cahill, quoted in Richard M. Barnhart, Along the Border of Heaven",
+        "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "14th century (trans. 1983)",
+        "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection",
+        "readAt": "https://archive.org/stream/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection_djvu.txt",
+        "accessed": "2026-12-06",
+        "tier": 1
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He painted, like the rest of these men, to express his genius and distributed his works freely to those who did not ask for them; nor did he, to begin with, meet much appreciation from the picture collectors.",
+      "lead": "Osvald Sirén, on the “Taoist of the Plum-blossoms”:",
+      "source": {
+        "author": "Osvald Sirén",
+        "title": "A History of Early Chinese Painting, vol. II",
+        "publisher": "The Medici Society (Internet Archive scan)",
+        "year": "1933",
+        "page": "143",
+        "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+        "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+        "accessed": "2026-12-06",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Wu Chen originally lived next door to Sheng Mou … whereas no one came near Wu Chen. His wife rather chaffed him about this; to which he replied, Twenty years hence there will be another story to tell.",
+      "lead": "Herbert Giles, translating a Chinese biography:",
+      "source": {
+        "author": "Herbert A. Giles",
+        "title": "An Introduction to the History of Chinese Pictorial Art",
+        "publisher": "Bernard Quaritch (Internet Archive scan)",
+        "year": "1918",
+        "url": "https://archive.org/details/introductiontohi00gileuoft",
+        "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+        "accessed": "2026-12-06",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

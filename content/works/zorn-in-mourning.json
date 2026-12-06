@@ -1,0 +1,102 @@
+{
+  "id": "zorn-in-mourning",
+  "artist": "anders-zorn",
+  "title": "In Mourning (I sorg)",
+  "date": "1880",
+  "year": 1880,
+  "dimensions": "42 × 31 cm",
+  "museum": {
+    "name": "Nationalmuseum (NMB 383)",
+    "url": "https://www.wikidata.org/wiki/Q18574698"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/In_Mourning_%28Anders_Zorn%29_-_Nationalmuseum_-_24325.tif/lossy-page1-1280px-In_Mourning_%28Anders_Zorn%29_-_Nationalmuseum_-_24325.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/In_Mourning_%28Anders_Zorn%29_-_Nationalmuseum_-_24325.tif/lossy-page1-1280px-In_Mourning_%28Anders_Zorn%29_-_Nationalmuseum_-_24325.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1595,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (In Mourning (Anders Zorn) - Nationalmuseum - 24325.tif)"
+  },
+  "archive": {
+    "wd": "Q18574698"
+  },
+  "phase": {
+    "label": "Student years in Stockholm, 1875–80",
+    "source": {
+      "label": "Wikipedia: “From 1875 to 1880, Zorn studied at the Royal Swedish Academy of Arts in Stockholm”",
+      "url": "https://en.wikipedia.org/wiki/Anders_Zorn"
+    }
+  },
+  "tags": [
+    {
+      "id": "watercolour",
+      "source": {
+        "label": "Asplund: from “Zorn’s first period as a water-colour painter (1875-1880)”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Asplund: the youth “was overwhelmed with orders for portraits”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In 1880 he put his name to a little oval portrait, entitled Mourning, of a girl (now in the National Museum in Stockholm). … a beautiful, young, happy girl, her soft features shaded by a mourning veil.",
+        "lead": "Karl Asplund, Zorn’s first biographer:",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "14",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "This picture brought him fame at the Academy’s [exhibition] in the same year, and the twenty-year-old youth was overwhelmed with orders for portraits, which he executed with virtuosity.",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "14",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "From 1875 to 1880, Zorn studied at the Royal Swedish Academy of Arts in Stockholm, where he amazed his teachers with his talent. Members of the Stockholm Society approached him with commissions.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Anders Zorn",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Anders_Zorn",
+          "accessed": "2026-12-06",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

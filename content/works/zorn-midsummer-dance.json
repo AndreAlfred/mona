@@ -1,0 +1,124 @@
+{
+  "id": "zorn-midsummer-dance",
+  "artist": "anders-zorn",
+  "title": "Midsummer Dance (Midsommardans)",
+  "date": "1897",
+  "year": 1897,
+  "medium": "Oil on canvas",
+  "dimensions": "140 × 98 cm",
+  "museum": {
+    "name": "Nationalmuseum (NM 1603)",
+    "url": "https://www.wikidata.org/wiki/Q10585101"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Midsummer_Dance_%28Anders_Zorn%29_-_Nationalmuseum_-_18607.tif/lossy-page1-1280px-Midsummer_Dance_%28Anders_Zorn%29_-_Nationalmuseum_-_18607.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Midsummer_Dance_%28Anders_Zorn%29_-_Nationalmuseum_-_18607.tif/lossy-page1-1280px-Midsummer_Dance_%28Anders_Zorn%29_-_Nationalmuseum_-_18607.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1635,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Midsummer Dance (Anders Zorn) - Nationalmuseum - 18607.tif)"
+  },
+  "archive": {
+    "wd": "Q10585101"
+  },
+  "phase": {
+    "label": "Back in Mora, from 1896",
+    "source": {
+      "label": "Wikipedia: “Zorn and his wife Emma moved back to Dalarna in 1896”",
+      "url": "https://en.wikipedia.org/wiki/Midsummer_Dance"
+    }
+  },
+  "tags": [
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Asplund: it “has gone deepest into the heart of Swedish peasant life”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an 1897 oil on canvas painting”",
+        "url": "https://en.wikipedia.org/wiki/Midsummer_Dance"
+      }
+    },
+    {
+      "id": "nocturne",
+      "source": {
+        "label": "Zorn: “painted in June and part of July after sunset”",
+        "url": "https://en.wikipedia.org/wiki/Midsummer_Dance"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Midsummer Dance is one of the works of art that has gone deepest into the heart of Swedish peasant life.",
+        "lead": "Karl Asplund:",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "47",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "From the mysterious darkness in the doorway of the grey cottage streams forth the music from the peasant-fiddler’s violin. One almost seems to hear the shrill, half melancholy, and monotonous sound of an old dance melody.",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "47",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The traditional Midsummer celebration had diminished in the Dalarna because of the religious revival that has emerged since the mid-19th century. To counteract this, Zorn annually donated a Maypole to Morkarlby.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Midsummer Dance",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Midsummer_Dance",
+          "accessed": "2026-12-06",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This work was painted in June and part of July after sunset and I am pleased to have done it. I had just given Morkarlby a new maypole. … Once it was up, a reel was played and people danced hand-in-hand around the maypole and the yards in an endless snake of youngsters. Then there was dancing in one of the yards until sunrise. This is what my painting portrays.",
+        "lead": "Zorn, on the painting:",
+        "source": {
+          "author": "Anders Zorn",
+          "title": "On Midsummer Dance, quoted in Wikipedia: Midsummer Dance",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Midsummer_Dance",
+          "accessed": "2026-12-06",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "zorn-waltz-etching",
+  "artist": "anders-zorn",
+  "title": "The Waltz",
+  "date": "1891",
+  "year": 1891,
+  "medium": "etching and drypoint",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1937.652"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1937.652/1937.652_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1937.652/1937.652_print.jpg",
+    "width": 602,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 117085
+  },
+  "phase": {
+    "label": "Paris years, early 1890s",
+    "source": {
+      "label": "Wikipedia: “During the 1890s in Paris, he spent much time with the Finn Albert Edelfelt”",
+      "url": "https://en.wikipedia.org/wiki/Anders_Zorn"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching and drypoint",
+        "url": "https://www.clevelandart.org/art/1937.652"
+      }
+    },
+    {
+      "id": "drypoint",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching and drypoint",
+        "url": "https://www.clevelandart.org/art/1937.652"
+      }
+    },
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Asplund: with his etchings of 1889 “he joins the band of the impressionists as an etcher”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "the fine Valse … based on the effective [contrast] between the dusk of the foreground and the dazzling sea of light in the ballroom in the background. Here another of his great artistic interests has also become prominent",
+        "lead": "Karl Asplund, on the etching (Valse):",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "64",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Waltz with its assemblage of swaying figures moving rhythmically through the spacious ball-room, both marvels of discerning observation recorded with an almost clairvoyant magic of line that evoke the kaleidoscopic shimmer and brilliancy of the scenes depicted.",
+        "lead": "J. Nilsen Laurvik, pairing it with Zorn’s etched Omnibus:",
+        "source": {
+          "author": "J. Nilsen Laurvik",
+          "title": "“Anders Zorn — Painter-Etcher”, in Prints and Their Makers, ed. Fitzroy Carrington",
+          "publisher": "The Century Co. (Internet Archive scan)",
+          "year": "1912",
+          "page": "259–265",
+          "url": "https://archive.org/details/printstheirmaker00carr",
+          "readAt": "https://archive.org/stream/printstheirmaker00carr/printstheirmaker00carr_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 3
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He calls etching his diversion, which accounts for the uniformly high quality of this side of his art.",
+        "source": {
+          "author": "J. Nilsen Laurvik",
+          "title": "“Anders Zorn — Painter-Etcher”, in Prints and Their Makers, ed. Fitzroy Carrington",
+          "publisher": "The Century Co. (Internet Archive scan)",
+          "year": "1912",
+          "page": "259–265",
+          "url": "https://archive.org/details/printstheirmaker00carr",
+          "readAt": "https://archive.org/stream/printstheirmaker00carr/printstheirmaker00carr_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 3
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Venus de la Villette and The Waltz, the originals of which I have [unfortunately] not seen. Like the picture just mentioned they have both formed the basis of notable etchings.",
+        "lead": "Asplund notes that the print was made after Zorn’s own painting:",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "36",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}
