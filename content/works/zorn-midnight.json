@@ -1,0 +1,111 @@
+{
+  "id": "zorn-midnight",
+  "artist": "anders-zorn",
+  "title": "Midnight (Midnatt)",
+  "date": "1891",
+  "year": 1891,
+  "medium": "Oil on canvas",
+  "dimensions": "69 × 103 cm",
+  "museum": {
+    "name": "Zorn Collections",
+    "url": "https://www.wikidata.org/wiki/Q10585075"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Midnatt_av_Anders_Zorn_1891.jpg/1280px-Midnatt_av_Anders_Zorn_1891.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 802,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Midnatt av Anders Zorn 1891.jpg)"
+  },
+  "archive": {
+    "wd": "Q10585075"
+  },
+  "phase": {
+    "label": "Summers at Mora, early 1890s",
+    "source": {
+      "label": "Asplund: “The Mora pictures of this year … Midnight”",
+      "url": "https://archive.org/details/anderszornhislif0000karl"
+    }
+  },
+  "tags": [
+    {
+      "id": "nocturne",
+      "source": {
+        "label": "Asplund: “the harmony of the mild twilight atmosphere”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Asplund: “The picture of Lake Siljan, Midnight”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Zorn Collections record (via Wikidata): oil on canvas",
+        "url": "https://www.wikidata.org/wiki/Q10585075"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The picture of Lake Siljan, Midnight, is also rather unique and a work of great value. It does not show the usual noble, discreet colouring of the early years, but a motley touch, though it has the harmony of the mild twilight atmosphere.",
+        "lead": "Karl Asplund:",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "37",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Mr. Zorn's way of painting is flippant and [revolutionary] in the extreme. His so-called pictures don't represent a true standard of art, and I would much rather that you don't go and see them for fear that they will poison your mind.",
+        "lead": "In 1890 the director of Stockholm’s Royal Academy, Count von Rosen, warned students off Zorn’s exhibition (as recalled by one of them, Arvid Nyholm):",
+        "source": {
+          "author": "Arvid Nyholm",
+          "title": "“Anders Zorn: The Artist and the Man”, Fine Arts Journal 31",
+          "publisher": "Fine Arts Journal (JSTOR Early Journal Content, Internet Archive)",
+          "year": "1914",
+          "url": "https://archive.org/details/jstor-25587278",
+          "readAt": "https://archive.org/stream/jstor-25587278/25587278_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 3
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Midnight has a strongly romantic atmosphere, which has not been volatilized during the execution. To a Swede this atmosphere is electrifying with the strength of familiarity, and of course its effect was especially strong on the artist who happened to have returned from foreign parts.",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "37",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

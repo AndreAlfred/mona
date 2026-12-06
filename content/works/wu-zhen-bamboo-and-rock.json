@@ -1,0 +1,136 @@
+{
+  "id": "wu-zhen-bamboo-and-rock",
+  "artist": "wu-zhen",
+  "title": "Bamboo and Rock",
+  "date": "1347",
+  "year": 1347,
+  "dimensions": "90.6 × 42.5 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000278N000000000)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=691&Dept=P"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Wu_Zhen._Stalks_of_Bamboo_by_a_Rock._90%2C6x42%2C5cm.1347._National_Palace_Museum%2C_Taipei1.jpg/1280px-Wu_Zhen._Stalks_of_Bamboo_by_a_Rock._90%2C6x42%2C5cm.1347._National_Palace_Museum%2C_Taipei1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2587,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Wu Zhen. Stalks of Bamboo by a Rock. 90,6x42,5cm.1347. National Palace Museum, Taipei1.jpg)"
+  },
+  "archive": {
+    "wd": "Q123402549"
+  },
+  "phase": {
+    "label": "Late bamboo paintings, 1340s",
+    "source": {
+      "label": "National Palace Museum record (via Wikidata): dated 1347, seven years before Wu’s death",
+      "url": "https://www.wikidata.org/wiki/Q123402549"
+    }
+  },
+  "tags": [
+    {
+      "id": "orchid-and-bamboo",
+      "source": {
+        "label": "Sirén: “The foremost of all these bamboo painters was, however, Wu Chen”",
+        "url": "https://archive.org/details/in.ernet.dli.2015.103952"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Epidendrum and bamboos, as symbols of recluse-scholars flourishing in the wilderness, were first made popular by such recluse-painters as Wu Chen … under the Mongol conquest in the fourteenth century.",
+          "source": {
+            "author": "Wen C. Fong",
+            "title": "“Words and Images in Late Ming and Early Ch‘ing Painting”, in Words and Images",
+            "publisher": "The Metropolitan Museum of Art / Princeton University Press (Internet Archive scan)",
+            "year": "1991",
+            "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting",
+            "readAt": "https://archive.org/stream/WordsandImagesChinesePoetryCalligraphyandPainting/WordsandImagesChinesePoetryCalligraphyandPainting_djvu.txt",
+            "accessed": "2026-12-06",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "ai": true
+    },
+    {
+      "id": "calligraphy",
+      "source": {
+        "label": "Qi Gong: Wu Zhen’s bamboo leaves “are virtually identical to the brushstrokes used in calligraphy”",
+        "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Wu Chen’s bamboo paintings represent mostly single branches or short sections of the plants occasionally combined with a piece of rock. They are simpler in design, more limited and fugitive than the works of the above-mentioned painters, but surpassing them by the spirited rhythm of the brush-work.",
+        "source": {
+          "author": "Osvald Sirén",
+          "title": "A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "1933",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "One of Wu Chen’s biographers says that, while Wen T‘ung concealed his paintings in the bamboos, Wu Chen concealed the bamboos in the paintings",
+        "source": {
+          "author": "Osvald Sirén",
+          "title": "A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "1933",
+          "page": "144",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Their bamboo leaves and tree branches and the outlines and texture-strokes of their mountains and rocks are virtually identical to the brushstrokes used in calligraphy.",
+        "lead": "Qi Gong, on Kʻo Jiusi and Wu Zhen:",
+        "source": {
+          "author": "Qi Gong",
+          "title": "“The Relationships between Poetry, Calligraphy, and Painting”, in Words and Images",
+          "publisher": "The Metropolitan Museum of Art / Princeton University Press (Internet Archive scan)",
+          "year": "1991",
+          "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting",
+          "readAt": "https://archive.org/stream/WordsandImagesChinesePoetryCalligraphyandPainting/WordsandImagesChinesePoetryCalligraphyandPainting_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Branches of Bamboo: An empty cave without a heart — but when the year grows cold its virtue will be known. The sky is bleak, the sun is sinking low, but they are still the same and keep their leaves in frost and snow.",
+        "lead": "One of Wu Zhen’s bamboo inscriptions, in Osvald Sirén’s translation:",
+        "source": {
+          "author": "Wu Zhen (Wu Chen)",
+          "title": "Inscription “Branches of Bamboo”, translated in Osvald Sirén, A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "14th century (trans. 1933)",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 1
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

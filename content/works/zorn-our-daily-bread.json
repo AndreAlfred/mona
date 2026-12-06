@@ -1,0 +1,110 @@
+{
+  "id": "zorn-our-daily-bread",
+  "artist": "anders-zorn",
+  "title": "Our Daily Bread (Vårt dagliga bröd)",
+  "date": "1886",
+  "year": 1886,
+  "medium": "Watercolour on paper",
+  "dimensions": "68 × 102 cm",
+  "museum": {
+    "name": "Nationalmuseum (NMB 184)",
+    "url": "http://collection.nationalmuseum.se/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=24125&viewType=detailView"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Our_Daily_Bread_%28Anders_Zorn%29_-_Nationalmuseum_-_24125.tif/lossy-page1-1280px-Our_Daily_Bread_%28Anders_Zorn%29_-_Nationalmuseum_-_24125.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Our_Daily_Bread_%28Anders_Zorn%29_-_Nationalmuseum_-_24125.tif/lossy-page1-1280px-Our_Daily_Bread_%28Anders_Zorn%29_-_Nationalmuseum_-_24125.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 798,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Our Daily Bread (Anders Zorn) - Nationalmuseum - 24125.tif)"
+  },
+  "archive": {
+    "wd": "Q18547075"
+  },
+  "phase": {
+    "label": "Watercolour years, 1880s",
+    "source": {
+      "label": "Wikipedia: “While his early works were often watercolors, by 1887 he had switched firmly to oils”",
+      "url": "https://en.wikipedia.org/wiki/Anders_Zorn"
+    }
+  },
+  "tags": [
+    {
+      "id": "watercolour",
+      "source": {
+        "label": "Asplund: “the water-colour called Our Daily Bread”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Asplund: “It is a picture of peasant life”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "naturalism",
+      "source": {
+        "label": "Asplund: “akin in conception to the work of an artist such as Bastien Lepage”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The greatest and justly most celebrated work in this sphere is the water-colour called Our Daily Bread … impressive both as a work of art and as a portrait.",
+        "lead": "Karl Asplund, on Zorn’s watercolours:",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "19",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "While his early works were often watercolors, by 1887 he had switched firmly to oils.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Anders Zorn",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Anders_Zorn",
+          "accessed": "2026-12-06",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "But Zorn’s intimacy with his subject, his feeling of affinity with his model (the artist’s mother) … have given the picture a greater sincerity, a solemn feeling for the powers of simple life—work and food—of the same kind as pervades Millet’s deeply serious pictures of peasant life.",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "19–20",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

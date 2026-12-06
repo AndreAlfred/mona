@@ -1,0 +1,127 @@
+{
+  "id": "zorn-artist-and-wife-etching",
+  "artist": "anders-zorn",
+  "title": "The Artist and His Wife",
+  "date": "1890",
+  "year": 1890,
+  "medium": "etching and drypoint",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1937.653"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1937.653/1937.653_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1937.653/1937.653_print.jpg",
+    "width": 634,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 117086
+  },
+  "phase": {
+    "label": "Breakthrough as an etcher, 1889–90",
+    "source": {
+      "label": "Asplund: “The year 1889 is noteworthy in the history of Zorn’s etching”; Zorn and his Wife “from the same year” as The big Brewery (1890)",
+      "url": "https://archive.org/details/anderszornhislif0000karl"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching and drypoint",
+        "url": "https://www.clevelandart.org/art/1937.653"
+      }
+    },
+    {
+      "id": "drypoint",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching and drypoint",
+        "url": "https://www.clevelandart.org/art/1937.653"
+      }
+    },
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Asplund: “the powerful head of the etcher, with the searching gaze towards the mirror”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In the next great etching of an interior from the same year, Zorn and his Wife, he added to the skilful treatment of the light in the room a monumental wealth of composition that is rare among his etchings.",
+        "lead": "Karl Asplund:",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "63",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "But in the vague play of light and shade one’s glance is irresistibly drawn to the [shining] little etching needle, raised in contemplation and ready to make some swift and sure strokes on the plate.",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "64",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "No one, not even [Whistler], has realized more clearly than he that etching at its best is essentially an impressionistic art, to be practised only in the happiest moods, and his finest plates are marvels of swift, stenographic notations that have been scratched upon the copper direct from nature in a white heat of enthusiasm.",
+        "lead": "The critic J. Nilsen Laurvik, in 1912:",
+        "source": {
+          "author": "J. Nilsen Laurvik",
+          "title": "“Anders Zorn — Painter-Etcher”, in Prints and Their Makers, ed. Fitzroy Carrington",
+          "publisher": "The Century Co. (Internet Archive scan)",
+          "year": "1912",
+          "page": "259–265",
+          "url": "https://archive.org/details/printstheirmaker00carr",
+          "readAt": "https://archive.org/stream/printstheirmaker00carr/printstheirmaker00carr_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 3
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Thus have come into being some of his most memorable plates, such as the Renan, and the portrait of himself and his wife, each executed in a few hours of concentrated effort.",
+        "source": {
+          "author": "J. Nilsen Laurvik",
+          "title": "“Anders Zorn — Painter-Etcher”, in Prints and Their Makers, ed. Fitzroy Carrington",
+          "publisher": "The Century Co. (Internet Archive scan)",
+          "year": "1912",
+          "page": "259–265",
+          "url": "https://archive.org/details/printstheirmaker00carr",
+          "readAt": "https://archive.org/stream/printstheirmaker00carr/printstheirmaker00carr_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 3
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

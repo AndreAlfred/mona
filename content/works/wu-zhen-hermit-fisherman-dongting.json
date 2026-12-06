@@ -1,0 +1,124 @@
+{
+  "id": "wu-zhen-hermit-fisherman-dongting",
+  "artist": "wu-zhen",
+  "title": "Hermit Fisherman on Lake Dongting",
+  "date": "before 1354",
+  "year": 1350,
+  "dimensions": "146.4 × 58.6 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000274N000000000)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=687&Dept=P"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Wu_Zhen%2C_Hermit_Fisherman_on_Lake_Dongting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 3000,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Wu Zhen, Hermit Fisherman on Lake Dongting.jpg)"
+  },
+  "archive": {
+    "wd": "Q121412459"
+  },
+  "phase": {
+    "label": "Hermit-fisherman landscapes, 1340s",
+    "source": {
+      "label": "Barnhart: “Wu Chen, as early as 1341, had created similar river landscapes … introduced in the form of a hermit-fisherman”",
+      "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "ai": true
+    },
+    {
+      "id": "shan-shui",
+      "ai": true
+    },
+    {
+      "id": "four-masters-of-yuan",
+      "source": {
+        "label": "Wikipedia: Wu Zhen was one of the Four Masters of the Yuan",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Wikipedia: the Four Masters were “major exponents of the tradition of ‘literati painting’ (wenrenhua)”",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Among the landscapes there are the large finished compositions with a background of high mountains and a foreground of water and tall trees. They are strong and imposing by their designs as well as by the firm and energetic brush-work.",
+        "lead": "Osvald Sirén, on Wu Zhen’s large landscapes:",
+        "source": {
+          "author": "Osvald Sirén",
+          "title": "A History of Early Chinese Painting, vol. II",
+          "publisher": "The Medici Society (Internet Archive scan)",
+          "year": "1933",
+          "page": "144",
+          "url": "https://archive.org/details/in.ernet.dli.2015.103952",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.103952/2015.103952.History-Of-Early-Chinese-Painting-Vol2_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Wu Chen's river landscapes generally focused upon himself, introduced in the form of a hermit-fisherman on the river and described in his autobiographical poems calling attention to his presence.",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Along the Border of Heaven: Sung and Yüan Paintings from the C. C. Wang Family Collection",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection",
+          "readAt": "https://archive.org/stream/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "When fully developed by about 1363, a “Ni Tsan [composition]” consisted of some foreground earthen banks, rocks, and trees, usually with an empty hut or pavilion somewhere among them, a few distant hills, and a stretch of empty water — lake or river. Wu Chen, as early as 1341, had created similar river landscapes …",
+        "lead": "Richard Barnhart, on the river landscape Ni Zan made famous:",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Along the Border of Heaven: Sung and Yüan Paintings from the C. C. Wang Family Collection",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection",
+          "readAt": "https://archive.org/stream/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Wu Chen was a complete recluse, a Taoist in the 4th-century style. He painted some landscapes, but chiefly rocks, bamboos, and pine-trees in ink.",
+        "source": {
+          "author": "Arthur Waley",
+          "title": "An Introduction to the Study of Chinese Painting",
+          "publisher": "Ernest Benn, London (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/in.ernet.dli.2015.31219",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.31219/2015.31219.An-Introduction-To-The-Study-Of-Chinese-Painting_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "zorn-hins-anders",
+  "artist": "anders-zorn",
+  "title": "Hins Anders, the Village Fiddler",
+  "date": "1904",
+  "year": 1904,
+  "medium": "Oil on canvas",
+  "dimensions": "81 × 65 cm",
+  "museum": {
+    "name": "Thiel Gallery",
+    "url": "https://www.wikidata.org/wiki/Q10524271"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Anders_Zorn_-_Hins_Anders_%281904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1536,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Anders Zorn - Hins Anders (1904).jpg)"
+  },
+  "archive": {
+    "wd": "Q10524271"
+  },
+  "phase": {
+    "label": "Mora peasant portraits, 1904",
+    "source": {
+      "label": "Asplund: “The three representatives of this race from the year 1904 are Djos Mats … and Hins Anders, the fiddler”",
+      "url": "https://archive.org/details/anderszornhislif0000karl"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Asplund: one of “three kindred masterpieces in the series of old Dalecarlian peasant types”",
+        "url": "https://archive.org/details/anderszornhislif0000karl"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Thiel Gallery record (via Wikidata): oil on canvas",
+        "url": "https://www.wikidata.org/wiki/Q10524271"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "ai": true
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The third in this series is old Hins Anders, the fiddler, with his dry little smiling face and aquiline nose, bent over his violin; he is dressed in the white and shining sheepskin fur which Zorn’s ambition to paint materials often caused him to [reproduce]. This subject is very well known by the etching.",
+        "lead": "Karl Asplund:",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "49–50",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "After living abroad for several years, Zorn and his wife Emma moved back to Dalarna in 1896. In the following years he made great efforts to preserve the local folk music.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Midsummer Dance",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Midsummer_Dance",
+          "accessed": "2026-12-06",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "And to preserve the traditional dances, the motley-coloured national costumes, and the old peasant music on the fiddle and horns of birch-bark, he worked with a zeal and a success that made him one of the greatest forces in Sweden in the work of collecting material to throw light on the progress of mankind.",
+        "source": {
+          "author": "Karl Asplund",
+          "title": "Anders Zorn: His Life and Work",
+          "publisher": "The Studio, London (Internet Archive scan)",
+          "year": "1921",
+          "page": "9",
+          "url": "https://archive.org/details/anderszornhislif0000karl",
+          "readAt": "https://archive.org/stream/anderszornhislif0000karl/anderszornhislif0000karl_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}

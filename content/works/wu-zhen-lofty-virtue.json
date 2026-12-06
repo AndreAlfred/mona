@@ -1,0 +1,144 @@
+{
+  "id": "wu-zhen-lofty-virtue",
+  "artist": "wu-zhen",
+  "title": "Lofty Virtue Reaching the Sky (Bamboo, Old Tree, and Rock)",
+  "date": "1338",
+  "year": 1338,
+  "medium": "Hanging scroll; ink on silk",
+  "museum": {
+    "name": "Metropolitan Museum of Art (2012.526.1)",
+    "url": "https://www.metmuseum.org/art/collection/search/39547"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wu_Zhen_-_Bamboo%2C_old_tree%2C_and_rock_-_2012.526.1_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2109,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Wu Zhen - Bamboo, old tree, and rock - 2012.526.1 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78871841"
+  },
+  "phase": {
+    "label": "Hermit at Jiaxing, 1330s",
+    "source": {
+      "label": "Barnhart: Lofty Virtue Reaching the Sky, “dated 1338, by Wu Chen”",
+      "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Lee: “Hanging scroll; ink on silk … Signed and dated 1338”",
+        "url": "https://archive.org/details/ChineseLandscape"
+      }
+    },
+    {
+      "id": "orchid-and-bamboo",
+      "source": {
+        "label": "Barnhart: “the genre of tree, bamboo, and rock”",
+        "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection"
+      }
+    },
+    {
+      "id": "three-perfections",
+      "source": {
+        "label": "Barnhart: Wu “inscribed in a bold, running cursive hand … a poem”",
+        "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection"
+      }
+    },
+    {
+      "id": "four-masters-of-yuan",
+      "source": {
+        "label": "Wikipedia: Wu Zhen was one of the Four Masters of the Yuan",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Yuan_dynasty"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His tree and bamboo seem soaked in mist or rain, weighted down with moisture, and his rock looms up in front like a mountain. This suggestion of atmosphere, unusual after Chao Meng-fu, is but one of several indications of Wu Chen's aloof individuality.",
+        "lead": "Richard Barnhart, comparing it with Zhao Mengfu’s version of the subject:",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Along the Border of Heaven: Sung and Yüan Paintings from the C. C. Wang Family Collection",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection",
+          "readAt": "https://archive.org/stream/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "But the brush dominates. It is a conservative brush, … but freer, “untrammeled,” less systematic, and more direct.",
+        "lead": "Sherman Lee, on this painting:",
+        "source": {
+          "author": "Sherman E. Lee",
+          "title": "Chinese Landscape Painting",
+          "publisher": "The Cleveland Museum of Art (Internet Archive scan)",
+          "year": "1954",
+          "url": "https://archive.org/details/ChineseLandscape",
+          "readAt": "https://archive.org/stream/ChineseLandscape/155242-ChineseLandscape_reduced_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "What is most significant about the artist is his insistence on “single-stroke” brush work— abrupt, vigorous, and decidedly masculine.",
+        "source": {
+          "author": "Sherman E. Lee",
+          "title": "Chinese Landscape Painting",
+          "publisher": "The Cleveland Museum of Art (Internet Archive scan)",
+          "year": "1954",
+          "url": "https://archive.org/details/ChineseLandscape",
+          "readAt": "https://archive.org/stream/ChineseLandscape/155242-ChineseLandscape_reduced_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Wu Chen, with the same exuberance he demonstrates in the painting, inscribed in a bold, running cursive hand in the upper-left corner a poem that reveals other interests. In it, he speaks of the lofty virtue of his bamboo touching the clouds …",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Along the Border of Heaven: Sung and Yüan Paintings from the C. C. Wang Family Collection",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection",
+          "readAt": "https://archive.org/stream/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "So [I] have lived by the Changes [the I Ching], practicing frugality, and done what I pleased. Through a harmonious life I have drifted into old age.",
+        "lead": "Wu Zhen on his own life, in James Cahill’s translation:",
+        "source": {
+          "author": "Wu Zhen (Wu Chen)",
+          "title": "Autobiographical passage, translated by James Cahill, quoted in Richard M. Barnhart, Along the Border of Heaven",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "14th century (trans. 1983)",
+          "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection",
+          "readAt": "https://archive.org/stream/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection_djvu.txt",
+          "accessed": "2026-12-06",
+          "tier": 1
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-06",
+    "by": "claude-routine"
+  }
+}
