@@ -1,0 +1,182 @@
+{
+  "id": "sultan-muhammad-court-of-kayumars",
+  "artist": "sultan-muhammad",
+  "title": "The Court of Kayumars, from the Shahnama of Shah Tahmasp",
+  "date": "1523",
+  "year": 1523,
+  "medium": "gouache paint, ink, gold on paper",
+  "dimensions": "345 × 225 mm",
+  "museum": {
+    "name": "The Aga Khan Museum (AKM165)",
+    "url": "https://www.agakhanmuseum.org/collection/artifact/court-of-kayumars-akm165"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Court_of_Gayumars_Persian_miniature.jpg/1280px-Court_of_Gayumars_Persian_miniature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Court_of_Gayumars_Persian_miniature.jpg/2560px-Court_of_Gayumars_Persian_miniature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1652,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Court of Gayumars Persian miniature.jpg)"
+  },
+  "archive": {
+    "wd": "Q64665898"
+  },
+  "phase": {
+    "label": "First director of Shah Tahmasp’s Shahnama, Tabriz, c. 1522–27",
+    "source": {
+      "label": "Canby: three directors, “Sultan Muhammad until about 1527, Mir Musavvir until about 1532, and Aqa Mirak until about 1537”",
+      "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603"
+    }
+  },
+  "tags": [
+    {
+      "id": "shahnameh",
+      "source": {
+        "label": "Canby: The Court of Gayumars, folio 20v of Shah Tahmasp’s Shahnama",
+        "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "No doubt this is the matchless painting, at the beginning of the Houghton [Shahnama], of Gayūmars the first of the legendary kings of Iran who clothed himself and his people in skins, and whom, strangely enough, even the animals revered.",
+          "source": {
+            "author": "Norah M. Titley",
+            "title": "Persian Miniature Painting and its Influence on the Art of Turkey and India",
+            "publisher": "The British Library (Internet Archive scan)",
+            "year": "1983",
+            "url": "https://archive.org/details/titley-n.-1983-persian-miniature-painting_202307",
+            "readAt": "https://archive.org/stream/titley-n.-1983-persian-miniature-painting_202307/Titley%2C%20N.%201983%20PersianMiniaturePainting_djvu.txt",
+            "tier": 2,
+            "accessed": "2026-12-07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "safavid-painting",
+      "source": {
+        "label": "Welch: the picture “epitomizes the synthesis of Timurid and Turkman art”",
+        "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp"
+      }
+    },
+    {
+      "id": "persian-painting",
+      "source": {
+        "label": "Gray: “a work of extraordinary finesse … attributed to the very early 1520s”",
+        "url": "https://archive.org/details/art-arch-timurid-safavid-1986"
+      }
+    },
+    {
+      "id": "opaque-watercolour",
+      "source": {
+        "label": "Wikipedia: “opaque watercolor, ink, and gold on paper”",
+        "url": "https://en.wikipedia.org/wiki/Sultan_Mohammed"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: the Shahnameh of Shah Tahmasp, “one of the most famous illustrated manuscripts of the Shahnameh”",
+        "url": "https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "First comes Ustad Nizam al-Din Sultan Muhammad, the zenith of the age. Among the paintings by him in a [Shah-nama] of the Shah is an illustration of people clothed in leopard skins, such that the hearts of the boldest of painters were grieved and they hung their heads in shame before it.",
+        "lead": "Dust Muhammad, a painter in the same royal workshop, writing in 1544:",
+        "source": {
+          "author": "Dust Muhammad",
+          "title": "Account of Past and Present Painters (preface to the Bahram Mirza album)",
+          "publisher": "translated in L. Binyon, J. V. S. Wilkinson and B. Gray, Persian Miniature Painting, Oxford University Press (Internet Archive scan)",
+          "year": "1544 (trans. 1933)",
+          "url": "https://archive.org/details/yjzc-persian-miniature-painting-by-laurence-binyon-j-v-",
+          "readAt": "https://archive.org/stream/yjzc-persian-miniature-painting-by-laurence-binyon-j-v-/Persian%20Miniature%20Painting%20By%20Laurence%20Binyon%20J%20V%20S%20Wilkinson%20And%20Basil%20Gray%20Art%20Illustrated%20London%201933%20-%20Oxford%20University%20Press_djvu.txt",
+          "tier": 3,
+          "page": "186",
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Lovingly painted over a long period of time, this picture epitomizes the synthesis of Timurid and Turkman art. Its refinement of detail and [psychological] characterization may even surpass Bihzad's",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1972",
+          "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+          "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The excesses of Turkmen painting have been somewhat tamed, and the clouds now streak across the sky more naturalistically. Welch has suggested that the presence of Bihzad at Tahmasp’s court may have exerted a strong influence on Sultan Muhammad, leading to more rational placement of figures in space and a slightly more sober palette.",
+        "source": {
+          "author": "Sheila R. Canby",
+          "title": "The Shahnama of Shah Tahmasp: The Persian Book of Kings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2011",
+          "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603",
+          "readAt": "https://archive.org/stream/the-shahnama-of-shah-tahmasp_202603/The%20Shahnama%20of%20Shah%20Tahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This miniature is indeed a work of extraordinary finesse, and it is to be attributed to the very early 1520s.",
+        "source": {
+          "author": "Basil Gray",
+          "title": "The Arts in the Safavid Period, in The Cambridge History of Iran, vol. 6",
+          "publisher": "Cambridge University Press (Internet Archive scan)",
+          "year": "1986",
+          "url": "https://archive.org/details/art-arch-timurid-safavid-1986",
+          "readAt": "https://archive.org/stream/art-arch-timurid-safavid-1986/Art_Arch_Timurid_Safavid_1986_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Sultan Muhammad's Court of Gayumars is outwardly concerned with the story of Iran's first ruler, but even a glance at it confirms that there is far more beneath. The mountainside teems with visionary beings from the spirit world, perhaps souls awaiting rebirth. This picture must be recognized as one of the world's great mystical works of art.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1972",
+          "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+          "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The first shah, Gayumars, rules over an idyllic world in which man and beast coexist peacefully.",
+        "source": {
+          "author": "Sheila R. Canby",
+          "title": "The Shahnama of Shah Tahmasp: The Persian Book of Kings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2011",
+          "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603",
+          "readAt": "https://archive.org/stream/the-shahnama-of-shah-tahmasp_202603/The%20Shahnama%20of%20Shah%20Tahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

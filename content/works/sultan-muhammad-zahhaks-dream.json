@@ -1,0 +1,158 @@
+{
+  "id": "sultan-muhammad-zahhaks-dream",
+  "artist": "sultan-muhammad",
+  "title": "Zahhak Is Told His Fate, from the Shahnama of Shah Tahmasp",
+  "date": "c. 1524",
+  "year": 1524,
+  "museum": {
+    "name": "Metropolitan Museum of Art (1970.301.4)",
+    "url": "http://shahnama.caret.cam.ac.uk/new/jnama/card/ceillustration:-1648453335"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%22Zahhak_is_Told_His_Fate%22%2C_Folio_29v_from_the_Shahnama_%28Book_of_Kings%29_of_Shah_Tahmasp_MET_DT11224.jpg/1280px-%22Zahhak_is_Told_His_Fate%22%2C_Folio_29v_from_the_Shahnama_%28Book_of_Kings%29_of_Shah_Tahmasp_MET_DT11224.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%22Zahhak_is_Told_His_Fate%22%2C_Folio_29v_from_the_Shahnama_%28Book_of_Kings%29_of_Shah_Tahmasp_MET_DT11224.jpg/2560px-%22Zahhak_is_Told_His_Fate%22%2C_Folio_29v_from_the_Shahnama_%28Book_of_Kings%29_of_Shah_Tahmasp_MET_DT11224.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1796,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (\"Zahhak is Told His Fate\", Folio 29v from the Shahnama (Book of Kings) of Shah Tahmasp MET DT11224.jpg)"
+  },
+  "archive": {
+    "wd": "Q64689662"
+  },
+  "phase": {
+    "label": "First director of Shah Tahmasp’s Shahnama, Tabriz, c. 1522–27",
+    "source": {
+      "label": "Canby: three directors, “Sultan Muhammad until about 1527, Mir Musavvir until about 1532, and Aqa Mirak until about 1537”",
+      "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603"
+    }
+  },
+  "tags": [
+    {
+      "id": "safavid-painting",
+      "source": {
+        "label": "Welch: “the brilliant Tabriz artist striving to beat the Herat master at his own game”",
+        "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "By Sultan Muhammad, this painting reveals the strong impact of Bihzad, the Timurid master who probably came to Tabriz as part of Prince Tahmasp's [entourage]. The logically arranged architecture and people, the minutely brushed, small-scale figures, the naturalistic characterizations, and the restrained palette are all the work of the brilliant Tabriz artist striving to beat the Herat master at his own game.",
+          "source": {
+            "author": "Stuart Cary Welch",
+            "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+            "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+            "year": "1972",
+            "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+            "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+            "tier": 2,
+            "accessed": "2026-12-07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shahnameh",
+      "source": {
+        "label": "Canby: Zahhak Is Told His Fate, folio 29v of Shah Tahmasp’s Shahnama",
+        "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603"
+      }
+    },
+    {
+      "id": "persian-painting",
+      "source": {
+        "label": "Gray: Welch attributed “Zahhak told his fate” to Sultan Muhammad",
+        "url": "https://archive.org/details/art-arch-timurid-safavid-1986"
+      }
+    },
+    {
+      "id": "opaque-watercolour",
+      "source": {
+        "label": "Wikipedia: “opaque watercolor, ink, silver, and gold on paper”",
+        "url": "https://en.wikipedia.org/wiki/Sultan_Mohammed"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is only when one looks closely at such characterizations as the courtiers and the gatekeeper in the right background that Sultan Muhammad's authorship becomes clear.",
+        "lead": "Welch, on how far the painter adopted the Herat manner here:",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1972",
+          "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+          "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "No doubt, in spite of its early position in the manuscript, this miniature must be one of the latest in date",
+        "source": {
+          "author": "Basil Gray",
+          "title": "The Arts in the Safavid Period, in The Cambridge History of Iran, vol. 6",
+          "publisher": "Cambridge University Press (Internet Archive scan)",
+          "year": "1986",
+          "url": "https://archive.org/details/art-arch-timurid-safavid-1986",
+          "readAt": "https://archive.org/stream/art-arch-timurid-safavid-1986/Art_Arch_Timurid_Safavid_1986_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "No doubt it was on the basis of this signed work that Welch attributed to Sultan Muhammad the “Zahhak told his fate” in the Houghton manuscript (fol. 29b). The “Feast” is a far simpler composition, but the figures of courtiers and attendants show the same kind of chain relationship",
+        "lead": "Gray compares it with the Feast of ‘Id that Sultan Muhammad signed in a Divan of Hafiz:",
+        "source": {
+          "author": "Basil Gray",
+          "title": "The Arts in the Safavid Period, in The Cambridge History of Iran, vol. 6",
+          "publisher": "Cambridge University Press (Internet Archive scan)",
+          "year": "1986",
+          "url": "https://archive.org/details/art-arch-timurid-safavid-1986",
+          "readAt": "https://archive.org/stream/art-arch-timurid-safavid-1986/Art_Arch_Timurid_Safavid_1986_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Zahhak summons his magi to explain his nightmare. When one of them tells him that a [yet] unborn youth, Faridun, will claim the throne following Zahhak's murder of his father, Zahhak faints.",
+        "source": {
+          "author": "Sheila R. Canby",
+          "title": "The Shahnama of Shah Tahmasp: The Persian Book of Kings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2011",
+          "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603",
+          "readAt": "https://archive.org/stream/the-shahnama-of-shah-tahmasp_202603/The%20Shahnama%20of%20Shah%20Tahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His hesitant counsellors remain silent until the most fearless of the men reports that the dream is a vision of the end of Zahhāk's reign at the hands of Fereydun, the young man with the mace.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Zahhak",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Zahhak",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-07"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

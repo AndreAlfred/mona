@@ -1,0 +1,35 @@
+{
+  "id": "shahnameh",
+  "kind": "subject",
+  "name": "Shahnameh (Book of Kings)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The Shahnameh, also romanized Shahnama … is a long epic poem written by the Persian poet Ferdowsi between c. 977 and 1010 CE and is the national epic of Greater Iran.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Shahnameh",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Shahnameh",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "A copy of Iran's national epic, the Shah-nameh (Book of Kings) composed by the poet Firdowsi in the tenth century, was practically a part of any Iranian ruler's regalia— usually along with a poem extolling the king himself.",
+      "source": {
+        "author": "Stuart Cary Welch",
+        "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+        "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "1972",
+        "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+        "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-12-07"
+      }
+    }
+  ],
+  "archiveTerm": "Shahnama"
+}

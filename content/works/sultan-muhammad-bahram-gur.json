@@ -1,0 +1,149 @@
+{
+  "id": "sultan-muhammad-bahram-gur",
+  "artist": "sultan-muhammad",
+  "title": "Bahram Gur Hunting Lions, from the Khamsa of Nizami of Shah Tahmasp",
+  "date": "1539–43",
+  "year": 1540,
+  "museum": {
+    "name": "British Library (Or. 2265, fol. 202v)",
+    "url": "https://www.wikidata.org/wiki/Q55198698"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Sultan_Muhammad_-_Bahram_Gur_lion_hunting.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1629,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Sultan Muhammad - Bahram Gur lion hunting.png)"
+  },
+  "archive": {
+    "wd": "Q55198698"
+  },
+  "phase": {
+    "label": "The royal Khamsa of Nizami, Tabriz, 1539–43",
+    "source": {
+      "label": "Gray: the Nizami of 1539–43 “contains two miniatures attributed by ‘signatures’ to Sultan Muhammad”",
+      "url": "https://archive.org/details/art-arch-timurid-safavid-1986"
+    }
+  },
+  "tags": [
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Titley: Bahram Gur hunting lions, Khamsa of Nizami, Or. 2265 (202b)",
+        "url": "https://archive.org/details/titley-n.-1983-persian-miniature-painting_202307"
+      }
+    },
+    {
+      "id": "safavid-painting",
+      "source": {
+        "label": "Titley: Bahram Gur “is wearing the typical royal Safavid turban”",
+        "url": "https://archive.org/details/titley-n.-1983-persian-miniature-painting_202307"
+      }
+    },
+    {
+      "id": "persian-painting",
+      "source": {
+        "label": "Binyon, Wilkinson and Gray: “a superb colourist, a master of the sumptuous style”",
+        "url": "https://archive.org/details/yjzc-persian-miniature-painting-by-laurence-binyon-j-v-"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The painting by Sultan Muhammad of [Bahram Gur] again showing off his marksmanship to the maiden Fitna … demonstrates his ability to use landscape to give height and distance to a composition. [Bahram Gur] himself is the focal point, the central figure to whom all eyes are drawn as he discharges an arrow into the lion and its victim.",
+        "source": {
+          "author": "Norah M. Titley",
+          "title": "Persian Miniature Painting and its Influence on the Art of Turkey and India",
+          "publisher": "The British Library (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/titley-n.-1983-persian-miniature-painting_202307",
+          "readAt": "https://archive.org/stream/titley-n.-1983-persian-miniature-painting_202307/Titley%2C%20N.%201983%20PersianMiniaturePainting_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Few of the [miniatures] appear nearly as advanced as those in the Nizami of 1539—43, which nonetheless contains two miniatures attributed by \"signatures\" to Sultan Muhammad. One of these depicting Bahram Gur hunting is quite comparable with fol. 568 of the Shah-nama, which happens to treat also an exploit of Bahram",
+        "source": {
+          "author": "Basil Gray",
+          "title": "The Arts in the Safavid Period, in The Cambridge History of Iran, vol. 6",
+          "publisher": "Cambridge University Press (Internet Archive scan)",
+          "year": "1986",
+          "url": "https://archive.org/details/art-arch-timurid-safavid-1986",
+          "readAt": "https://archive.org/stream/art-arch-timurid-safavid-1986/Art_Arch_Timurid_Safavid_1986_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Senior artists such as Sultan Muhammad were still important [painters]. The new synthesis found in the Khamseh retains undercurrents of the ecstatic.",
+        "lead": "Welch, on the old master’s place in the Khamsa of 1539–43:",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1972",
+          "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+          "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The hunting scene is a more ordinary composition, enlivened only by the whim of making the bear join in the hunt of the leopard by throwing down a large rock at him; but we remember that Sultan Muhammad was believed to have excelled in drawing the skins of leopards.",
+        "lead": "A cooler view from Basil Gray:",
+        "source": {
+          "author": "Basil Gray",
+          "title": "Persian Painting (Treasures of Asia)",
+          "publisher": "Albert Skira (Internet Archive scan)",
+          "year": "1961",
+          "url": "https://archive.org/details/persian-painting",
+          "readAt": "https://archive.org/stream/persian-painting/Persian%20Painting_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Fitna was so scornful about Bahram Gūr's [marksmanship], saying ‘Practice makes perfect’, that, infuriated, he flung her to the ground and rode over her, ordering his men to kill her.",
+        "source": {
+          "author": "Norah M. Titley",
+          "title": "Persian Miniature Painting and its Influence on the Art of Turkey and India",
+          "publisher": "The British Library (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/titley-n.-1983-persian-miniature-painting_202307",
+          "readAt": "https://archive.org/stream/titley-n.-1983-persian-miniature-painting_202307/Titley%2C%20N.%201983%20PersianMiniaturePainting_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "During one incident, Bahram bragged to Azadeh about his hunting skills and asked her to choose which gazelle he should shoot.",
+        "lead": "In Ferdowsi’s Shahnameh the same story is told of Azadeh:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Bahram V",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Bahram_V",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-07"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

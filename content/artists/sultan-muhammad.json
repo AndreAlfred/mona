@@ -1,0 +1,87 @@
+{
+  "id": "sultan-muhammad",
+  "name": "Sultan Muhammad",
+  "active": "c. 1505–1545",
+  "nationality": "Persian",
+  "period": "late-renaissance",
+  "movements": [
+    {
+      "id": "persian-painting",
+      "source": {
+        "label": "Welch: “Sultan Muhammad, the greatest Safavid artist”",
+        "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp"
+      }
+    },
+    {
+      "id": "safavid-painting",
+      "source": {
+        "label": "Gray: the Tabriz house style was “imposed by the director of the court atelier, Sultan Muhammad”",
+        "url": "https://archive.org/details/art-arch-timurid-safavid-1986"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "reza-abbasi",
+      "name": "Reza Abbasi",
+      "source": {
+        "label": "Qadi Ahmad’s treatise on Safavid painters covers both Ustad Sultan-Muhammad and Aqa Reza",
+        "url": "https://archive.org/details/calligrapherspa321959ahma"
+      }
+    }
+  ],
+  "wikidata": "Q6712884",
+  "archive": {},
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Ustad Sultan-Muhammad … was a native of Tabriz. At the time when Maulana Behzad arrived in … (Persian) 'Iraq from Herat, [Ustad] Sultan-Muhammad was in the library of the late Shah Tahmasp and was engaged in teaching that Khusrau of the Four Climes who took exercise … under his guidance in the pictorial art. Better than the others, Ustad Sultan-Muhammad pictured the deportment (ravish) of the Qizil-bash.",
+      "lead": "Qadi Ahmad, a Safavid chronicler, in his treatise on calligraphers and painters (c. 1596–1606):",
+      "source": {
+        "author": "Qadi Ahmad",
+        "title": "Calligraphers and Painters (Gulistan-i hunar)",
+        "publisher": "translated by V. Minorsky, Freer Gallery of Art Occasional Papers (Internet Archive scan)",
+        "year": "c. 1596–1606 (trans. 1959)",
+        "page": "180–181",
+        "url": "https://archive.org/details/calligrapherspa321959ahma",
+        "readAt": "https://archive.org/stream/calligrapherspa321959ahma/calligrapherspa321959ahma_djvu.txt",
+        "tier": 3,
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The Shah was the pupil of the celebrated artist Sultan Mohammad. From his youth, he had shown great interest in painting, and artists like Behzād and Sultan Mohammad, who were at the top of their profession, used to work in the royal library.",
+      "lead": "Eskandar Beg Monshi, court historian to Shah ‘Abbas, on Shah Tahmasp:",
+      "source": {
+        "author": "Eskandar Beg Monshi",
+        "title": "History of Shah ‘Abbas the Great (Tārīk-e ‘Ālamārā-ye ‘Abbāsī)",
+        "publisher": "translated by Roger M. Savory, Westview Press (Internet Archive scan)",
+        "year": "c. 1616–29 (trans. 1978)",
+        "url": "https://archive.org/details/monshi-shah-abbas-english",
+        "readAt": "https://archive.org/stream/monshi-shah-abbas-english/Monshi_Shah-Abbas_English_djvu.txt",
+        "tier": 3,
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In this instance Sultan Muhammad, the greatest Safavid artist, may well have held the appointment, for his personality is stamped upon the earliest pictures in the book, many of which he painted or designed.",
+      "lead": "Welch, on who directed the painting of Shah Tahmasp’s Shahnama:",
+      "source": {
+        "author": "Stuart Cary Welch",
+        "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+        "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "1972",
+        "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+        "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-12-07"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

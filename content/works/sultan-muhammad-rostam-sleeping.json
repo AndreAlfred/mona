@@ -1,0 +1,164 @@
+{
+  "id": "sultan-muhammad-rostam-sleeping",
+  "artist": "sultan-muhammad",
+  "title": "Rostam Sleeping while Rakhsh Fights a Lion",
+  "date": "1518",
+  "year": 1518,
+  "medium": "ink, watercolor paint, gold on paper",
+  "dimensions": "31.8 × 20.8 cm",
+  "museum": {
+    "name": "British Museum (1948,1211,0.23)",
+    "url": "https://www.britishmuseum.org/collection/object/W_1948-1211-0-23"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sleeping_Rustam.jpg/1280px-Sleeping_Rustam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1804,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Sleeping Rustam.jpg)"
+  },
+  "archive": {
+    "wd": "Q62512815"
+  },
+  "phase": {
+    "label": "Tabriz under Shah Isma‘il, c. 1515–22",
+    "source": {
+      "label": "Welch: “the high point in the early development of his leading artist, Sultan Muhammad”",
+      "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp"
+    }
+  },
+  "tags": [
+    {
+      "id": "safavid-painting",
+      "source": {
+        "label": "Titley: “a forerunner of the early miniatures in the Houghton Shahnama”",
+        "url": "https://archive.org/details/titley-n.-1983-persian-miniature-painting_202307"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The famous Rustam painting (British Museum 1948—12—11—023) …, the work of a master, is a forerunner of the early miniatures in the Houghton [Shahnama]. The delicate colours, rocks ornamented by faces, the tactile quality of the tigerskin, trees blown by the wind, blue clouds against the gold of the sky, all re-emerge in the 1520s.",
+          "source": {
+            "author": "Norah M. Titley",
+            "title": "Persian Miniature Painting and its Influence on the Art of Turkey and India",
+            "publisher": "The British Library (Internet Archive scan)",
+            "year": "1983",
+            "url": "https://archive.org/details/titley-n.-1983-persian-miniature-painting_202307",
+            "readAt": "https://archive.org/stream/titley-n.-1983-persian-miniature-painting_202307/Titley%2C%20N.%201983%20PersianMiniaturePainting_djvu.txt",
+            "tier": 2,
+            "accessed": "2026-12-07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shahnameh",
+      "source": {
+        "label": "Welch: “an unfinished Shah-nameh miniature in the British Museum, Sleeping Rustam”",
+        "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp"
+      }
+    },
+    {
+      "id": "persian-painting",
+      "source": {
+        "label": "Welch: “Sleeping Rustam, by Sultan Muhammad, early 16th century”",
+        "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This painting is the direct equivalent of the visionary side of Shah Isma'il's personality, the aspect also represented by his ecstatic poetry. It can also be seen as the high point in the early development of his leading artist, Sultan Muhammad",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1972",
+          "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+          "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Sheila R. Canby writes that around 1515, he was perfecting scenes of “man and animal inhabiting a natural world of roaring winds, lush and frenzied vegetation and rocks resembling grotesque faces”, of which his painting “Rustam Sleeping while Rakhsh Fights a Lion” from an unfinished Shahnameh is an example.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sultan Mohammed",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Sultan_Mohammed",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Most likely the work of Sultan Muhammad, a Tabriz artist who had started his career at the Aq Quyunlu Turkmen court, the illustrations are a continuation of the late fifteenth-century royal Turkmen style, which is characterized by the minute scale of its elements, the massing and overlapping of figures or landscape features, the intensity and beauty of its palette, and occasional spatial anomalies.",
+        "lead": "Canby, on the three known pages of an abandoned royal Shahnama:",
+        "source": {
+          "author": "Sheila R. Canby",
+          "title": "The Shahnama of Shah Tahmasp: The Persian Book of Kings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2011",
+          "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603",
+          "readAt": "https://archive.org/stream/the-shahnama-of-shah-tahmasp_202603/The%20Shahnama%20of%20Shah%20Tahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A famous unfinished miniature showing Rostam asleep, while his horse Rakhsh fights off a lion, was probably made for the manuscript, but was never finished and bound in, perhaps because its vigorous Tabriz style did not please Tahmasp.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shahnameh of Shah Tahmasp",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Note, too, the witty characterization of the sleeping hero, irritable at having his rest interrupted. And the hero's steed: only a very great master could have painted this fiery-eyed Rakhsh, with his electrically charged mane, and only a draughtsman of total authority could have made us feel the crunch of the lion's jaw on Rakhsh's fetlock.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1972",
+          "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+          "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Many of Rustam’s adventures took place during the reign of Kay Kā'ūs, some of the most famous being the seven trials that Rustam had to undergo to rescue the foolish king who had been captured and blinded by the demons of Mazandaran. In the first trial Rustam slept while Rakhsh killed a marauding lion",
+        "source": {
+          "author": "Norah M. Titley",
+          "title": "Persian Miniature Painting and its Influence on the Art of Turkey and India",
+          "publisher": "The British Library (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/titley-n.-1983-persian-miniature-painting_202307",
+          "readAt": "https://archive.org/stream/titley-n.-1983-persian-miniature-painting_202307/Titley%2C%20N.%201983%20PersianMiniaturePainting_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

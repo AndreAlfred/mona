@@ -1,0 +1,36 @@
+{
+  "id": "safavid-painting",
+  "kind": "style",
+  "name": "Safavid painting",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Under the Safavids, the arts of the book, especially Persian miniature painting, constituted the essential driving force of the arts.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Safavid art",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Safavid_art",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The result of the fusion of the Turkman and Herat styles, of the work of the finest artists, was an explosion of supremely decorative and romantic painting with composition, line and colour complementing the wordplay, nuances and vivid descriptive narrative of the epics and romantic poems they illustrate",
+      "lead": "Titley, on Tabriz painting of the 1520s:",
+      "source": {
+        "author": "Norah M. Titley",
+        "title": "Persian Miniature Painting and its Influence on the Art of Turkey and India",
+        "publisher": "The British Library (Internet Archive scan)",
+        "year": "1983",
+        "url": "https://archive.org/details/titley-n.-1983-persian-miniature-painting_202307",
+        "readAt": "https://archive.org/stream/titley-n.-1983-persian-miniature-painting_202307/Titley%2C%20N.%201983%20PersianMiniaturePainting_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-12-07"
+      }
+    }
+  ],
+  "archiveTerm": "Safavid"
+}

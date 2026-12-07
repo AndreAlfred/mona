@@ -1,0 +1,121 @@
+{
+  "id": "sultan-muhammad-qaran-barman",
+  "artist": "sultan-muhammad",
+  "title": "Qaran Unhorses Barman, from the Shahnama of Shah Tahmasp",
+  "date": "c. 1523–35",
+  "year": 1530,
+  "museum": {
+    "name": "The Sarikhani Collection (I.MS.4025)",
+    "url": "http://shahnama.caret.cam.ac.uk/new/jnama/card/ceillustration:1688815557"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Qaran_Unhorses_Barman%2C_a_folio_from_the_Shahnameh_of_Shah_Tahmasp%2C_Tabriz%2C_about_1523_%E2%80%93_35._The_Sarikhani_Collection%2C_I.MS.4025.jpeg/1280px-Qaran_Unhorses_Barman%2C_a_folio_from_the_Shahnameh_of_Shah_Tahmasp%2C_Tabriz%2C_about_1523_%E2%80%93_35._The_Sarikhani_Collection%2C_I.MS.4025.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Qaran_Unhorses_Barman%2C_a_folio_from_the_Shahnameh_of_Shah_Tahmasp%2C_Tabriz%2C_about_1523_%E2%80%93_35._The_Sarikhani_Collection%2C_I.MS.4025.jpeg/2560px-Qaran_Unhorses_Barman%2C_a_folio_from_the_Shahnameh_of_Shah_Tahmasp%2C_Tabriz%2C_about_1523_%E2%80%93_35._The_Sarikhani_Collection%2C_I.MS.4025.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1808,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Qaran Unhorses Barman, a folio from the Shahnameh of Shah Tahmasp, Tabriz, about 1523 – 35. The Sarikhani Collection, I.MS.4025.jpeg)"
+  },
+  "archive": {
+    "wd": "Q64690773"
+  },
+  "phase": {
+    "label": "Last pages for Shah Tahmasp’s Shahnama, with Mir Sayyid ‘Ali",
+    "source": {
+      "label": "Welch: “the last picture in the sequence of the manuscript that can be assigned to Sultan Muhammad”",
+      "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp"
+    }
+  },
+  "tags": [
+    {
+      "id": "shahnameh",
+      "source": {
+        "label": "Canby: Qaran Slays Barman, folio 102v, “Attributed to Sultan Muhammad assisted by Mir Sayyid ‘Ali”",
+        "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603"
+      }
+    },
+    {
+      "id": "safavid-painting",
+      "source": {
+        "label": "Welch: painted with Mir Sayyid Ali, “one of the masters of the second generation”",
+        "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp"
+      }
+    },
+    {
+      "id": "persian-painting",
+      "source": {
+        "label": "Wikidata: folio by Sultan Muhammad and Mir Sayyid Ali, Sarikhani Collection",
+        "url": "https://www.wikidata.org/wiki/Q64690773"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This battle scene, with its eerie nocturnal palette, is the last picture in the [sequence] of the manuscript that can be assigned to Sultan Muhammad, and it would seem that he was assisted in coloring it by a younger artist, Mir Sayyid Ali … While Sultan Muhammad invariably gave his characters life, the younger man … painted people and animals as still life.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1972",
+          "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+          "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Although Shah Tahmasp's enthusiasm for book painting eventually waned, the impact of his [Shahnama] and the artists who illustrated it reverberated throughout the sixteenth century, both in Iran and in Mughal India, where artists from [Tahmasp’s] court [founded] the royal school of painting and forged the new Mughal style.",
+        "lead": "Canby, on what became of Shah Tahmasp’s painters:",
+        "source": {
+          "author": "Sheila R. Canby",
+          "title": "The Shahnama of Shah Tahmasp: The Persian Book of Kings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2011",
+          "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603",
+          "readAt": "https://archive.org/stream/the-shahnama-of-shah-tahmasp_202603/The%20Shahnama%20of%20Shah%20Tahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Three Turanians are driven from the field. Their dress, like the Iranians' is up to date: they wear the headgear of the Safavids' contemporary enemy, the Ottoman Turks.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "A King’s Book of Kings: The Shah-nameh of Shah Tahmasp",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1972",
+          "url": "https://archive.org/details/AKingsBookofKingsTheShahnamehofShahTahmasp",
+          "readAt": "https://archive.org/stream/AKingsBookofKingsTheShahnamehofShahTahmasp/AKingsBookofKingsTheShahnamehofShahTahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "However, they encounter Barman, the murderer of Qubad. Qaran gives chase until he spears the Turanian and beheads him.",
+        "source": {
+          "author": "Sheila R. Canby",
+          "title": "The Shahnama of Shah Tahmasp: The Persian Book of Kings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2011",
+          "url": "https://archive.org/details/the-shahnama-of-shah-tahmasp_202603",
+          "readAt": "https://archive.org/stream/the-shahnama-of-shah-tahmasp_202603/The%20Shahnama%20of%20Shah%20Tahmasp_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-07"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}
