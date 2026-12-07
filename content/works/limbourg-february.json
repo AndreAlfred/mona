@@ -1,0 +1,183 @@
+{
+  "id": "limbourg-february",
+  "artist": "limbourg-brothers",
+  "title": "February (Février)",
+  "date": "1410",
+  "year": 1410,
+  "medium": "vellum",
+  "dimensions": "29 × 21 cm",
+  "museum": {
+    "name": "Condé Museum (Ms.65, f.2v)",
+    "url": "https://www.wikidata.org/wiki/Q5856992"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_f%C3%A9vrier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1997,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Les Très Riches Heures du duc de Berry février.jpg)"
+  },
+  "archive": {
+    "wd": "Q5856992"
+  },
+  "phase": {
+    "label": "Très Riches Heures calendar, c. 1411–1416",
+    "source": {
+      "label": "Wikipedia: February is “attributed to Paul Limbourg, or the ‘Rustic painter’”",
+      "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Fry: “we have a vivid snow scene”",
+        "url": "https://archive.org/details/flemishartcritic00fryr"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "There is nothing elsewhere in the history of art quite like this sudden leap into the unexplored world of natural appearance",
+          "source": {
+            "author": "Roger Fry",
+            "title": "French, Flemish and British Art (lecture of 1927)",
+            "publisher": "Chatto & Windus (Internet Archive scan)",
+            "year": "1951",
+            "url": "https://archive.org/details/dli.ernet.234229",
+            "readAt": "https://archive.org/stream/dli.ernet.234229/234229-French%2C%20Flemish%20And%20British%20Art%20%281951%29_djvu.txt",
+            "accessed": "2026-12-07",
+            "tier": 3,
+            "page": "106"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labours-of-the-months",
+      "source": {
+        "label": "Wikipedia: “The most famous cycle is that painted … by the Limbourg brothers in Très Riches Heures”",
+        "url": "https://en.wikipedia.org/wiki/Labours_of_the_Months"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: scenes of “everyday peasant life … most famously the Très Riches Heures”",
+        "url": "https://en.wikipedia.org/wiki/Genre_painting"
+      }
+    },
+    {
+      "id": "book-of-hours",
+      "source": {
+        "label": "Wikipedia: the Très Riches Heures “is a book of hours”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: “one of the most lavish late medieval illuminated manuscripts”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In the miniature of February Paul of Limburg assembled all the peculiarities of winter: peasants … warming themselves before the hearth, the wash drying, crows on the snow, the sheepfold and beehives, the barrels and the cart, and the wintry landscape in the background with the tranquil village and the solitary house on the hill.",
+        "source": {
+          "author": "Johan Huizinga",
+          "title": "The Waning of the Middle Ages (trans. F. Hopman)",
+          "publisher": "Edward Arnold (Internet Archive scan)",
+          "year": "1924",
+          "url": "https://archive.org/details/in.ernet.dli.2015.100122",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.100122/2015.100122.The-Waning-Of-The-Middle-Ages_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "294–95"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The charming snow-scene was evidently studied with care and in detail from nature by another artist.",
+        "lead": "Martin Conway, separating the hands at work in the calendar:",
+        "source": {
+          "author": "Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "39"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "he finds himself able to treat a number of motives which painting had hitherto never attacked—the aspects of the countryside at all seasons—we have a vivid snow scene—and at all hours",
+        "lead": "Roger Fry, on Pol de Limbourg:",
+        "source": {
+          "author": "Roger Fry",
+          "title": "Flemish Art: A Critical Survey",
+          "publisher": "Chatto & Windus (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/flemishartcritic00fryr",
+          "readAt": "https://archive.org/stream/flemishartcritic00fryr/flemishartcritic00fryr_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 3,
+          "page": "11"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "January and February were typically shown as snowy, as is February in the famous cycle of the Les Très Riches Heures du duc de Berry, illustrated 1412–1416.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Winter landscapes in Western art",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Winter_landscapes_in_Western_art",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Medieval illuminated manuscripts often illustrated scenes of everyday peasant life, especially in the Labours of the Months in the calendar section of books of hours, most famously the Très Riches Heures du Duc de Berry.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Genre painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Genre_painting",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Catering to American sensibilities of the time, the magazine censored one of the images by retouching the genitals of the peasant in the February scene.",
+        "lead": "When Life magazine reproduced the calendar in 1948:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

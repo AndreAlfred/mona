@@ -1,0 +1,35 @@
+{
+  "id": "book-of-hours",
+  "kind": "material",
+  "name": "Book of hours",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Books of hours (Latin: horae) are Christian prayer books, which were used to pray the canonical hours. The use of a book of hours was especially popular in the Middle Ages, and as a result, they are the most common type of surviving medieval illuminated manuscript.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Book of hours",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Book_of_hours",
+        "accessed": "2026-12-07",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Books of Hours, in particular, were produced in vast numbers, not only to the order of wealthy patrons, but also for booksellers to add to their stock and sell to any chance customer.",
+      "source": {
+        "author": "J. A. Herbert",
+        "title": "Illuminated Manuscripts",
+        "publisher": "Methuen (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/illuminatedmanus00herbrich",
+        "readAt": "https://archive.org/stream/illuminatedmanus00herbrich/illuminatedmanus00herbrich_djvu.txt",
+        "accessed": "2026-12-07",
+        "tier": 2
+      }
+    }
+  ],
+  "archiveTerm": "book of hours"
+}

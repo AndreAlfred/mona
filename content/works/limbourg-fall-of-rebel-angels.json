@@ -1,0 +1,156 @@
+{
+  "id": "limbourg-fall-of-rebel-angels",
+  "artist": "limbourg-brothers",
+  "title": "The Fall of the Rebel Angels (La Chute des anges rebelles)",
+  "date": "1411",
+  "year": 1411,
+  "medium": "vellum",
+  "dimensions": "29 × 21 cm",
+  "museum": {
+    "name": "Condé Museum (Ms.65, f.64v)",
+    "url": "https://www.wikidata.org/wiki/Q16941214"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_chute_des_anges_rebelles_-_Google_Art_Project.jpg/1280px-Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_chute_des_anges_rebelles_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_chute_des_anges_rebelles_-_Google_Art_Project.jpg/2560px-Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_chute_des_anges_rebelles_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1522,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Frères Limbourg - Très Riches Heures du duc de Berry - chute des anges rebelles - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q16941214"
+  },
+  "phase": {
+    "label": "Très Riches Heures, inserted full-page leaf, c. 1411–1416",
+    "source": {
+      "label": "Wikipedia: Meiss argued the single inserted leaves (Anatomical Man, Fall, Meeting of the Magi, Rebel Angels…) were not originally designed for the book",
+      "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+    }
+  },
+  "tags": [
+    {
+      "id": "ultramarine",
+      "source": {
+        "label": "Wikipedia: the “rich lapis lazuli blues” of the Très Riches Heures",
+        "url": "https://en.wikipedia.org/wiki/1400%E2%80%931500_in_European_fashion"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "the blue colour achievable by dyeing with woad (and less frequently indigo) could not match the characteristic rich lapis lazuli blues depicted in contemporary illuminated manuscripts such as the Très Riches Heures du duc de Berry.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "1400–1500 in European fashion",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/1400%E2%80%931500_in_European_fashion",
+            "accessed": "2026-12-07",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "opaque-watercolour",
+      "source": {
+        "label": "Wikipedia: colours “moistened with water and thickened with either gum Arabic or tragacanth gum”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "book-of-hours",
+      "source": {
+        "label": "Wikipedia: the Très Riches Heures “is a book of hours”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: “one of the most lavish late medieval illuminated manuscripts”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: “created in the late artistic phase of the International Gothic style”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This section begins with the “Fall of the Angels”, which bears a lot of similarity to a panel painting by a Sienese painter dating from 1340 to 1348, now at the Louvre … The Limbourgs may have known this work.",
+        "lead": "Opening the Penitential Psalms:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Masterly artists in every way, it is as colourists above all that the Limbourg brothers show their consummate powers.",
+        "source": {
+          "author": "J. A. Herbert",
+          "title": "Illuminated Manuscripts",
+          "publisher": "Methuen (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/illuminatedmanus00herbrich",
+          "readAt": "https://archive.org/stream/illuminatedmanus00herbrich/illuminatedmanus00herbrich_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Master of the Rebel Angels had an influence on Limbourg brothers for the illuminated manuscript Les Très Riches Heures du Duc de Berry (around 1410).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Master of the Rebel Angels",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Master_of_the_Rebel_Angels",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A careful hunt might show other correspondencies, but these are enough to prove Pol's presence as a student on the banks of Arno.",
+        "lead": "Martin Conway, on the Limbourgs’ Italian borrowings:",
+        "source": {
+          "author": "Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "38"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "ai",
+        "text": "God sits enthroned among the loyal angels, their rows of stalls left half empty, while Lucifer and his followers tumble from heaven into fire. As the opening image of the Penitential Psalms, it set pride and its punishment before the reader at the start of the prayers of repentance."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

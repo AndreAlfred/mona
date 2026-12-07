@@ -1,0 +1,93 @@
+{
+  "id": "limbourg-brothers",
+  "name": "Limbourg brothers",
+  "died": 1416,
+  "active": "c. 1402–1416",
+  "nationality": "Netherlandish (from Nijmegen)",
+  "period": "medieval",
+  "movements": [
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: active in France and Burgundy, “working in the International Gothic style”",
+        "url": "https://en.wikipedia.org/wiki/Limbourg_brothers"
+      }
+    },
+    {
+      "id": "early-netherlandish",
+      "source": {
+        "label": "Wikipedia: the Très Riches Heures “perhaps marks both the beginning and a highpoint of Netherlandish illumination”",
+        "url": "https://en.wikipedia.org/wiki/Early_Netherlandish_painting"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "jan-van-eyck",
+      "name": "Jan van Eyck",
+      "source": {
+        "label": "Wikipedia: “Van Eyck was almost certainly influenced by the Labours of the Months landscapes the Limbourg brothers painted”",
+        "url": "https://en.wikipedia.org/wiki/Early_Netherlandish_painting"
+      }
+    },
+    {
+      "id": "pieter-bruegel-the-elder",
+      "name": "Pieter Bruegel the Elder",
+      "source": {
+        "label": "Wikipedia: Simon Bening’s month cycles “link the Limbourgs with the landscape paintings of Pieter Bruegel the Elder”",
+        "url": "https://en.wikipedia.org/wiki/Labours_of_the_Months"
+      }
+    }
+  ],
+  "wikidata": "Q217816",
+  "archive": {},
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Very little is known as to Pol and his brothers, beyond the fact that for the last few years of the Duke of Berry's life they were salaried members of his household.",
+      "source": {
+        "author": "J. A. Herbert",
+        "title": "Illuminated Manuscripts",
+        "publisher": "Methuen (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/illuminatedmanus00herbrich",
+        "readAt": "https://archive.org/stream/illuminatedmanus00herbrich/illuminatedmanus00herbrich_djvu.txt",
+        "accessed": "2026-12-07",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In the first half of 1416, Jean de Berry and the three Limbourg brothers – all not yet 30 years old – died, possibly of the plague, leaving the Très Riches Heures unfinished.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Limbourg brothers",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Limbourg_brothers",
+        "accessed": "2026-12-07",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Pol de Limbourg was a marvellous transcriber of nature but very little of an artist in the proper sense of the word",
+      "lead": "Roger Fry, provocatively, in 1927:",
+      "source": {
+        "author": "Roger Fry",
+        "title": "Flemish Art: A Critical Survey",
+        "publisher": "Chatto & Windus (Internet Archive scan)",
+        "year": "1927",
+        "url": "https://archive.org/details/flemishartcritic00fryr",
+        "readAt": "https://archive.org/stream/flemishartcritic00fryr/flemishartcritic00fryr_djvu.txt",
+        "accessed": "2026-12-07",
+        "tier": 3,
+        "page": "12"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

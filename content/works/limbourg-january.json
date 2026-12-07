@@ -1,0 +1,179 @@
+{
+  "id": "limbourg-january",
+  "artist": "limbourg-brothers",
+  "title": "January (Janvier)",
+  "date": "1410",
+  "year": 1410,
+  "medium": "vellum",
+  "dimensions": "29 × 21 cm",
+  "museum": {
+    "name": "Condé Museum (Ms.65, f.1v)",
+    "url": "https://www.photo.rmn.fr/Package/2C6NU09TF4DL"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg/1280px-Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1856,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Les Très Riches Heures du duc de Berry Janvier.jpg)"
+  },
+  "archive": {
+    "wd": "Q16941150"
+  },
+  "phase": {
+    "label": "Très Riches Heures calendar, c. 1411–1416",
+    "source": {
+      "label": "Wikipedia: by 1411 the Limbourgs were in Berry’s household; their work on the Très Riches Heures ran from about 1412 to their deaths in 1416",
+      "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Herbert: “the Duke himself is represented in the January picture”",
+        "url": "https://archive.org/details/illuminatedmanus00herbrich"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Moreover, the Duke himself is represented in the January picture, sitting in state at a banquet … while groups of fashionably dressed courtiers stand about.",
+          "source": {
+            "author": "J. A. Herbert",
+            "title": "Illuminated Manuscripts",
+            "publisher": "Methuen (Internet Archive scan)",
+            "year": "1911",
+            "url": "https://archive.org/details/illuminatedmanus00herbrich",
+            "readAt": "https://archive.org/stream/illuminatedmanus00herbrich/illuminatedmanus00herbrich_djvu.txt",
+            "accessed": "2026-12-07",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "labours-of-the-months",
+      "source": {
+        "label": "Wikipedia: in a typical Labours cycle, “January - Feasting”",
+        "url": "https://en.wikipedia.org/wiki/Labours_of_the_Months"
+      }
+    },
+    {
+      "id": "book-of-hours",
+      "source": {
+        "label": "Wikipedia: the Très Riches Heures “is a book of hours”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: “one of the most lavish late medieval illuminated manuscripts”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: “created in the late artistic phase of the International Gothic style”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "January is the largest miniature in the calendar and includes the Duke of Berry at a New Year’s Day feast",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The de Limbourg interior within which the Duke of Berry takes his New Year's feast is a far less excellent painting, though very decorative.",
+        "lead": "Martin Conway, comparing it with the interiors of the Turin–Milan Hours:",
+        "source": {
+          "author": "Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "48"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "John, Duke of Berry, son and brother of French kings, was the most extravagant commissioner of manuscripts, and the main employer of the Limbourg Brothers",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "International Gothic",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/International_Gothic",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Très Riches Heures du Duc de Berry (illustrated right) was designed for the personal use of John, Duke of Berry (d. 1416), French prince and magnate, and was unusually large, allowing all the typical elements to be used in many months.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Labours of the Months",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Labours_of_the_Months",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The three brothers of Limburg, the great illuminators, come to offer the duke, as a New [Year’s] present, a surprise in the shape of a new illuminated [manuscript], which turned out to be ‘a dummy book, made of a block of white wood painted to look like a book, in which there were no leaves and nothing was written.’",
+        "lead": "Johan Huizinga, on the brothers’ own New Year’s gift to the duke:",
+        "source": {
+          "author": "Johan Huizinga",
+          "title": "The Waning of the Middle Ages (trans. F. Hopman)",
+          "publisher": "Edward Arnold (Internet Archive scan)",
+          "year": "1924",
+          "url": "https://archive.org/details/in.ernet.dli.2015.100122",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.100122/2015.100122.The-Waning-Of-The-Middle-Ages_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "261"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Page from the calendar of the Très Riches Heures showing the household of John, Duke of Berry exchanging New Year gifts.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

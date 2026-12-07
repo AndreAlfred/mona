@@ -1,0 +1,176 @@
+{
+  "id": "limbourg-august",
+  "artist": "limbourg-brothers",
+  "title": "August (Août)",
+  "date": "1412",
+  "year": 1412,
+  "medium": "vellum",
+  "dimensions": "29 × 21 cm",
+  "museum": {
+    "name": "Condé Museum (Ms.65, f.8v)",
+    "url": "https://www.wikidata.org/wiki/Q16941167"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_aout.jpg/1280px-Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_aout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1949,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Les Très Riches Heures du duc de Berry aout.jpg)"
+  },
+  "archive": {
+    "wd": "Q16941167"
+  },
+  "phase": {
+    "label": "Très Riches Heures calendar, c. 1411–1416",
+    "source": {
+      "label": "Wikipedia: August attributed to Jean (Cazelles and Rathofer) or the “courtly painter” (Pognon)",
+      "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: the Labours manuscripts “are important for the development of landscape painting”",
+        "url": "https://en.wikipedia.org/wiki/Labours_of_the_Months"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The manuscripts are important for the development of landscape painting, containing most of the first painting where this was given prominence.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Labours of the Months",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Labours_of_the_Months",
+            "accessed": "2026-12-07",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labours-of-the-months",
+      "source": {
+        "label": "Wikipedia: “the court hunt with falcons and behind peasants harvest crops”",
+        "url": "https://en.wikipedia.org/wiki/Labours_of_the_Months"
+      }
+    },
+    {
+      "id": "book-of-hours",
+      "source": {
+        "label": "Wikipedia: the Très Riches Heures “is a book of hours”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: “one of the most lavish late medieval illuminated manuscripts”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: “created in the late artistic phase of the International Gothic style”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "August from the Très Riches Heures du Duc de Berry, 1412-16, by the Limbourg brothers; the court hunt with falcons and behind peasants harvest crops. The Duc's castle at Étampes is at the rear.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Labours of the Months",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Labours_of_the_Months",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Landscape art had been born, and these landscapes were so good that a hundred years later the artists employed on the Grimani Breviary could do no better than to copy them.",
+        "source": {
+          "author": "Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "41"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Van Eyck was almost certainly influenced by the Labours of the Months landscapes the Limbourg brothers painted for the Très Riches Heures du Duc de Berry.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Early Netherlandish painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Early_Netherlandish_painting",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The latter begin with twelve full-page Calendar-pictures, the occupation-scenes in which were taken as models by Flemish illuminators at the end of the fifteenth century, e.g. in the Grimani Breviary and the Hennessy Hours.",
+        "lead": "J. A. Herbert, on the Limbourgs’ calendar pages:",
+        "source": {
+          "author": "J. A. Herbert",
+          "title": "Illuminated Manuscripts",
+          "publisher": "Methuen (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/illuminatedmanus00herbrich",
+          "readAt": "https://archive.org/stream/illuminatedmanus00herbrich/illuminatedmanus00herbrich_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The architectural aspects of this former royal castle are known from contemporary images, including the Très Riches Heures du duc de Berry.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Château d'Étampes",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_d%27%C3%89tampes",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They are filled with details of the delights and labors of the months, from the Duke's court to his peasants, a counterpart to the prayers of the hours.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}
