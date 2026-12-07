@@ -1,0 +1,135 @@
+{
+  "id": "limbourg-meeting-of-the-magi",
+  "artist": "limbourg-brothers",
+  "title": "Meeting of the Magi (La Rencontre des mages)",
+  "date": "1411",
+  "year": 1411,
+  "medium": "vellum",
+  "dimensions": "29 × 21 cm",
+  "museum": {
+    "name": "Condé Museum (Ms.65, f.51)",
+    "url": "https://www.wikidata.org/wiki/Q16941204"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Folio_51v_-_The_Meeting_of_the_Magi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1775,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Folio 51v - The Meeting of the Magi.jpg)"
+  },
+  "archive": {
+    "wd": "Q16941204"
+  },
+  "phase": {
+    "label": "Très Riches Heures, inserted full-page leaf, c. 1411–1416",
+    "source": {
+      "label": "Wikipedia: Meiss argued the single inserted leaves (Anatomical Man, Fall, Meeting of the Magi, Rebel Angels…) were not originally designed for the book",
+      "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+    }
+  },
+  "tags": [
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia illustrates International Gothic with “The Meeting of the Magi from the Très Riches Heures by the Limbourg brothers”",
+        "url": "https://en.wikipedia.org/wiki/International_Gothic"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In the north the miniatures of the Très Riches Heures Limbourg brothers, in Italy the Adoration of the Magi of Lorenzo Monaco, and sculpture and miniatures in many countries show very stylised tall figures, the older men with imposingly long beards and swaying figures.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "International Gothic",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/International_Gothic",
+            "accessed": "2026-12-07",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "book-of-hours",
+      "source": {
+        "label": "Wikipedia: the Très Riches Heures “is a book of hours”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: “one of the most lavish late medieval illuminated manuscripts”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Meiss and subsequent writers have argued that the full-page miniatures that codicological data show were inserted on single leaves were not originally designed for the Très Riches Heures (including the Anatomical Man, folio 14v; The Fall, folio 25r; the Meeting of the Magi, folio 51v; the Adoration of the Magi, folio 52r",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Exotic clothes, based loosely on those of the contemporary Middle East or Byzantine Empire, are worn by figures in biblical scenes; many figures seem to be included just to show off these costumes. The number of figures in many standard religious scenes is greatly increased; the Magi have large retinues",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "International Gothic",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/International_Gothic",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Only the patronage of princes permitted the art of miniature to raise itself to the degree of artistic refinement which characterizes the work of the brothers of Limburg",
+        "source": {
+          "author": "Johan Huizinga",
+          "title": "The Waning of the Middle Ages (trans. F. Hopman)",
+          "publisher": "Edward Arnold (Internet Archive scan)",
+          "year": "1924",
+          "url": "https://archive.org/details/in.ernet.dli.2015.100122",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.100122/2015.100122.The-Waning-Of-The-Middle-Ages_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "262"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It is also possible that his presence in Paris inspired French art of the time, particularly influencing medallists and especially the Limbourg brothers, who seem to reference Manuel II and his entry into Paris in their depiction of the Magi in Les Très Riches Heures du duc de Berry",
+        "lead": "The Byzantine emperor Manuel II stayed in Paris in 1400–1402:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Journey of Manuel II to Western Europe",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Journey_of_Manuel_II_to_Western_Europe",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

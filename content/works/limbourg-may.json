@@ -1,0 +1,160 @@
+{
+  "id": "limbourg-may",
+  "artist": "limbourg-brothers",
+  "title": "May (Mai)",
+  "date": "1410",
+  "year": 1410,
+  "medium": "vellum",
+  "dimensions": "29 × 21 cm",
+  "museum": {
+    "name": "Condé Museum (Ms.65, f.5v)",
+    "url": "https://www.wikidata.org/wiki/Q16941160"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_mois_de_mai_-_Google_Art_Project.jpg/1280px-Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_mois_de_mai_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_mois_de_mai_-_Google_Art_Project.jpg/2560px-Fr%C3%A8res_Limbourg_-_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_-_mois_de_mai_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1865,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Frères Limbourg - Très Riches Heures du duc de Berry - mois de mai - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q16941160"
+  },
+  "phase": {
+    "label": "Très Riches Heures calendar, c. 1411–1416",
+    "source": {
+      "label": "Wikipedia: May attributed to Jean (Cazelles and Rathofer) or the “courtly painter” (Pognon)",
+      "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+    }
+  },
+  "tags": [
+    {
+      "id": "labours-of-the-months",
+      "source": {
+        "label": "Wikipedia: in a typical cycle, “May - Hawking, boating, courtly love”",
+        "url": "https://en.wikipedia.org/wiki/Labours_of_the_Months"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "It combines astrological and calendar information at the top, with a combination of the agricultural life of the peasant, the life of the courtiers, and illustrations of the Duke's many castles in the background of several scenes.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Labours of the Months",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Labours_of_the_Months",
+            "accessed": "2026-12-07",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "book-of-hours",
+      "source": {
+        "label": "Wikipedia: the Très Riches Heures “is a book of hours”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: “created in the late artistic phase of the International Gothic style”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: “one of the most lavish late medieval illuminated manuscripts”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The artist who painted April, May, and August … delighted in the noble companies in front, and was not interested in the landscapes in which he had to place them ; he was contented to make them decorative ; but they bored him.",
+        "source": {
+          "author": "Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "39"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Evidence from the artistic style, as well as the details of costume, suggests that the Limbourgs did not paint some of the calendar miniatures. Figures in the miniatures for January, April, May, and August are dressed in styles from 1420.",
+        "lead": "The attribution is debated:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "[This] art, which we admire, bloomed in the [atmosphere] of that aristocratic life, which repels us.",
+        "source": {
+          "author": "Johan Huizinga",
+          "title": "The Waning of the Middle Ages (trans. F. Hopman)",
+          "publisher": "Edward Arnold (Internet Archive scan)",
+          "year": "1924",
+          "url": "https://archive.org/details/in.ernet.dli.2015.100122",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.100122/2015.100122.The-Waning-Of-The-Middle-Ages_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "260"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It was initially a style of courtly sophistication, but somewhat more robust versions spread to art commissioned by the emerging mercantile classes and the smaller nobility.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "International Gothic",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/International_Gothic",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The little we know of the lives of fifteenth-century painters shows them … to us as men of the world and courtiers. The duke of Berry was on good terms with his artists.",
+        "source": {
+          "author": "Johan Huizinga",
+          "title": "The Waning of the Middle Ages (trans. F. Hopman)",
+          "publisher": "Edward Arnold (Internet Archive scan)",
+          "year": "1924",
+          "url": "https://archive.org/details/in.ernet.dli.2015.100122",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.100122/2015.100122.The-Waning-Of-The-Middle-Ages_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "260–61"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

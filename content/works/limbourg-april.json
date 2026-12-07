@@ -1,0 +1,186 @@
+{
+  "id": "limbourg-april",
+  "artist": "limbourg-brothers",
+  "title": "April (Avril)",
+  "date": "1412",
+  "year": 1412,
+  "medium": "vellum",
+  "dimensions": "29 × 21 cm",
+  "museum": {
+    "name": "Condé Museum (Ms.65, f.4v)",
+    "url": "https://www.wikidata.org/wiki/Q16941157"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_avril.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1921,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Les Très Riches Heures du duc de Berry avril.jpg)"
+  },
+  "archive": {
+    "wd": "Q16941157"
+  },
+  "phase": {
+    "label": "Très Riches Heures calendar, c. 1411–1416",
+    "source": {
+      "label": "Wikipedia: April attributed to Jean (Cazelles and Rathofer) or the “courtly painter” (Pognon)",
+      "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+    }
+  },
+  "tags": [
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: “created in the late artistic phase of the International Gothic style”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Stylistic features are a dignified elegance, which replaces monumentality, along with rich decorative colouring, elongated figures and flowing lines.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "International Gothic",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/International_Gothic",
+            "accessed": "2026-12-07",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labours-of-the-months",
+      "source": {
+        "label": "Wikipedia: April – “Planting, enjoying the country, or picking flowers”",
+        "url": "https://en.wikipedia.org/wiki/Labours_of_the_Months"
+      }
+    },
+    {
+      "id": "book-of-hours",
+      "source": {
+        "label": "Wikipedia: the Très Riches Heures “is a book of hours”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: “one of the most lavish late medieval illuminated manuscripts”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "the dainty and gracious betrothal-scene, which illustrates April, is placed just [outside] the walls of Dourdan",
+        "source": {
+          "author": "J. A. Herbert",
+          "title": "Illuminated Manuscripts",
+          "publisher": "Methuen (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/illuminatedmanus00herbrich",
+          "readAt": "https://archive.org/stream/illuminatedmanus00herbrich/illuminatedmanus00herbrich_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "his rigid figures, though elongated, are extremely delicate and graceful",
+        "lead": "Albert C. Barnes and Violette de Mazia, citing January, April and August:",
+        "source": {
+          "author": "Albert C. Barnes and Violette de Mazia",
+          "title": "The French Primitives and Their Forms",
+          "publisher": "The Barnes Foundation Press (Internet Archive scan)",
+          "year": "1931",
+          "url": "https://archive.org/details/frenchprimitives00barn",
+          "readAt": "https://archive.org/stream/frenchprimitives00barn/frenchprimitives00barn_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 3,
+          "page": "79"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "While in Limbourg’s miniatures the character of the brocades is relieved from the feeling of superficiality or mechanical execution by a delicacy in the use of gold",
+        "lead": "Taking April as their example:",
+        "source": {
+          "author": "Albert C. Barnes and Violette de Mazia",
+          "title": "The French Primitives and Their Forms",
+          "publisher": "The Barnes Foundation Press (Internet Archive scan)",
+          "year": "1931",
+          "url": "https://archive.org/details/frenchprimitives00barn",
+          "readAt": "https://archive.org/stream/frenchprimitives00barn/frenchprimitives00barn_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 3,
+          "page": "24"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Full-bodied houppelandes with voluminous sleeves worn with elaborate headdresses are characteristic of the earlier 15th century.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "1400–1500 in European fashion",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/1400%E2%80%931500_in_European_fashion",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Pol and his brothers paid a subtle compliment to their patron by introducing a fine series of paintings of his chateaux.",
+        "source": {
+          "author": "J. A. Herbert",
+          "title": "Illuminated Manuscripts",
+          "publisher": "Methuen (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/illuminatedmanus00herbrich",
+          "readAt": "https://archive.org/stream/illuminatedmanus00herbrich/illuminatedmanus00herbrich_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The castle became the property of Jean de Berry in 1385.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Château de Dourdan",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Dourdan",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The choice of castles in the calendar is one factor in the dating of the brothers' contribution.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

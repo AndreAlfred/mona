@@ -1,0 +1,167 @@
+{
+  "id": "limbourg-anatomical-man",
+  "artist": "limbourg-brothers",
+  "title": "The Anatomical Man (L’Homme anatomique)",
+  "date": "1411",
+  "year": 1411,
+  "medium": "vellum",
+  "dimensions": "29 × 21 cm",
+  "museum": {
+    "name": "Condé Museum (Ms.65, f.14v)",
+    "url": "https://www.wikidata.org/wiki/Q16941195"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Anatomical_Man.jpg/1280px-Anatomical_Man.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1559,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Anatomical Man.jpg)"
+  },
+  "archive": {
+    "wd": "Q16941195"
+  },
+  "phase": {
+    "label": "Très Riches Heures, inserted full-page leaf, c. 1411–1416",
+    "source": {
+      "label": "Wikipedia: Meiss argued the single inserted leaves (Anatomical Man, Fall, Meeting of the Magi, Rebel Angels…) were not originally designed for the book",
+      "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+    }
+  },
+  "tags": [
+    {
+      "id": "nude",
+      "source": {
+        "label": "Conway: “the painted nude is indeed somewhat remarkable”",
+        "url": "https://archive.org/details/vaneyckstheirfol00conwuoft"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "M. de Mely thinks that the nude in the Zodiac picture was copied from the Three Graces at Siena, but I believe that group had not been discovered in Pol's Italian days … For its date and country the painted nude is indeed somewhat remarkable",
+          "source": {
+            "author": "Martin Conway",
+            "title": "The Van Eycks and Their Followers",
+            "publisher": "John Murray (Internet Archive scan)",
+            "year": "1921",
+            "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+            "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+            "accessed": "2026-12-07",
+            "tier": 2,
+            "page": "38"
+          }
+        }
+      ]
+    },
+    {
+      "id": "book-of-hours",
+      "source": {
+        "label": "Wikipedia: “Such an image appears in no other book of hours”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: “one of the most lavish late medieval illuminated manuscripts”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: “created in the late artistic phase of the International Gothic style”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Anatomical Zodiac Man concludes the calendar. The twelve signs of the zodiac appear over the corresponding anatomical regions.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Such an image appears in no other book of hours, but astrology was one of Berry's interests, and several works on the subject were in Berry's library.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Zodiac Man appeared most frequently in calendars, devotional Books of Hours, and treatises on philosophy, astrology, and medicine in the medieval era.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Zodiac Man",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Zodiac_Man",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Zodiac Man was used in medieval medicine to determine the correct time for surgery, medication, bloodletting, and other procedures.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Zodiac Man",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Zodiac_Man",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The two figures are sometimes regarded as male and (looking out at the viewer) female, but Pognon finds both \"strangely hermaphrodite\", and intentionally so.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It contains Berry's coat of arms of three fleurs-de-lis on a blue background.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}

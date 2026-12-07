@@ -1,0 +1,35 @@
+{
+  "id": "labours-of-the-months",
+  "kind": "subject",
+  "name": "Labours of the Months",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "[The term] Labours of the Months refers to cycles in Medieval and early Renaissance art depicting in twelve scenes the rural activities that commonly took place in the months of the year.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Labours of the Months",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Labours_of_the_Months",
+        "accessed": "2026-12-07",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The figures of the months are specially [interesting] as the forerunners of the delightful Calendar-pictures prefixed to the Psalters and Books of Hours of the Middle Ages.",
+      "source": {
+        "author": "J. A. Herbert",
+        "title": "Illuminated Manuscripts",
+        "publisher": "Methuen (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/illuminatedmanus00herbrich",
+        "readAt": "https://archive.org/stream/illuminatedmanus00herbrich/illuminatedmanus00herbrich_djvu.txt",
+        "accessed": "2026-12-07",
+        "tier": 2
+      }
+    }
+  ],
+  "archiveTerm": "Labors of the Months"
+}

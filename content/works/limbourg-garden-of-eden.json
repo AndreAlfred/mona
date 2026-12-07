@@ -1,0 +1,117 @@
+{
+  "id": "limbourg-garden-of-eden",
+  "artist": "limbourg-brothers",
+  "title": "The Garden of Eden (Le Paradis terrestre)",
+  "date": "1411",
+  "year": 1411,
+  "medium": "vellum",
+  "dimensions": "29 × 21 cm",
+  "museum": {
+    "name": "Condé Museum (Ms.65, f.25)",
+    "url": "https://www.wikidata.org/wiki/Q16941198"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Folio_25v_-_The_Garden_of_Eden.jpg/1280px-Folio_25v_-_The_Garden_of_Eden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Folio_25v_-_The_Garden_of_Eden.jpg/2560px-Folio_25v_-_The_Garden_of_Eden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1613,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Folio 25v - The Garden of Eden.jpg)"
+  },
+  "archive": {
+    "wd": "Q16941198"
+  },
+  "phase": {
+    "label": "Très Riches Heures, inserted full-page leaf, c. 1411–1416",
+    "source": {
+      "label": "Wikipedia: Meiss argued the single inserted leaves (Anatomical Man, Fall, Meeting of the Magi, Rebel Angels…) were not originally designed for the book",
+      "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+    }
+  },
+  "tags": [
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia illustrates International Gothic with “The Garden of Eden from the Très Riches Heures … by the Limbourg Brothers”",
+        "url": "https://en.wikipedia.org/wiki/International_Gothic"
+      }
+    },
+    {
+      "id": "book-of-hours",
+      "source": {
+        "label": "Wikipedia: the Très Riches Heures “is a book of hours”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "illuminated-manuscript",
+      "source": {
+        "label": "Wikipedia: “one of the most lavish late medieval illuminated manuscripts”",
+        "url": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry"
+      }
+    },
+    {
+      "id": "nude",
+      "ai": true
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This part is represented in four stages within the same miniature. The Fall of Man is thought to have been by Jean de Limbourg and was to belong to a series of miniatures not originally intended for the Très Riches Heures.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "although the subjects are handled in an innovative manner, they fit within the context of the prayerbook and could well have been part of a developing collaborative plan.",
+        "lead": "Margaret Manion, on the inserted leaves, as quoted by Wikipedia:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Très Riches Heures du Duc de Berry",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+          "accessed": "2026-12-07",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Surely if the impulse came from the artist himself it would have been apparent in such a picture as that of the Garden of Eden ; but no less vivid representation of a real garden could be devised.",
+        "lead": "Martin Conway, arguing that the calendar’s real landscapes were the duke’s idea:",
+        "source": {
+          "author": "Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-07",
+          "tier": 2,
+          "page": "38"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "ai",
+        "text": "The whole story of the Fall unfolds inside one circular walled garden: the serpent tempts Eve, Eve offers Adam the fruit, God confronts them, and an angel drives them out through the gate. Paradise here looks like an aristocratic enclosed garden, the kind of private pleasure-ground the duke himself knew."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-07",
+    "by": "claude-routine"
+  }
+}
