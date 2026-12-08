@@ -1,0 +1,159 @@
+{
+  "id": "gericault-epsom-derby",
+  "artist": "theodore-gericault",
+  "title": "The 1821 Derby at Epsom (De Epsom Derby in 1821)",
+  "date": "1821",
+  "year": 1821,
+  "medium": "oil paint on canvas",
+  "dimensions": "92 × 122.5 cm",
+  "museum": {
+    "name": "Department of Paintings of the Louvre (MI 708)",
+    "url": "https://www.wikidata.org/wiki/Q429753"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg/1280px-Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg/2560px-Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 873,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Le Derby de 1821 à Epsom - Théodore Géricault - Musée du Louvre Peintures MI 708 - photo 2.jpg)"
+  },
+  "archive": {
+    "wd": "Q429753"
+  },
+  "phase": {
+    "label": "London, 1820–21",
+    "source": {
+      "label": "Wikipedia: “In 1821, while still in England, he painted The Derby of Epsom”",
+      "url": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+    }
+  },
+  "tags": [
+    {
+      "id": "horse-painting",
+      "source": {
+        "label": "Wikipedia: “Fascinated by horses, Géricault made many paintings portraying them”",
+        "url": "https://en.wikipedia.org/wiki/The_1821_Derby_at_Epsom"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Fascinated by horses, Géricault made many paintings portraying them. Working for a while at the imperial stables at Versailles, he had the opportunity to study them in detail and made numerous portraits of horses.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "The 1821 Derby at Epsom",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/The_1821_Derby_at_Epsom",
+            "accessed": "2026-12-08",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: type, oil painting",
+        "url": "https://en.wikipedia.org/wiki/The_1821_Derby_at_Epsom"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Others of his English works are concerned, by contrast, with elegant horsemanship and sport, most notably the only large, highly finished painting of his English period, the Epsom Downs Derby, the modern, English counterpart to his classical Roman Race of the Barberi Horses.",
+        "source": {
+          "author": "Lorenz Eitner",
+          "title": "Introduction",
+          "publisher": "in Théodore Géricault (1791–1824): An Exhibition of Paintings, Drawings, Watercolors, Prints and Sculpture, Salander-O’Reilly Galleries, New York (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/thodoregericault0000unse",
+          "readAt": "https://archive.org/stream/thodoregericault0000unse/thodoregericault0000unse_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This work is a rare and valuable example of painting dated from his travel in England, when Géricault preferred to work in lithography. It was painted for the English horse dealer Adam Elmore.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The 1821 Derby at Epsom",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_1821_Derby_at_Epsom",
+          "accessed": "2026-12-08",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The position of the horses' legs in the painting – with both front and hind legs extended outwards while airborne – is never actually exhibited by a galloping horse. This was conclusively demonstrated by Eadweard Muybridge in 1878, with high-speed photography",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The 1821 Derby at Epsom",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_1821_Derby_at_Epsom",
+          "accessed": "2026-12-08",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although it [The Hay Wain] failed to find a buyer, it was viewed by some important people of the time, including two Frenchmen, the artist Théodore Géricault and writer Charles Nodier.",
+        "lead": "Géricault in London also saw Constable’s work:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "John Constable",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/John_Constable",
+          "accessed": "2026-12-08",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "There the sportsman awoke in him once more, and he painted the “Race for the Derby at Epsom.”",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 1",
+          "publisher": "Henry and Co., London (Internet Archive scan)",
+          "year": "1895",
+          "page": "340–44",
+          "url": "https://archive.org/details/historyofmodern01muthuoft",
+          "readAt": "https://archive.org/stream/historyofmodern01muthuoft/historyofmodern01muthuoft_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Whenever he had a holiday, he spent it in the riding-school, and at Franconi's, whom he thought the greatest of men.",
+        "lead": "On the young Géricault:",
+        "source": {
+          "author": "The Illustrated Magazine of Art",
+          "title": "Géricault",
+          "publisher": "The Illustrated Magazine of Art",
+          "year": "1853",
+          "page": "282–83",
+          "url": "https://archive.org/details/jstor-20538136",
+          "readAt": "https://archive.org/stream/jstor-20538136/20538136_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 3
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-08",
+    "by": "claude-routine"
+  }
+}
