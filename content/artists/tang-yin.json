@@ -1,0 +1,102 @@
+{
+  "id": "tang-yin",
+  "name": "Tang Yin",
+  "born": 1470,
+  "died": 1524,
+  "active": "c. 1500–1523",
+  "nationality": "Chinese",
+  "period": "renaissance",
+  "movements": [
+    {
+      "id": "wu-school",
+      "source": {
+        "label": "Wikipedia: Tang Yin and his teacher Zhou Chen “were part of the Wu School”",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Ming_dynasty"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "shen-zhou",
+      "name": "Shen Zhou",
+      "source": {
+        "label": "Wikipedia: his friends in the Suzhou scholarly circles included Shen Zhou",
+        "url": "https://en.wikipedia.org/wiki/Tang_Yin"
+      }
+    },
+    {
+      "id": "wen-zhengming",
+      "name": "Wen Zhengming",
+      "source": {
+        "label": "Wikipedia: “Wen Zhengming became his friend; Wen's father, Wen Lin (1445–99), acted as something of a patron”",
+        "url": "https://en.wikipedia.org/wiki/Tang_Yin"
+      }
+    },
+    {
+      "id": "qiu-ying",
+      "name": "Qiu Ying",
+      "source": {
+        "label": "Wikipedia: Tang and Qiu were both taught by Zhou Chen; with Shen Zhou and Wen Zhengming, the Four Masters of the Ming dynasty",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Ming_dynasty"
+      }
+    }
+  ],
+  "wikidata": "Q2248916",
+  "archive": {
+    "aic": 36862,
+    "cma": [
+      22854
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "The moon sinks in the fourth watch, Paper windows seem transparent; Stirring from wine, I prop my head and read awhile. High thoughts, I force myself, but can't help it; Ten stalks, still green in winter, cast profuse shadows.",
+      "lead": "Tang Yin, in “A Short Verse on Bamboo”:",
+      "source": {
+        "author": "Tang Yin",
+        "title": "A Short Verse on Bamboo",
+        "publisher": "translation quoted in Wikipedia, “Tang Yin”",
+        "readAt": "https://en.wikipedia.org/wiki/Tang_Yin",
+        "accessed": "2026-12-08",
+        "tier": 1,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Again he passed in first place; but it was later disclosed that a playboy friend had bribed the servant of the examiner to get advance information of the essay subjects; T’ang Yin was involved in the ensuing scandal, and degraded. Finding himself thus barred from the standard vocation of the literatus, and, unlike Wen Cheng-ming and others, too poor to live in elegant retirement on private means, he settled into an in-between existence",
+      "lead": "At the 1499 metropolitan examination in Beijing:",
+      "source": {
+        "author": "James Cahill",
+        "title": "Chinese Painting (Treasures of Asia)",
+        "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+        "year": "1960 (1977 printing)",
+        "page": "140",
+        "url": "https://archive.org/details/dli.ministry.27328",
+        "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+        "accessed": "2026-12-08",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He is generally regarded as one of the “Four Masters of the Ming,” together with Shen Chou, Wen Cheng-ming, and Ch’iu Ying (q.v.), each with his own distinctive style.",
+      "source": {
+        "author": "Chu-tsing Li",
+        "title": "T’ang Yin",
+        "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+        "year": "1976",
+        "page": "1258",
+        "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+        "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+        "accessed": "2026-12-08",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-08",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "tang-yin-fishing-in-reclusion",
+  "artist": "tang-yin",
+  "title": "Fishing in Reclusion among Mountains and Rivers",
+  "date": "1523",
+  "year": 1523,
+  "dimensions": "29.4 × 351 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000973)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=3656&Dept=P"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/T%27ang_Yin_003.jpg/1280px-T%27ang_Yin_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 772,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (T'ang Yin 003.jpg)"
+  },
+  "archive": {
+    "wd": "Q121409762"
+  },
+  "phase": {
+    "label": "Late work, inscribed by a friend in 1523",
+    "source": {
+      "label": "James Cahill: “Secluded Fishermen on an Autumn River. Inscription by a friend, dated 1523.”",
+      "url": "https://archive.org/details/dli.ministry.27328"
+    }
+  },
+  "tags": [
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "James Cahill: “Section of a handscroll. Ink and colors on silk.”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "James Cahill: an autumn river landscape with a waterfall, rocks and boulders",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "spirit-of-antiquity",
+      "source": {
+        "label": "James Cahill: brushwork “derived from Li T’ang’s ‘axe-cut ts’un’”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "One of the finest of the latter kind is a handscroll in the Palace Museum, Secluded Fishermen on an Autumn River. In a poetic passage toward the center of the composition, two scholar-fishermen relax in their boats, one trailing his foot in the water and playing a flute, the other keeping time by clapping. Fallen red leaves drift on the waves and lie scattered on the rocks.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "140",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Washes of blue-green and red-brown tones help to give substance to the rocks, especially to the large boulder at the left; its texture is conveyed by short strokes in ink, derived from Li T’ang’s “axe-cut ts’un” and applied, like Li’s, with a partially dry “squeezed brush” (ts’a-pi).",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "140",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "[T’ang’s] painting, typical of the Ming approach, does not have so much direct contact with nature as that of the artists of Sung and [Yüan].",
+        "source": {
+          "author": "Chu-tsing Li",
+          "title": "T’ang Yin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1258–59",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Toward the end of his life, to lament his own fate, he carved a seal for himself with the characters “Chiang-nan ti-i feng-liu ts’ai-tzu” … (The foremost rake south of the Yangtze River). … Because of his reckless life, his health suffered and he died at the age of nearly fifty-four.",
+        "source": {
+          "author": "Chu-tsing Li",
+          "title": "T’ang Yin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1258",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-08",
+    "by": "claude-routine"
+  }
+}

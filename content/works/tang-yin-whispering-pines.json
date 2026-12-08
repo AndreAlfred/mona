@@ -1,0 +1,123 @@
+{
+  "id": "tang-yin-whispering-pines",
+  "artist": "tang-yin",
+  "title": "Whispering Pines on a Mountain Path",
+  "date": "1516",
+  "year": 1516,
+  "dimensions": "194.5 × 102.8 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000466N000000000)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=3265&Dept=P"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tang_Yin_Whispering_Pines.jpg/1280px-Tang_Yin_Whispering_Pines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2280,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Tang Yin Whispering Pines.jpg)"
+  },
+  "archive": {
+    "wd": "Q121366800"
+  },
+  "phase": {
+    "label": "Mature style, in his forties",
+    "source": {
+      "label": "Chu-tsing Li: “A more mature style is shown in the following paintings, probably belonging to the period when he was forty years of age”, including “Whispering pines on a mountain path”",
+      "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Wikidata / National Palace Museum: 明唐寅畫山路松聲 軸 (軸, hanging scroll)",
+        "url": "https://www.wikidata.org/wiki/Q121366800"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Chu-tsing Li lists it among Tang’s landscapes: “Whispering pines on a mountain path”",
+        "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976"
+      }
+    },
+    {
+      "id": "wu-school",
+      "source": {
+        "label": "Wikipedia: Tang Yin and Zhou Chen “were part of the Wu School”",
+        "url": "https://en.wikipedia.org/wiki/Four_Masters_of_the_Ming_dynasty"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "A more mature style is shown in the following paintings, probably belonging to the period when he was forty years of age: … “Shan-lu sung-sheng … tu” (Whispering pines on a mountain path), and … both in the Palace Museum.",
+        "source": {
+          "author": "Chu-tsing Li",
+          "title": "T’ang Yin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1259",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Artistically, too, he stands between; some of his works are in a thoroughly scholarly style and taste, others follow the more professional Li T’ang-derived manner of Chou Ch’en.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "140",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "That mode of living brought him into disrepute with a later generation of artist-critics (for example, Dong Qichang) who felt that financial independence was vital to enable an artist to follow his own style and inspiration.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tang Yin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tang_Yin",
+          "accessed": "2026-12-08",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In 1514 Chu Ch’en-hao, the prince of Ning … invited him to join his staff in Nanchang. … When, however, he discovered the prince’s real intentions, he tried to disengage … He feigned madness, drinking heavily and causing all kinds of embarassments.",
+        "lead": "Two years before this painting:",
+        "source": {
+          "author": "Chu-tsing Li",
+          "title": "T’ang Yin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1258",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-08",
+    "by": "claude-routine"
+  }
+}

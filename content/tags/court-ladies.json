@@ -1,0 +1,36 @@
+{
+  "id": "court-ladies",
+  "kind": "subject",
+  "name": "Court ladies (paintings of beautiful women)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "T’ang was also known for his portrayal of courtly ladies, a tradition that goes back to such eighth-century artists as Chou Fang and [Zhang Xuan].",
+      "lead": "On Tang Yin, a Ming master of the genre:",
+      "source": {
+        "author": "Chu-tsing Li",
+        "title": "T’ang Yin",
+        "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+        "year": "1976",
+        "page": "1259",
+        "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+        "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+        "accessed": "2026-12-08",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Zhou Fang was very skilled in writing, in drawing figures such as Buddha statues, and especially in depicting aristocratic women.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Zhou Fang (Tang dynasty)",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Zhou_Fang_(Tang_dynasty)",
+        "accessed": "2026-12-08",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ]
+}
