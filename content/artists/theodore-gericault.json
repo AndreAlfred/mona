@@ -1,0 +1,139 @@
+{
+  "id": "theodore-gericault",
+  "name": "Théodore Géricault",
+  "born": 1791,
+  "died": 1824,
+  "active": "1812–1824",
+  "nationality": "French",
+  "period": "romantic",
+  "movements": [
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: “one of the pioneers of the Romantic movement”",
+        "url": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Bussy: “his talent seemed rather to incline to realism”",
+        "url": "https://archive.org/stream/eugnedelacroix00buss/eugnedelacroix00buss_djvu.txt"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "eugene-delacroix",
+      "name": "Eugène Delacroix",
+      "source": {
+        "label": "Bussy: Delacroix “looked up to him with passionate admiration”; both trained in Guérin’s studio",
+        "url": "https://archive.org/stream/eugnedelacroix00buss/eugnedelacroix00buss_djvu.txt"
+      }
+    },
+    {
+      "id": "antoine-jean-gros",
+      "name": "Antoine-Jean Gros",
+      "source": {
+        "label": "Muther: “Here again he followed in the steps of Gros”",
+        "url": "https://archive.org/stream/historyofmodern01muthuoft/historyofmodern01muthuoft_djvu.txt"
+      }
+    },
+    {
+      "id": "carle-vernet",
+      "name": "Carle Vernet",
+      "source": {
+        "label": "Eitner: “He first sought guidance from Carle Vernet”",
+        "url": "https://archive.org/details/thodoregericault0000unse"
+      }
+    },
+    {
+      "id": "nicolas-toussaint-charlet",
+      "name": "Nicolas Toussaint Charlet",
+      "source": {
+        "label": "Wikipedia: in London “He associated much there with Charlet, the lithographer”",
+        "url": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+      }
+    },
+    {
+      "id": "john-constable",
+      "name": "John Constable",
+      "source": {
+        "label": "Wikipedia: Géricault saw The Hay Wain and returned to France “quite stunned” by it",
+        "url": "https://en.wikipedia.org/wiki/John_Constable"
+      }
+    },
+    {
+      "id": "peter-paul-rubens",
+      "name": "Peter Paul Rubens",
+      "source": {
+        "label": "Wikipedia: at the Louvre “he copied paintings by Rubens, Titian, Velázquez and Rembrandt”",
+        "url": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+      }
+    },
+    {
+      "id": "john-singleton-copley",
+      "name": "John Singleton Copley",
+      "source": {
+        "label": "Wikipedia: Copley’s Watson and the Shark as a possible source for the Raft",
+        "url": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa"
+      }
+    }
+  ],
+  "wikidata": "Q184212",
+  "archive": {
+    "cma": [
+      11643
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "When Gericault died, at the age of thirty-three, he was known to the public by only three paintings that had been exhibited at the Salon, the Charging Chasseur (1812), the Wounded Cuirassier (1814), and the Raft of the Medusa (1819), and by a handful of lithographs.",
+      "source": {
+        "author": "Lorenz Eitner",
+        "title": "Introduction",
+        "publisher": "in Théodore Géricault (1791–1824): An Exhibition of Paintings, Drawings, Watercolors, Prints and Sculpture, Salander-O’Reilly Galleries, New York (Internet Archive scan)",
+        "year": "1987",
+        "url": "https://archive.org/details/thodoregericault0000unse",
+        "readAt": "https://archive.org/stream/thodoregericault0000unse/thodoregericault0000unse_djvu.txt",
+        "accessed": "2026-12-08",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "a hot, hasty, passionate nature, of Beethoven-like unruliness and of heaven-storming boldness, who spoke the word of deliverance.",
+      "lead": "Richard Muther called Géricault",
+      "source": {
+        "author": "Richard Muther",
+        "title": "The History of Modern Painting, vol. 1",
+        "publisher": "Henry and Co., London (Internet Archive scan)",
+        "year": "1895",
+        "page": "340–44",
+        "url": "https://archive.org/details/historyofmodern01muthuoft",
+        "readAt": "https://archive.org/stream/historyofmodern01muthuoft/historyofmodern01muthuoft_djvu.txt",
+        "accessed": "2026-12-08",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Though Gericault has generally been termed the first of the Romantic school, his talent seemed rather to incline to realism. His studies of English racecourses, of stables and grooms, of cuirassiers and their horses, show an interest in the surroundings of modern life which in those days was equally audacious and unparalleled.",
+      "source": {
+        "author": "Dorothy Bussy",
+        "title": "Eugène Delacroix",
+        "publisher": "Duckworth (Internet Archive scan)",
+        "year": "1907",
+        "url": "https://archive.org/details/eugnedelacroix00buss",
+        "readAt": "https://archive.org/stream/eugnedelacroix00buss/eugnedelacroix00buss_djvu.txt",
+        "accessed": "2026-12-08",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-08",
+    "by": "claude-routine"
+  }
+}

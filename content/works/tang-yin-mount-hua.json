@@ -1,0 +1,138 @@
+{
+  "id": "tang-yin-mount-hua",
+  "artist": "tang-yin",
+  "title": "Mount Hua",
+  "date": "1506",
+  "year": 1506,
+  "medium": "hanging scroll; ink and light color on paper",
+  "dimensions": "Painting: 116.4 x 41.4 cm (45 13/16 x 16 5/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1969.116"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1969.116/1969.116_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1969.116/1969.116_print.jpg",
+    "width": 379,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 144278
+  },
+  "phase": {
+    "label": "Professional painter in Suzhou, after the 1499 scandal",
+    "source": {
+      "label": "Cleveland Museum of Art: after the 1499 examination scandal Tang “settled on a career as a professional painter”; Mount Hua was painted seven years after",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/144278"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: hanging scroll; ink and light color on paper",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/144278"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Cleveland Museum of Art: “towering mountain summits”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/144278"
+      }
+    },
+    {
+      "id": "spirit-of-antiquity",
+      "source": {
+        "label": "Cleveland Museum of Art: “in the manner of the Sung master, Li Tang”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/144278"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this work, Tang Yin accumulates towering mountain summits in the manner of the Sung master, Li Tang, to capture the monumental presence of his subject. Tang Yin’s angular brushstrokes and ink washes of varied intensity give texture to the rocky surface and accent the play of light.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Mount Hua",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/144278",
+          "accessed": "2026-12-08",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "T’ang Yin patterned after the style of Li T’ang of the Southern Sung, whereas Shén Chou followed the traditions of Huang Kung-wang and Wang Méng",
+        "source": {
+          "author": "John C. Ferguson",
+          "title": "Chinese Painting",
+          "publisher": "University of Chicago Press (Internet Archive scan)",
+          "year": "1927",
+          "page": "155",
+          "url": "https://archive.org/details/chinesepainting0000john",
+          "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Po-hu has very high ability. From Li Ch’eng, Fan K’uan, Li T’ang, Ma … and Hsia Kuei of the Sung to such masters as Chao Meng-fu, Wang Meng … he studied them and understood them all.",
+        "lead": "The late-Ming critic Wang Shizhen on Tang Yin (Bohu):",
+        "source": {
+          "author": "Wang Shizhen (Wang Shih-chen)",
+          "title": "On Tang Yin’s painting",
+          "publisher": "quoted and translated in Chu-tsing Li, “T’ang Yin”, Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1258",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 3
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It was probably about this time, around 1500, that he began to study painting under Chou Ch’en (q.v.), thinking of using this art to earn his livelihood.",
+        "source": {
+          "author": "Chu-tsing Li",
+          "title": "T’ang Yin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1256–59",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Mount Hua is situated in southern Shaanxi province in North China. Hardly accessible during Tang Yin’s time, the mountains were frequented by immortality seekers to dwell or collect herbal drugs there.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Mount Hua",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/144278",
+          "accessed": "2026-12-08",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-08",
+    "by": "claude-routine"
+  }
+}

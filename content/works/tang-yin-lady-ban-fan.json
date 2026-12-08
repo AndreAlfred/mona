@@ -1,0 +1,134 @@
+{
+  "id": "tang-yin-lady-ban-fan",
+  "artist": "tang-yin",
+  "title": "Lady Ban's Round Fan",
+  "date": "Ming dynasty, before 1524",
+  "year": 1515,
+  "dimensions": "150.4 × 63.6 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000476N000000000)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=3275&Dept=P"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Concubine_Ban%27s_Rounded_Fan.jpg/1280px-Concubine_Ban%27s_Rounded_Fan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2808,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Concubine Ban's Rounded Fan.jpg)"
+  },
+  "archive": {
+    "wd": "Q121597868"
+  },
+  "phase": {
+    "label": "Figure paintings of court ladies",
+    "source": {
+      "label": "Chu-tsing Li: “T’ang was also known for his portrayal of courtly ladies”, citing paintings in the Palace Museum, Taipei",
+      "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Wikidata / National Palace Museum: 明唐寅畫班姬團扇 軸 (軸, hanging scroll)",
+        "url": "https://www.wikidata.org/wiki/Q121597868"
+      }
+    },
+    {
+      "id": "court-ladies",
+      "source": {
+        "label": "Chu-tsing Li cites “Pan-chi … t’uan-shan … tu (Lady Pan holds the autumn fan)” among Tang’s paintings of courtly ladies",
+        "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "T’ang was also known for his portrayal of courtly ladies, a tradition that goes back to such eighth-century artists as Chou Fang",
+          "source": {
+            "author": "Chu-tsing Li",
+            "title": "T’ang Yin",
+            "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+            "year": "1976",
+            "page": "1259",
+            "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+            "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+            "accessed": "2026-12-08",
+            "tier": 2
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Several paintings in the Palace Museum illustrate this: … and “Pan-chi … t’uan-shan … tu” (Lady Pan holds the autumn fan).",
+        "lead": "Chu-tsing Li, on Tang’s paintings of courtly ladies:",
+        "source": {
+          "author": "Chu-tsing Li",
+          "title": "T’ang Yin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1259",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "T'ang Yin, who flourished about 1500, was a contemporary of Ch'iu Ying, and rivals him in popular esteem.",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1913 (2nd ed.)",
+          "page": "187–88",
+          "url": "https://archive.org/details/paintinginfareas00binyuoft",
+          "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He painted palace ladies in the style of Chou Fang.",
+        "source": {
+          "author": "John C. Ferguson",
+          "title": "Chinese Painting",
+          "publisher": "University of Chicago Press (Internet Archive scan)",
+          "year": "1927",
+          "page": "155",
+          "url": "https://archive.org/details/chinesepainting0000john",
+          "readAt": "https://archive.org/stream/chinesepainting0000john/chinesepainting0000john_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "[She is] best known for the famous poem attributed to her (\"Yuan Ge Xing\" or \"Song of Resentment\"), in which she compares herself to a discarded autumn fan. It deals with her sorrow at having been abandoned by the Emperor and is written in the yuefu style of poetry.",
+        "lead": "On Lady Ban, the Han-dynasty consort shown here:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Consort Ban",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Consort_Ban",
+          "accessed": "2026-12-08",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-08",
+    "by": "claude-routine"
+  }
+}

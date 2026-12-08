@@ -1,0 +1,160 @@
+{
+  "id": "gericault-guillotined-head",
+  "artist": "theodore-gericault",
+  "title": "Head of a Guillotined Man",
+  "date": "1818–19",
+  "year": 1818,
+  "medium": "Oil on panel",
+  "dimensions": "41 × 38 cm (16 1/8 × 14 15/16 in.); Framed: 53.3 × 50.8 × 7.6 cm (21 × 20 × 3 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/119264"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jean_Louis_Andr%C3%A9_Th%C3%A9odore_G%C3%A9ricault_-_Head_of_a_Guillotined_Man_-_1992.628_-_Art_Institute_of_Chicago.jpg/1280px-Jean_Louis_Andr%C3%A9_Th%C3%A9odore_G%C3%A9ricault_-_Head_of_a_Guillotined_Man_-_1992.628_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1297,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Jean Louis André Théodore Géricault - Head of a Guillotined Man - 1992.628 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 119264
+  },
+  "phase": {
+    "label": "Preparing the Raft of the Medusa, 1818–19",
+    "source": {
+      "label": "Wikipedia: for the Raft he “brought severed limbs back to his studio to study their decay”",
+      "url": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa"
+    }
+  },
+  "tags": [
+    {
+      "id": "still-life",
+      "source": {
+        "label": "Art Institute of Chicago: “referenced—perhaps ironically—the long history of still-life painting”",
+        "url": "https://www.artic.edu/artworks/119264"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "By depicting this graying and lifeless head upon on a blood-stained cloth laid over a wooden table, Géricault also referenced—perhaps ironically—the long history of still-life painting in Western art.",
+          "source": {
+            "author": "Art Institute of Chicago",
+            "title": "Head of a Guillotined Man",
+            "publisher": "Art Institute of Chicago",
+            "readAt": "https://api.artic.edu/api/v1/artworks/119264?fields=id,title,description",
+            "accessed": "2026-12-08",
+            "tier": 4,
+            "license": "CC BY 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Art Institute of Chicago: “painted this macabre image directly from life”",
+        "url": "https://www.artic.edu/artworks/119264"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Art Institute of Chicago record: oil on panel",
+        "url": "https://www.artic.edu/artworks/119264"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Théodore Géricault painted this macabre image directly from life. The artist is known to have acquired corpses from his local morgue to study anatomy and the effects of decomposition. Surrounding himself with the stench of decay, he produced several paintings of decapitated heads and severed limbs.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Head of a Guillotined Man",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/119264?fields=id,title,description",
+          "accessed": "2026-12-08",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "so also he moved into a studio close by the hospital, for the purpose of studying the sick and the dying, of sketching dead bodies and single limbs.",
+        "lead": "Muther on the research for the Raft:",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 1",
+          "publisher": "Henry and Co., London (Internet Archive scan)",
+          "year": "1895",
+          "page": "340–44",
+          "url": "https://archive.org/details/historyofmodern01muthuoft",
+          "readAt": "https://archive.org/stream/historyofmodern01muthuoft/historyofmodern01muthuoft_djvu.txt",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His observations of the human subject were not confined to the living, for some remarkable still-lifes—painted studies of severed heads and limbs—have also been ascribed to the artist.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Théodore Géricault",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault",
+          "accessed": "2026-12-08",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "To achieve the most authentic rendering of the flesh tones of the dead, he made sketches of bodies in the morgue of the Hospital Beaujon, studied the faces of dying hospital patients, brought severed limbs back to his studio to study their decay, and for a fortnight drew a severed head, borrowed from a lunatic asylum and stored on his studio roof.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Raft of the Medusa",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa",
+          "accessed": "2026-12-08",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Géricault established his studio across from Beaujon hospital. And here began a mournful descent. Behind locked doors he threw himself into his work. Nothing repulsed him. He was dreaded and avoided.",
+        "source": {
+          "author": "Georges-Antoine Borias",
+          "title": "on Géricault’s studio in 1818",
+          "publisher": "quoted in Wikipedia, “The Raft of the Medusa”",
+          "readAt": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa",
+          "accessed": "2026-12-08",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The head probably belonged to a convicted criminal. At that time in France, executions were carried out by the guillotine, a bladed device that sliced through the necks of its victims.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Head of a Guillotined Man",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/119264?fields=id,title,description",
+          "accessed": "2026-12-08",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-08",
+    "by": "claude-routine"
+  }
+}
