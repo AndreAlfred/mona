@@ -1,0 +1,159 @@
+{
+  "id": "sotatsu-sekiya-miotsukushi",
+  "artist": "tawaraya-sotatsu",
+  "title": "Scenes from Sekiya (The Barrier Gate) and Miotsukushi (Channel Markers) chapters of The Tale of Genji",
+  "date": "1631",
+  "year": 1631,
+  "dimensions": "152.6 × 355.6 cm",
+  "museum": {
+    "name": "Seikadō Bunko Library",
+    "url": "https://www.wikidata.org/wiki/Q107045339"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Genji_screen_2.jpg/1280px-Genji_screen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 508,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Genji screen 2.jpg)"
+  },
+  "archive": {
+    "wd": "Q107045339"
+  },
+  "phase": {
+    "label": "Hokkyō years, 1630–c. 1640",
+    "source": {
+      "label": "Wikipedia: “in 1630 he was given the title of hokkyō”",
+      "url": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu"
+    }
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Wikipedia (National Treasures list): “One pair of six-section folding screens (byōbu)”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Wikipedia (National Treasures list): “ink and color on paper with gold leaf background”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    },
+    {
+      "id": "yamato-e",
+      "source": {
+        "label": "Wikipedia: yamato-e landscape style “was revived as a style for large landscape works by the Rinpa school”",
+        "url": "https://en.wikipedia.org/wiki/Yamato-e"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "We may say in general that what it does is to translate motives and even much of the technique of ancient Tosa art — the miniature art of the makimono — into the great new scale demanded for palace mural decoration.",
+          "lead": "Fenollosa on the school of Kōetsu and Sōtatsu:",
+          "source": {
+            "author": "Ernest F. Fenollosa",
+            "title": "Epochs of Chinese and Japanese Art, vol. 2",
+            "publisher": "Frederick A. Stokes (Internet Archive scan)",
+            "year": "1912",
+            "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+            "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+            "accessed": "2026-12-09",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "rinpa",
+      "source": {
+        "label": "Wikipedia: Sōtatsu was “a Japanese furniture designer and painter of the Rinpa school”",
+        "url": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Sōtatsu is best known for his decorations of calligraphic works by his partner Hon'ami Kōetsu (1558–1637), and his spectacular and highly influential byōbu folding screens, such as National Treasures Wind God and Thunder God and his painting of the Sekiya and Miotsukushi chapters from The Tale of Genji.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tawaraya Sōtatsu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Tawaraya's paintings were referred to as the \"Tawaraya style\". Several of his paintings may be seen on fans and scrolls, the best-known being images from The Tale of Genji.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tarashikomi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tarashikomi",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "the Koyetsu-Korin school was specifically grounded in a study of Japanese forms, first of all in a profound re-study of all the great work of the ancient Tosa and Fujiwara schools",
+        "lead": "Fenollosa:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, vol. 2",
+          "publisher": "Frederick A. Stokes (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "By an odd chance it happened that on the very day when the ex-governor and his party were to enter the Barrier at Osaka, Genji was to pass through this same barrier on his way to Ishiyama where he was to attend a service in the Temple of Kwannon.",
+        "lead": "Sekiya (“A Meeting at the Frontier”): Genji meets a former love at the barrier.",
+        "source": {
+          "author": "Murasaki Shikibu, translated by Arthur Waley",
+          "title": "The Sacred Tree (The Tale of Genji, part 2)",
+          "publisher": "George Allen & Unwin (Internet Archive scan)",
+          "year": "1926",
+          "url": "https://archive.org/details/sacredtree00mura_images",
+          "readAt": "https://archive.org/stream/sacredtree00mura_images/sacredtree00mura_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "She determined to renew the practice, and it so happened that she arrived by boat at Sumiyoshi just as Genji’s magnificent procession was passing along the shore.",
+        "lead": "Miotsukushi: the Lady of Akashi at Sumiyoshi.",
+        "source": {
+          "author": "Murasaki Shikibu, translated by Arthur Waley",
+          "title": "The Sacred Tree (The Tale of Genji, part 2)",
+          "publisher": "George Allen & Unwin (Internet Archive scan)",
+          "year": "1926",
+          "url": "https://archive.org/details/sacredtree00mura_images",
+          "readAt": "https://archive.org/stream/sacredtree00mura_images/sacredtree00mura_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

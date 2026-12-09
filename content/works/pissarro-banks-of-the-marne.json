@@ -1,0 +1,170 @@
+{
+  "id": "pissarro-banks-of-the-marne",
+  "artist": "camille-pissarro",
+  "title": "The Banks of the Marne in Winter",
+  "date": "1866",
+  "year": 1866,
+  "medium": "Oil on canvas",
+  "dimensions": "91.8 × 150.2 cm (36 1/8 × 59 1/8 in.); Framed: 119.7 × 178.5 × 10.2 cm (47 1/8 × 70 1/4 × 4 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/6005"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Camille_Pissarro_-_Bords_de_la_Marne_en_Hiver.jpg/1280px-Camille_Pissarro_-_Bords_de_la_Marne_en_Hiver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Camille_Pissarro_-_Bords_de_la_Marne_en_Hiver.jpg/2560px-Camille_Pissarro_-_Bords_de_la_Marne_en_Hiver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 727,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Camille Pissarro - Bords de la Marne en Hiver.jpg)"
+  },
+  "archive": {
+    "aic": 6005
+  },
+  "phase": {
+    "label": "Early Salon years, 1859–69",
+    "source": {
+      "label": "Wikipedia: first painting accepted at the Salon in 1859; influenced by Corot and Courbet",
+      "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Art Institute of Chicago: oil on canvas",
+        "url": "https://api.artic.edu/api/v1/artworks/6005"
+      }
+    },
+    {
+      "id": "palette-knife",
+      "source": {
+        "label": "Art Institute of Chicago: applied paint heavily, often using a palette knife",
+        "url": "https://api.artic.edu/api/v1/artworks/6005?fields=id,title,description"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In this large, rectangular canvas, Pisarro applied paint heavily, often using a palette knife, in emulation of Gustave Courbet, whose work is on view nearby.",
+          "source": {
+            "author": "Art Institute of Chicago",
+            "title": "The Banks of the Marne in Winter",
+            "publisher": "Art Institute of Chicago",
+            "readAt": "https://api.artic.edu/api/v1/artworks/6005?fields=id,title,description",
+            "accessed": "2026-12-09",
+            "tier": 4,
+            "license": "CC BY 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Art Institute of Chicago: a rural winter landscape",
+        "url": "https://api.artic.edu/api/v1/artworks/6005?fields=id,title,description"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This painting of a rural winter landscape is resolutely un-picturesque. Its dark color palette is uninterrupted by any majestic natural elements, such as towering trees or a glittering pond.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Banks of the Marne in Winter",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/6005?fields=id,title,description",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The landscapes of this first period are particularly strongly painted … in a general tone of austere green and rather sombre greys. In comparison with the works which he produced later, they may be said to constitute his dark manner.",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "127",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Even early in his career, Camille Pissarro subverted traditional landscape painting by deliberately diverging from the pastoral scenes of his mentor, Camille Corot.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Banks of the Marne in Winter",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/6005?fields=id,title,description",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Camille Pissarro is one of the three or four true painters of this day … I have rarely encountered a technique that is so sure.",
+        "lead": "Émile Zola, reviewing the Salon of 1868:",
+        "source": {
+          "author": "Émile Zola",
+          "title": "Salon review of 1868, as quoted in Wikipedia, \"Camille Pissarro\"",
+          "publisher": "Wikipedia",
+          "year": "1868",
+          "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His earliest pictures were all composed in pensive greys and violets … the spare furrows are patiently drawn, and so the execution is in harmony with and accentuates the unutterable monotony of the peasant's lot.",
+        "source": {
+          "author": "George Moore",
+          "title": "Modern Painting: \"Monet, Sisley, Pissaro, and the Decadence\"",
+          "publisher": "Project Gutenberg text (Internet Archive)",
+          "year": "1893",
+          "url": "https://archive.org/details/modernpainting08162gut",
+          "readAt": "https://archive.org/stream/modernpainting08162gut/8mdpt10.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They were all lost, probably burnt, as no trace of them was ever discovered afterwards. This explains why his early works, those painted before 1868, are now so rare.",
+        "lead": "Of the canvases Pissarro left behind when he fled the Prussian invasion in 1870:",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "128",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

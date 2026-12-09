@@ -1,0 +1,165 @@
+{
+  "id": "pissarro-wooded-landscape-hermitage",
+  "artist": "camille-pissarro",
+  "title": "Wooded Landscape at L'Hermitage, Pontoise",
+  "date": "1879",
+  "year": 1879,
+  "medium": "softground, aquatint, and drypoint",
+  "dimensions": "Platemark: 21.9 x 26.9 cm (8 5/8 x 10 9/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2004.105"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2004.105/2004.105_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2004.105/2004.105_print.jpg",
+    "width": 1174,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 163169
+  },
+  "phase": {
+    "label": "Pontoise, 1872–84",
+    "source": {
+      "label": "Wikipedia: Returning to France, Pissarro lived in Pontoise from 1872 to 1884",
+      "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+    }
+  },
+  "tags": [
+    {
+      "id": "aquatint",
+      "source": {
+        "label": "Cleveland Museum of Art: softground, aquatint, and drypoint",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/163169"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "He evoked the effects of natural light amid the shadowy forest by combining grainy aquatint with softground—a process that creates loose, painterly lines and tone.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Wooded Landscape at L'Hermitage, Pontoise",
+            "publisher": "Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/163169",
+            "accessed": "2026-12-09",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "soft-ground-etching",
+      "source": {
+        "label": "Cleveland Museum of Art: softground, aquatint, and drypoint",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/163169"
+      }
+    },
+    {
+      "id": "drypoint",
+      "source": {
+        "label": "Cleveland Museum of Art: softground, aquatint, and drypoint",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/163169"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Camille Pissarro depicted this view of Pontoise, the Parisian suburb where he lived at the time, using a range of etching techniques.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Wooded Landscape at L'Hermitage, Pontoise",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/163169",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is a landscape seen through trees, whose trunks and branches occupy the whole of the foreground. It is a species of etching in which the work of the needle plays only a subordinate part.",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "134",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Pissarro, Degas, and American impressionist Mary Cassatt planned a journal of their original prints in the late 1870s, a project that nevertheless came to nothing when Degas withdrew.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Camille Pissarro",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although primarily known as painters, many of the Impressionists took up printmaking, developing new techniques to translate the effects of natural light. Pissarro, especially, experimented with etching, working extensively with the technique alongside Edgar Degas around the time this print was made.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Wooded Landscape at L'Hermitage, Pontoise",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/163169",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "But though Le Jour et la Nuit met with no success and its publication had to be abandoned, Degas' project had introduced Pissarro to a new process, which soon became very congenial to him.",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "135",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Art historian and the artist's great-grandson Joachim Pissarro notes that they \"professed a passionate disdain for the Salons and refused to exhibit at them.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Camille Pissarro",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

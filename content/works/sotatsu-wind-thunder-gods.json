@@ -1,0 +1,162 @@
+{
+  "id": "sotatsu-wind-thunder-gods",
+  "artist": "tawaraya-sotatsu",
+  "title": "Wind God and Thunder God (Fūjin Raijin-zu)",
+  "date": "17th century",
+  "year": 1630,
+  "medium": "ink and color on paper with gold leaf background",
+  "dimensions": "each screen 169.8 × 154.5 cm",
+  "museum": {
+    "name": "Kennin-ji, Kyoto (exhibited at the Kyoto National Museum)",
+    "url": "https://www.wikidata.org/wiki/Q105086910"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Wind_God_and_Thunder_God_Screens_by_Tawaraya_Sotatsu_hi-res.png/1280px-Wind_God_and_Thunder_God_Screens_by_Tawaraya_Sotatsu_hi-res.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 549,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Wind God and Thunder God Screens by Tawaraya Sotatsu hi-res.png)"
+  },
+  "archive": {
+    "wd": "Q105086910"
+  },
+  "phase": {
+    "label": "Undated mature work",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Wikipedia (National Treasures list): “One pair of two-section folding screens (byōbu)”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Wikipedia (National Treasures list): “ink and color on paper with gold leaf background”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "His typical masterpieces are screens overlaid with gold or silver leaf …",
+          "lead": "Binyon, 1913:",
+          "source": {
+            "author": "Laurence Binyon",
+            "title": "Painting in the Far East",
+            "publisher": "Edward Arnold, London (Internet Archive scan)",
+            "year": "1913",
+            "url": "https://archive.org/details/paintinginfareas00binyuoft",
+            "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+            "accessed": "2026-12-09",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "rinpa",
+      "source": {
+        "label": "Wikipedia: “a particularly prominent work in the Rinpa school”",
+        "url": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The screens have no inscription or seal, but its attribution to Tawaraya Sotatsu is not questioned.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tawaraya Sōtatsu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is a particularly prominent work in the Rinpa school because two other of its major figures, Ogata Kōrin (1658–1716) and Sakai Hōitsu (1761–1828), replicated the painting in homage",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tawaraya Sōtatsu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Korin’s respect for Sotatsu was profound, and many of his most famous works are copies of pictures by the older master.",
+        "lead": "Morrison, 1911:",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is the general agreement that while Korin’s version shows the more brilliant execution, Sotatsu’s has the advantage in nobility of feeling.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He is portrayed as a terrifying wizardly demon, resembling a red-haired, green-skinned humanoid wearing a tiger or leopard skin loincloth/kilt, carrying a large, inflated bag of winds",
+        "lead": "Fūjin, the wind god (right):",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Fūjin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C5%ABjin",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He is typically depicted with fierce and aggressive facial expressions, standing atop a cloud, beating on den-den daiko drums with tomoe symbols drawn on them.",
+        "lead": "Raijin, the thunder god (left):",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Raijin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Raijin",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

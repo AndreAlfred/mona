@@ -1,0 +1,167 @@
+{
+  "id": "pissarro-crystal-palace",
+  "artist": "camille-pissarro",
+  "title": "The Crystal Palace",
+  "date": "1871",
+  "year": 1871,
+  "medium": "Oil on canvas",
+  "dimensions": "47.2 × 73.5 cm (19 × 29 in.); Framed: 72.4 × 98.5 × 12.1 cm (28 1/2 × 38 3/4 × 4 3/4 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/110541"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Camille_Pissarro_-_Le_Crystal_Palace%2C_Londres.jpg/1280px-Camille_Pissarro_-_Le_Crystal_Palace%2C_Londres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Camille_Pissarro_-_Le_Crystal_Palace%2C_Londres.jpg/2560px-Camille_Pissarro_-_Le_Crystal_Palace%2C_Londres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 759,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Camille Pissarro - Le Crystal Palace, Londres.jpg)"
+  },
+  "archive": {
+    "aic": 110541
+  },
+  "phase": {
+    "label": "London exile, 1870–71",
+    "source": {
+      "label": "Wikipedia: during the Franco-Prussian War he moved his family to Norwood, near London",
+      "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Art Institute of Chicago: oil on canvas",
+        "url": "https://api.artic.edu/api/v1/artworks/110541"
+      }
+    },
+    {
+      "id": "plein-air",
+      "source": {
+        "label": "Pissarro to Dewhurst: we worked from Nature",
+        "url": "https://archive.org/stream/impressionistpai00dewhuoft/impressionistpai00dewhuoft_djvu.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "They both viewed the work of British landscape artists John Constable and J. M. W. Turner, which confirmed their belief that their style of open air painting gave the truest depiction of light and atmosphere, an effect that they felt could not be achieved in the studio alone.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Camille Pissarro",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+            "accessed": "2026-12-09",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Wikipedia: his style of painting, a forerunner of what was later called Impressionism",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this small oil painting, Pissarro relegated what was considered the world's largest building to the left side of the canvas, as if to give equal space to the \"modern-life\" scene of families and carriages parading by Sydenham's more recently constructed middle-class homes.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Crystal Palace",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/110541?fields=id,title,description",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Through the paintings Pissarro completed at this time, he records Sydenham and the Norwoods at a time when they were just recently connected by railways, but prior to the expansion of suburbia.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Camille Pissarro",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In 1870 I found myself in London with Monet, and we met Daubigny and Bonvin. Monet and I were very enthusiastic over the London landscapes. Monet worked in the parks, whilst I, living at Lower Norwood, at that time a charming suburb, studied the effects of fog, snow, and springtime.",
+        "lead": "Pissarro, recalling London thirty years later:",
+        "source": {
+          "author": "Camille Pissarro",
+          "title": "Letter to Wynford Dewhurst, November 1902, in Dewhurst, Impressionist Painting: Its Genesis and Development",
+          "publisher": "George Newnes (Internet Archive scan)",
+          "year": "1902",
+          "page": "30–31",
+          "readAt": "https://archive.org/stream/impressionistpai00dewhuoft/impressionistpai00dewhuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 1,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The water-colours and paintings of Turner and of Constable, the canvases of Old Crome, have certainly had influence upon us.",
+        "source": {
+          "author": "Camille Pissarro",
+          "title": "Letter to Wynford Dewhurst, November 1902, in Dewhurst, Impressionist Painting: Its Genesis and Development",
+          "publisher": "George Newnes (Internet Archive scan)",
+          "year": "1902",
+          "page": "30–31",
+          "readAt": "https://archive.org/stream/impressionistpai00dewhuoft/impressionistpai00dewhuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 1,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Camille Pissarro and his family left France in 1870–71 to escape the Prussian invasion and subsequent civil uprising (known as the Commune). They spent these years in Lower Norwood, outside London.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Crystal Palace",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/110541?fields=id,title,description",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His house, which was within the radius of the investiture of Paris, was occupied by the enemy's troops. He had to abandon it precipitately, leaving two or three hundred canvases behind him",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "128",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}
