@@ -1,0 +1,130 @@
+{
+  "id": "camille-pissarro",
+  "name": "Camille Pissarro",
+  "born": 1830,
+  "died": 1903,
+  "active": "1850s–1903",
+  "nationality": "Danish-French",
+  "period": "modern-life",
+  "movements": [
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Wikipedia: Danish-French Impressionist and Neo-Impressionist painter",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    },
+    {
+      "id": "divisionism",
+      "source": {
+        "label": "Wikipedia: c. 1885–88 he experimented with the technique associated with Neo-Impressionism and Pointillism",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "paul-cezanne",
+      "name": "Paul Cézanne",
+      "source": {
+        "label": "Wikipedia: Cézanne painted regularly with Pissarro from 1872; \"he was a father for me\"",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    },
+    {
+      "id": "claude-monet",
+      "name": "Claude Monet",
+      "source": {
+        "label": "Pissarro to Dewhurst: in 1870 I found myself in London with Monet",
+        "url": "https://archive.org/stream/impressionistpai00dewhuoft/impressionistpai00dewhuoft_djvu.txt"
+      }
+    },
+    {
+      "id": "georges-seurat",
+      "name": "Georges Seurat",
+      "source": {
+        "label": "Wikipedia: he studied and worked alongside Seurat and Signac",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    },
+    {
+      "id": "edgar-degas",
+      "name": "Edgar Degas",
+      "source": {
+        "label": "Duret: Pissarro's prints for Degas's Le Jour et la Nuit",
+        "url": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt"
+      }
+    },
+    {
+      "id": "mary-cassatt",
+      "name": "Mary Cassatt",
+      "source": {
+        "label": "Wikipedia: Pissarro, Degas and Cassatt planned a journal of original prints",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    },
+    {
+      "id": "paul-gauguin",
+      "name": "Paul Gauguin",
+      "source": {
+        "label": "Wikipedia: he was one of Paul Gauguin's masters",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    }
+  ],
+  "wikidata": "Q134741",
+  "archive": {
+    "aic": 36211,
+    "cma": [
+      1836
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I began to understand my sensations, to know what I wanted, at around the age of forty … but only vaguely. At fifty, that is in 1880, I formulated the idea of unity, without being able to render it. At sixty, I am beginning to see the possibility of rendering it.",
+      "source": {
+        "author": "Camille Pissarro",
+        "title": "Remark c. 1890, as quoted in David W. Galenson, Painting Outside the Lines (Harvard University Press, 2009), p. 84",
+        "publisher": "Wikiquote",
+        "year": "c. 1890",
+        "readAt": "https://en.wikiquote.org/wiki/Camille_Pissarro",
+        "accessed": "2026-12-09",
+        "tier": 1
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Pissarro is the only artist to have shown his work at all eight Paris Impressionist exhibitions, from 1874 to 1886. He \"acted as a father figure not only to the Impressionists\" but to all four of the major Post-Impressionists, Cézanne, Seurat, Gauguin, and Van Gogh.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Camille Pissarro",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+        "accessed": "2026-12-09",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "To define him by his characteristic feature, it may be said that he was the painter of rustic nature and rural life. He never sought for rare motives in nature, nor did he believe that the painter ought to search for remote and exceptional prospects.",
+      "source": {
+        "author": "Théodore Duret",
+        "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+        "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+        "year": "1910",
+        "page": "130",
+        "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+        "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+        "accessed": "2026-12-09",
+        "tier": 3,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

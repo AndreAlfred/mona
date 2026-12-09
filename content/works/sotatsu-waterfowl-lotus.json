@@ -1,0 +1,144 @@
+{
+  "id": "sotatsu-waterfowl-lotus",
+  "artist": "tawaraya-sotatsu",
+  "title": "Water Fowl in the Lotus Pond (Renchi suikin-zu)",
+  "date": "early 17th century",
+  "year": 1620,
+  "medium": "hanging scroll, ink on paper",
+  "dimensions": "116 × 50 cm",
+  "museum": {
+    "name": "Kyoto National Museum (A甲261)",
+    "url": "https://www.wikidata.org/wiki/Q107046877"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Water_fowl_in_the_lotus_pond.jpg/1280px-Water_fowl_in_the_lotus_pond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Water_fowl_in_the_lotus_pond.jpg/2560px-Water_fowl_in_the_lotus_pond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2649,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Water fowl in the lotus pond.jpg)"
+  },
+  "archive": {
+    "wd": "Q107046877"
+  },
+  "phase": {
+    "label": "Early 17th-century ink painting",
+    "source": {
+      "label": "Wikipedia (National Treasures list): “Edo period, early 17th century … Hanging scroll, ink on paper”",
+      "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+    }
+  },
+  "tags": [
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia (National Treasures list): “Hanging scroll, ink on paper”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Wikipedia (National Treasures list): “Hanging scroll, ink on paper”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    },
+    {
+      "id": "tarashikomi",
+      "source": {
+        "label": "Wikipedia: “examples of his tarashikomi works are Flowers and Grasses of the Four Seasons and Lotus and Waterfowl”",
+        "url": "https://en.wikipedia.org/wiki/Tarashikomi"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "He deliberately cultivates broken tones and that darker washed-up edge that other painters treat as an accident to be prevented, and of it he makes one of his singular beauties.",
+          "lead": "Morrison, 1911, on Sōtatsu's ink wash:",
+          "source": {
+            "author": "Arthur Morrison",
+            "title": "The Painters of Japan, vol. 2",
+            "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+            "year": "1911",
+            "url": "https://archive.org/details/paintersjapan2morr",
+            "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+            "accessed": "2026-12-09",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Wikipedia (National Treasures list): “Water fowl in the lotus pond”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Tawaraya's new style of painting was seen mainly in his paintings on screens; examples of his tarashikomi works are Flowers and Grasses of the Four Seasons and Lotus and Waterfowl.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tarashikomi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tarashikomi",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "While not particularly known at the time he lived and painted, he is now the second-most recognized Japanese painter in terms of number of inclusions in the National Treasures of Japan list.",
+        "lead": "His standing today:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tawaraya Sōtatsu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Subject matter and style were often borrowed from Heian period traditions of yamato-e, with elements from Muromachi ink paintings, Chinese Ming dynasty flower-and-bird paintings, as well as Momoyama-period Kanō school developments.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Rinpa school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Rinpa_school",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Nelumbo nucifera is a lotus species with historical, cultural and spiritual significance. It is a sacred flower in both Hinduism and Buddhism, representing the path to spiritual awakening and enlightenment.",
+        "lead": "The lotus:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nelumbo nucifera",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

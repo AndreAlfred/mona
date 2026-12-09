@@ -1,0 +1,145 @@
+{
+  "id": "pissarro-portrait-of-cezanne",
+  "artist": "camille-pissarro",
+  "title": "Portrait of Paul Cézanne",
+  "date": "1874",
+  "year": 1874,
+  "medium": "etching",
+  "dimensions": "Image: 27 x 21.6 cm (10 5/8 x 8 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1956.645"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1956.645/1956.645_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1956.645/1956.645_print.jpg",
+    "width": 722,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Mr. and Mrs. Lewis B. Williams Collection"
+  },
+  "archive": {
+    "cma": 134148
+  },
+  "phase": {
+    "label": "Pontoise, 1872–84",
+    "source": {
+      "label": "Wikipedia: Returning to France, Pissarro lived in Pontoise from 1872 to 1884",
+      "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: etching",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/134148"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Art historian Cora Michael notes that \"of the Impressionists, Pissarro was perhaps the one most devoted to printmaking and…approached prints from the point of view of an avant-garde artist.\"",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Camille Pissarro",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+            "accessed": "2026-12-09",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Duret: his Portrait de Cezanne in 1874",
+        "url": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Pissarro could when he chose portray other types than that of the peasant; his Portrait de Cezanne in 1874 is full of life, and admirably renders his air of solitude and introspection.",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "135",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Impressionists were essentially painters; they paid little attention to engraving. Pissarro is the only one who produced a considerable amount of engraved work.",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "134",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1873 he helped establish a collective society of fifteen aspiring artists, becoming the \"pivotal\" figure in holding the group together.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Camille Pissarro",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Until the war, as you know, my life was a mess. I wasted it. It was only at l'Estaque, (1870-1871) when I thought things over, that I really understood Pissarro, a painter like myself … He was a determined man.",
+        "lead": "Cézanne, the sitter, remembering their friendship:",
+        "source": {
+          "author": "Paul Cézanne",
+          "title": "Conversation recorded in Joachim Gasquet, Cézanne: A Memoir with Conversations (1897–1906; Thames and Hudson, 1991), p. 208, as quoted on Wikiquote",
+          "publisher": "Wikiquote",
+          "readAt": "https://en.wikiquote.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 3
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1906, a few years after Pissarro's death, Cézanne, then 67 and a role model for the new generation of artists, paid Pissarro a debt of gratitude by having himself listed in an exhibition catalogue as \"Paul Cézanne, pupil of Pissarro\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Camille Pissarro",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

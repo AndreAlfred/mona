@@ -1,0 +1,154 @@
+{
+  "id": "pissarro-young-peasant-coffee",
+  "artist": "camille-pissarro",
+  "title": "Young Peasant Having Her Coffee",
+  "date": "1881",
+  "year": 1881,
+  "medium": "Oil on canvas",
+  "dimensions": "65.3 × 54.8 cm (25 11/16 × 21 9/16 in.); Framed: 87.4 × 77.5 × 7.4 cm (34 3/8 × 30 1/2 × 2 7/8 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/81548"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Young_Peasant_Having_Her_Coffee.jpg/1280px-Young_Peasant_Having_Her_Coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1452,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Young Peasant Having Her Coffee.jpg)"
+  },
+  "archive": {
+    "aic": 81548
+  },
+  "phase": {
+    "label": "Pontoise, 1872–84",
+    "source": {
+      "label": "Wikipedia: Returning to France, Pissarro lived in Pontoise from 1872 to 1884",
+      "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Art Institute of Chicago: oil on canvas",
+        "url": "https://api.artic.edu/api/v1/artworks/81548"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Duret: peasants, working at their various tasks, enter largely into his pictures",
+        "url": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Pissarro's peasants are real peasants. They are not derived from any preconceived theory. They are neither idealised nor degraded.",
+          "source": {
+            "author": "Théodore Duret",
+            "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+            "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+            "year": "1910",
+            "page": "134",
+            "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+            "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+            "accessed": "2026-12-09",
+            "tier": 3,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Art Institute of Chicago: shown with the seventh Impressionist exhibition circle, 1882",
+        "url": "https://api.artic.edu/api/v1/artworks/81548?fields=id,title,description"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Here the small brushstrokes, applied one next to the other and sometimes overlaid with dabs of thicker paint, result in an irregularly built-up surface, serving to integrate figure and setting and evoke the textures of the young woman's wool clothing.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Young Peasant Having Her Coffee",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/81548?fields=id,title,description",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In the 1880s, at a time when many of the original Impressionist painters had begun to pursue independent styles, Camille Pissarro actively worked to keep the group together. He persuaded Gustave Caillebotte and Claude Monet to take part in the seventh Impressionist exhibition, in 1882, and also displayed a number of his own paintings of peasant girls.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Young Peasant Having Her Coffee",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/81548?fields=id,title,description",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "When at first he began to paint peasants, he was accused of imitating Millet.",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "132",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "They are all throwing Millet at my head. But Millet was biblical! It is curious; but, for a Hebrew, I don't seem to have much of that quality in me.",
+        "lead": "Writing to Théodore Duret in March 1881:",
+        "source": {
+          "author": "Camille Pissarro",
+          "title": "Letter to Théodore Duret, March 1881, quoted in Duret, Manet and the French Impressionists",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1881",
+          "page": "134",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 1,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Rather than glorifying—consciously or not—the rugged existence of the peasants, he placed them without any 'pose' in their habitual surroundings, thus becoming an objective chronicler of one of the many facets of contemporary life.",
+        "source": {
+          "author": "John Rewald",
+          "title": "As quoted in Wikipedia, \"Camille Pissarro\"",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 2,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

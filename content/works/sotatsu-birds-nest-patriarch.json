@@ -1,0 +1,136 @@
+{
+  "id": "sotatsu-birds-nest-patriarch",
+  "artist": "tawaraya-sotatsu",
+  "title": "The Bird's Nest Patriarch",
+  "date": "early to mid-1600s",
+  "year": 1600,
+  "medium": "hanging scroll; ink on paper",
+  "dimensions": "Image: 95.8 x 38.7 cm (37 11/16 x 15 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1958.289"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1958.289/1958.289_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1958.289/1958.289_print.jpg",
+    "width": 385,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund"
+  },
+  "archive": {
+    "cma": 135273
+  },
+  "phase": {
+    "label": "Ink painting, early to mid-1600s",
+    "source": {
+      "label": "Cleveland Museum of Art record: “early to mid-1600s”; “hanging scroll; ink on paper”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/135273"
+    }
+  },
+  "tags": [
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “relies on layered pools of ink wash for effect”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135273"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "There are certain peculiarities in Sotatsu’s use of an ink wash that can be instantly recognised, once they have been studied in a few good examples. He deliberately cultivates broken tones and that darker washed-up edge that other painters treat as an accident to be prevented, and of it he makes one of his singular beauties.",
+          "lead": "Morrison, 1911:",
+          "source": {
+            "author": "Arthur Morrison",
+            "title": "The Painters of Japan, vol. 2",
+            "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+            "year": "1911",
+            "url": "https://archive.org/details/paintersjapan2morr",
+            "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+            "accessed": "2026-12-09",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “hanging scroll; ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135273"
+      }
+    },
+    {
+      "id": "tarashikomi",
+      "source": {
+        "label": "Cleveland Museum of Art: “layered pools of ink wash”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135273"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Sōtatsu was a master of the “boneless” (mokkotsu), or un-outlined, style of ink painting that relies on layered pools of ink wash for effect.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Bird's Nest Patriarch",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135273",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Tawaraya Sōtatsu’s painting was inspired by a 1602 Chinese book that featured images of legendary Chinese Buddhist experts and Daoist sages.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Bird's Nest Patriarch",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135273",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The monk portrayed here is Niaoge, which literally means “Bird’s Nest.” He was a Zen practitioner who favored the isolation of treetops, from which he offered advice to the perplexed. The posture of the single figure suggests a dialogue with someone below.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Bird's Nest Patriarch",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135273",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Bai Juyi, a famous poet and government official, was a student of Niaoke Daolin and once visited him while he was meditating in a tree. Bai asked, \"Master, isn't it dangerous up there?\" The master replied, \"Isn't your position more dangerous?\"",
+        "lead": "The most famous dialogue from the tree:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Niaoke Daolin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Niaoke_Daolin",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

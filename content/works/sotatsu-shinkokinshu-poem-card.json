@@ -1,0 +1,162 @@
+{
+  "id": "sotatsu-shinkokinshu-poem-card",
+  "artist": "tawaraya-sotatsu",
+  "title": "Poem-card from the Shinkokin wakashu (New Collection of Japanese Poems from Ancient and Modern Times) with Design of Pine on a Beach",
+  "date": "1606",
+  "year": 1606,
+  "medium": "card mounted on a hanging scroll; gold, silver, and ink on paper",
+  "dimensions": "Overall: 132.1 x 43.2 cm (52 x 17 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1987.60"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1987.60/1987.60_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1987.60/1987.60_print.jpg",
+    "width": 784,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 153763
+  },
+  "phase": {
+    "label": "Collaborations with Hon'ami Kōetsu, c. 1602–1620",
+    "source": {
+      "label": "Wikipedia: “between 1602 and 1620, the period during which Sōtatsu and Kōetsu are generally considered to have worked together”",
+      "url": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu"
+    }
+  },
+  "tags": [
+    {
+      "id": "calligraphy",
+      "source": {
+        "label": "Cleveland Museum of Art: “Hon’ami recorded poems from Shinkokin wakashu”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/153763"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The two sometimes worked together on a single makimono, Koyetsu adding specimens of his beautiful writing to Sotatsu's paintings.",
+          "lead": "Binyon, 1913:",
+          "source": {
+            "author": "Laurence Binyon",
+            "title": "Painting in the Far East",
+            "publisher": "Edward Arnold, London (Internet Archive scan)",
+            "year": "1913",
+            "url": "https://archive.org/details/paintinginfareas00binyuoft",
+            "readAt": "https://archive.org/stream/paintinginfareas00binyuoft/paintinginfareas00binyuoft_djvu.txt",
+            "accessed": "2026-12-09",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "rinpa",
+      "source": {
+        "label": "Cleveland Museum of Art: “both associated with the founding of the Rimpa school”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/153763"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “card mounted on a hanging scroll”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/153763"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Tawaraya Sotatsu and Hon’ami Koetsu are both associated with the founding of the Rimpa school of Japanese painting. In this poem-card––one of 16 that survive––Tawaraya painted the gold and silver design, over which Hon’ami recorded poems from Shinkokin wakashu.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Poem-card from the Shinkokin wakashu",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/153763",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Sōtatsu is best known for his decorations of calligraphic works by his partner Hon'ami Kōetsu (1558–1637)",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tawaraya Sōtatsu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The first confirmed collaboration with Hon'ami Kōetsu (1558–1637) is in the Sagabon (Saga Books), an ambitious project started around 1606 by Suminokura Soan (1571–1632) to publish elaborate editions of classical Japanese book and Noh librettos.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tawaraya Sōtatsu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Sōtatsu also specialized in making decorated paper with gold or silver backgrounds, to which Kōetsu assisted by adding calligraphy.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Rinpa school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Rinpa_school",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The verses read from top to bottom and from right to left: \"Even as I gaze, the thought of it is lonely. High in the heavens the moon-capital lies still in the sky of its dawning.\"",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Poem-card from the Shinkokin wakashu",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/153763",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Together with the Man'yōshū and the Kokinshū, the Shin Kokinshū is widely considered to be one of the three most influential poetic anthologies in Japanese",
+        "lead": "The poems' source:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shin Kokin Wakashū",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shin_Kokin_Wakash%C5%AB",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

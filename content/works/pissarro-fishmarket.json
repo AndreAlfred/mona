@@ -1,0 +1,163 @@
+{
+  "id": "pissarro-fishmarket",
+  "artist": "camille-pissarro",
+  "title": "Fishmarket",
+  "date": "1902",
+  "year": 1902,
+  "medium": "oil on canvas",
+  "dimensions": "Unframed: 66 x 81.3 cm (26 x 32 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2020.113"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2020.113/2020.113_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2020.113/2020.113_print.jpg",
+    "width": 900,
+    "height": 721,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift"
+  },
+  "archive": {
+    "cma": 74228
+  },
+  "phase": {
+    "label": "Late city series, 1896–1903",
+    "source": {
+      "label": "Duret: in 1896 he began to paint a series of pictures at Rouen … last of all, the ports of Dieppe and Le Havre",
+      "url": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: oil on canvas",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/74228"
+      }
+    },
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Cleveland Museum of Art: borrowing from the Impressionist method",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/74228"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Borrowing from the Impressionist method of portraying a modern city from a high vantage point, he enlivened the scene with rich, vibrant colors applied with energetic, broken brushstrokes.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Fishmarket",
+            "publisher": "Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/74228",
+            "accessed": "2026-12-09",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This impressive view of a bustling fish market belongs to a series of paintings that Pissarro made during the summer of 1902 depicting the harbor at Dieppe.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Fishmarket",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/74228",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Last of all, he painted the ports of Dieppe and Le Havre. Thus his views of towns form an unpremeditated appendage to his work.",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "131",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The canvases are charged with life, and are painted with a most unsuspected brilliance of colour and freshness of tone pitched in the highest possible key, an effect to be found only in the pure sea-washed sunlit atmosphere of the morning.",
+        "lead": "Dewhurst on Pissarro's last harbour pictures, seen at Le Havre in 1903:",
+        "source": {
+          "author": "Wynford Dewhurst",
+          "title": "Impressionist Painting: Its Genesis and Development",
+          "publisher": "George Newnes (Internet Archive scan)",
+          "year": "1904",
+          "page": "50",
+          "url": "https://archive.org/details/impressionistpai00dewhuoft",
+          "readAt": "https://archive.org/stream/impressionistpai00dewhuoft/impressionistpai00dewhuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A fundamental grey is always the keynote of his work, but the enveloping atmosphere always displays warmth of colour and intensity of light.",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "132",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Ever concerned with the fleeting effects of atmosphere, Pissarro painted the interpenetration of industrial steam with the clouds in the brilliant, sunlit sky.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Fishmarket",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/74228",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Painting, art in general, enchants me. It is my life. What else matters?",
+        "lead": "Pissarro, in a letter of 1883:",
+        "source": {
+          "author": "Camille Pissarro",
+          "title": "Letter, 20 November 1883, as quoted in David W. Galenson, Painting Outside the Lines (Harvard University Press, 2009), p. 84",
+          "publisher": "Wikiquote",
+          "year": "1883",
+          "readAt": "https://en.wikiquote.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 1
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

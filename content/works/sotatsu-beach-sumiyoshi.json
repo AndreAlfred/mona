@@ -1,0 +1,146 @@
+{
+  "id": "sotatsu-beach-sumiyoshi",
+  "artist": "tawaraya-sotatsu",
+  "title": "The Beach at Sumiyoshi from the Tales of Ise",
+  "date": "c. 1634",
+  "year": 1629,
+  "medium": "Poetry sheet mounted as an album leaf; ink, color, and gold on paper",
+  "dimensions": "Image: 24.5 x 20.9 cm (9 5/8 x 8 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1951.398"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1951.398/1951.398_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1951.398/1951.398_print.jpg",
+    "width": 762,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 128459
+  },
+  "phase": {
+    "label": "Hokkyō years, 1630–c. 1640",
+    "source": {
+      "label": "Wikipedia: “in 1630 he was given the title of hokkyō”",
+      "url": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu"
+    }
+  },
+  "tags": [
+    {
+      "id": "calligraphy",
+      "source": {
+        "label": "Cleveland Museum of Art: “The poem written on the painting”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/128459"
+      }
+    },
+    {
+      "id": "yamato-e",
+      "ai": true
+    },
+    {
+      "id": "rinpa",
+      "source": {
+        "label": "Wikipedia: Sōtatsu was “a Japanese furniture designer and painter of the Rinpa school”",
+        "url": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "in figure painting, and when he used ink without colour, or with very little, Sotatsu often practised an almost purely Tosa manner, sometimes with considerable attention to detail.",
+        "lead": "Morrison, 1911:",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Occasionally he indulged in semi-Tosa figure work. Far more of his work remains than of Koyetsu's.",
+        "lead": "Fenollosa:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, vol. 2",
+          "publisher": "Frederick A. Stokes (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The work has had decisive impact on later Japanese literature, and it is indeed considered (together with Kokin wakashū and Genji Monogatari) as one of the three fundamental works of the Heian period — if not of all of pre-modern Japanese literary history.",
+        "lead": "On the Tales of Ise:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Tales of Ise",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tales_of_Ise",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Subject matter and style were often borrowed from Heian period traditions of yamato-e",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Rinpa school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Rinpa_school",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The poem written on the painting comes from The Tales of Ise, a 10th-century poetic narrative of love: In autumn the wild geese cry And chrysanthemums are in flower, Yet how pleasant to dwell By the sea in spring On the Beach of Sumiyoshi.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Beach at Sumiyoshi from the Tales of Ise",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/128459",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The poems themselves explore nature, the court society, culture, and love and relationships.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Tales of Ise",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tales_of_Ise",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

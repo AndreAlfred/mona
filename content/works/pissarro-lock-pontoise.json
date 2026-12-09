@@ -1,0 +1,153 @@
+{
+  "id": "pissarro-lock-pontoise",
+  "artist": "camille-pissarro",
+  "title": "The Lock at Pontoise",
+  "date": "1872",
+  "year": 1872,
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 76.8 x 105.7 x 11.4 cm (30 1/4 x 41 5/8 x 4 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1990.7"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1990.7/1990.7_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1990.7/1990.7_print.jpg",
+    "width": 900,
+    "height": 572,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Leonard C. Hanna Jr. Fund"
+  },
+  "archive": {
+    "cma": 155626
+  },
+  "phase": {
+    "label": "Pontoise, 1872–84",
+    "source": {
+      "label": "Wikipedia: Returning to France, Pissarro lived in Pontoise from 1872 to 1884",
+      "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: oil on fabric",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/155626"
+      }
+    },
+    {
+      "id": "plein-air",
+      "source": {
+        "label": "Cleveland Museum of Art: painting quickly outdoors to capture fleeting effects of light",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/155626"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Painting directly on canvas without preliminary drawing, Pissarro may have executed this work in a single session. The shimmering surface of broken color conveys the sensation of natural, outdoor light.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "The Lock at Pontoise",
+            "publisher": "Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/155626",
+            "accessed": "2026-12-09",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Cleveland Museum of Art: Pissarro was instrumental in developing the radically new Impressionist technique",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/155626"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The rushing water and overcast sky in this view of a river lock near the artist's home at Pontoise, a rural commune about 17 miles northwest of Paris, are rendered with rapid, broken brushstrokes of pure color.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Lock at Pontoise",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/155626",
+          "accessed": "2026-12-09",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Work at the same time upon sky, water, branches, ground, keeping everything going on an equal basis and unceasingly rework until you have got it. Paint generously and unhesitatingly, for it is best not to lose the first impression.",
+        "lead": "Pissarro's own advice to a younger painter:",
+        "source": {
+          "author": "Camille Pissarro",
+          "title": "Advice to a student, as quoted in Wikipedia, \"Camille Pissarro\"",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It was at Auvers, working side by side with Pissarro and Vignon, who had for a long time been painting in the open air, that he began, with that tenacity which characterised him, to paint landscapes directly from nature.",
+        "lead": "Duret on Cézanne, who settled near Pissarro in the early 1870s:",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists, trans. J. E. Crawford Flitch, chapter XIII: Pissarro",
+          "publisher": "Grant Richards / J. B. Lippincott (Internet Archive scan)",
+          "year": "1910",
+          "page": "129",
+          "url": "https://archive.org/details/manetfrenchimpre00dureuoft",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+          "accessed": "2026-12-09",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Pissarro created the group's first charter and became the \"pivotal\" figure in establishing and holding the group together.",
+        "lead": "In 1873 the future Impressionists formed their own society:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Camille Pissarro",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I well remember that around 1874, Duret, who is above reproach, Duret himself said to me with all sorts of circumlocutions that I was on the wrong track, that everyone thought so, including my best friends … I concluded in the affirmative, I took into account the risks of the unknown, and I was right to stick.",
+        "lead": "Writing to his son Lucien in 1883:",
+        "source": {
+          "author": "Camille Pissarro",
+          "title": "Letter to Lucien Pissarro, Paris, 9 May 1883 (Letters to His Son Lucien, ed. John Rewald, 1943, pp. 30–31)",
+          "publisher": "Wikiquote",
+          "year": "1883",
+          "readAt": "https://en.wikiquote.org/wiki/Camille_Pissarro",
+          "accessed": "2026-12-09",
+          "tier": 1
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}

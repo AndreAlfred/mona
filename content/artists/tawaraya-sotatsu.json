@@ -1,0 +1,91 @@
+{
+  "id": "tawaraya-sotatsu",
+  "name": "Tawaraya Sōtatsu",
+  "born": 1570,
+  "died": 1640,
+  "active": "c. 1602–c. 1640",
+  "nationality": "Japanese",
+  "period": "baroque",
+  "movements": [
+    {
+      "id": "rinpa",
+      "source": {
+        "label": "Wikipedia: “He is also credited with co-founding the Rinpa school of Japanese painting, together with Kōetsu.”",
+        "url": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "kamisaka-sekka",
+      "name": "Kamisaka Sekka",
+      "source": {
+        "label": "Cleveland Museum of Art: Sekka's selections hew closely to precedents from Sōtatsu",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/154128"
+      }
+    },
+    {
+      "id": "kano-eitoku",
+      "name": "Kanō Eitoku",
+      "source": {
+        "label": "Morrison (1911): “The tradition now generally received is that he was at first a pupil of Kano Yeitoku”",
+        "url": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt"
+      }
+    }
+  ],
+  "wikidata": "Q1281252",
+  "archive": {
+    "aic": 24535,
+    "cma": [
+      33075
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Tawaraya Sōtatsu (俵屋 宗達; c. 1570 – c. 1640) was a Japanese furniture designer and painter of the Rinpa school.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Tawaraya Sōtatsu",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Tawaraya_S%C5%8Dtatsu",
+        "accessed": "2026-12-09",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "We know less of Sotatsu personally, perhaps, than of any other Japanese painter of equal importance; certainly less than of any of the great figures of the last four hundred years.",
+      "lead": "Morrison, 1911:",
+      "source": {
+        "author": "Arthur Morrison",
+        "title": "The Painters of Japan, vol. 2",
+        "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/paintersjapan2morr",
+        "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+        "accessed": "2026-12-09",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Sotatsu is the prince of Japanese flower painters. If there is one quality higher than another in his work it is the extraordinary sense of springing life that every touch exhales.",
+      "source": {
+        "author": "Arthur Morrison",
+        "title": "The Painters of Japan, vol. 2",
+        "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/paintersjapan2morr",
+        "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+        "accessed": "2026-12-09",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-09",
+    "by": "claude-routine"
+  }
+}
