@@ -1,0 +1,115 @@
+{
+  "id": "soga-shohaku",
+  "name": "Soga Shōhaku",
+  "born": 1730,
+  "died": 1781,
+  "active": "c. 1757–1781",
+  "nationality": "Japanese",
+  "period": "eighteenth-century",
+  "movements": [
+    {
+      "id": "lineage-of-eccentrics",
+      "source": {
+        "label": "Wikipedia: Tsuji's “Lineage of Eccentrics” includes Soga Shōhaku",
+        "url": "https://en.wikipedia.org/wiki/Japanese_painting"
+      }
+    },
+    {
+      "id": "kano-school",
+      "source": {
+        "label": "Wikipedia: he studied under Takada Keiho of the prominent Kanō School",
+        "url": "https://en.wikipedia.org/wiki/Soga_Sh%C5%8Dhaku"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "maruyama-okyo",
+      "name": "Maruyama Ōkyo",
+      "source": {
+        "label": "Morrison: the polished and successful Okyo — Shōhaku's pet aversion — dominated the art-world of Kyoto",
+        "url": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt"
+      }
+    },
+    {
+      "id": "ike-taiga",
+      "name": "Ike Taiga",
+      "source": {
+        "label": "Morrison: a friend of Shōhaku, and a man in his own way as eccentric, was Ike Taiga",
+        "url": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt"
+      }
+    },
+    {
+      "id": "ito-jakuchu",
+      "name": "Itō Jakuchū",
+      "source": {
+        "label": "Murase: Rosetsu, Jakuchū and Shōhaku are often grouped together as the Three Eccentrics",
+        "url": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt"
+      }
+    },
+    {
+      "id": "nagasawa-rosetsu",
+      "name": "Nagasawa Rosetsu",
+      "source": {
+        "label": "Murase: Rosetsu, Jakuchū and Shōhaku are often grouped together as the Three Eccentrics",
+        "url": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt"
+      }
+    }
+  ],
+  "wikidata": "Q3076703",
+  "archive": {
+    "aic": 36658,
+    "cma": [
+      35627
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Soga Shohaku, a strange and eccentric genius who sprang from the old Soga family",
+      "source": {
+        "author": "Arthur Morrison",
+        "title": "The Painters of Japan, vol. 2",
+        "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/paintersjapan2morr",
+        "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+        "accessed": "2026-12-10",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Shōhaku distinguished himself from his contemporaries by preferring the brush style of the Muromachi period, an aesthetic that was already passé 150 years before his birth.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Soga Shōhaku",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Soga_Sh%C5%8Dhaku",
+        "accessed": "2026-12-10",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He was not appreciated in his own day, when the polished and successful Okyo— Shohaku’s pet aversion—dominated the art-world of Kyoto",
+      "source": {
+        "author": "Arthur Morrison",
+        "title": "The Painters of Japan, vol. 2",
+        "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/paintersjapan2morr",
+        "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+        "accessed": "2026-12-10",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "vuillard-cafe-wepler",
+  "artist": "edouard-vuillard",
+  "title": "Café Wepler",
+  "date": "c. 1908–10, reworked in 1912",
+  "year": 1908,
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 91.8 x 132.7 x 13 cm (36 1/8 x 52 1/4 x 5 1/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1950.90"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1950.90/1950.90_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1950.90/1950.90_print.jpg",
+    "width": 1263,
+    "height": 762,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of the Hanna Fund"
+  },
+  "archive": {
+    "cma": 128074
+  },
+  "phase": {
+    "label": "After the Nabis, 1900–1914",
+    "source": {
+      "label": "Wikipedia: “After the Nabis (1900–1914)” — a more naturalistic, light-filled style",
+      "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: oil on fabric",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/128074"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: scenes of women at work, at home, in cafés and streets of Paris",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He gradually abandoned the close, crowded, and dark interiors he had painted before 1900 and began to paint more outdoors with natural light.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The effects of the light became primary components of his paintings, whether they were interior scenes or the parks and streets of Paris.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Vuillard gradually returned to naturalism. He held his second large personal exhibition at the Gallerie Bernheim-Jeune in November 1908, where he presented many of his new landscapes. Vuillard was praised by one anti-modernist critic for \"his delicious protest against systematic deformations.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Wepler, a large brasserie restaurant on Place Clichy in the Montmartre district of Paris, is composed of several rooms on different levels. Once frequented by bohemian artists like Pablo Picasso and Amedeo Modigliani, the Wepler is still in business today.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Café Wepler",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/128074",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He made new series of decorative panels, depicting urban scenes and parks in Paris, as well as many interior scenes of Paris shops and homes.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

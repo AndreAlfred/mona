@@ -1,0 +1,101 @@
+{
+  "id": "shohaku-taigong-wang",
+  "artist": "soga-shohaku",
+  "title": "Taigong Wang [center of a triptych of Taigong Wang, Dragon, and Carp]",
+  "date": "c. 1770",
+  "year": 1770,
+  "museum": {
+    "name": "Minneapolis Institute of Art (2017.145.7.2)",
+    "url": "https://www.wikidata.org/wiki/Q112199349"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Soga_Sh%C5%8Dhaku_-_Taigong_Wang_%28center_of_a_triptych_of_Taigong_Wang%2C_Dragon%2C_and_Carp%29_-_2017.145.7.2_-_Minneapolis_Institute_of_Art.jpg/1280px-Soga_Sh%C5%8Dhaku_-_Taigong_Wang_%28center_of_a_triptych_of_Taigong_Wang%2C_Dragon%2C_and_Carp%29_-_2017.145.7.2_-_Minneapolis_Institute_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Soga_Sh%C5%8Dhaku_-_Taigong_Wang_%28center_of_a_triptych_of_Taigong_Wang%2C_Dragon%2C_and_Carp%29_-_2017.145.7.2_-_Minneapolis_Institute_of_Art.jpg/2560px-Soga_Sh%C5%8Dhaku_-_Taigong_Wang_%28center_of_a_triptych_of_Taigong_Wang%2C_Dragon%2C_and_Carp%29_-_2017.145.7.2_-_Minneapolis_Institute_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2925,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Soga Shōhaku - Taigong Wang (center of a triptych of Taigong Wang, Dragon, and Carp) - 2017.145.7.2 - Minneapolis Institute of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q112199349"
+  },
+  "tags": [
+    {
+      "id": "ink-wash-painting",
+      "ai": true
+    },
+    {
+      "id": "lineage-of-eccentrics",
+      "source": {
+        "label": "Murase: Rosetsu, Jakuchū and Shōhaku are often grouped together as the Three Eccentrics",
+        "url": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Shohaku’s more characteristic pictures, however, are figure-pieces, and in these his wild fancy has full rein. Yet in the most fantastic of his figures of sages and saints there is always a sense of life and mind, always something of the breadth and seriousness of the old painters in ink.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "This became a standard reference for later recluses, who might sometimes \"fish for fame\" instead of \"fishing for fish.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jiang Ziya",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jiang_Ziya",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It is said that, while in exile, he continued to wait placidly, fishing in a tributary of the Wei River (near today's Xi'an) using a barbless hook or even no hook at all, on the theory that the fish would come to him of their own volition when they were ready.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jiang Ziya",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jiang_Ziya",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "When King Wen met Jiang Ziya, at first sight he felt that this was an unusual old man who is angling with a straight hook hanging out of water, and began to converse with him.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jiang Ziya",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jiang_Ziya",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "shohaku-tiger",
+  "artist": "soga-shohaku",
+  "title": "Tiger",
+  "date": "1770",
+  "year": 1770,
+  "medium": "ink on paper",
+  "museum": {
+    "name": "Museum of Fine Arts Boston (11.7052)",
+    "url": "https://www.wikidata.org/wiki/Q26221008"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dragon_and_Tiger_by_Soga_Shohaku%2C_late_1770s_-_Museum_of_Fine_Arts%2C_Boston_-_DSC02771.JPG/1280px-Dragon_and_Tiger_by_Soga_Shohaku%2C_late_1770s_-_Museum_of_Fine_Arts%2C_Boston_-_DSC02771.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dragon_and_Tiger_by_Soga_Shohaku%2C_late_1770s_-_Museum_of_Fine_Arts%2C_Boston_-_DSC02771.JPG/2560px-Dragon_and_Tiger_by_Soga_Shohaku%2C_late_1770s_-_Museum_of_Fine_Arts%2C_Boston_-_DSC02771.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1800,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Dragon and Tiger by Soga Shohaku, late 1770s - Museum of Fine Arts, Boston - DSC02771.JPG)"
+  },
+  "archive": {
+    "wd": "Q26221008"
+  },
+  "phase": {
+    "label": "Late Kyoto years, 1770s",
+    "source": {
+      "label": "Wikipedia: having settled down in Kyoto in his later years, his later paintings are marked with a softer approach",
+      "url": "https://en.wikipedia.org/wiki/Soga_Sh%C5%8Dhaku"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Commons: kakemono (hanging scroll), MFA Boston",
+        "url": "https://commons.wikimedia.org/wiki/File:Dragon_and_Tiger_by_Soga_Shohaku,_late_1770s_-_Museum_of_Fine_Arts,_Boston_-_DSC02771.JPG"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Commons: ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:Dragon_and_Tiger_by_Soga_Shohaku,_late_1770s_-_Museum_of_Fine_Arts,_Boston_-_DSC02771.JPG"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Commons: Dragon and Tiger, tiger scroll",
+        "url": "https://commons.wikimedia.org/wiki/File:Dragon_and_Tiger_by_Soga_Shohaku,_late_1770s_-_Museum_of_Fine_Arts,_Boston_-_DSC02771.JPG"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Having settled down in Kyoto in his later years after having traveled across the country, Soga's later paintings are marked with a distinctly softer approach compared to his bizarre and unorthodox style that marked most of his artistic career.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Soga Shōhaku",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Soga_Sh%C5%8Dhaku",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Many of his paintings are in American collections … today houses the largest collection of Shohaku's work.",
+        "lead": "On the Museum of Fine Arts, Boston, which owns this scroll:",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art, cat. no. 121",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2000",
+          "url": "https://archive.org/details/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt",
+          "readAt": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Perhaps the most radical were Nagasawa Rosetsu, Ito Jakuchu, and Soga Shohaku, who are often grouped together as the Three Eccentrics",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art, introduction to the Edo period",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2000",
+          "url": "https://archive.org/details/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt",
+          "readAt": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "ai",
+        "text": "Tigers never lived in Japan; Edo-period painters knew them only from Chinese paintings and imported skins. Here the tiger is one half of a dragon-and-tiger pair, a classic East Asian coupling of opposing forces."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

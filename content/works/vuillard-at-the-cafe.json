@@ -1,0 +1,120 @@
+{
+  "id": "vuillard-at-the-cafe",
+  "artist": "edouard-vuillard",
+  "title": "At the Café",
+  "date": "c. 1897–99",
+  "year": 1897,
+  "medium": "oil on board, laid on cradled panel",
+  "dimensions": "Unframed: 28.8 x 27.5 cm (11 5/16 x 10 13/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1958.57"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1958.57/1958.57_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1958.57/1958.57_print.jpg",
+    "width": 850,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 135518
+  },
+  "phase": {
+    "label": "Nabi years, 1890–1900",
+    "source": {
+      "label": "Wikipedia: from 1891 through 1900, Vuillard was a member of Les Nabis",
+      "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: oil on board",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135518"
+      }
+    },
+    {
+      "id": "intimism",
+      "source": {
+        "label": "Wikipedia: intimism was most notably practiced by Vuillard and Bonnard",
+        "url": "https://en.wikipedia.org/wiki/Intimism_(art_movement)"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: scenes of women at work, at home, in cafés and streets of Paris",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This scene of two women in a Parisian café has a hushed atmosphere that is heightened by the warm palette and glow of gaslight.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "At the Café",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135518",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Vuillard loves what he paints, and his pictures are attractive, as often as not, chiefly because they represent lovely things.",
+        "source": {
+          "author": "Clive Bell",
+          "title": "Since Cézanne",
+          "publisher": "Chatto and Windus (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/sinceczanne00belluoft",
+          "readAt": "https://archive.org/stream/sinceczanne00belluoft/sinceczanne00belluoft_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 3
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Édouard Vuillard and Félix Vallotton were close friends and painted together in the 1890s, but Vuillard’s quiet café and Vallotton’s riotous Bistro … could not be more different in mood.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "At the Café",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135518",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A lover of silence and serenity, Vuillard tends to exclude turbulence, if not joy, as a disturbing element.",
+        "source": {
+          "author": "Claude Roger-Marx",
+          "title": "Vuillard: His Life and Work",
+          "publisher": "Paul Elek, London (Internet Archive scan, Digital Library of India)",
+          "year": "1946",
+          "url": "https://archive.org/details/in.ernet.dli.2015.176621",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.176621/2015.176621.Vuillard-His-Life-And-Work_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

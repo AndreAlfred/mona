@@ -1,0 +1,148 @@
+{
+  "id": "vuillard-luncheon",
+  "artist": "edouard-vuillard",
+  "title": "Luncheon (Annette and Her Grandmother)",
+  "date": "1899",
+  "year": 1899,
+  "medium": "oil on board",
+  "dimensions": "Unframed: 29.8 x 32.4 x 2.9 cm (11 3/4 x 12 3/4 x 1 1/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2020.118"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2020.118/2020.118_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2020.118/2020.118_print.jpg",
+    "width": 900,
+    "height": 835,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift"
+  },
+  "archive": {
+    "cma": 80329
+  },
+  "phase": {
+    "label": "Nabi years, 1890–1900",
+    "source": {
+      "label": "Wikipedia: from 1891 through 1900, Vuillard was a member of Les Nabis",
+      "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: oil on board",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/80329"
+      }
+    },
+    {
+      "id": "intimism",
+      "source": {
+        "label": "Wikipedia: the intimists portrayed their own family members",
+        "url": "https://en.wikipedia.org/wiki/Intimism_(art_movement)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "a revelation of the soul through the things painted, the magnetic suggestion of what lies behind them through the description of the outer appearance, the intimate meaning of the spectacles of life",
+          "lead": "The critic Camille Mauclair defined intimism as",
+          "source": {
+            "author": "Camille Mauclair",
+            "title": "Intimism (art movement)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Intimism_(art_movement)",
+            "accessed": "2026-12-10",
+            "tier": 3,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Wikipedia: Vuillard frequently painted interior scenes",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Vuillard adopted a particularly steep angle of view in this painting, looking down upon the interaction of the figures. The viewer assumes the position of the artist himself, looking over his mother’s shoulder as she lovingly feeds the baby.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Luncheon (Annette and Her Grandmother)",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/80329",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Intimism was most notably practiced by French painters Édouard Vuillard and Pierre Bonnard after the 1899 disbandment of Les Nabis.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Intimism (art movement)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Intimism_(art_movement)",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The main interest of the intimists was their own intimate life such as portraying their family members instead of focusing on more general topics.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Intimism (art movement)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Intimism_(art_movement)",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The woman at the lower right corner of the composition is his mother, Marie Vuillard. She is tending to [her] grandchild, Annette Roussel, the daughter of Vuillard’s sister and her husband, Ker-Xavier Roussel, who was also an artist.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Luncheon (Annette and Her Grandmother)",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/80329",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Her hair might turn from chestnut to grey, she remained his inspiration. She never ceased to share his life.",
+        "source": {
+          "author": "Claude Roger-Marx",
+          "title": "Vuillard: His Life and Work",
+          "publisher": "Paul Elek, London (Internet Archive scan, Digital Library of India)",
+          "year": "1946",
+          "url": "https://archive.org/details/in.ernet.dli.2015.176621",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.176621/2015.176621.Vuillard-His-Life-And-Work_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}
