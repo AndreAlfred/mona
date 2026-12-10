@@ -1,0 +1,152 @@
+{
+  "id": "vuillard-under-the-trees",
+  "artist": "edouard-vuillard",
+  "title": "Under the Trees (from \"The Public Gardens\")",
+  "date": "1894",
+  "year": 1894,
+  "medium": "distemper on fabric",
+  "dimensions": "Framed: 229.9 x 113 x 11.4 cm (90 1/2 x 44 1/2 x 4 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1953.212"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.212/1953.212_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1953.212/1953.212_print.jpg",
+    "width": 407,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of the Hanna Fund"
+  },
+  "archive": {
+    "cma": 130457
+  },
+  "phase": {
+    "label": "Nabi years, 1890–1900",
+    "source": {
+      "label": "Wikipedia: from 1891 through 1900, Vuillard was a member of Les Nabis",
+      "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+    }
+  },
+  "tags": [
+    {
+      "id": "distemper",
+      "source": {
+        "label": "Cleveland Museum of Art: distemper on fabric",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/130457"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "For this series Vuillard did not use oil paint, but peinture à la colle, a method he had used in painting theater sets, which required him to work very quickly, but allowed him to make modifications and to achieve the appearance of frescoes.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Édouard Vuillard",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+            "accessed": "2026-12-10",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nabis",
+      "source": {
+        "label": "Wikipedia: Vuillard was a member of Les Nabis, 1891–1900",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This painting is from a nine-panel decorative series showing children playing in two of Paris’s most spacious parks: the Tuileries Gardens and the Bois de Boulogne. It depicts a game of hide-and-seek in which a girl conceals herself behind a tree.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Under the Trees (from \"The Public Gardens\")",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/130457",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Rather than a realistic rendering of the subject, Édouard Vuillard arranged the composition in bands of colorful, decorative patterns so that the painting seems like a tapestry.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Under the Trees (from \"The Public Gardens\")",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/130457",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Vuillard, like other members of the Nabis, believed that decorative art was equal to traditional easel painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The paintings show a variety of different inspirations, including the medieval tapestries at the Hotel de Cluny in Paris that Vuillard greatly appreciated.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Some of Vuillard's best-known works, including Les Jardins Publiques (The Public Gardens) and Figures dans un Interieur (Figures in an Interior) were made for the Natanson brothers, whom he had known at the Lycée Condorcet, and for their friends.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The patrons, Alexander Natanson and his wife Olga, had three young daughters.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

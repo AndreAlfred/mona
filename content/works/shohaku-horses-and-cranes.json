@@ -1,0 +1,130 @@
+{
+  "id": "shohaku-horses-and-cranes",
+  "artist": "soga-shohaku",
+  "title": "Horses and Cranes",
+  "date": "1750",
+  "year": 1750,
+  "medium": "Pair of six-panel screens; ink on paper",
+  "museum": {
+    "name": "Los Angeles County Museum of Art (M.81.204.1-.2)",
+    "url": "https://www.wikidata.org/wiki/Q20879849"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Horses_and_Cranes_LACMA_M.81.204.1-.2.jpg/1280px-Horses_and_Cranes_LACMA_M.81.204.1-.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 510,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Horses and Cranes LACMA M.81.204.1-.2.jpg)"
+  },
+  "archive": {
+    "wd": "Q20879849"
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "LACMA record via Commons: pair of six-panel screens",
+        "url": "https://commons.wikimedia.org/wiki/File:Horses_and_Cranes_LACMA_M.81.204.1-.2.jpg"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "LACMA record via Commons: ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:Horses_and_Cranes_LACMA_M.81.204.1-.2.jpg"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "LACMA record via Commons: Horses and Cranes",
+        "url": "https://commons.wikimedia.org/wiki/File:Horses_and_Cranes_LACMA_M.81.204.1-.2.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "from the Kano style he turned to that of Sesshiu, and from that to the ancient Soga style of Jasoku, of whom he declared himself a reincarnation.",
+        "lead": "Trained first by the Kanō painter Takata Keiho,",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Shohaku proclaimed himself the tenth-generation heir of an ink painter named Soga Jasoku (Dasoku), who lived at Daitokuji, Kyoto, in the fifteenth century",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art, cat. no. 121",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2000",
+          "url": "https://archive.org/details/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt",
+          "readAt": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His realism differed from previous Japanese schools in its devotion to nature as the ultimate source with no regard for sentiment.",
+        "lead": "On Maruyama Ōkyo, the Kyoto star Shōhaku scorned:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Maruyama Ōkyo",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Maruyama_%C5%8Ckyo",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was not appreciated in his own day, when the polished and successful Okyo— Shohaku’s pet aversion—dominated the art-world of Kyoto",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In some parts of its range, it is known as a symbol of luck, longevity, and fidelity.",
+        "lead": "On the red-crowned crane:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Red-crowned crane",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Red-crowned_crane",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

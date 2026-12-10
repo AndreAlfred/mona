@@ -1,0 +1,135 @@
+{
+  "id": "vuillard-the-dressmaker",
+  "artist": "edouard-vuillard",
+  "title": "The Dressmaker",
+  "date": "1895",
+  "year": 1895,
+  "medium": "color lithograph",
+  "dimensions": "Sheet: 32.5 x 25 cm (12 13/16 x 9 13/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1941.538"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1941.538/1941.538_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1941.538/1941.538_print.jpg",
+    "width": 692,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Mr. and Mrs. Lewis B. Williams Collection"
+  },
+  "archive": {
+    "cma": 120811
+  },
+  "phase": {
+    "label": "Nabi years, 1890–1900",
+    "source": {
+      "label": "Wikipedia: from 1891 through 1900, Vuillard was a member of Les Nabis",
+      "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Cleveland Museum of Art: color lithograph",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/120811"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In Lautrec’s engravings, colour often appears like a simple high-light or a flat brush stroke. … it is always as a painter that he handles the pencil, the wash and the scraper.",
+          "source": {
+            "author": "Claude Roger-Marx",
+            "title": "Vuillard: His Life and Work",
+            "publisher": "Paul Elek, London (Internet Archive scan, Digital Library of India)",
+            "year": "1946",
+            "url": "https://archive.org/details/in.ernet.dli.2015.176621",
+            "readAt": "https://archive.org/stream/in.ernet.dli.2015.176621/2015.176621.Vuillard-His-Life-And-Work_djvu.txt",
+            "accessed": "2026-12-10",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "nabis",
+      "source": {
+        "label": "Wikipedia: Vuillard was a member of Les Nabis, 1891–1900",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+      }
+    },
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Wikipedia: Vuillard frequently painted interior scenes",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this lithograph of his sister, Marie, at work, Vuillard contrasts the various textures of the textiles. Light seems to dissolve the gauzy curtains and Marie’s ruffled bodice, while the bolts of fabric to her right are solid and flattened.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Dressmaker",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/120811",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In the course of his theater work, he met brothers Alexandre and Thadée Natanson, the founders of La Revue Blanche, a cultural review. Vuillard's graphics appeared in the journal, together with Pierre Bonnard, Henri de Toulouse-Lautrec, Félix Vallotton and others.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Vuillard painted a series of paintings of seamstresses in the workshop of a dressmaker, based on the workshop of his mother.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "But what first fascinated the young Vuillard were the satins, the ribbons, the pieces and the threads in his mother’s workroom where she stitched away with one or two helpers.",
+        "source": {
+          "author": "Claude Roger-Marx",
+          "title": "Vuillard: His Life and Work",
+          "publisher": "Paul Elek, London (Internet Archive scan, Digital Library of India)",
+          "year": "1946",
+          "url": "https://archive.org/details/in.ernet.dli.2015.176621",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.176621/2015.176621.Vuillard-His-Life-And-Work_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

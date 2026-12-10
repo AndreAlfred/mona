@@ -1,0 +1,122 @@
+{
+  "id": "vuillard-woman-ironing",
+  "artist": "edouard-vuillard",
+  "title": "Woman Ironing",
+  "date": "1892",
+  "year": 1892,
+  "medium": "oil on board",
+  "dimensions": "Unframed: 21.4 x 25.4 cm (8 7/16 x 10 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2020.119"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2020.119/2020.119_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2020.119/2020.119_print.jpg",
+    "width": 900,
+    "height": 748,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift"
+  },
+  "archive": {
+    "cma": 83373
+  },
+  "phase": {
+    "label": "Nabi years, 1890–1900",
+    "source": {
+      "label": "Wikipedia: from 1891 through 1900, Vuillard was a member of Les Nabis",
+      "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: oil on board",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/83373"
+      }
+    },
+    {
+      "id": "intimism",
+      "source": {
+        "label": "Wikipedia: intimism was most notably practiced by Vuillard and Bonnard",
+        "url": "https://en.wikipedia.org/wiki/Intimism_(art_movement)"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: scenes of women at work, at home, in cafés and streets of Paris",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This spare painting depicts a woman ironing a garment, while a sliver of light illuminates the side of her face and the cup held in her left hand. The subject belongs to a series of paintings of women ironing or sewing inspired by Édouard Vuillard’s close observation of his mother and sister making corsets and dresses in their crowded Parisian apartment.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Woman Ironing",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/83373",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Bonnard and Vuillard derive a general technique from the Impressionists ; but their colour is personal and delicate and they both show a natural sense of design, which often combines the flow of Renoir with the unexpectedness of Degas.",
+        "source": {
+          "author": "Jan Gordon",
+          "title": "Modern French Painters",
+          "publisher": "John Lane, The Bodley Head (Internet Archive scan)",
+          "year": "1923",
+          "page": "88",
+          "url": "https://archive.org/details/modernfrenchpain00gorduoft",
+          "readAt": "https://archive.org/stream/modernfrenchpain00gorduoft/modernfrenchpain00gorduoft_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 3
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His father was 27 years older than his mother, Marie Vuillard (née Michaud), who was a seamstress.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Édouard Vuillard",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "divided into a series of little rooms, they spoke in low tones, they took measurements, they cut patterns. Everyone’s back was bent over the work.",
+        "lead": "Roger-Marx on the family flat where his mother ran her workshop:",
+        "source": {
+          "author": "Claude Roger-Marx",
+          "title": "Vuillard: His Life and Work",
+          "publisher": "Paul Elek, London (Internet Archive scan, Digital Library of India)",
+          "year": "1946",
+          "url": "https://archive.org/details/in.ernet.dli.2015.176621",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.176621/2015.176621.Vuillard-His-Life-And-Work_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

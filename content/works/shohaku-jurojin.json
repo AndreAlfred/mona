@@ -1,0 +1,120 @@
+{
+  "id": "shohaku-jurojin",
+  "artist": "soga-shohaku",
+  "title": "The God of Good Fortune Jurōjin",
+  "date": "c. 1773",
+  "year": 1773,
+  "museum": {
+    "name": "Metropolitan Museum of Art (2011.572.1)",
+    "url": "https://www.metmuseum.org/art/collection/search/73348"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Soga_Sh%C5%8Dhaku_-_The_God_of_Good_Fortune_Jur%C5%8Djin_-_2011.572.1_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2372,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Soga Shōhaku - The God of Good Fortune Jurōjin - 2011.572.1 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78711961"
+  },
+  "phase": {
+    "label": "Late Kyoto years, 1770s",
+    "source": {
+      "label": "Wikipedia: having settled down in Kyoto in his later years, his later paintings are marked with a softer approach",
+      "url": "https://en.wikipedia.org/wiki/Soga_Sh%C5%8Dhaku"
+    }
+  },
+  "tags": [
+    {
+      "id": "ink-wash-painting",
+      "ai": true
+    },
+    {
+      "id": "lineage-of-eccentrics",
+      "source": {
+        "label": "Murase: Rosetsu, Jakuchū and Shōhaku are often grouped together as the Three Eccentrics",
+        "url": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His less restrained paintings were for the most part made early in his career. Evidently the excesses of his youth were later tamed by an element of humor.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art, cat. no. 121",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2000",
+          "url": "https://archive.org/details/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt",
+          "readAt": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Jurōjin is a popular subject of Japanese ink wash paintings. He was introduced into the Japanese art tradition by Zen Buddhist painters, and depictions of Jurōjin span from the Muromachi period (1337–1573) through the Edo period (1603–1868).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jurōjin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jur%C5%8Djin",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Artists who depicted Jurōjin as a subject include Sesshū (1420–1506), Sesson Shukei (1504–1589), Kanō Tan'yū (1602–1674), and Maruyama Ōkyo (1733–1795).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jurōjin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jur%C5%8Djin",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "is one of Japanese mythology's Seven Gods of Fortune or Shichifukujin. He is the god of longevity.",
+        "lead": "Jurōjin, “Old Man of Longevity,”",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jurōjin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jur%C5%8Djin",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He is depicted with a long white beard and often a very tall, bald head. … He has a scroll tied to his staff, on which is written the lifespan of all living things.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jurōjin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jur%C5%8Djin",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

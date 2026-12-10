@@ -1,0 +1,137 @@
+{
+  "id": "shohaku-mountain-landscape",
+  "artist": "soga-shohaku",
+  "title": "Mountain Landscape",
+  "date": "1762",
+  "year": 1762,
+  "museum": {
+    "name": "Metropolitan Museum of Art (36.100.66)",
+    "url": "https://www.metmuseum.org/art/collection/search/49079"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Soga_Sh%C5%8Dhaku_-_Mountain_Landscape_-_36.100.66_-_Metropolitan_Museum_of_Art.jpg/1280px-Soga_Sh%C5%8Dhaku_-_Mountain_Landscape_-_36.100.66_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 988,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Soga Shōhaku - Mountain Landscape - 36.100.66 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78829086"
+  },
+  "phase": {
+    "label": "Early career, c. 1757–63",
+    "source": {
+      "label": "Wikipedia: he became a painter in his late 20s; Murase: trips to Ise in his late twenties and early thirties",
+      "url": "https://en.wikipedia.org/wiki/Soga_Sh%C5%8Dhaku"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Commons (Met record): genre landscape painting",
+        "url": "https://commons.wikimedia.org/wiki/File:Soga_Shōhaku_-_Mountain_Landscape_-_36.100.66_-_Metropolitan_Museum_of_Art.jpg"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "ai": true
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In his landscapes he is less extravagant, showing a great share of the lofty spirit of the fifteenth-century masters, and painting with firmness and a bold elegance.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In these landscapes you may see trees and rocks painted precisely in the manner of the ancient, half-legendary founder of the line, Soga Shiubun.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "While his subject matter is often bizarre — demons and skulls, for example, that are grotesque and repulsive — the basic vocabulary of his art remained largely within the tradition of Muromachi ink painting.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art, cat. no. 121",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2000",
+          "url": "https://archive.org/details/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt",
+          "readAt": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is typically monochrome, using only shades of black, with a great emphasis on virtuoso brushwork and conveying the perceived \"spirit\" or \"essence\" of a subject over direct imitation.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ink wash painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ink_wash_painting",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He produced many paintings during his travel to Ise Province.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Soga Shōhaku",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Soga_Sh%C5%8Dhaku",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He made several trips to the Ise region when he was in his late twenties and early thirties, and Buddhist temples in that area still preserve a number of his paintings.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art, cat. no. 121",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2000",
+          "url": "https://archive.org/details/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt",
+          "readAt": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "shohaku-cranes",
+  "artist": "soga-shohaku",
+  "title": "Cranes",
+  "date": "c. 1760",
+  "year": 1760,
+  "medium": "Pair of hanging scrolls; ink on paper",
+  "museum": {
+    "name": "Metropolitan Museum of Art (2019.420.24a, b)",
+    "url": "https://www.metmuseum.org/art/collection/search/829401"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Cranes_MET_DP-21856-002-004_crd.jpg/1280px-Cranes_MET_DP-21856-002-004_crd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Cranes_MET_DP-21856-002-004_crd.jpg/2560px-Cranes_MET_DP-21856-002-004_crd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1113,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Cranes MET DP-21856-002-004 crd.jpg)"
+  },
+  "archive": {
+    "wd": "Q126119488"
+  },
+  "phase": {
+    "label": "Early career, c. 1760",
+    "source": {
+      "label": "Wikipedia: he became a painter in his late 20s",
+      "url": "https://en.wikipedia.org/wiki/Soga_Sh%C5%8Dhaku"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Metropolitan Museum record via Commons: pair of hanging scrolls",
+        "url": "https://commons.wikimedia.org/wiki/File:Cranes_MET_DP-21856-002-004_crd.jpg"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Metropolitan Museum record via Commons: ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:Cranes_MET_DP-21856-002-004_crd.jpg"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Metropolitan Museum record via Commons: Cranes",
+        "url": "https://commons.wikimedia.org/wiki/File:Cranes_MET_DP-21856-002-004_crd.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Lastly he founded a manner of his own, based on that of old Soga, but with a touch of the fantastic—sometimes of the grotesque—that makes a picture of Shohaku unmistakable.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Ōkyo's intricately detailed plant and animal sketches show a great influence from European nature drawings.",
+        "lead": "The fashionable alternative in Kyoto was Maruyama Ōkyo's realism:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Maruyama Ōkyo",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Maruyama_%C5%8Ckyo",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In some parts of its range, it is known as a symbol of luck, longevity, and fidelity.",
+        "lead": "On the red-crowned crane:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Red-crowned crane",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Red-crowned_crane",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

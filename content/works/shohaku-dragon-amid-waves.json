@@ -1,0 +1,101 @@
+{
+  "id": "shohaku-dragon-amid-waves",
+  "artist": "soga-shohaku",
+  "title": "Dragon Amid Waves",
+  "date": "1750",
+  "year": 1750,
+  "medium": "Six-panel screen; ink on paper",
+  "museum": {
+    "name": "Los Angeles County Museum of Art (M.80.21)",
+    "url": "https://www.wikidata.org/wiki/Q20879827"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Dragon_Amid_Waves_LACMA_M.80.21.jpg/1280px-Dragon_Amid_Waves_LACMA_M.80.21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 569,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Dragon Amid Waves LACMA M.80.21.jpg)"
+  },
+  "archive": {
+    "wd": "Q20879827"
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "LACMA record via Commons: six-panel screen",
+        "url": "https://commons.wikimedia.org/wiki/File:Dragon_Amid_Waves_LACMA_M.80.21.jpg"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "LACMA record via Commons: ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:Dragon_Amid_Waves_LACMA_M.80.21.jpg"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "LACMA record via Commons: Dragon Amid Waves",
+        "url": "https://commons.wikimedia.org/wiki/File:Dragon_Amid_Waves_LACMA_M.80.21.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His compositions, especially those of his large screen paintings, also rely on formulas used by artists of the Muromachi period. Pictorial elements are concentrated at either end of a screen, with the center left open, giving his landscape paintings structural stability.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art, cat. no. 121",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2000",
+          "url": "https://archive.org/details/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt",
+          "readAt": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "some of his eccentricities are the expression of sheer defiance and contempt for the tendency to prettiness which he discerned in the fashionable painting of the time.",
+        "lead": "Morrison thought it probable that",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "most Japanese ones are water deities or kami … associated with rainfall and bodies of water, and are typically depicted as large, wingless, serpentine creatures with clawed feet.",
+        "lead": "Of Japanese dragons:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Japanese dragon",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Japanese_dragon",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}

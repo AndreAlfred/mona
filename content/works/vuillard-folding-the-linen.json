@@ -1,0 +1,120 @@
+{
+  "id": "vuillard-folding-the-linen",
+  "artist": "edouard-vuillard",
+  "title": "Folding the Linen",
+  "date": "1893",
+  "year": 1893,
+  "medium": "lithograph",
+  "dimensions": "Image: 23.9 x 32.2 cm (9 7/16 x 12 11/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1997.190"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1997.190/1997.190_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1997.190/1997.190_print.jpg",
+    "width": 900,
+    "height": 705,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, The Jane B. Tripp Charitable Lead Annuity Trust"
+  },
+  "archive": {
+    "cma": 159899
+  },
+  "phase": {
+    "label": "Nabi years, 1890–1900",
+    "source": {
+      "label": "Wikipedia: from 1891 through 1900, Vuillard was a member of Les Nabis",
+      "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Cleveland Museum of Art: lithograph",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/159899"
+      }
+    },
+    {
+      "id": "intimism",
+      "source": {
+        "label": "Wikipedia: intimism was most notably practiced by Vuillard and Bonnard",
+        "url": "https://en.wikipedia.org/wiki/Intimism_(art_movement)"
+      }
+    },
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Wikipedia: Vuillard frequently painted interior scenes",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Vuillard"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Much of Vuillard’s work was focused on the depiction of contemporary domestic Parisian life.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Folding the Linen",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159899",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "several young women whose faces we shall recognize again in many a sketch and notably in a series of lithographs",
+        "lead": "On the dressmaking pictures of the early 1890s, which gather",
+        "source": {
+          "author": "Claude Roger-Marx",
+          "title": "Vuillard: His Life and Work",
+          "publisher": "Paul Elek, London (Internet Archive scan, Digital Library of India)",
+          "year": "1946",
+          "url": "https://archive.org/details/in.ernet.dli.2015.176621",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.176621/2015.176621.Vuillard-His-Life-And-Work_djvu.txt",
+          "accessed": "2026-12-10",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The graphic art of Japan, known as Japonism, particularly woodblock prints, was an important influence on the Nabis.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Les Nabis",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Les_Nabis",
+          "accessed": "2026-12-10",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His mother, widowed when the artist was a young boy, worked as a textile designer and dressmaker to support her family, and Vuillard, who lived with her until her death in 1928, was deeply influenced by his experiences of family life.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Folding the Linen",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159899",
+          "accessed": "2026-12-10",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-10",
+    "by": "claude-routine"
+  }
+}
