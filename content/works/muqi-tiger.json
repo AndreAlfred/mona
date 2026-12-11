@@ -1,0 +1,157 @@
+{
+  "id": "muqi-tiger",
+  "artist": "muqi",
+  "title": "Tiger",
+  "date": "c. 1250–79",
+  "year": 1250,
+  "medium": "Hanging scroll; ink and slight color on silk",
+  "dimensions": "Painting: 125.2 x 57.2 cm (49 5/16 x 22 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1958.427.2"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1958.427.2/1958.427.2_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1958.427.2/1958.427.2_print.jpg",
+    "width": 305,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund"
+  },
+  "archive": {
+    "cma": 135432
+  },
+  "phase": {
+    "label": "Late Southern Song, c. 1250–79",
+    "source": {
+      "label": "Cleveland Museum of Art: c. 1250–79, China, Southern Song dynasty",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/135432"
+    }
+  },
+  "tags": [
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “the close-up view of the tiger emphasizes its bulk”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135432"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "By contrast, the close-up view of the tiger emphasizes its bulk. The tiger bends its head to lick its paw while its tail curls in the foreground.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Tiger",
+            "publisher": "Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135432",
+            "accessed": "2026-12-11",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: hanging scroll; ink and slight color on silk",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135432"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: hanging scroll; ink and slight color on silk",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135432"
+      }
+    },
+    {
+      "id": "chan-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “In their original Chan Buddhist context”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135432"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The silk has darkened over the centuries, and the slight reddish shading in the tiger’s tongue and nose has faded.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Tiger",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135432",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Another of a tiger scowling defiance at the rain.",
+        "lead": "Fenollosa, on the tiger in Muqi's larger set at Daitoku-ji:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, vol. 2",
+          "publisher": "Frederick A. Stokes (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Mr. Arthur Morrison possesses a tiger by him, with a wild background of torrent and tossing branches, which is splendidly conceived.",
+        "lead": "Binyon, 1908, on another Muqi tiger then in London:",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/histpicteastin00binyuoft",
+          "readAt": "https://archive.org/stream/histpicteastin00binyuoft/histpicteastin00binyuoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In their original Chan Buddhist context, this pair of scrolls likely flanked a central image, like the Bodhisattva Guanyin.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Tiger",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135432",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The dragon and tiger are tied to the philosophical concept of yin and yang, which describes opposite but complementary forces.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Tiger",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135432",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

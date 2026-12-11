@@ -1,0 +1,36 @@
+{
+  "id": "chan-painting",
+  "kind": "style",
+  "name": "Chan (Zen) painting",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "These men lived in the picturesque temples, set on every peak of vantage, where superb prospects swept away under their eyes, and they could work undisturbed among rustic suburbs for the whole day.",
+      "lead": "Fenollosa on the Zen priest-painters of Southern Song Hangzhou:",
+      "source": {
+        "author": "Ernest F. Fenollosa",
+        "title": "Epochs of Chinese and Japanese Art, vol. 2",
+        "publisher": "Frederick A. Stokes (Internet Archive scan)",
+        "year": "1912",
+        "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+        "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+        "accessed": "2026-12-11",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The \"Muqi mode\", his boneless style of painting without ink outlines, was widely used by Japanese painters and was tied to the Zen idea of naturalism and spontaneous enlightenment.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Muqi",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+        "accessed": "2026-12-11",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "Zen"
+}

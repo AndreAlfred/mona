@@ -1,0 +1,148 @@
+{
+  "id": "muqi-evening-bell",
+  "artist": "muqi",
+  "title": "Evening Bell from a Mist-Shrouded Temple",
+  "date": "13th century",
+  "year": 1250,
+  "medium": "Hanging scroll; ink on paper",
+  "museum": {
+    "name": "Hatakeyama Memorial Museum of Fine Art, Tokyo",
+    "url": "https://www.wikidata.org/wiki/Q18002305"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Evening_bell_from_mist-shrouded_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 900,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Evening bell from mist-shrouded temple.jpg)"
+  },
+  "archive": {
+    "wd": "Q18002305"
+  },
+  "phase": {
+    "label": "Eight Views of the Xiao and Xiang (attributed)",
+    "source": {
+      "label": "Wikipedia: “attributed to Muqi Fachang. The scene depicted is one of the Eight Views of Xiaoxiang.”",
+      "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+    }
+  },
+  "tags": [
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Wikipedia: “hanging scroll landscape … The scene depicted is one of the Eight Views of Xiaoxiang”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Generally, it is a theme that as artistically rendered in painting and poetry tends towards the expression of an underlying deep symbolism, such as exile and enlightenment.",
+          "lead": "On the Eight Views:",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Eight Views of Xiaoxiang",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Eight_Views_of_Xiaoxiang",
+            "accessed": "2026-12-11",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia: “Hanging scroll, ink on paper”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Wikipedia: “Hanging scroll, ink on paper, 32.3 cm × 103.6 cm”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "the summits accentuated and distinct against the pale sky, the lower parts lost in mist, among which woods emerge or melt along the uneven slopes. Somewhere among those woods, on high ground, the curved roof of a temple is visible.",
+        "lead": "Binyon describes “The Evening Bell from a Distant Temple”:",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/histpicteastin00binyuoft",
+          "readAt": "https://archive.org/stream/histpicteastin00binyuoft/histpicteastin00binyuoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Other works sometimes attributed to Muqi or as being \"in the style of Muqi\" include various nature studies, for example, the four scenes from the landscape painting Eight Views of Xiao and Xiang",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Eight Views of Xiaoxiang (Chinese: 瀟湘八景; pinyin: Xiāoxiāng Bājǐng) are scenes of the Xiaoxiang region, in what is now modern Hunan Province, China, that were the subject of the poems and depicted in well-known drawings and paintings from the time of the Song dynasty.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Eight Views of Xiaoxiang",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Eight_Views_of_Xiaoxiang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Eight Views of Xiaoxiang became a favorite theme of Buddhist monks.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Eight Views of Xiaoxiang",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Eight_Views_of_Xiaoxiang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It is just that silent hour when travellers say to themselves, \"The day is done,\" and to their ears comes from the distance the expected sound of the evening bell.",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/histpicteastin00binyuoft",
+          "readAt": "https://archive.org/stream/histpicteastin00binyuoft/histpicteastin00binyuoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

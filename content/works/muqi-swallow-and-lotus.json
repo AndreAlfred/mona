@@ -1,0 +1,150 @@
+{
+  "id": "muqi-swallow-and-lotus",
+  "artist": "muqi",
+  "title": "Swallow and Lotus",
+  "date": "mid-1200s",
+  "year": 1225,
+  "medium": "Hanging scroll; ink on silk",
+  "dimensions": "Image: 91.8 x 47 cm (36 1/8 x 18 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1981.34"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1981.34/1981.34_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1981.34/1981.34_print.jpg",
+    "width": 434,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund"
+  },
+  "archive": {
+    "cma": 150469
+  },
+  "phase": {
+    "label": "Attributed to Muqi; Southern Song, mid-1200s",
+    "source": {
+      "label": "Cleveland Museum of Art: “Attributed to Fachang Muqi”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/150469"
+    }
+  },
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “A swallow with wings spread in flight soars above a lush lotus blossom”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/150469"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Among Mokkei's well-known works in Japan are a small group of sparrows on a spray, and a set of herons with lotos, of which are shown a heron in flight beating downward against a heavy slant of rain that bends over the lotos plants, and tears away their petals.",
+          "lead": "Fenollosa, on Muqi's birds:",
+          "source": {
+            "author": "Ernest F. Fenollosa",
+            "title": "Epochs of Chinese and Japanese Art, vol. 2",
+            "publisher": "Frederick A. Stokes (Internet Archive scan)",
+            "year": "1912",
+            "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+            "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+            "accessed": "2026-12-11",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: hanging scroll; ink on silk",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/150469"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: hanging scroll; ink on silk",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/150469"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "A swallow with wings spread in flight soars above a lush lotus blossom, which rises above two broad leaves and grassy shoots.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Swallow and Lotus",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/150469",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was certainly a great master of monochrome, but is less celebrated for landscape than for his wild geese, storks, monkeys, and Buddhist figures.",
+        "lead": "Binyon, 1908:",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/histpicteastin00binyuoft",
+          "readAt": "https://archive.org/stream/histpicteastin00binyuoft/histpicteastin00binyuoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Modern critics consider Muqi prominently among the painters who transmitted the tradition of monochrome ink Song literati paintings to the subsequent Yuan dynasty (1271–1368). In his own time, however, Muqi was ignored by mainstream Song society, and received mainly negative comments in the Yuan period.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His style was criticized as \"sketchy, unsophisticated, and coarse\" and \"inappropriate to be displayed in monasteries\" by Yuan critics like Xia Wenyuan.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In Chinese culture, the lotus is known as \"Liánhuā\" (蓮花) and holds important cultural significance in Chinese Buddhism, symbolizing purity, enlightenment, and the unfolding of the spiritual self.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nelumbo nucifera",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

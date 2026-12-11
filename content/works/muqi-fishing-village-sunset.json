@@ -1,0 +1,151 @@
+{
+  "id": "muqi-fishing-village-sunset",
+  "artist": "muqi",
+  "title": "Fishing Village at Sunset",
+  "date": "13th century",
+  "year": 1250,
+  "medium": "Hanging scroll; ink on paper",
+  "museum": {
+    "name": "Nezu Museum",
+    "url": "https://www.wikidata.org/wiki/Q107045345"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Muqi_%28Mokkei%29_-_Fishing_Village_at_Sunset.jpg/1280px-Muqi_%28Mokkei%29_-_Fishing_Village_at_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Muqi_%28Mokkei%29_-_Fishing_Village_at_Sunset.jpg/2560px-Muqi_%28Mokkei%29_-_Fishing_Village_at_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 351,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Muqi (Mokkei) - Fishing Village at Sunset.jpg)"
+  },
+  "archive": {
+    "wd": "Q107045345"
+  },
+  "phase": {
+    "label": "Eight Views of the Xiao and Xiang (attributed)",
+    "source": {
+      "label": "Wikipedia: “attributed to Muqi Fachang. The scene depicted is one of the Eight Views of Xiaoxiang.”",
+      "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+    }
+  },
+  "tags": [
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia: “Hanging scroll, ink on paper”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "His mist effects are far finer and saner than Beigensho's — his outline strokes are few, and \"softly-splintery,\" if such a term is not a contradiction.",
+          "lead": "Fenollosa on Muqi's ink:",
+          "source": {
+            "author": "Ernest F. Fenollosa",
+            "title": "Epochs of Chinese and Japanese Art, vol. 2",
+            "publisher": "Frederick A. Stokes (Internet Archive scan)",
+            "year": "1912",
+            "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+            "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+            "accessed": "2026-12-11",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Wikipedia: “hanging scroll landscape … The scene depicted is one of the Eight Views of Xiaoxiang”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Wikipedia: “Hanging scroll, ink on paper, 33.0 cm × 112.6 cm”",
+        "url": "https://en.wikipedia.org/wiki/List_of_National_Treasures_of_Japan_(paintings)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "But for poetical impression of nature, pure, flowing, as the Chinese say \"river-like,\" there is nothing to surpass him.",
+        "lead": "Fenollosa, 1912:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, vol. 2",
+          "publisher": "Frederick A. Stokes (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Works covering the Eight Views include a set of paintings by Wang Hong (in the Princeton University Art Museum), now thought to be the earliest surviving depiction of the Eight Views, a set of paintings attributed to Mu Qi (parts in the Kyoto National Museum), and others.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Eight Views of Xiaoxiang",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Eight_Views_of_Xiaoxiang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "By contrast, Muqi found a more appreciative audience in Japan. His works were extensively collected and brought from China to Japan since the 14th century. They are listed in Japanese Zen temple inventories, such as Myoshinji and Engakuji, as well as in the Ashikaga shogunate collection.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "One Japanese variation, Eight Views of Ōmi, became popular in its own right and was a major subject in ukiyo-e artwork.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Eight Views of Xiaoxiang",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Eight_Views_of_Xiaoxiang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "What a public for a painter, one cannot help exclaiming, when the artist could count on his work meeting with minds so prepared",
+        "lead": "Binyon on the audience for Song landscape:",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/histpicteastin00binyuoft",
+          "readAt": "https://archive.org/stream/histpicteastin00binyuoft/histpicteastin00binyuoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "velazquez-forge-of-vulcan",
+  "artist": "diego-velazquez",
+  "title": "Apollo in the Forge of Vulcan",
+  "date": "1630",
+  "year": 1630,
+  "medium": "oil paint on canvas",
+  "dimensions": "223 × 290 cm",
+  "museum": {
+    "name": "Museo del Prado (P001171)",
+    "url": "https://www.wikidata.org/wiki/Q247282"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vel%C3%A1zquez_-_La_Fragua_de_Vulcano_%28Museo_del_Prado%2C_1630%29.jpg/1280px-Vel%C3%A1zquez_-_La_Fragua_de_Vulcano_%28Museo_del_Prado%2C_1630%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vel%C3%A1zquez_-_La_Fragua_de_Vulcano_%28Museo_del_Prado%2C_1630%29.jpg/2560px-Vel%C3%A1zquez_-_La_Fragua_de_Vulcano_%28Museo_del_Prado%2C_1630%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 932,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Velázquez - La Fragua de Vulcano (Museo del Prado, 1630).jpg)"
+  },
+  "archive": {
+    "wd": "Q247282"
+  },
+  "phase": {
+    "label": "First Italian journey, 1629–1631",
+    "source": {
+      "label": "Wikipedia: “The major works from his first Italian period are Joseph's Bloody Coat brought to Jacob (1629–30) and Apollo in the Forge of Vulcan (1630)”",
+      "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+    }
+  },
+  "tags": [
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: these works “reveal his ambition to rival the Italians as a history painter in the grand manner”",
+        "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      }
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Wikipedia: “It emphasises contemporary interest in nude figures”",
+        "url": "https://en.wikipedia.org/wiki/Apollo_in_the_Forge_of_Vulcan"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "To Velazquez as a painter the specially attractive elements in this subject were naturally the varied aspects of the nude.",
+          "lead": "Justi, 1889:",
+          "source": {
+            "author": "Carl Justi",
+            "title": "Diego Velazquez and his Times, trans. A. H. Keane",
+            "publisher": "H. Grevel & Co., London (Internet Archive scan)",
+            "year": "1889",
+            "url": "https://archive.org/details/diegovelazquezhi00just",
+            "readAt": "https://archive.org/stream/diegovelazquezhi00just/diegovelazquezhi00just_djvu.txt",
+            "accessed": "2026-12-11",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museo del Prado record (via Wikidata): oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q247282"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Following the example of Bolognese painters such as Guido Reni, Velázquez painted Apollo in the Forge of Vulcan on canvas prepared with a light-grey ground rather than the dark reddish ground of all his earlier works. The change resulted in a greater luminosity than he had previously achieved, and he made the use of light-grey grounds his regular practice.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Diego Velázquez",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Apollo in the Forge of Vulcan, the god of light in the blacksmith's cave! Have we not here … the symbol of the triumph of daylight over the artificial light of studios and taverns, over the brown and black nocturnal apparitions of the tenebrosi and of the Bolognese academicians?",
+        "source": {
+          "author": "Carl Justi",
+          "title": "Diego Velazquez and his Times, trans. A. H. Keane",
+          "publisher": "H. Grevel & Co., London (Internet Archive scan)",
+          "year": "1889",
+          "url": "https://archive.org/details/diegovelazquezhi00just",
+          "readAt": "https://archive.org/stream/diegovelazquezhi00just/diegovelazquezhi00just_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Velázquez interpreted the scene as a strictly human event, with common characters, unlike the way that Italian in which painters depicted mythological figures. Vulcan, in this picture, is just a blacksmith, and could even be said to be ugly and not at all God-like.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Apollo in the Forge of Vulcan",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Apollo_in_the_Forge_of_Vulcan",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It emphasises contemporary interest in nude figures, influenced by Greco-Roman statuary and the classical movement of Guido Reni.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Apollo in the Forge of Vulcan",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Apollo_in_the_Forge_of_Vulcan",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In 1629, Velázquez was given permission to spend a year and a half in Italy. Although this first visit is recognized as a crucial chapter in the development of his style—and in the history of Spanish Royal Patronage, since Philip IV sponsored his trip—few details and specifics are known of what the painter saw, whom he met",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Diego Velázquez",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The god Apollo is telling Vulcan that his wife, Venus, is having an affair with Mars, the god of war, for whom he is forging armour at this very moment. Vulcan and his helpers are looking in surprise, some even with their mouths open.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Apollo in the Forge of Vulcan",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Apollo_in_the_Forge_of_Vulcan",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

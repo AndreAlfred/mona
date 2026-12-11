@@ -1,0 +1,164 @@
+{
+  "id": "muqi-willow-and-magpie",
+  "artist": "muqi",
+  "title": "Willow and Magpie",
+  "date": "mid-1200s",
+  "year": 1225,
+  "medium": "hanging scroll; ink on paper",
+  "dimensions": "Image: 60.4 x 30.9 cm (23 3/4 x 12 3/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1982.53"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1982.53/1982.53_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1982.53/1982.53_print.jpg",
+    "width": 455,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 151005
+  },
+  "phase": {
+    "label": "Attributed to Muqi; Southern Song, mid-1200s",
+    "source": {
+      "label": "Cleveland Museum of Art: “Attributed to Fachang Muqi”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/151005"
+    }
+  },
+  "tags": [
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “a sophisticated ink technique”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151005"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "the accents of dark are made by rapid oval-shaped spots dropped upon the silk by a vertical side touch of the soft brush.",
+          "lead": "Fenollosa on how Muqi's ink works:",
+          "source": {
+            "author": "Ernest F. Fenollosa",
+            "title": "Epochs of Chinese and Japanese Art, vol. 2",
+            "publisher": "Frederick A. Stokes (Internet Archive scan)",
+            "year": "1912",
+            "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+            "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+            "accessed": "2026-12-11",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “knowledgeable observation of birds in general and magpies in particular”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151005"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: hanging scroll; ink on paper",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151005"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Willow and Magpie is the product of a mindset that combines knowledgeable observation of birds in general and magpies in particular with an image-making process using a sophisticated ink technique to suggest the nature of the bird, the general characteristics of willow, and the visual effect of rain and mist.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Willow and Magpie",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/151005",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The \"Muqi mode\", his boneless style of painting without ink outlines, was widely used by Japanese painters and was tied to the Zen idea of naturalism and spontaneous enlightenment.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "These are not trivial accomplishments but of equal importance with Southern Song period achievements in lyrical poetry or canal building.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Willow and Magpie",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/151005",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The date of Mokkei is not given in the Chinese books, which treat him cavalierly as a rough unworthy artist; this, of course, because he was that abomination of ritualistic scholars, a Buddhist priest.",
+        "lead": "Fenollosa, 1912:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, vol. 2",
+          "publisher": "Frederick A. Stokes (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In China, magpies are seen as an omen of good fortune. This is reflected in the Chinese word for magpie, simplified Chinese: 喜鹊; traditional Chinese: 喜鵲; pinyin: xǐquè, in which the first character means \"happiness\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Oriental magpie",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Oriental_magpie",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This precious hanging scroll is stored in an elaborate inner box of lacquer with raised gold lacquer inscription on lid and silver loops on sides with lavish woven orange cords",
+        "lead": "How it has been treasured:",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Willow and Magpie",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/151005",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

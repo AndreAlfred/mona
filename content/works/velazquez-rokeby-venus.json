@@ -1,0 +1,162 @@
+{
+  "id": "velazquez-rokeby-venus",
+  "artist": "diego-velazquez",
+  "title": "Rokeby Venus (Venus del espejo)",
+  "date": "c. 1647–51",
+  "year": 1648,
+  "medium": "oil paint on canvas",
+  "dimensions": "122.5 × 175 cm",
+  "museum": {
+    "name": "National Gallery (NG2057)",
+    "url": "https://www.wikidata.org/wiki/Q275349"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Diego_Vel%C3%A1zquez_-_Rokeby_Venus.jpg/1280px-Diego_Vel%C3%A1zquez_-_Rokeby_Venus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Diego_Vel%C3%A1zquez_-_Rokeby_Venus.jpg/2560px-Diego_Vel%C3%A1zquez_-_Rokeby_Venus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 823,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Diego Velázquez - Rokeby Venus.jpg)"
+  },
+  "archive": {
+    "wd": "Q275349"
+  },
+  "phase": {
+    "label": "Late 1640s, probably in Italy",
+    "source": {
+      "label": "Wikipedia: “Completed between 1647 and 1651, and probably painted during the artist's visit to Italy”",
+      "url": "https://en.wikipedia.org/wiki/Rokeby_Venus"
+    }
+  },
+  "tags": [
+    {
+      "id": "nude",
+      "source": {
+        "label": "Wikipedia: “The Rokeby Venus is the only surviving female nude by Velázquez”",
+        "url": "https://en.wikipedia.org/wiki/Rokeby_Venus"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Nudes were extremely rare in seventeenth-century Spanish art, which was policed actively by members of the Spanish Inquisition. Despite this, nudes by foreign artists were keenly collected by the court circle",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Rokeby Venus",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Rokeby_Venus",
+            "accessed": "2026-12-11",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: “the work depicts the goddess Venus … looking into a mirror held by the Roman god of physical love, her son Cupid”",
+        "url": "https://en.wikipedia.org/wiki/Rokeby_Venus"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "National Gallery record (via Wikidata): oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q275349"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is the first known female nude painted by a Spanish artist, and the only surviving female nude by Velázquez.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Diego Velázquez",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Velazquez is in fact the only early Spanish painter who ventured to treat this risky subject",
+        "lead": "Justi, 1889:",
+        "source": {
+          "author": "Carl Justi",
+          "title": "Diego Velazquez and his Times, trans. A. H. Keane",
+          "publisher": "H. Grevel & Co., London (Internet Archive scan)",
+          "year": "1889",
+          "url": "https://archive.org/details/diegovelazquezhi00just",
+          "readAt": "https://archive.org/stream/diegovelazquezhi00just/diegovelazquezhi00just_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The nude Venuses of the Italian painters, such as Giorgione's Sleeping Venus (c. 1510) and Titian's Venus of Urbino (1538), were the main precedents. In this work, Velázquez combined two established poses for Venus: recumbent on a couch or a bed, and gazing at a mirror.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Rokeby Venus",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Rokeby_Venus",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The introduction and exhibition of obscene pictures were punished by the Inquisition with excommunication, one thousand five hundred ducats fine, and one year's banishment.",
+        "source": {
+          "author": "Carl Justi",
+          "title": "Diego Velazquez and his Times, trans. A. H. Keane",
+          "publisher": "H. Grevel & Co., London (Internet Archive scan)",
+          "year": "1889",
+          "url": "https://archive.org/details/diegovelazquezhi00just",
+          "readAt": "https://archive.org/stream/diegovelazquezhi00just/diegovelazquezhi00just_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Venus looks outward at the viewer of the painting through her reflected image in the mirror. However, the image is blurred and reveals only a vague reflection of her facial features",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Rokeby Venus",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Rokeby_Venus",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although it was attacked and badly damaged in 1914 by Canadian suffragette Mary Richardson, it was soon fully restored and returned to display.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Rokeby Venus",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Rokeby_Venus",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

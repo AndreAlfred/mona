@@ -1,0 +1,168 @@
+{
+  "id": "muqi-guanyin",
+  "artist": "muqi",
+  "title": "Guanyin, Gibbons, and Crane",
+  "date": "13th century",
+  "year": 1250,
+  "medium": "Three hanging scrolls; ink and light color on silk",
+  "museum": {
+    "name": "Daitoku-ji, Kyoto",
+    "url": "https://www.wikidata.org/wiki/Q107046449"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Guanyin%2C_Monkeys%2C_and_Crane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 691,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Guanyin, Monkeys, and Crane.jpg)"
+  },
+  "archive": {
+    "wd": "Q107046449"
+  },
+  "phase": {
+    "label": "Hangzhou, mid-13th century",
+    "source": {
+      "label": "Wikipedia: “Muqi later moved to the capital city of Southern Song Dynasty, Hangzhou”",
+      "url": "https://en.wikipedia.org/wiki/Muqi_Fachang"
+    }
+  },
+  "tags": [
+    {
+      "id": "buddhist-painting",
+      "source": {
+        "label": "Wikipedia: Guanyin “wearing lavishly decorated headwear and jewelry to show her status as a Bodhisattva”",
+        "url": "https://en.wikipedia.org/wiki/Muqi_Fachang"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "This is the great white Kwannon, seated in a rocky cave, with an inflow of water washing at her feet.",
+          "lead": "Fenollosa, 1912:",
+          "source": {
+            "author": "Ernest F. Fenollosa",
+            "title": "Epochs of Chinese and Japanese Art, vol. 2",
+            "publisher": "Frederick A. Stokes (Internet Archive scan)",
+            "year": "1912",
+            "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+            "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+            "accessed": "2026-12-11",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "chan-painting",
+      "source": {
+        "label": "Wikipedia: “His ink paintings, such as the Daitokuji triptych and Six Persimmons are regarded as essential Chan paintings”",
+        "url": "https://en.wikipedia.org/wiki/Muqi_Fachang"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Wikipedia: “set of three hanging scrolls, ink and color on silk”",
+        "url": "https://en.wikipedia.org/wiki/Muqi_Fachang"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Wikipedia: “The crane is portrayed in the left painting of the triptych … On the other side of the Guanyin painting rests the Gibbons painting”",
+        "url": "https://en.wikipedia.org/wiki/Muqi_Fachang"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "for it is probably the greatest Chinese composition that has come down to us, with the exception of Godoshi's and Ririomin's.",
+        "lead": "Fenollosa, on the Guanyin:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, vol. 2",
+          "publisher": "Frederick A. Stokes (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Muqi's signature \"respectfully made by the monk Fachang of Shu [Sichuan]\" was signed on the lower left corner of the painting along with the seal of \"Muqi\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The three artworks were first mentioned as a triptych in the Inryoken Nichiroku (蔭涼轩日録), the daily record of events and activities taking place in the Inryoken pavilion, in 1466. Later in the 16th century, the paintings were donated by Taigen Soshin to Daitokuji.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The ink bird-and-flower screen, an important motif during the Muromachi period (1336–1573), was popularized by Muqi with his triptych painting Guanyin, Crane, and Gibbons.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The image of Muqi's \"white-robed Guanyin\" has also conveyed a unique situation when Guanyin was sitting by the water under the moon.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A mother gibbon is sitting on a withered tree branch, holding a baby gibbon in her right arm while grasping the tree branch with her left.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "velazquez-waterseller",
+  "artist": "diego-velazquez",
+  "title": "The Waterseller of Seville (The Water Seller of Seville)",
+  "date": "c. 1620",
+  "year": 1620,
+  "medium": "oil paint on canvas",
+  "dimensions": "107.7 × 81.3 cm",
+  "museum": {
+    "name": "Apsley House (WM.1600-1948)",
+    "url": "https://www.wikidata.org/wiki/Q2627810"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/El_aguador_de_Sevilla%2C_por_Diego_Vel%C3%A1zquez.jpg/1280px-El_aguador_de_Sevilla%2C_por_Diego_Vel%C3%A1zquez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1620,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (El aguador de Sevilla, por Diego Velázquez.jpg)"
+  },
+  "archive": {
+    "wd": "Q2627810"
+  },
+  "phase": {
+    "label": "Seville, c. 1617–1622",
+    "source": {
+      "label": "Wikipedia: “among the finest works of the painter's Seville period”",
+      "url": "https://en.wikipedia.org/wiki/The_Waterseller_of_Seville"
+    }
+  },
+  "tags": [
+    {
+      "id": "bodegon",
+      "source": {
+        "label": "Wikipedia: “Gudiol also classified this painting as a bodegón”",
+        "url": "https://en.wikipedia.org/wiki/The_Waterseller_of_Seville"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Nothing is pictorially superfluous. Thus the vast rotundity of the jar serves to throw off the figures, the tumbler and shirt-sleeve to collect and reflect the light before the dark surface.",
+          "lead": "Justi, 1889:",
+          "source": {
+            "author": "Carl Justi",
+            "title": "Diego Velazquez and his Times, trans. A. H. Keane",
+            "publisher": "H. Grevel & Co., London (Internet Archive scan)",
+            "year": "1889",
+            "url": "https://archive.org/details/diegovelazquezhi00just",
+            "readAt": "https://archive.org/stream/diegovelazquezhi00just/diegovelazquezhi00just_djvu.txt",
+            "accessed": "2026-12-11",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: “the genre painting The Waterseller of Seville”",
+        "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      }
+    },
+    {
+      "id": "tenebrism",
+      "source": {
+        "label": "Wikipedia: “He began to paint in a precise tenebrist style”",
+        "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Apsley House record (via Wikidata): oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q2627810"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "the genre painting The Waterseller of Seville (1618–1622), which has been termed \"the peak of Velázquez's bodegones\" and is admired for its virtuoso rendering of volumes and textures as well as for its enigmatic gravitas.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Diego Velázquez",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This first thoroughly original work is still executed altogether according to the system of presenting the figures in the light from a dark background.",
+        "source": {
+          "author": "Carl Justi",
+          "title": "Diego Velazquez and his Times, trans. A. H. Keane",
+          "publisher": "H. Grevel & Co., London (Internet Archive scan)",
+          "year": "1889",
+          "url": "https://archive.org/details/diegovelazquezhi00just",
+          "readAt": "https://archive.org/stream/diegovelazquezhi00just/diegovelazquezhi00just_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "how Velazquez at first submitted to the imitation of Nature, finishing all the parts and giving them that vigour that he seemed to observe in Nature itself",
+        "lead": "The painter Anton Raphael Mengs saw in it, in the 18th century:",
+        "source": {
+          "author": "Anton Raphael Mengs",
+          "title": "Letter to Antonio Ponz, quoted in Carl Justi, Diego Velazquez and his Times (1889)",
+          "publisher": "H. Grevel & Co., London (Internet Archive scan)",
+          "year": "1889",
+          "url": "https://archive.org/details/diegovelazquezhi00just",
+          "readAt": "https://archive.org/stream/diegovelazquezhi00just/diegovelazquezhi00just_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 3
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Art historians typically compare this painting to the still lifes that were painted during the seventeenth century in Spain because this painting is very simple with a limited color range and Velázquez was working with still objects.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Waterseller of Seville",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Waterseller_of_Seville",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The seller hands a freshly poured glass of water to the boy. In it sits a fig, a perfumer intended to make the water taste fresher (something still done in Seville today).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Waterseller of Seville",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Waterseller_of_Seville",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Velázquez's respect for the poor is evidence in the idea that the simple, elemental nature of poverty is profound and effective in depicting higher subjects and morals such as biblical stories … Even the slightest gestures are painted as if they were sacred acts.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Waterseller of Seville",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Waterseller_of_Seville",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}
