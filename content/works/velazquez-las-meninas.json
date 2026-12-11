@@ -1,0 +1,163 @@
+{
+  "id": "velazquez-las-meninas",
+  "artist": "diego-velazquez",
+  "title": "Las Meninas",
+  "date": "1656",
+  "year": 1656,
+  "medium": "oil paint on canvas",
+  "dimensions": "318 × 276 cm",
+  "museum": {
+    "name": "Museo del Prado (P001174)",
+    "url": "https://www.wikidata.org/wiki/Q208758"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/1280px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/2560px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1381,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg)"
+  },
+  "archive": {
+    "wd": "Q208758"
+  },
+  "phase": {
+    "label": "Last years as palace chamberlain, 1651–1660",
+    "source": {
+      "label": "Wikipedia: “in February 1651 was appointed palace chamberlain (aposentador mayor del palacio)”",
+      "url": "https://en.wikipedia.org/wiki/Las_Meninas"
+    }
+  },
+  "tags": [
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Wikipedia: “Velázquez portrays himself working at a large canvas”",
+        "url": "https://en.wikipedia.org/wiki/Las_Meninas"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "It is said the king painted the honorary Cross of Saint James of the Order of Santiago on the breast of the painter as it appears today on the canvas. However, Velázquez did not receive this honour of knighthood until three years after the execution of this painting.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Diego Velázquez",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+            "accessed": "2026-12-11",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Justi (1889): “strictly speaking a portrait of Princess Margaret”",
+        "url": "https://archive.org/stream/diegovelazquezhi00just/diegovelazquezhi00just_djvu.txt"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museo del Prado record (via Wikidata): oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q208758"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This great picture, at all times regarded as [the master's] most renowned work, and most clearly impressed with the stamp of his genius, is strictly speaking a portrait of Princess Margaret as the central figure in one of the daily recurring scenes of her palace life.",
+        "lead": "Justi, 1889:",
+        "source": {
+          "author": "Carl Justi",
+          "title": "Diego Velazquez and his Times, trans. A. H. Keane",
+          "publisher": "H. Grevel & Co., London (Internet Archive scan)",
+          "year": "1889",
+          "url": "https://archive.org/details/diegovelazquezhi00just",
+          "readAt": "https://archive.org/stream/diegovelazquezhi00just/diegovelazquezhi00just_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Luca Giordano, a contemporary Italian painter, referred to it as the \"theology of painting\", and in 1827 the president of the Royal Academy of Arts Sir Thomas Lawrence described it in a letter as \"the true philosophy of the art\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Diego Velázquez",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It has become one of the most widely analysed works in Western painting for the way its complex and enigmatic composition raises questions about reality and illusion, and for the uncertain relationship it creates between the viewer and the figures depicted.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Las Meninas",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Las_Meninas",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The admiration this picture raises is akin to the excitement caused by natural beauty; thought is suspended by something alike yet different from the enchantment of reality.",
+        "lead": "Stevenson, 1895:",
+        "source": {
+          "author": "R. A. M. Stevenson",
+          "title": "The Art of Velasquez",
+          "publisher": "George Bell & Sons, London (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/artofvelasquez00stev",
+          "readAt": "https://archive.org/stream/artofvelasquez00stev/artofvelasquez00stev_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In 17th-century Spain, painters rarely enjoyed high social status. Painting was regarded as a craft, not an art such as poetry or music. Nonetheless, Velázquez worked his way up through the ranks of the court of Philip IV",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Las Meninas",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Las_Meninas",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Philip had his own chair in the studio and would often sit and watch Velázquez at work. Although constrained by rigid etiquette, the art-loving king seems to have had a close relationship with the painter. After Velázquez's death, Philip wrote \"I am crushed\" in the margin of a memorandum on the choice of his successor.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Las Meninas",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Las_Meninas",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

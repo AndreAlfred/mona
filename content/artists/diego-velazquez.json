@@ -1,0 +1,116 @@
+{
+  "id": "diego-velazquez",
+  "name": "Diego Velázquez",
+  "born": 1599,
+  "died": 1660,
+  "active": "1617–1660",
+  "nationality": "Spanish",
+  "period": "baroque",
+  "movements": [
+    {
+      "id": "baroque",
+      "source": {
+        "label": "Wikipedia: Velázquez “was a Spanish Baroque painter”",
+        "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "peter-paul-rubens",
+      "name": "Peter Paul Rubens",
+      "source": {
+        "label": "Wikipedia: in 1628 “Velázquez accompanied him to view the Titians at the Escorial”",
+        "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      }
+    },
+    {
+      "id": "titian",
+      "name": "Titian",
+      "source": {
+        "label": "Velázquez to Salvator Rosa: “It is Titian that bears the banner” (Wikiquote)",
+        "url": "https://en.wikiquote.org/wiki/Diego_Vel%C3%A1zquez"
+      }
+    },
+    {
+      "id": "caravaggio",
+      "name": "Caravaggio",
+      "source": {
+        "label": "Wikipedia: “Velázquez incorporated Caravaggio's use of realism, chiaroscuro and vivid colours”",
+        "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      }
+    },
+    {
+      "id": "jusepe-de-ribera",
+      "name": "Jusepe de Ribera",
+      "source": {
+        "label": "Wikipedia: in Naples in 1651 Velázquez “saw his old friend Jose Ribera”",
+        "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      }
+    },
+    {
+      "id": "francisco-de-goya",
+      "name": "Francisco de Goya",
+      "source": {
+        "label": "Goya: “I have had Three Masters-Nature, Velázquez, And Rembrandt” (Wikiquote)",
+        "url": "https://en.wikiquote.org/wiki/Diego_Vel%C3%A1zquez"
+      }
+    },
+    {
+      "id": "edouard-manet",
+      "name": "Édouard Manet",
+      "source": {
+        "label": "Stevenson (1895): in the Prado “The names of Regnault, Manet, Carolus-Duran … rise to one's lips”",
+        "url": "https://archive.org/stream/artofvelasquez00stev/artofvelasquez00stev_djvu.txt"
+      }
+    }
+  ],
+  "wikidata": "Q297",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Raphael, to be plain with you, for I prefer to be candid and outspoken, does not please me at all … It is Titian that bears the banner.",
+      "lead": "To the painter Salvator Rosa, on Raphael and Titian:",
+      "source": {
+        "author": "Diego Velázquez",
+        "title": "Remark to Salvator Rosa, as quoted by Hugh Stokes, Francisco Goya (1914), p. 71",
+        "publisher": "Wikiquote",
+        "readAt": "https://en.wikiquote.org/wiki/Diego_Vel%C3%A1zquez",
+        "accessed": "2026-12-11",
+        "tier": 1,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Diego Rodríguez de Silva y Velázquez (baptised 6 June 1599 – 6 August 1660) was a Spanish Baroque painter, the leading artist in the court of King Philip IV of Spain and Portugal, and of the Spanish Golden Age. He is generally considered one of the greatest artists in the history of Western art.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Diego Velázquez",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez",
+        "accessed": "2026-12-11",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "I have had Three Masters-Nature, Velázquez, And Rembrandt.",
+      "lead": "Goya, a century later:",
+      "source": {
+        "author": "Francisco de Goya",
+        "title": "As quoted in Art Is the Highest Form of Hope & Other Quotes by Artists (Phaidon, 2016), p. 178",
+        "publisher": "Wikiquote",
+        "readAt": "https://en.wikiquote.org/wiki/Diego_Vel%C3%A1zquez",
+        "accessed": "2026-12-11",
+        "tier": 3,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "muqi-six-persimmons",
+  "artist": "muqi",
+  "title": "Six Persimmons",
+  "date": "13th century",
+  "year": 1250,
+  "medium": "Ink on paper",
+  "museum": {
+    "name": "Ryōkō-in, Daitoku-ji, Kyoto",
+    "url": "https://www.wikidata.org/wiki/Q3485647"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%E5%85%AD%E6%9F%BF%E5%9B%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1466,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (六柿图.jpg)"
+  },
+  "archive": {
+    "wd": "Q3485647"
+  },
+  "phase": {
+    "label": "Hangzhou, mid-13th century",
+    "source": {
+      "label": "Wikipedia: “Muqi later moved to the capital city of Southern Song Dynasty, Hangzhou”",
+      "url": "https://en.wikipedia.org/wiki/Muqi_Fachang"
+    }
+  },
+  "tags": [
+    {
+      "id": "chan-painting",
+      "source": {
+        "label": "Wikipedia: “The painting is often cited as an expression of Chan Buddhist ideals”",
+        "url": "https://en.wikipedia.org/wiki/Six_Persimmons"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The thick and thin brushstrokes that model the lightest of the persimmons make it seem to float in contrast to the darker one next to it. The treatment of the stems and leaves have been compared to Chinese characters.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Six Persimmons",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Six_Persimmons",
+            "accessed": "2026-12-11",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia: “It is painted in blue-black ink on paper”",
+        "url": "https://en.wikipedia.org/wiki/Six_Persimmons"
+      }
+    },
+    {
+      "id": "still-life",
+      "source": {
+        "label": "Wikipedia: “It features six persimmons on an undefined background”",
+        "url": "https://en.wikipedia.org/wiki/Six_Persimmons"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Muqi is honored as the originator of Chan painting. His works are considered among the most expressive of the genre, and his celebrated Six Persimmons has been called \"the most quintessentially Chan painting.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Sometimes his design is tangled and chaotic; sometimes, as in his famous “Persimmons,” passion has congealed into a stupendous calm.",
+        "lead": "Waley, 1923:",
+        "source": {
+          "author": "Arthur Waley",
+          "title": "An Introduction to the Study of Chinese Painting",
+          "publisher": "Ernest Benn, London, 1923; Grove Press reprint (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/in.ernet.dli.2015.31219",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.31219/2015.31219.An-Introduction-To-The-Study-Of-Chinese-Painting_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Information on the painting is rarely found before it was given to the Ryoko-in, a sub-temple of Daitokuji, as a gift for the temple's establishment in 1606 during the Momoyama period. Since tea ceremonies were often held in Ryoko-in, the painting has been entirely associated with tea events consequently.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Muqi was one of the two great exponents of the spontaneous mode of Chinese painting (the other being Liang Kai).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Six Persimmons",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Six_Persimmons",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Meanings behind the painting are related with the number \"six\" associated with tastes, thoughts, wisdom, ways, and patriarchs of the Chan school.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the 20th century, prints of Six Persimmons were frequently produced as book covers and wall posters. In the meantime, Six Persimmons, together with other Zen Buddhism paintings, has brought the wave of Zen fascination to the West.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+          "accessed": "2026-12-11",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

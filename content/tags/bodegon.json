@@ -1,0 +1,34 @@
+{
+  "id": "bodegon",
+  "kind": "subject",
+  "name": "Bodegón",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Bodegóns are a type of painting from the 17th-century Spanish Baroque period, which are still lifes of food and household objects (mostly culinary) in undistinguished or humble surroundings. They sometimes depict commoners selling food, eating, or drinking.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Bodegón",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Bodeg%C3%B3n",
+        "accessed": "2026-12-11",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In 17th century Spain, the term bodegón referred to an eating and drinking place for commoners, equivalent to a tavern, akin to the term \"bodega\".",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Bodegón",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Bodeg%C3%B3n",
+        "accessed": "2026-12-11",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "bodegón"
+}

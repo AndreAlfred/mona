@@ -1,0 +1,158 @@
+{
+  "id": "muqi-dragon",
+  "artist": "muqi",
+  "title": "Dragon",
+  "date": "c. 1250–79",
+  "year": 1250,
+  "medium": "Hanging scroll; ink on silk",
+  "dimensions": "Painting: 125.2 x 57.2 cm (49 5/16 x 22 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1958.427.1"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1958.427.1/1958.427.1_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1958.427.1/1958.427.1_print.jpg",
+    "width": 304,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund"
+  },
+  "archive": {
+    "cma": 135431
+  },
+  "phase": {
+    "label": "Late Southern Song, c. 1250–79",
+    "source": {
+      "label": "Cleveland Museum of Art: c. 1250–79, China, Southern Song dynasty",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/135431"
+    }
+  },
+  "tags": [
+    {
+      "id": "chan-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “In their original Chan Buddhist context”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135431"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In their original Chan Buddhist context, this pair of scrolls likely flanked a central image, like the Bodhisattva Guanyin.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Dragon",
+            "publisher": "Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135431",
+            "accessed": "2026-12-11",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: hanging scroll; ink on silk",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135431"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: hanging scroll; ink on silk",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135431"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “The dragon occupies a tiered background of waves and mist”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135431"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The dragon occupies a tiered background of waves and mist. Its luminous head emerges from the darker passages, and its narrow twisting body is serpent-like.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Dragon",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135431",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A third shows the head of a huge dragon mingled with cloud.",
+        "lead": "Fenollosa, on the dragon in Muqi's larger set at Daitoku-ji:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, vol. 2",
+          "publisher": "Frederick A. Stokes (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "These four paintings have been an important source of much in the early Ashikaga styles, including the work of Sesshu.",
+        "lead": "Fenollosa, on Muqi's Daitoku-ji animals:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, vol. 2",
+          "publisher": "Frederick A. Stokes (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-11",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Seal of Ashikaga Yoshimitsu 足利義滿 (1358–1408)",
+        "lead": "One of the collectors' seals recorded on this scroll by the museum:",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Dragon",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135431",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The dragon and tiger are tied to the philosophical concept of yin and yang, which describes opposite but complementary forces.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Dragon",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135431",
+          "accessed": "2026-12-11",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}

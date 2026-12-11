@@ -1,0 +1,104 @@
+{
+  "id": "muqi",
+  "name": "Muqi Fachang",
+  "active": "mid-13th century",
+  "nationality": "Chinese",
+  "period": "medieval",
+  "movements": [
+    {
+      "id": "chan-painting",
+      "source": {
+        "label": "Wikipedia: “Muqi is honored as the originator of Chan painting”",
+        "url": "https://en.wikipedia.org/wiki/Muqi_Fachang"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia: “painters such as Su Shi, Mi Fu and Mi Youren, and Muqi had a decisive influence on East Asian ink wash painting”",
+        "url": "https://en.wikipedia.org/wiki/Ink_wash_painting"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "sesshu-toyo",
+      "name": "Sesshū Tōyō",
+      "source": {
+        "label": "Fenollosa (1912): “All the great Japanese artists, including Sesshu and Noami, have built upon him”",
+        "url": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt"
+      }
+    },
+    {
+      "id": "sesson-shukei",
+      "name": "Sesson Shūkei",
+      "source": {
+        "label": "Wikipedia: “Sesson Shukei … and Hasegawa Tōhaku … mainly imitated the ink wash painting styles of the Chinese Song dynasty monk painter Muqi”",
+        "url": "https://en.wikipedia.org/wiki/Ink_wash_painting"
+      }
+    },
+    {
+      "id": "zhao-mengfu",
+      "name": "Zhao Mengfu",
+      "source": {
+        "label": "Wikipedia: Muqi's Song naturalism “contradicted the trend back to classicism led by Zhao Mengfu”",
+        "url": "https://en.wikipedia.org/wiki/Muqi_Fachang"
+      }
+    }
+  ],
+  "wikidata": "Q3048317",
+  "archive": {
+    "cma": [
+      29198
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Muqi or Muxi (Chinese: 牧谿; Japanese: Mokkei; 1210?–1269?), also known as Fachang (Chinese: 法常), was a Chinese Chan Buddhist monk and painter who lived in the 13th century, around the end of the Southern Song dynasty (1127–1279). Today, he is considered to be one of the greatest Chan painters in history.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Muqi",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Muqi_Fachang",
+        "accessed": "2026-12-11",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In hurried swirls of ink he sought to record before they faded visions and exaltations produced whether by the frenzy of wine, the stupor of tea, or the vacancy of absorption.",
+      "lead": "Waley, 1923:",
+      "source": {
+        "author": "Arthur Waley",
+        "title": "An Introduction to the Study of Chinese Painting",
+        "publisher": "Ernest Benn, London, 1923; Grove Press reprint (Internet Archive scan)",
+        "year": "1923",
+        "url": "https://archive.org/details/in.ernet.dli.2015.31219",
+        "readAt": "https://archive.org/stream/in.ernet.dli.2015.31219/2015.31219.An-Introduction-To-The-Study-Of-Chinese-Painting_djvu.txt",
+        "accessed": "2026-12-11",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Of Mokkei personally we know almost nothing. But his work speaks eloquently for him. He is the arch-impressionist of impressionists in ink",
+      "lead": "Fenollosa, who knew him by his Japanese name:",
+      "source": {
+        "author": "Ernest F. Fenollosa",
+        "title": "Epochs of Chinese and Japanese Art, vol. 2",
+        "publisher": "Frederick A. Stokes (Internet Archive scan)",
+        "year": "1912",
+        "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+        "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+        "accessed": "2026-12-11",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-11",
+    "by": "claude-routine"
+  }
+}
