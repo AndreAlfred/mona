@@ -3,37 +3,128 @@
   "artist": "dai-jin",
   "title": "The Hermit Xu You Resting by a Stream",
   "date": "1400s",
-  "year": 1400,
+  "year": 1440,
   "medium": "Hanging scroll; ink and slight color on silk",
-  "dimensions": "Painting: 138.2 x 75.2 cm (54 7/16 x 29 5/8 in.)",
+  "dimensions": "Painting: 138.2 × 75.2 cm",
   "museum": {
-    "name": "Cleveland Museum of Art",
+    "name": "Cleveland Museum of Art (1974.45)",
     "url": "https://clevelandart.org/art/1974.45"
   },
   "image": {
-    "url": "https://openaccess-cdn.clevelandart.org/1974.45/1974.45_web.jpg",
-    "large": "https://openaccess-cdn.clevelandart.org/1974.45/1974.45_print.jpg",
-    "width": 488,
-    "height": 893,
-    "license": "CC0",
-    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dai_Jin_-_The_Hermit_Xu_You_Resting_by_a_Stream_-_1974.45_-_Cleveland_Museum_of_Art.tiff/lossy-page1-1280px-Dai_Jin_-_The_Hermit_Xu_You_Resting_by_a_Stream_-_1974.45_-_Cleveland_Museum_of_Art.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dai_Jin_-_The_Hermit_Xu_You_Resting_by_a_Stream_-_1974.45_-_Cleveland_Museum_of_Art.tiff/lossy-page1-1280px-Dai_Jin_-_The_Hermit_Xu_You_Resting_by_a_Stream_-_1974.45_-_Cleveland_Museum_of_Art.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2195,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Dai Jin - The Hermit Xu You Resting by a Stream - 1974.45 - Cleveland Museum of Art.tiff)"
   },
   "archive": {
+    "wd": "Q60472666",
     "cma": 147947
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
-    "ai": true
+    "label": "Undated; in the manner of the Southern Song academy",
+    "source": {
+      "label": "Cleveland Museum of Art: dated 1400s; its brushwork and washes “follow the style of the Southern Song (1127–1279) academy painters”",
+      "url": "https://clevelandart.org/art/1974.45"
+    }
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “Hanging scroll; ink and slight color on silk”",
+        "url": "https://clevelandart.org/art/1974.45"
+      }
+    },
+    {
+      "id": "southern-song-academy",
+      "source": {
+        "label": "Cleveland Museum of Art: brushstrokes and ink washes “follow the style of the Southern Song (1127–1279) academy painters”",
+        "url": "https://clevelandart.org/art/1974.45"
+      }
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Xu You, a recluse who refused the throne offered to him by legendary Emperor Yao, chose instead to farm on Mount Ji. Sitting under cliffs, his left arm resting on his risen leg and his loose robe revealing his belly, he displays a nonchalant attitude. Xu You is wearing a laborer’s outfit, a short robe and tight leggings, while his composed pose and gentle features reveal his lofty character.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Hermit Xu You Resting by a Stream (collection record)",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1974.45",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/147947",
+          "accessed": "2026-12-12",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The tradition of [Ma Yüan] and Hsia Kuei had persisted in Chekiang as a local school of minor significance since the Southern Sung period, and it was that tradition which Tai Chin revitalized.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "120",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The composition shows rising mountains on the left juxtaposed by open space on the far right. Powerful brushstrokes and nuanced ink washes follow the style of the Southern Song (1127–1279) academy painters.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Hermit Xu You Resting by a Stream (collection record)",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1974.45",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/147947",
+          "accessed": "2026-12-12",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "When the emperor offered him a post overseeing the Nine Territories (as China was known in ancient times), Xu You went to the River Ying to cleanse his ears from such an unwelcome proposition.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Hermit Xu You Resting by a Stream (collection record)",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1974.45",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/147947",
+          "accessed": "2026-12-12",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Han dynasty historian Sima Qian mentioned Xu in a chapter of his work Records of the Grand Historian. Sima personally visited the alleged grave of Xu and wrote that Xu was an epitome of \"highest virtue\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Xu You (hermit)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Xu_You_(hermit)",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-12",
-    "by": "TODO agent name"
-  },
-  "_museumText": "Xu You, a recluse who refused the throne offered to him by legendary Emperor Yao, chose instead to farm on Mount Ji. Sitting under cliffs, his left arm resting on his risen leg and his loose robe revealing his belly, he displays a nonchalant attitude. Xu You is wearing a laborer’s outfit, a short robe and tight leggings, while his composed pose and gentle features reveal his lofty character.\nThe composition shows rising mountains on the left juxtaposed by open space on the far right. Powerful brushstrokes and nuanced ink washes follow the style of the Southern Song (1127–1279) academy painters."
+    "by": "claude-routine"
+  }
 }

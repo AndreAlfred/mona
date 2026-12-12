@@ -2,8 +2,8 @@
   "id": "dai-jin-stamping-song",
   "artist": "dai-jin",
   "title": "After Ma Yuan's The Stamping Song",
-  "date": "",
-  "year": 0,
+  "date": "15th century",
+  "year": 1450,
   "dimensions": "182.4 × 107.4 cm",
   "museum": {
     "name": "The Chinese University of Hong Kong (1996.0079)",
@@ -21,17 +21,141 @@
     "wd": "Q130380727"
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
-    "ai": true
+    "label": "Copy after Ma Yuan (conservative manner)",
+    "source": {
+      "label": "James Cahill: some of his surviving works were “done in frank imitation of Ma Yüan”",
+      "url": "https://archive.org/details/dli.ministry.27328"
+    }
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "ai": true
+    },
+    {
+      "id": "ma-xia-school",
+      "source": {
+        "label": "Wikipedia: Ma Yuan’s works “inspired both Chinese artists of the Zhe school” and others",
+        "url": "https://en.wikipedia.org/wiki/Ma_Yuan_(painter)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Many album leaves survive that can attributed to Ma Yuan, but his authorship is disputed for all but a few of them, since Ma's popularity in his day led to numerous painters imitating his style.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ma Yuan (painter)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Ma_Yuan_(painter)",
+            "accessed": "2026-12-12",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His surviving works range in style from careful and thoroughly derivative pieces, done in frank imitation of [Ma Yüan], to others in a much freer mode.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "120",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As to his copies of the old masters, if unsigned, it was impossible, from the point of view of technique, to distinguish them from the originals.",
+        "lead": "Herbert Giles, translating a Chinese account of Dai Jin:",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch (Internet Archive scan)",
+          "year": "1918",
+          "page": "178",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His works, together with that of Xia Gui, formed the basis of the so-called Ma-Xia (馬夏) school of painting, and are considered among the finest from the period. His works has inspired both Chinese artists of the Zhe school, as well as the early Japanese painters Shūbun and Sesshū.",
+        "lead": "On Ma Yuan, the Southern Song master copied here:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ma Yuan (painter)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ma_Yuan_(painter)",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Li K’ai-hsien … in listing some of the great names Tai followed, added: “Tai Chin is superior to the [Yüan] masters but does not equal the Sung painters.”",
+        "source": {
+          "author": "H. A. Vanderstappen",
+          "title": "Tai Chin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1233–34",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "However relevant these judgments may be, one may regard Tai Chin as an artist who had the talent to imitate almost any of the painters of the past, and do it supremely well.",
+        "source": {
+          "author": "H. A. Vanderstappen",
+          "title": "Tai Chin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1233–34",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As professional painters, they were confined to a fairly low social position, and found themselves condemned by the literati for the very conformity to antique ideals which the demands of their imperial patrons forced upon them.",
+        "lead": "James Cahill, on the early Ming court painters:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "119",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-12",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }

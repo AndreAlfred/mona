@@ -3,7 +3,7 @@
   "artist": "dai-jin",
   "title": "Ten Thousand Li of the Yangzi",
   "date": "c. 1400s",
-  "year": 1400,
+  "year": 1440,
   "medium": "Handscroll; ink and color on paper",
   "dimensions": "Overall: 34.3 x 1172.2 cm (13 1/2 x 461 1/2 in.)",
   "museum": {
@@ -22,17 +22,118 @@
     "cma": 125900
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
-    "ai": true
+    "label": "Conservative manner, after Xia Gui",
+    "source": {
+      "label": "Sherman E. Lee: the scroll “shows his style at its most conservative”; “the dominant influence is that of … Hsia Kuei”",
+      "url": "https://archive.org/details/ChineseLandscape"
+    }
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “Handscroll; ink and color on paper”",
+        "url": "https://clevelandart.org/art/1948.140"
+      }
+    },
+    {
+      "id": "ma-xia-school",
+      "source": {
+        "label": "Sherman E. Lee: the dominant influence is Xia Gui, “the most famous Southern Sung painter of that subject”",
+        "url": "https://archive.org/details/ChineseLandscape"
+      }
+    },
+    {
+      "id": "zhe-school",
+      "source": {
+        "label": "Sherman E. Lee: “The most representative Che painter is Tai Chin and his long scroll, Ten Thousand Li of the Yangtze …”",
+        "url": "https://archive.org/details/ChineseLandscape"
+      }
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The most representative Che painter is Tai Chin and his long scroll, Ten Thousand Li of the Yangtze … shows his style at its most [conservative]. The dominant influence is that of the most famous Southern Sung painter of that subject: Hsia Kuei. The crystalline rocks and the sharp, acutely angled manner of the brush are his as are the contrasting juxtapositions of landscape detail.",
+        "source": {
+          "author": "Sherman E. Lee",
+          "title": "Chinese Landscape Painting",
+          "publisher": "The Cleveland Museum of Art (Internet Archive scan)",
+          "year": "1954",
+          "page": "64",
+          "url": "https://archive.org/details/ChineseLandscape",
+          "readAt": "https://archive.org/stream/ChineseLandscape/155242-ChineseLandscape_reduced_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Still, with all of its traditionalism, if we examine the scroll carefully, many parts are not unlike the work of Shen Chou … and we are not far wrong if we say that the prince of literary painters owed much to such men as Tai Chin.",
+        "source": {
+          "author": "Sherman E. Lee",
+          "title": "Chinese Landscape Painting",
+          "publisher": "The Cleveland Museum of Art (Internet Archive scan)",
+          "year": "1954",
+          "page": "64",
+          "url": "https://archive.org/details/ChineseLandscape",
+          "readAt": "https://archive.org/stream/ChineseLandscape/155242-ChineseLandscape_reduced_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Dai Jin is traditionally considered the founder of the Zhe School, a style of landscape painting.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Ten Thousand Li of the Yangzi (collection record)",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1948.140",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/125900",
+          "accessed": "2026-12-12",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Today, I have just looked over this Tai Wen-chin scroll. The brush is aged yet still fresh. Often there are strange poses and gestures. Obviously, it was created with such a smooth play between the heart and the hands, and a harmonious movement with ancient methods, that there were qualities which Tung-ts’un could not possibly match.",
+        "lead": "From a colophon written on the scroll at Yangzhou in 1794:",
+        "source": {
+          "author": "Wang Wen-chih",
+          "title": "Colophon on Ten Thousand Li of the Yangzi (1794), translated by Wen Fong",
+          "publisher": "Cleveland Museum of Art, collection record (translation first published in Chinese Landscape Painting, 1954)",
+          "url": "https://clevelandart.org/art/1948.140",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/125900",
+          "accessed": "2026-12-12",
+          "tier": 3
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Critics such as Lu Shen and Lang Ying … who lived in the early decades of the Ming, placed him first among all the painters of the dynasty. Then, with the rise of the Wu school and its leader, Shen Chou … this judgment came to be qualified.",
+        "source": {
+          "author": "H. A. Vanderstappen",
+          "title": "Tai Chin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1233–34",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-12",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }

@@ -2,8 +2,8 @@
   "id": "dai-jin-fishing-wei-river",
   "artist": "dai-jin",
   "title": "Fish on the Banks of the Wei River",
-  "date": "",
-  "year": 0,
+  "date": "15th century",
+  "year": 1450,
   "dimensions": "139.6 × 75.4 cm",
   "museum": {
     "name": "National Palace Museum (故畫000406N000000000)",
@@ -20,17 +20,119 @@
     "wd": "Q121363298"
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
-    "ai": true
+    "label": "Undated story painting (gushi)",
+    "source": {
+      "label": "Wikipedia: Dai Jin painted subjects “based on an old tale (gushi)”",
+      "url": "https://en.wikipedia.org/wiki/Dai_Jin"
+    }
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "ai": true
+    },
+    {
+      "id": "zhe-school",
+      "source": {
+        "label": "Wikipedia: “The school was led by Dai Jin, traditionally considered its founder.”",
+        "url": "https://en.wikipedia.org/wiki/Zhe_school_(painting)"
+      }
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "On the occasion of an exhibition of pictures in the Palace, the first scroll shown by Tai Chin was a river scene in autumn with a solitary angler, who was wearing a red coat and was absorbed in his fishing.",
+        "lead": "Another of Dai Jin’s fishing pictures ended his hopes at court. Herbert Giles, translating a Ming account:",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch (Internet Archive scan)",
+          "year": "1918",
+          "page": "177",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Hsieh Huan added that red was the colour of official robes, and that to wear this colour when out fishing was a great breach of etiquette. At this Tai shook his head, and refused to exhibit any more of his pictures.",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch (Internet Archive scan)",
+          "year": "1918",
+          "page": "177",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Yuan dynasty (1279–1368) artists had sometimes painted scholars dressed as fishermen, implying thereby that the educated classes deliberately avoided service under their Mongol rulers.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Dai Jin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Dai_Jin",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Xie adduced as evidence another of Dai's works, Seven Worthies Passing the Barrier (c. 1425–35; untraced), which was based on an old tale (gushi) recounting the flight of seven men from a tumultuous and badly ruled state.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Dai Jin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Dai_Jin",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It is said that, while in exile, he continued to wait placidly, fishing in a tributary of the Wei River (near today's Xi'an) using a barbless hook or even no hook at all, on the theory that the fish would come to him of their own volition when they were ready.",
+        "lead": "Wikipedia illustrates the story of the sage Jiang Ziya with this painting:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jiang Ziya",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jiang_Ziya",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "When King Wen met Jiang Ziya, at first sight he felt that this was an unusual old man who is angling with a straight hook hanging out of water, and began to converse with him.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jiang Ziya",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jiang_Ziya",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-12",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }

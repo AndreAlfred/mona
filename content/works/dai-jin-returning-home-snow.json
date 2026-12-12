@@ -19,17 +19,125 @@
     "wd": "Q78851910"
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
-    "ai": true
+    "label": "Late years (Jingtai era, 1450–57)",
+    "source": {
+      "label": "Vanderstappen: of his dated works, “The latest comes from the Ching-t’ai years”",
+      "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976"
+    }
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "ai": true
+    },
+    {
+      "id": "shan-shui",
+      "ai": true
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The earliest … is dated 1426. The latest comes from the Ching-t’ai years.",
+        "lead": "Harrie Vanderstappen, on the span of Dai Jin’s dated paintings:",
+        "source": {
+          "author": "H. A. Vanderstappen",
+          "title": "Tai Chin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1234",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The vigorous and unacademic manner of Tai Chin, as displayed in the signed handscroll Fishermen on the River, may be a development of his later years, or may simply reveal the artist released from constraint, painting as he pleases.",
+        "lead": "James Cahill, on the freer manner of another work possibly from his later years:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "120",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "These are the men chiefly responsible for the bitter condemnation that the school was to incur from late Ming critics, who exempt only Tai Chin, and occasionally Wu Wei, from their scornful comments.",
+        "lead": "James Cahill, on the second-rate followers who later discredited the Zhe school:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "122",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Wu Wei is known as a landscape painter, and, at least early in his career, he was inspired by the work of Dai Jin (1388–1462).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wu Wei (painter)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wu_Wei_(painter)",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He returned home, and died in great poverty, and only after his death did people learn his artistic worth.",
+        "lead": "The traditional account, as Herbert Giles translated it:",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch (Internet Archive scan)",
+          "year": "1918",
+          "page": "177",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Lang Ying is authority for the allegation that Tai Chin died in poverty, but this is unlikely, for one of Tai’s contemporaries, Tu Ch’iung … contradicts him on this point.",
+        "lead": "Harrie Vanderstappen doubts the story:",
+        "source": {
+          "author": "H. A. Vanderstappen",
+          "title": "Tai Chin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1234",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-12",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }

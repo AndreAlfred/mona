@@ -2,8 +2,8 @@
   "id": "dai-jin-lohan",
   "artist": "dai-jin",
   "title": "Lohan",
-  "date": "",
-  "year": 0,
+  "date": "15th century",
+  "year": 1450,
   "dimensions": "113.9 × 36.7 cm",
   "museum": {
     "name": "National Palace Museum (故畫000409N000000000)",
@@ -20,17 +20,119 @@
     "wd": "Q121366342"
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
+    "label": "Undated Buddhist figure painting",
     "ai": true
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "buddhist-painting",
+      "source": {
+        "label": "Wikipedia: arhats are a subject of Buddhist art, “especially in East Asia called luohan or lohan”",
+        "url": "https://en.wikipedia.org/wiki/Arhat"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "ai": true
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His pictures of spiritual beings, his human figures, animals, flowers, fruits, and bird-plumages, were all of exquisite workmanship …",
+        "lead": "Herbert Giles, translating a Chinese appraisal of Dai Jin:",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch (Internet Archive scan)",
+          "year": "1918",
+          "page": "178",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "For painting human figures he used iron-wire and also epidendrum leaves …",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch (Internet Archive scan)",
+          "year": "1918",
+          "page": "178",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "These court painters are sometimes referred to collectively as the “Ming Academy,” although there was no organized body of artists, such as had existed in Sung times, which can properly be designated by that term.",
+        "lead": "James Cahill, on the painters the early Ming emperors summoned to court:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "117",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Both these two new schools were heavily influenced by the traditions of both the Southern Song painting academy and the Yuan scholar-artist.",
+        "lead": "On the Zhe school and the court painters of the early Ming:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ming dynasty painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ming_dynasty_painting",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Mahayana Buddhism regarded a group of Eighteen Arhats (with names and personalities) as awaiting the return of the Buddha as Maitreya, while other groupings of 6, 8, 16, 100, and 500 also appear in tradition and Buddhist art, especially in East Asia called luohan or lohan.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Arhat",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Arhat",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They may be seen as the Buddhist equivalents of the Christian saint, apostles or early disciples and leaders of the faith.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Arhat",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Arhat",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-12",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }
