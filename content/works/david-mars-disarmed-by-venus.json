@@ -1,0 +1,143 @@
+{
+  "id": "david-mars-disarmed-by-venus",
+  "artist": "jacques-louis-david",
+  "title": "Mars Being Disarmed by Venus (Mars désarmé par Vénus)",
+  "date": "1824",
+  "year": 1824,
+  "medium": "oil paint on canvas",
+  "dimensions": "308 × 265 cm",
+  "museum": {
+    "name": "Royal Museums of Fine Arts of Belgium (3261)",
+    "url": "https://fine-arts-museum.be/fr/la-collection/jacques-louis-david-mars-desarme-par-venus"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jacques-Louis_David_-_Mars_desarme_par_Venus.JPG/1280px-Jacques-Louis_David_-_Mars_desarme_par_Venus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1426,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Jacques-Louis David - Mars desarme par Venus.JPG)"
+  },
+  "archive": {
+    "wd": "Q835286"
+  },
+  "phase": {
+    "label": "Exile in Brussels, 1816–25",
+    "source": {
+      "label": "Wikipedia: “David refused, preferring self-exile in Brussels”",
+      "url": "https://en.wikipedia.org/wiki/Jacques-Louis_David"
+    }
+  },
+  "tags": [
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: “a reinvention of the traditions that defined mythological painting”",
+        "url": "https://en.wikipedia.org/wiki/Mars_Being_Disarmed_by_Venus"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Royal Museums of Fine Arts of Belgium (via Wikidata): oil on canvas",
+        "url": "https://www.wikidata.org/wiki/Q835286"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This is the last picture I want to paint, but I want to surpass myself in it. I will put the date of my seventy-five years on it and afterwards I will never again pick up my brush.",
+        "lead": "Writing in December 1823:",
+        "source": {
+          "author": "Jacques-Louis David",
+          "title": "recorded remarks",
+          "publisher": "letter of December 1823, quoted in Wikipedia, “Jacques-Louis David”",
+          "readAt": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+          "accessed": "2026-12-12",
+          "tier": 1,
+          "year": "1823",
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "David had previously explored related themes in early works such as Antiochus and Stratonica and Minerva Fighting Mars. In this respect, Mars Being Disarmed by Venus represents a return to form for David, departing from the emphasis on masculine heroism that had defined mid-career works such as the Oath of the Horatii.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mars Being Disarmed by Venus",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mars_Being_Disarmed_by_Venus",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "David sent the painting from Brussels for exhibition in Paris, where Romanticism was ascendant in the Salon of 1824. The painting initially received a muted response from critics, but over time its reputation has grown.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mars Being Disarmed by Venus",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mars_Being_Disarmed_by_Venus",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The pictures painted at this period — ‘Love leaving Pysche,’ ‘The Anger of Achilles,’ above all his ‘Mars disarmed by Venus’ — show a decided diminution of his powers.",
+        "lead": "The verdict of 1906:",
+        "source": {
+          "author": "Masters in Art",
+          "title": "David (Masters in Art, vol. 7, part 74)",
+          "publisher": "Masters in Art (Bates & Guild Company, Boston; Internet Archive scan)",
+          "year": "1906",
+          "url": "https://archive.org/details/david00unse",
+          "readAt": "https://archive.org/stream/david00unse/david00unse_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 3,
+          "page": "29"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The finished painting—evoking painted porcelain because of its limpid coloration—was exhibited first in Brussels, then in Paris, where his former students flocked to view it.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jacques-Louis David",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In Brussels David lived peacefully and by no means unhappily. … Friends and pupils surrounded him, and no artist from Paris or elsewhere, and, indeed, no stranger of note passing through Brussels, failed to seek the honor of a visit to the man who was still regarded as the first painter of France.",
+        "source": {
+          "author": "Masters in Art",
+          "title": "David (Masters in Art, vol. 7, part 74)",
+          "publisher": "Masters in Art (Bates & Guild Company, Boston; Internet Archive scan)",
+          "year": "1906",
+          "url": "https://archive.org/details/david00unse",
+          "readAt": "https://archive.org/stream/david00unse/david00unse_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 3,
+          "page": "29"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-12",
+    "by": "claude-routine"
+  }
+}

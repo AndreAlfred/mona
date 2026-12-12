@@ -1,0 +1,135 @@
+{
+  "id": "david-napoleon-crossing-the-alps",
+  "artist": "jacques-louis-david",
+  "title": "Napoleon Crossing the Alps",
+  "date": "1801",
+  "year": 1801,
+  "medium": "oil paint on canvas",
+  "dimensions": "260 × 221 cm",
+  "museum": {
+    "name": "Château de Malmaison",
+    "url": "http://www.napoleon.org/en/history-of-the-two-empires/paintings/bonaparte-crossing-the-great-st-bernard-pass/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jacques_Louis_David_-_Bonaparte_franchissant_le_Grand_Saint-Bernard%2C_20_mai_1800_-_Google_Art_Project.jpg/1280px-Jacques_Louis_David_-_Bonaparte_franchissant_le_Grand_Saint-Bernard%2C_20_mai_1800_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jacques_Louis_David_-_Bonaparte_franchissant_le_Grand_Saint-Bernard%2C_20_mai_1800_-_Google_Art_Project.jpg/2560px-Jacques_Louis_David_-_Bonaparte_franchissant_le_Grand_Saint-Bernard%2C_20_mai_1800_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1418,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Jacques Louis David - Bonaparte franchissant le Grand Saint-Bernard, 20 mai 1800 - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q59201"
+  },
+  "phase": {
+    "label": "Painter to Napoleon, 1799–1815",
+    "source": {
+      "label": "Wikipedia: after the 1799 coup Napoleon commissioned David; “After the proclamation of the Empire in 1804, David became the official court painter of the regime”",
+      "url": "https://en.wikipedia.org/wiki/Jacques-Louis_David"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “a series of five oil on canvas equestrian portraits of Napoleon Bonaparte”",
+        "url": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps"
+      }
+    },
+    {
+      "id": "horse-painting",
+      "source": {
+        "label": "Wikipedia: equestrian portraits; David “was keen to paint an equestrian scene”",
+        "url": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Château de Malmaison (via Wikidata): oil on canvas",
+        "url": "https://www.wikidata.org/wiki/Q59201"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "a series of five oil on canvas equestrian portraits of Napoleon Bonaparte painted by the French artist Jacques-Louis David between 1801 and 1805. Initially commissioned by the King of Spain, the composition shows a strongly idealised view of the real crossing that Napoleon and his army made along the Alps through the Great St Bernard Pass in May 1800.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Napoleon Crossing the Alps",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The commission specified a portrait of Napoleon standing in the uniform of the First Consul … but David was keen to paint an equestrian scene.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Napoleon Crossing the Alps",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This work … has a world-wide reputation, but it is cold and formal in composition, the attitude is strained and theatrical, and the figure of Napoleon on horseback resembles an equestrian statue rather than a painting.",
+        "source": {
+          "author": "Léon Rosenthal",
+          "title": "Louis David",
+          "publisher": "translated and quoted in Masters in Art: David (Bates & Guild Company, Boston, 1906; Internet Archive scan)",
+          "url": "https://archive.org/details/david00unse",
+          "readAt": "https://archive.org/stream/david00unse/david00unse_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2,
+          "year": "1905"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "“I will paint you in battle, sword in hand,” he said. “No, my dear David,” returned Napoleon, “it is not with the sword that battles are won. I would be painted calm and serene upon a fiery steed.”",
+        "lead": "David and Napoleon, as the exchange was told:",
+        "source": {
+          "author": "Masters in Art",
+          "title": "David (Masters in Art, vol. 7, part 74)",
+          "publisher": "Masters in Art (Bates & Guild Company, Boston; Internet Archive scan)",
+          "year": "1906",
+          "url": "https://archive.org/details/david00unse",
+          "readAt": "https://archive.org/stream/david00unse/david00unse_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 3,
+          "page": "35"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although Napoleon had crossed the Alps on a mule, he requested that he be portrayed \"calm upon a fiery steed\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jacques-Louis David",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-12",
+    "by": "claude-routine"
+  }
+}
