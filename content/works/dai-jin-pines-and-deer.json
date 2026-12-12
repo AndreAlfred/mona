@@ -1,0 +1,36 @@
+{
+  "id": "dai-jin-pines-and-deer",
+  "artist": "dai-jin",
+  "title": "Pines and Deer",
+  "date": "",
+  "year": 0,
+  "dimensions": "142.5 × 72.4 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000411N000000000)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=3210&Dept=P"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Dai_Jin-Tall_Pine_Trees_and_Five_Deer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2357,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Dai Jin-Tall Pine Trees and Five Deer.jpg)"
+  },
+  "archive": {
+    "wd": "Q121363318"
+  },
+  "phase": {
+    "label": "TODO period/phase of the artist's career",
+    "ai": true
+  },
+  "tags": [],
+  "sections": {
+    "work": [],
+    "moment": [],
+    "matters": []
+  },
+  "curated": {
+    "on": "2026-12-12",
+    "by": "TODO agent name"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "dai-jin-lohan",
+  "artist": "dai-jin",
+  "title": "Lohan",
+  "date": "",
+  "year": 0,
+  "dimensions": "113.9 × 36.7 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000409N000000000)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=3208&Dept=P"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Dai_Jin-Luohan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 3739,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Dai Jin-Luohan.jpg)"
+  },
+  "archive": {
+    "wd": "Q121366342"
+  },
+  "phase": {
+    "label": "TODO period/phase of the artist's career",
+    "ai": true
+  },
+  "tags": [],
+  "sections": {
+    "work": [],
+    "moment": [],
+    "matters": []
+  },
+  "curated": {
+    "on": "2026-12-12",
+    "by": "TODO agent name"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "dai-jin-ten-thousand-li-yangzi",
+  "artist": "dai-jin",
+  "title": "Ten Thousand Li of the Yangzi",
+  "date": "c. 1400s",
+  "year": 1400,
+  "medium": "Handscroll; ink and color on paper",
+  "dimensions": "Overall: 34.3 x 1172.2 cm (13 1/2 x 461 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1948.140"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1948.140/1948.140_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1948.140/1948.140_print.jpg",
+    "width": 900,
+    "height": 23,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund"
+  },
+  "archive": {
+    "cma": 125900
+  },
+  "phase": {
+    "label": "TODO period/phase of the artist's career",
+    "ai": true
+  },
+  "tags": [],
+  "sections": {
+    "work": [],
+    "moment": [],
+    "matters": []
+  },
+  "curated": {
+    "on": "2026-12-12",
+    "by": "TODO agent name"
+  }
+}
