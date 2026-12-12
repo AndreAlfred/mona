@@ -1,0 +1,140 @@
+{
+  "id": "david-antiochus-stratonice",
+  "artist": "jacques-louis-david",
+  "title": "Erasistratus Discovering the Cause of Antiochus' Disease",
+  "date": "1774",
+  "year": 1774,
+  "medium": "oil paint",
+  "dimensions": "120 × 155 cm",
+  "museum": {
+    "name": "Beaux-Arts de Paris (PRP 18)",
+    "url": "https://catzarts.beauxartsparis.fr/r/77152b7c-13c9-4c5e-a175-aedbc2d23cc4"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/David-Antiochus_et_Stratonice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 939,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (David-Antiochus et Stratonice.jpg)"
+  },
+  "archive": {
+    "wd": "Q3590926"
+  },
+  "phase": {
+    "label": "Student years: the Prix de Rome, 1774",
+    "source": {
+      "label": "Wikipedia: “Finally, in 1774, David was awarded the Prix de Rome on the strength of his painting of Erasistratus Discovering the Cause of Antiochus' Disease”",
+      "url": "https://en.wikipedia.org/wiki/Jacques-Louis_David"
+    }
+  },
+  "tags": [
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: “The work is a history painting depicting an episode from Plutarch's Lives”",
+        "url": "https://en.wikipedia.org/wiki/Erasistratus_Discovering_the_Cause_of_Antiochus%27_Disease"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata (museum record): oil paint",
+        "url": "https://www.wikidata.org/wiki/Q3590926"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "David, Prix de Rome after three successive failures, still came from that \"corrupt epoch\" against which Republican prudery was so excited. … But the journey to Rome converted Saul into Paul.",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 1",
+          "publisher": "J. M. Dent, London, revised edition (Project Gutenberg)",
+          "year": "1907",
+          "url": "https://www.gutenberg.org/ebooks/43792",
+          "readAt": "https://www.gutenberg.org/cache/epub/43792/pg43792.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This time the picture he submitted to the judges, ‘Antiochus and Stratonice,’ a mediocre work, vivid in color and affected in composition, was awarded the prize, and in the following year he accompanied his master, Vien, who had been appointed director of the French Academy in Rome, to Italy.",
+        "lead": "An unsigned 1906 verdict:",
+        "source": {
+          "author": "Masters in Art",
+          "title": "David (Masters in Art, vol. 7, part 74)",
+          "publisher": "Masters in Art (Bates & Guild Company, Boston; Internet Archive scan)",
+          "year": "1906",
+          "url": "https://archive.org/details/david00unse",
+          "readAt": "https://archive.org/stream/david00unse/david00unse_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 3,
+          "page": "24"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The work is a history painting depicting an episode from Plutarch's Lives in which Greek court physician Erasistratus diagnoses the illness of Antiochus, the son of Seleucus I, as lovesickness for his stepmother Stratonice.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Erasistratus Discovering the Cause of Antiochus' Disease",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Erasistratus_Discovering_the_Cause_of_Antiochus%27_Disease",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Boucher was a Rococo painter, but tastes were changing, and the fashion for Rococo was giving way to a more classical style.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jacques-Louis David",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "After his second loss in 1772, David went on a hunger strike, which lasted two and a half days before the faculty encouraged him to continue painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jacques-Louis David",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The doctor asked that the women of the palace present themselves, one by one, before Antiochus. When Stratonice's turn comes, the young prince's pulse quickens, Erasistratus then raises his right hand, index finger pointing to the \"cause of the disease\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Erasistratus Discovering the Cause of Antiochus' Disease",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Erasistratus_Discovering_the_Cause_of_Antiochus%27_Disease",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-12",
+    "by": "claude-routine"
+  }
+}

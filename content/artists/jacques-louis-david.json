@@ -1,0 +1,106 @@
+{
+  "id": "jacques-louis-david",
+  "name": "Jacques-Louis David",
+  "born": 1748,
+  "died": 1825,
+  "active": "c. 1770–1825",
+  "nationality": "French",
+  "period": "romantic",
+  "movements": [
+    {
+      "id": "neoclassicism",
+      "source": {
+        "label": "Wikipedia: “a French painter in the Neoclassical style, considered to be the preeminent painter of the era”",
+        "url": "https://en.wikipedia.org/wiki/Jacques-Louis_David"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "jean-auguste-dominique-ingres",
+      "name": "Jean-Auguste-Dominique Ingres",
+      "source": {
+        "label": "Wikipedia: “Another pupil of David's, Jean Auguste Dominique Ingres became the most important artist of the restored Royal Academy”",
+        "url": "https://en.wikipedia.org/wiki/Jacques-Louis_David"
+      }
+    },
+    {
+      "id": "antoine-jean-gros",
+      "name": "Antoine-Jean Gros",
+      "source": {
+        "label": "Wikipedia: “David's student Antoine-Jean Gros for example, was made a Baron”",
+        "url": "https://en.wikipedia.org/wiki/Jacques-Louis_David"
+      }
+    },
+    {
+      "id": "pierre-paul-prud-hon",
+      "name": "Pierre-Paul Prud'hon",
+      "source": {
+        "label": "Richard Muther: Prud’hon, “that painter whom David contemptuously called ‘the Boucher of his time’”",
+        "url": "https://www.gutenberg.org/ebooks/43792"
+      }
+    },
+    {
+      "id": "theodore-gericault",
+      "name": "Théodore Géricault",
+      "source": {
+        "label": "Richard Muther: “Like Géricault, in later times, David was then a regular visitor at the Morgue”",
+        "url": "https://www.gutenberg.org/ebooks/43792"
+      }
+    }
+  ],
+  "wikidata": "Q83155",
+  "archive": {
+    "aic": 34147,
+    "cma": [
+      1643
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I was always hiding behind the instructor's chair, drawing for the duration of the class",
+      "lead": "Remembering his schooldays at the Collège des Quatre-Nations:",
+      "source": {
+        "author": "Jacques-Louis David",
+        "title": "recorded remarks",
+        "publisher": "quoted in Wikipedia, “Jacques-Louis David”",
+        "readAt": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+        "accessed": "2026-12-12",
+        "tier": 1,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He was one of those rare artists who are the men of their hour. To a new plebeian race, to whose feverishly excited patriotism the soft, luxurious, aristocratically reprehensible art of rococo must seem as a mockery of all the rights of men, he showed, for the first time, the man, the hero who died for an idea or for his country",
+      "source": {
+        "author": "Richard Muther",
+        "title": "The History of Modern Painting, vol. 1",
+        "publisher": "J. M. Dent, London, revised edition (Project Gutenberg)",
+        "year": "1907",
+        "url": "https://www.gutenberg.org/ebooks/43792",
+        "readAt": "https://www.gutenberg.org/cache/epub/43792/pg43792.txt",
+        "accessed": "2026-12-12",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "David's career spans six different political regimes in France. He was a prolific artist and produced imagery that has entered the collective imagination.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Jacques-Louis David",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+        "accessed": "2026-12-12",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-12",
+    "by": "claude-routine"
+  }
+}

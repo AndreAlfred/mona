@@ -1,0 +1,135 @@
+{
+  "id": "dai-jin-travelers-mountain-passes",
+  "artist": "dai-jin",
+  "title": "Travelers Through Mountain Passes",
+  "date": "15th century",
+  "year": 1445,
+  "medium": "Hanging scroll; ink and color on paper",
+  "dimensions": "61.8 × 29.7 cm",
+  "museum": {
+    "name": "The Palace Museum (新00147264)",
+    "url": "https://minghuaji.dpm.org.cn/paint/detail?id=kajk6vij55jwb43k0sv0z1ys4er8um0p"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%E6%88%B4%E8%BF%9B%E5%85%B3%E5%B1%B1%E8%A1%8C%E6%97%85%E5%9B%BE%E8%BD%B4.png/1280px-%E6%88%B4%E8%BF%9B%E5%85%B3%E5%B1%B1%E8%A1%8C%E6%97%85%E5%9B%BE%E8%BD%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2324,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (戴进关山行旅图轴.png)"
+  },
+  "archive": {
+    "wd": "Q116459647"
+  },
+  "phase": {
+    "label": "Undated landscape (Ming dynasty)",
+    "source": {
+      "label": "Wikipedia: “Travelers Through Mountain Passes” (关山行旅图), Dai Jin, Ming dynasty, Palace Museum, Beijing",
+      "url": "https://en.wikipedia.org/wiki/Dai_Jin"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Wikipedia: “Hanging scroll, ink and color on paper. 61.8 x 29.7 cm.”",
+        "url": "https://en.wikipedia.org/wiki/Dai_Jin"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "ai": true
+    },
+    {
+      "id": "zhe-school",
+      "source": {
+        "label": "Wikipedia illustrates the Zhe school with this painting: “Dai Jin, considered the founder of the school, Travellers Through Mountain Passes”",
+        "url": "https://en.wikipedia.org/wiki/Zhe_school_(painting)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Tai Chin’s paintings transform the academic traditions of the Sung and Yuan. Nature and the activities of men are painted in sharp and crisp lines and bold ink forms.",
+        "source": {
+          "author": "H. A. Vanderstappen",
+          "title": "Tai Chin",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "1233–34",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In his landscapes he united the beauties of all other schools, though perhaps the influence [of Li T’ang and Ma Yüan] predominated.",
+        "lead": "Herbert Giles, translating a Chinese appraisal:",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Bernard Quaritch (Internet Archive scan)",
+          "year": "1918",
+          "page": "177",
+          "url": "https://archive.org/details/introductiontohi00gileuoft",
+          "readAt": "https://archive.org/stream/introductiontohi00gileuoft/introductiontohi00gileuoft_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The tradition of [Ma Yüan] and Hsia Kuei had persisted in Chekiang as a local school of minor significance since the Southern Sung period, and it was that tradition which Tai Chin revitalized.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "page": "120",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-12",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Zhe School and the school which was supported by the royal court (Yuanti School) were the dominant schools during the early Ming period.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ming dynasty painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ming_dynasty_painting",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "As a young man, probably in the 1410s, Dai traveled to the capital, Nanjing, with his father, who presumably worked there in some official capacity. Dai failed to make a name for himself in the capital and returned to Qiantang to resume his study of painting, which he had probably begun with a local Zhejiang artisan.",
+        "lead": "Dai Jin’s own first journey to the capital:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Dai Jin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Dai_Jin",
+          "accessed": "2026-12-12",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-12",
+    "by": "claude-routine"
+  }
+}
