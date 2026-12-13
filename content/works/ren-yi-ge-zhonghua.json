@@ -1,10 +1,10 @@
 {
   "id": "ren-yi-ge-zhonghua",
   "artist": "ren-yi",
-  "title": "Untitled",
+  "title": "Portrait of Ge Zhonghua",
   "date": "1873",
   "year": 1873,
-  "medium": "paper",
+  "medium": "Hanging scroll; ink and color on paper",
   "dimensions": "118.6 × 60.3 cm",
   "museum": {
     "name": "The Palace Museum (新00054247)",
@@ -22,17 +22,122 @@
     "wd": "Q116459734"
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
-    "ai": true
+    "label": "Early Shanghai years (settled 1868)",
+    "source": {
+      "label": "Shan Guolin: in the winter of 1868 “Ren Yi moved to Shanghai, where he remained and lived by selling his paintings”",
+      "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+    }
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Palace Museum record title: 任颐葛仲华像轴 (Ren Yi, portrait of Ge Zhonghua, hanging scroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:%E4%BB%BB%E9%A2%90%E8%91%9B%E4%BB%B2%E5%8D%8E%E5%83%8F%E8%BD%B4.png"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Ren Yi, the son of a rice merchant, was trained in a portrait shop.",
+          "source": {
+            "author": "The Metropolitan Museum of Art",
+            "title": "Cranes, Pine Tree, and Lichen",
+            "publisher": "The Metropolitan Museum of Art (collection label, mirrored in the Internet Archive’s Met open-access record)",
+            "url": "https://www.metmuseum.org/art/collection/search/44566",
+            "readAt": "https://archive.org/metadata/mma_cranes_pine_tree_and_lichen_44566/metadata/description",
+            "accessed": "2026-12-13",
+            "tier": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Palace Museum record title: 任颐葛仲华像轴 (轴, hanging scroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:%E4%BB%BB%E9%A2%90%E8%91%9B%E4%BB%B2%E5%8D%8E%E5%83%8F%E8%BD%B4.png"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Wikipedia: “In Shanghai he became a member of the Shanghai School”",
+        "url": "https://en.wikipedia.org/wiki/Ren_Bonian"
+      }
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In Shanghai he came to understand some of the strengths of Western art. He studied at the Painting Studio of the Xujiahui Catholic church at Tushanwan; there, it is said, his studies included life drawing. In his portrait painting of the Shanghai period (post-1868) one can see a new [manner] that combines Chinese and Western techniques.",
+        "lead": "Shan Guolin, on Ren Yi’s portraits after he settled in Shanghai:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "“Ren Bonian was a specialist in portraits in the baimiao (ink outline, without color or wash) style. At that time many people asked him to paint [portraits], and all were close likenesses of the sitters.”",
+        "lead": "Shan Guolin, quoting the nineteenth-century writer Zhang Mingke:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "… it is [probable] that Ren Yi sought to incorporate the virtues of photography while [retaining] the excellence of Chinese painting.",
+        "lead": "Julia F. Andrews, on the new medium spreading through treaty-port Shanghai:",
+        "source": {
+          "author": "Julia F. Andrews",
+          "title": "A Century in Crisis: Tradition and Modernity in the Art of Twentieth-Century China (introduction)",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Ren developed a popular richly colored style for figures and for flower-and-bird and landscape paintings, becoming a leading artist in Shanghai by the 1870s, with a large circle of eminent friends and students, such as the literatus Wu Changshi (1844–1927).",
+        "source": {
+          "author": "The Metropolitan Museum of Art",
+          "title": "Cranes, Pine Tree, and Lichen",
+          "publisher": "The Metropolitan Museum of Art (collection label, mirrored in the Internet Archive’s Met open-access record)",
+          "url": "https://www.metmuseum.org/art/collection/search/44566",
+          "readAt": "https://archive.org/metadata/mma_cranes_pine_tree_and_lichen_44566/metadata/description",
+          "accessed": "2026-12-13",
+          "tier": 4
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "Little about the sitter, Ge Zhonghua, has been published in English. The large inscription records him at twenty-seven; portraits of acquaintances like this one helped build Ren’s name in his first Shanghai decade."
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-13",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }

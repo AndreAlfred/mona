@@ -2,8 +2,10 @@
   "id": "ren-yi-cranes-pine",
   "artist": "ren-yi",
   "title": "Cranes, Pine Tree, and Lichen",
-  "date": "1870",
-  "year": 1870,
+  "date": "dated 1885",
+  "year": 1885,
+  "medium": "Hanging scroll; ink and color on paper",
+  "dimensions": "146.7 × 37.5 cm",
   "museum": {
     "name": "Metropolitan Museum of Art (1988.324.1)",
     "url": "https://www.metmuseum.org/art/collection/search/44566"
@@ -19,17 +21,130 @@
     "wd": "Q78852451"
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
-    "ai": true
+    "label": "A decade of experimentation, 1881–early 1890s",
+    "source": {
+      "label": "Shan Guolin: “By about 1881 he had created his own typical style … Then began a decade of experimentation”",
+      "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+    }
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Met: Ren developed a popular style “for figures and for flower-and-bird and landscape paintings”",
+        "url": "https://archive.org/details/mma_cranes_pine_tree_and_lichen_44566"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Ren Yi's rich and expressive artistic language evokes bird calls and floral scents; it enabled him to paint into being a vital and poetic world, pervaded by sensory experience.",
+          "lead": "Shan Guolin, on Ren Yi’s mature flower-and-bird painting:",
+          "source": {
+            "author": "Shan Guolin",
+            "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+            "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+            "year": "1998",
+            "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+            "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+            "accessed": "2026-12-13",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Met record: “Hanging scroll; ink and color on paper”",
+        "url": "https://archive.org/details/mma_cranes_pine_tree_and_lichen_44566"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Met: “Ren Yi, a leader of the late Qing Shanghai school of painting”",
+        "url": "https://archive.org/details/mma_zhong_kui_37393"
+      }
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Cranes, fungus, and pine are emblems of long life, but the artistic ambition of this imposing picture, all angles and fitted parts, goes beyond that of the traditional auspicious birthday picture. The complex pictorial structure, formed by interlocking triangles, seems to draw on the relationship of figure and ground at the heart of seal carving, an art greatly appreciated in the nineteenth century.",
+        "source": {
+          "author": "The Metropolitan Museum of Art",
+          "title": "Cranes, Pine Tree, and Lichen",
+          "publisher": "The Metropolitan Museum of Art (collection label, mirrored in the Internet Archive’s Met open-access record)",
+          "url": "https://www.metmuseum.org/art/collection/search/44566",
+          "readAt": "https://archive.org/metadata/mma_cranes_pine_tree_and_lichen_44566/metadata/description",
+          "accessed": "2026-12-13",
+          "tier": 4
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By the 1880s Ren had [established] a unique style of flower-and-bird painting, far surpassing his [contemporaries] …",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Motifs or practices closely related to those found in Japanese art of the period also made their way into Shanghai school painting.",
+        "lead": "Julia F. Andrews, on Shanghai painting in the later nineteenth century:",
+        "source": {
+          "author": "Julia F. Andrews",
+          "title": "A Century in Crisis: Tradition and Modernity in the Art of Twentieth-Century China (introduction)",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Ren also may have been inspired by the strong overlapping silhouettes on a shallow ground seen in Japanese art, particularly screens.",
+        "source": {
+          "author": "The Metropolitan Museum of Art",
+          "title": "Cranes, Pine Tree, and Lichen",
+          "publisher": "The Metropolitan Museum of Art (collection label, mirrored in the Internet Archive’s Met open-access record)",
+          "url": "https://www.metmuseum.org/art/collection/search/44566",
+          "readAt": "https://archive.org/metadata/mma_cranes_pine_tree_and_lichen_44566/metadata/description",
+          "accessed": "2026-12-13",
+          "tier": 4
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In Taoism, the red-crowned crane is a symbol of longevity and immortality. In art and literature, immortals are often depicted riding on cranes.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Red-crowned crane",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Red-crowned_crane",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-13",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }

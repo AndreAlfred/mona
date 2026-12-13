@@ -1,10 +1,10 @@
 {
   "id": "ren-yi-su-wu",
   "artist": "ren-yi",
-  "title": "Untitled",
-  "date": "",
-  "year": 0,
-  "medium": "paper",
+  "title": "Su Wu Herding Sheep",
+  "date": "Undated",
+  "year": 1880,
+  "medium": "Hanging scroll; ink and color on paper",
   "dimensions": "149.5 × 81 cm",
   "museum": {
     "name": "The Palace Museum (新00100355)",
@@ -22,17 +22,139 @@
     "wd": "Q116459380"
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
+    "label": "Undated figure painting of the Shanghai years",
     "ai": true
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: “Su Wu is typically depicted herding sheep, with his staff”",
+        "url": "https://en.wikipedia.org/wiki/Su_Wu"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In graphical representations, such as the folk art of Chinese paper cutting, Su Wu is typically depicted herding sheep, with his staff.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Su Wu",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Su_Wu",
+            "accessed": "2026-12-13",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Palace Museum record title: 任颐苏武牧羊图轴 (轴, hanging scroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:%E4%BB%BB%E9%A2%90%E8%8B%8F%E6%AD%A6%E7%89%A7%E7%BE%8A%E5%9B%BE%E8%BD%B4.png"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Wikipedia: “In Shanghai he became a member of the Shanghai School”",
+        "url": "https://en.wikipedia.org/wiki/Ren_Bonian"
+      }
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He also illustrated [stories] about popularly known historical [figures] and events, including Su Wu Herding Sheep … and The Three Knights Errant",
+        "lead": "Shan Guolin, on the subjects of Ren Yi’s figure paintings:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Chinese figure painting went through a two-hundred-year period of decline in the early and middle Qing periods … but its prestige and quality were restored by Ren Yi.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Artists such as Ren Yi (1840-1895), even more notably, began using techniques developed for rendering leaves and flowers to paint human figures or large animals.",
+        "source": {
+          "author": "Julia F. Andrews",
+          "title": "A Century in Crisis: Tradition and Modernity in the Art of Twentieth-Century China (introduction)",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In an era of rapid social change, works from the Shanghai School were widely innovative and diverse and often contained thoughtful yet subtle social commentary.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shanghai School (painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shanghai_School_(painting)",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Su was often regarded as the epitome of faithful service in light of great odds and trials. His story was often invoked when acts of great faith or courage were performed by officials.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Su Wu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Su_Wu",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Regardless of the difficulties, however, Su always held onto the imperial staff (節) given to all imperial messengers, and he used it as the shepherd's rod so much that the decorative hairs on the staff eventually all fell off.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Su Wu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Su_Wu",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-13",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }

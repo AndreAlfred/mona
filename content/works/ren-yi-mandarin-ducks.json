@@ -2,8 +2,9 @@
   "id": "ren-yi-mandarin-ducks",
   "artist": "ren-yi",
   "title": "Mandarin Ducks and Lotus",
-  "date": "1867",
-  "year": 1867,
+  "date": "1892",
+  "year": 1892,
+  "medium": "Hanging scroll; ink and colors on paper",
   "dimensions": "149.8 × 40 cm",
   "museum": {
     "name": "Art Institute of Chicago (1943.137)",
@@ -21,17 +22,154 @@
     "aic": 46435
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
-    "ai": true
+    "label": "Late, more spontaneous style, 1890s",
+    "source": {
+      "label": "Art Institute of Chicago: “This painting represents his mature, more spontaneous style”",
+      "url": "https://api.artic.edu/api/v1/artworks/46435?fields=id,title,description"
+    }
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “His highly sought-after bird-and-flower paintings”",
+        "url": "https://api.artic.edu/api/v1/artworks/46435?fields=id,title,description"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “Four large lotus leaves, brushed with wet-ink washes”",
+        "url": "https://api.artic.edu/api/v1/artworks/46435?fields=id,title,description"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Four large lotus leaves, brushed with wet-ink washes, overpower a pair of young, delicate blossoms. The aquatic lotus emerges with pristine beauty from murky water and thereby carries enduring associations with Buddhist beliefs in purity and rebirth.",
+          "source": {
+            "author": "Art Institute of Chicago",
+            "title": "Mandarin Ducks and Lotus",
+            "publisher": "Art Institute of Chicago",
+            "url": "https://www.artic.edu/artworks/46435",
+            "readAt": "https://api.artic.edu/api/v1/artworks/46435?fields=id,title,description",
+            "accessed": "2026-12-13",
+            "tier": 4,
+            "license": "CC BY 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Hanging scroll; ink and colors on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/46435?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Art Institute of Chicago: Ren Yi was among “Chinese painters of the so-called Shanghai School”",
+        "url": "https://api.artic.edu/api/v1/artworks/46435?fields=id,title,description"
+      }
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His highly sought-after bird-and-flower paintings initially followed the Song dynasty (960–1279) convention of applying rich color fields within outlines, producing decorative patterning with lifelike representation. This painting represents his mature, more spontaneous style that is characterized by looser brushwork, more ink washes, and greater tonal variation.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Mandarin Ducks and Lotus",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46435",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46435?fields=id,title,description",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although his inscription states that Ren Yi executed this work in the winter “with a frozen ink stone,” he clearly depicted an early summer scene.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Mandarin Ducks and Lotus",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46435",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46435?fields=id,title,description",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Those who have thought that Chinese painting was always formal may here find reason to revise their opinions. [Indeed] conservative contemporaries are said to have considered the work of members of the Jén family as “being forceful beyond the limits of law.”",
+        "lead": "Charles Fabens Kelley, introducing the Art Institute’s Ren Yi paintings in 1943:",
+        "source": {
+          "author": "Charles Fabens Kelley",
+          "title": "Oriental Exhibitions",
+          "publisher": "Bulletin of the Art Institute of Chicago 37, no. 4 (Internet Archive scan)",
+          "year": "1943",
+          "page": "53",
+          "url": "https://archive.org/details/sim_art-institute-of-chicago-bulletin_april-may-1943_37_4",
+          "readAt": "https://archive.org/stream/sim_art-institute-of-chicago-bulletin_april-may-1943_37_4/sim_art-institute-of-chicago-bulletin_april-may-1943_37_4_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They deemphasized the symbolism and [didacticism] that were so conspicuous in [traditional] literati painting, brought subject matter closer to nature and the real world, and worked for visual immediacy and popular appeal.",
+        "lead": "Shan Guolin, on the Shanghai painters:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Above the lotus, partially camouflaged by wind-swept reeds, swims a pair of mandarin ducks—traditional symbols of marital bliss and fidelity. Painted with sharp, quick brush strokes, this engaging depiction of the young couple suggests an intimacy appropriate for lifelong partners.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Mandarin Ducks and Lotus",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46435",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46435?fields=id,title,description",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In traditional Chinese culture, mandarin ducks are believed to be lifelong couples, unlike other species of ducks. Hence they are regarded as a symbol of conjugal affection and fidelity, and are frequently featured in Chinese art.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mandarin duck",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mandarin_duck",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-13",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }

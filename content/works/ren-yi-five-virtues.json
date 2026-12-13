@@ -4,6 +4,7 @@
   "title": "The Five Virtues",
   "date": "1895",
   "year": 1895,
+  "medium": "Hanging scroll; ink and colors on paper",
   "dimensions": "185.9 × 97.2 cm",
   "museum": {
     "name": "Art Institute of Chicago (1943.133)",
@@ -21,17 +22,159 @@
     "aic": 46423
   },
   "phase": {
-    "label": "TODO period/phase of the artist's career",
-    "ai": true
+    "label": "Last works, 1895",
+    "source": {
+      "label": "Art Institute of Chicago: the work “represents his mature, more spontaneous style”",
+      "url": "https://api.artic.edu/api/v1/artworks/46423?fields=id,title,description"
+    }
   },
-  "tags": [],
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “His highly sought-after bird-and-flower paintings”",
+        "url": "https://api.artic.edu/api/v1/artworks/46423?fields=id,title,description"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "This large painting considered as the best of Jen Po-nien’s bird studies, symbolizes the five “Cardinal Relations among [Mankind]”",
+          "lead": "Florence Ayscough, cataloguing a Ren Yi scroll of this subject in the Liu Songfu collection, 1915:",
+          "source": {
+            "author": "Florence Wheelock Ayscough",
+            "title": "Catalogue of Chinese Paintings Ancient & Modern by Famous Masters: The Property of Mr. Liu Sung Fu",
+            "publisher": "exhibited at the China Pavilion, Panama-Pacific International Exposition, San Francisco (Internet Archive scan)",
+            "year": "1915",
+            "url": "https://archive.org/details/cataloguechines00aysc",
+            "readAt": "https://archive.org/stream/cataloguechines00aysc/cataloguechines00aysc_djvu.txt",
+            "accessed": "2026-12-13",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Art Institute of Chicago: his mature style is “characterized by looser brushwork, more ink washes”",
+        "url": "https://api.artic.edu/api/v1/artworks/46423?fields=id,title,description"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Hanging scroll; ink and colors on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/46423?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Art Institute of Chicago: Ren Yi was among “Chinese painters of the so-called Shanghai School”",
+        "url": "https://api.artic.edu/api/v1/artworks/46423?fields=id,title,description"
+      }
+    }
+  ],
   "sections": {
-    "work": [],
-    "moment": [],
-    "matters": []
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This work represents his mature, more spontaneous style that is characterized by looser brushwork, more ink washes, and greater tonal variation.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Five Virtues",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46423",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46423?fields=id,title,description",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He resided in Shanghai most of his life, devoting his attention principally to “figure painting,” as described by the Chinese in the words “jen wu” or “men and things;” secondly, to “tsou shou” or “walking animals;” thirdly, to “ling mao” or “wings and plumes;” fourthly, to “hua hui” or “flowers and plants;” and lastly, to “shan shui” or “mountains and water.”",
+        "lead": "Florence Ayscough, writing in 1915:",
+        "source": {
+          "author": "Florence Wheelock Ayscough",
+          "title": "Catalogue of Chinese Paintings Ancient & Modern by Famous Masters: The Property of Mr. Liu Sung Fu",
+          "publisher": "exhibited at the China Pavilion, Panama-Pacific International Exposition, San Francisco (Internet Archive scan)",
+          "year": "1915",
+          "url": "https://archive.org/details/cataloguechines00aysc",
+          "readAt": "https://archive.org/stream/cataloguechines00aysc/cataloguechines00aysc_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Tongguang school of [painting], which reached its maturity with Ren Yi, represented an urbanized artistic trend that indeed occupies a leading [position] in the history of Chinese art.",
+        "lead": "Shan Guolin, on the “Tongguang” school, an early name for the Shanghai school:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They deemphasized the symbolism and [didacticism] that were so conspicuous in [traditional] literati painting, brought subject matter closer to nature and the real world, and worked for visual immediacy and popular appeal.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "These five pairs of birds represent the Five Cardinal Relationships, following the Neo-Confucian principle that strict and proper implementation of hierarchy among different groups achieves social harmony.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Five Virtues",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46423",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46423?fields=id,title,description",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The artist’s choice of such an orthodox subject revealed his firm belief in the traditional values of Chinese society.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Five Virtues",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46423",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46423?fields=id,title,description",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "The inscription dates the scroll to the spring of 1895, the last year of Ren Yi’s life."
+      }
+    ]
   },
   "curated": {
     "on": "2026-12-13",
-    "by": "TODO agent name"
+    "by": "claude-routine"
   }
 }
