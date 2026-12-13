@@ -1,0 +1,168 @@
+{
+  "id": "parmigianino-lorenzo-cybo",
+  "artist": "parmigianino",
+  "title": "Portrait of Lorenzo Cybo",
+  "date": "1524",
+  "year": 1524,
+  "medium": "oil paint on wood",
+  "dimensions": "126.5 × 104.5 cm",
+  "museum": {
+    "name": "Statens Museum for Kunst (KMSsp73)",
+    "url": "https://collection.smk.dk/#/en/detail/KMSsp73"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Portr%C3%A6t_af_Lorenzo_Cybo.jpg/1280px-Portr%C3%A6t_af_Lorenzo_Cybo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Portr%C3%A6t_af_Lorenzo_Cybo.jpg/2560px-Portr%C3%A6t_af_Lorenzo_Cybo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1453,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Portræt af Lorenzo Cybo.jpg)"
+  },
+  "archive": {
+    "wd": "Q3937595"
+  },
+  "phase": {
+    "label": "Rome, 1524–27",
+    "source": {
+      "label": "Wikipedia: “mentioned by … Giorgio Vasari as among those that Parmigianino executed during his sojourn in Rome”",
+      "url": "https://en.wikipedia.org/wiki/Portrait_of_Lorenzo_Cybo"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “Portrait of Lorenzo Cybo (1524) is a painting by the Italian late Renaissance artist Parmigianino”",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Lorenzo_Cybo"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "He painted a number of important portraits, leading a trend in Italy towards the three-quarters or full-length figure, previously mostly reserved for royalty.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Parmigianino",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Parmigianino",
+            "accessed": "2026-12-13",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record via Wikidata: oil paint on wood",
+        "url": "https://www.wikidata.org/wiki/Q3937595"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: Parmigianino was “an Italian Mannerist painter and printmaker”",
+        "url": "https://en.wikipedia.org/wiki/Parmigianino"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Hearing the fame of this master, Signor Lorenzo Cibo, Captain of the Papal Guard, and a very handsome man, had a portrait of himself painted by Francesco, who may be said to have made, not a portrait, but a living figure of flesh and blood.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "247"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Lorenzo Cybo was a captain of the papal guards and a brother of cardinal Innocenzo Cybo, and at the time was 23/24, as specified in an inscription in the lower part of the painting",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Lorenzo Cybo",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Lorenzo_Cybo",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "While studying in Rome, he set himself to examine all the ancient and modern works, both of sculpture and of painting, that were in that city, but held those of Michelagnolo … and Raffaello da Urbino in supreme veneration beyond all the others; and it was said afterwards that the spirit of that Raffaello had passed into the body of Francesco",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "247"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In fact he now formed the style, which was peculiarly his own, and which has been said to unite the characteristics of Raphael, Michael Angelo, and Correggio.",
+        "source": {
+          "author": "William Coxe",
+          "title": "Sketches of the Lives of Correggio and Parmegiano",
+          "publisher": "Longman, Hurst, Rees, Orme, Brown, and Green (Internet Archive scan)",
+          "year": "1823",
+          "url": "https://archive.org/details/sketchesofliveso00coxeuoft",
+          "readAt": "https://archive.org/stream/sketchesofliveso00coxeuoft/sketchesofliveso00coxeuoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "241"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In 1524, he travelled to Rome with five small paintings, including the Circumcision of Jesus and his Self-portrait in a Convex Mirror, seeking patronage of the Medici pope, Clement VII.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Parmigianino",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Parmigianino",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The portrait is known since 1749, when it was part of the collections of Cardinal Silvio Valenti Gonzaga, and is in fact included in a painting depicting his pictures by Giovanni Paolo Pannini.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Lorenzo Cybo",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Lorenzo_Cybo",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-13",
+    "by": "claude-routine"
+  }
+}

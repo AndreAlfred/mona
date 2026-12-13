@@ -1,0 +1,160 @@
+{
+  "id": "parmigianino-gian-galeazzo-sanvitale",
+  "artist": "parmigianino",
+  "title": "Portrait of Gian Galeazzo Sanvitale (Ritratto di Gian Galeazzo Sanvitale)",
+  "date": "1524",
+  "year": 1524,
+  "medium": "oil paint on canvas",
+  "dimensions": "108 × 80 cm",
+  "museum": {
+    "name": "Museo di Capodimonte (Q 111)",
+    "url": "https://www.wikidata.org/wiki/Q3937542"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Parmigianino_-_Portrait_of_Galeazzo_Sanvitale.png/1280px-Parmigianino_-_Portrait_of_Galeazzo_Sanvitale.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Parmigianino_-_Portrait_of_Galeazzo_Sanvitale.png/2560px-Parmigianino_-_Portrait_of_Galeazzo_Sanvitale.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1632,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Parmigianino - Portrait of Galeazzo Sanvitale.png)"
+  },
+  "archive": {
+    "wd": "Q3937542"
+  },
+  "phase": {
+    "label": "Fontanellato, 1524",
+    "source": {
+      "label": "Wikipedia: “The work, dated 1524 on the rear, was executed during his stay there, before he moved to Rome the following year.”",
+      "url": "https://en.wikipedia.org/wiki/Portrait_of_Galeazzo_Sanvitale"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “Portrait of Galeazzo Sanvitale (1524) is a painting of the condottiero Gian Galeazzo Sanvitale”",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Galeazzo_Sanvitale"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The work is a \"parade portrait\", destined to enhance the count's image in front of his guests, and not a private depiction: this is visible in the rich display of objects showing his interests and his refined costumes.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Portrait of Galeazzo Sanvitale",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Galeazzo_Sanvitale",
+            "accessed": "2026-12-13",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record via Wikidata: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q3937542"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: Parmigianino was “an Italian Mannerist painter and printmaker”",
+        "url": "https://en.wikipedia.org/wiki/Parmigianino"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Parmigianino worked for a short period at the Sanvitale family court in their \"Rocca\" (palace-fortress) in Fontanellato (in what is now the province of Parma).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Galeazzo Sanvitale",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Galeazzo_Sanvitale",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He also executed the Stufetta of Diana and Actaeon and a cycle of frescoes in the private room of Paola Gonzaga, wife of Gian Galeazzo Sanvitale.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Galeazzo Sanvitale",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Galeazzo_Sanvitale",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He also worked in San Giovanni and met Correggio, who was at work on the fresco decorations of the cupola.",
+        "lead": "On the young painter in Parma in the early 1520s:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Parmigianino",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Parmigianino",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Correggio had no direct disciples outside of Parma, where he was influential on the work of Giovanni Maria Francesco Rondani, Parmigianino, Bernardo Gatti, Francesco Madonnina, and Giorgio Gandini del Grano.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Correggio",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Correggio",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The count, then 28, is portrayed on a \"Savonarola\" chair from three-quarters but with the face looking towards the viewer.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Galeazzo Sanvitale",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Galeazzo_Sanvitale",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "On a table behind Sanvitale are pieces of a shining armor and a flanged mace, symbols of his military role as condottiero.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Galeazzo Sanvitale",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Galeazzo_Sanvitale",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-13",
+    "by": "claude-routine"
+  }
+}

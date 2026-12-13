@@ -1,0 +1,177 @@
+{
+  "id": "parmigianino-entombment-etching",
+  "artist": "parmigianino",
+  "title": "The Entombment",
+  "date": "1529–30",
+  "year": 1529,
+  "medium": "etching",
+  "dimensions": "Sheet: 27.1 x 20.4 cm (10 11/16 x 8 1/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1985.10"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1985.10/1985.10_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1985.10/1985.10_print.jpg",
+    "width": 676,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Dorothea Wright Hamilton Fund"
+  },
+  "archive": {
+    "cma": 152055
+  },
+  "phase": {
+    "label": "Bologna, 1527–30: the etchings",
+    "source": {
+      "label": "Wikipedia: “He made his etchings and chiaroscuro prints between 1527 and 1530, while he was in Bologna.”",
+      "url": "https://en.wikipedia.org/wiki/Parmigianino"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching",
+        "url": "https://clevelandart.org/art/1985.10"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Ignoring the graver, he used the etching needle like a quill skimming over paper to jot down pictorial ideas.",
+          "lead": "A. Hyatt Mayor:",
+          "source": {
+            "author": "A. Hyatt Mayor",
+            "title": "Prints & People: A Social History of Printed Pictures",
+            "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+            "year": "1971",
+            "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+            "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+            "accessed": "2026-12-13",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "printmaking",
+      "source": {
+        "label": "Cleveland Museum of Art: “Of the twenty etchings attributed to him, this is generally considered his masterpiece.”",
+        "url": "https://clevelandart.org/art/1985.10"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Cleveland Museum of Art: “One of the most important Mannerist painters”",
+        "url": "https://clevelandart.org/art/1985.10"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Parmigianino used the medium to convey the grace and spontaneity of his pen and ink drawings. Of the twenty etchings attributed to him, this is generally considered his masterpiece.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Parmigianino, The Entombment (1985.10)",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1985.10",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152055",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Parmigiano's most famous etching was the Entombment … which was copied by at least nine other etchers and must have gone to Toledo with El Greco, since he painted the same cylindrical heads, extended limbs …",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "whose earliest etching can scarcely date before 1520, is the first of the Italians to make a regular practice of the art, and there are only one or two Italian plates before his time where the use of acid can be even suspected.",
+        "lead": "Arthur M. Hind, on Parmigianino:",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "110"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "All the characteristics of his swift and summary pen drawings reappear in his prints, with too little significance to be forcible as etching. Nevertheless, with all their mannerism, Mazzuoli's plates possess a graceful charm, and found numerous imitators.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "110"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "during which time he had some works engraved and printed in chiaroscuro, among others the Beheading of S. Peter and S. Paul, and a large figure of Diogenes. He also prepared many others, in order to have them engraved on copper and printed",
+        "lead": "Vasari, on the months in Bologna:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "249"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "One morning about this time, while Francesco was still in bed, the aforesaid Antonio da Trento, who was living with him as his engraver, … opened a strong-box and robbed him of all the copper-plate engravings, woodcuts, and drawings that he possessed; and he must have gone off to the Devil, for all the news that was ever heard of him.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "249–50"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-13",
+    "by": "claude-routine"
+  }
+}

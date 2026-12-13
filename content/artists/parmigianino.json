@@ -1,0 +1,98 @@
+{
+  "id": "parmigianino",
+  "name": "Parmigianino",
+  "born": 1503,
+  "died": 1540,
+  "active": "c. 1519–1540",
+  "nationality": "Italian",
+  "period": "late-renaissance",
+  "movements": [
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “an Italian Mannerist painter and printmaker active in Florence, Rome, Bologna, and his native city of Parma”",
+        "url": "https://en.wikipedia.org/wiki/Parmigianino"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "el-greco",
+      "name": "El Greco",
+      "source": {
+        "label": "Wikipedia (El Greco): “He singled out Correggio and Parmigianino for particular praise”",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
+      }
+    },
+    {
+      "id": "albrecht-durer",
+      "name": "Albrecht Dürer",
+      "source": {
+        "label": "A. Hyatt Mayor: etching spread within twenty years to “Altdorfer in Regensburg, Dürer in Nuremberg, and Parmigiano in Parma”",
+        "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures"
+      }
+    },
+    {
+      "id": "albrecht-altdorfer",
+      "name": "Albrecht Altdorfer",
+      "source": {
+        "label": "A. Hyatt Mayor: etching spread within twenty years to “Altdorfer in Regensburg, Dürer in Nuremberg, and Parmigiano in Parma”",
+        "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures"
+      }
+    }
+  ],
+  "wikidata": "Q9348",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "We should rate as second to none, and even place before all the rest, Francesco Mazzuoli of Parma, who was bountifully endowed by Heaven with all those parts that are necessary to make a supreme painter … he shed on art a light of grace so pleasing, that his works will always be held in great price",
+      "lead": "Giorgio Vasari opens his Life of the painter:",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+        "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+        "year": "1912–15",
+        "url": "https://archive.org/details/livesofmostemine05vasauoft",
+        "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+        "accessed": "2026-12-13",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "243"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "His prodigious and individual talent has always been recognised, but his career was disrupted by war, especially the Sack of Rome in 1527, three years after he moved there, and then ended by his death at 37. He produced outstanding drawings and was one of the first Italian painters to experiment with printmaking himself.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Parmigianino",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Parmigianino",
+        "accessed": "2026-12-13",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "I shall add but a word about Parmigianino, the last of the real Renaissance artists in North Italy. … he attained to a genuine, if tiny, quality of his own, a refined grace, a fragile distinction, that please in fugitive moments.",
+      "lead": "Bernhard Berenson, closing his survey of North Italian painting:",
+      "source": {
+        "author": "Bernhard Berenson",
+        "title": "North Italian Painters of the Renaissance",
+        "publisher": "G. P. Putnam's Sons (Internet Archive scan)",
+        "year": "1907",
+        "url": "https://archive.org/details/northitalianpain00bere",
+        "readAt": "https://archive.org/stream/northitalianpain00bere/northitalianpain00bere_djvu.txt",
+        "accessed": "2026-12-13",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "143"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-13",
+    "by": "claude-routine"
+  }
+}

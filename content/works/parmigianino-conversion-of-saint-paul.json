@@ -1,0 +1,152 @@
+{
+  "id": "parmigianino-conversion-of-saint-paul",
+  "artist": "parmigianino",
+  "title": "The Conversion of Saint Paul (Der Sturz des Hl. Paulus)",
+  "date": "1527",
+  "year": 1527,
+  "medium": "oil paint on canvas",
+  "dimensions": "177.5 × 128.5 cm",
+  "museum": {
+    "name": "Kunsthistorisches Museum (GG_2035)",
+    "url": "https://www.wikidata.org/wiki/Q3689725"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Parmigianino_012.jpg/1280px-Parmigianino_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Parmigianino_012.jpg/2560px-Parmigianino_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1651,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Parmigianino 012.jpg)"
+  },
+  "archive": {
+    "wd": "Q3689725"
+  },
+  "phase": {
+    "label": "Bologna, 1527–30",
+    "source": {
+      "label": "Vasari, in his account of the Bologna years: “He then painted for Albio, a physician of Parma, a Conversion of S. Paul”",
+      "url": "https://archive.org/details/livesofmostemine05vasauoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil painting on canvas of 1527 by Parmigianino”",
+        "url": "https://en.wikipedia.org/wiki/The_Conversion_of_Saint_Paul_(Parmigianino)"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: Parmigianino was “an Italian Mannerist painter and printmaker”",
+        "url": "https://en.wikipedia.org/wiki/Parmigianino"
+      }
+    },
+    {
+      "id": "history-painting",
+      "ai": true
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He then painted for Albio, a physician of Parma, a Conversion of S. Paul, with many figures and a landscape, which was a very choice work.",
+        "lead": "Vasari, listing the pictures painted in Bologna:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "249"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "with some landscapes which are very beautiful, Francesco being particularly excellent in this respect.",
+        "lead": "And of another Bologna picture:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "249"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "A city recently sacked, and filled with foreign troops, being an insecure residence for an artist, he retired to Bologna, where he lodged in the house of a saddler, his countryman and friend",
+        "source": {
+          "author": "William Coxe",
+          "title": "Sketches of the Lives of Correggio and Parmegiano",
+          "publisher": "Longman, Hurst, Rees, Orme, Brown, and Green (Internet Archive scan)",
+          "year": "1823",
+          "url": "https://archive.org/details/sketchesofliveso00coxeuoft",
+          "readAt": "https://archive.org/stream/sketchesofliveso00coxeuoft/sketchesofliveso00coxeuoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "245"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Parmigianino (a student of Correggio) and Giulio Romano (Raphael's head assistant) were moving in similarly stylized aesthetic directions in Rome. These artists had matured under the influence of the High Renaissance, and their style has been characterized as a reaction to or exaggerated extension of it.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mannerism",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mannerism",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The conversion of Paul the Apostle … was, according to the New Testament, an event in the life of Saul of Tarsus, later Paul the Apostle, that led him to cease persecuting early Christians and to become a follower of Jesus.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Conversion of Paul the Apostle",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Conversion_of_Paul_the_Apostle",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A large number of the many depictions show Paul, and often several of his companions, travelling the Damascus Road on horseback, Paul most often on a white horse. This is not mentioned in the biblical accounts (which do not say how he travelled), and certainly makes for a more dramatic composition.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Conversion of Paul the Apostle",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Conversion_of_Paul_the_Apostle",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-13",
+    "by": "claude-routine"
+  }
+}
