@@ -1,0 +1,133 @@
+{
+  "id": "parmigianino-madonna-of-the-rose",
+  "artist": "parmigianino",
+  "title": "Madonna of the rose (Die Madonna mit der Rose)",
+  "date": "1529",
+  "year": 1529,
+  "medium": "oil paint on panel",
+  "dimensions": "109 × 88.5 cm",
+  "museum": {
+    "name": "Staatliche Kunstsammlungen Dresden (Gal.-Nr. 161)",
+    "url": "https://www.wikidata.org/wiki/Q3842680"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Parmigianino_-_Madonna_of_the_Rose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1440,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Parmigianino - Madonna of the Rose.jpg)"
+  },
+  "archive": {
+    "wd": "Q3842680"
+  },
+  "phase": {
+    "label": "Bologna, 1529–30",
+    "source": {
+      "label": "Wikipedia: given to the pope “during pope Clement VII's spell in Bologna from December 1529 to April 1530”",
+      "url": "https://en.wikipedia.org/wiki/Madonna_of_the_Rose_(Parmigianino)"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “a 1530 oil on panel painting by Parmigianino”",
+        "url": "https://en.wikipedia.org/wiki/Madonna_of_the_Rose_(Parmigianino)"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: Parmigianino was “an Italian Mannerist painter and printmaker”",
+        "url": "https://en.wikipedia.org/wiki/Parmigianino"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "After that he painted a picture of Our Lady, with a Christ who is holding a globe of the world. The Madonna has a most beautiful expression, and the Child is also very natural ; for he always gave to the faces of children a vivacious and truly childlike air, which yet reveals that subtle and mischievous spirit that children often have.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "250"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Fifty copies from it had already been made by Vasari's time, all commissioned by its owners whilst jealously guarding the original - one of them is now in the Royal Collection.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Madonna of the Rose (Parmigianino)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Madonna_of_the_Rose_(Parmigianino)",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "critics who have examined it minutely, have discovered faint traces … of wings on the shoulders of the [infant], ornaments on the female, and other proofs, that the original design, was a Venus and Cupid",
+        "lead": "William Coxe (1823), reporting what some critics claimed:",
+        "source": {
+          "author": "William Coxe",
+          "title": "Sketches of the Lives of Correggio and Parmegiano",
+          "publisher": "Longman, Hurst, Rees, Orme, Brown, and Green (Internet Archive scan)",
+          "year": "1823",
+          "url": "https://archive.org/details/sketchesofliveso00coxeuoft",
+          "readAt": "https://archive.org/stream/sketchesofliveso00coxeuoft/sketchesofliveso00coxeuoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "247–48"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This picture was painted for Messer Pietro Aretino, but Francesco gave it to Pope Clement, who came to Bologna at that time",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "250"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The work is generally thought to have been completed by March 1530, when Parmigianino went to Venice with senator Ludovico Carbonesi to buy pigments for a later work, the unfinished frescoes for the San Maurizio chapel at San Petronio back in Bologna, personally commissioned by Charles V himself.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Madonna of the Rose (Parmigianino)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Madonna_of_the_Rose_(Parmigianino)",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-13",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "parmigianino-self-portrait-convex-mirror",
+  "artist": "parmigianino",
+  "title": "Self-portrait in a Convex Mirror (Selbstbildnis im Konvexspiegel)",
+  "date": "c. 1523",
+  "year": 1523,
+  "medium": "oil paint on poplar panel",
+  "dimensions": "24.4 × 24.4 cm",
+  "museum": {
+    "name": "Kunsthistorisches Museum (GG_286)",
+    "url": "https://www.wikidata.org/wiki/Q699319"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Parmigianino_Selfportrait.jpg/1280px-Parmigianino_Selfportrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Parmigianino_Selfportrait.jpg/2560px-Parmigianino_Selfportrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1198,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Parmigianino Selfportrait.jpg)"
+  },
+  "archive": {
+    "wd": "Q699319"
+  },
+  "phase": {
+    "label": "Parma, on the eve of Rome (c. 1523–24)",
+    "source": {
+      "label": "Wikipedia: “In 1524, he travelled to Rome with five small paintings, including the Circumcision of Jesus and his Self-portrait in a Convex Mirror”",
+      "url": "https://en.wikipedia.org/wiki/Parmigianino"
+    }
+  },
+  "tags": [
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Wikipedia: “Self-Portrait in a Convex Mirror (c. 1524) is a painting by the Italian late Renaissance artist Parmigianino”",
+        "url": "https://en.wikipedia.org/wiki/Self-Portrait_in_a_Convex_Mirror_(Parmigianino)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The painting depicts the young artist (then twenty-one) in the middle of a room, distorted by the use of a convex mirror. The hand in the foreground is greatly elongated and distorted by the mirror.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Self-Portrait in a Convex Mirror (Parmigianino)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Self-Portrait_in_a_Convex_Mirror_(Parmigianino)",
+            "accessed": "2026-12-13",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tondo",
+      "source": {
+        "label": "Wikipedia: “Oil on convex panel … 24.4 cm diameter”",
+        "url": "https://en.wikipedia.org/wiki/Self-Portrait_in_a_Convex_Mirror_(Parmigianino)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record via Wikidata: oil paint on poplar panel",
+        "url": "https://www.wikidata.org/wiki/Q699319"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In order to investigate the subtleties of art, he set himself one day to make his own portrait, looking at himself in a convex barber's mirror. … Thereupon he had a ball of wood made by a turner, and, dividing it in half so as to make it the same in size and shape as the mirror, set to work to counterfeit on it with supreme art all that he saw in the glass",
+        "lead": "Vasari tells how the picture was made:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "245"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "And since Francesco had an air of great beauty, with a face and aspect full of grace, in the likeness rather of an angel than of a man, his image on that ball had the appearance of a thing divine.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. V (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine05vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine05vasauoft/livesofmostemine05vasauoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "246"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Another was intended to exhibit a striking specimen of pictorial illusion. It was a portrait of himself, delineated on a convex surface of wood, exactly representing the appearance displayed by a mirror.",
+        "lead": "William Coxe, on the pictures the young painter carried to Rome:",
+        "source": {
+          "author": "William Coxe",
+          "title": "Sketches of the Lives of Correggio and Parmegiano",
+          "publisher": "Longman, Hurst, Rees, Orme, Brown, and Green (Internet Archive scan)",
+          "year": "1823",
+          "url": "https://archive.org/details/sketchesofliveso00coxeuoft",
+          "readAt": "https://archive.org/stream/sketchesofliveso00coxeuoft/sketchesofliveso00coxeuoft_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "238"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The portrait was donated to pope Clement VII, and later to writer Pietro Aretino, in whose house Vasari himself, then still a child, saw it.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Self-Portrait in a Convex Mirror (Parmigianino)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Self-Portrait_in_a_Convex_Mirror_(Parmigianino)",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Vasari relays that the self-portrait was created by Parmigianino as an example to showcase his talent to potential customers.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Self-Portrait in a Convex Mirror (Parmigianino)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Self-Portrait_in_a_Convex_Mirror_(Parmigianino)",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Self-Portrait in a Convex Mirror by John Ashbery: the portrait is the subject of a long poem in a poetry collection by Ashbery, both the poem and the collection of the same name. The book won all three of the major prizes awarded to collections by American poets.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Self-Portrait in a Convex Mirror (Parmigianino)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Self-Portrait_in_a_Convex_Mirror_(Parmigianino)",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-13",
+    "by": "claude-routine"
+  }
+}

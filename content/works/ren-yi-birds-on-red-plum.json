@@ -1,0 +1,173 @@
+{
+  "id": "ren-yi-birds-on-red-plum",
+  "artist": "ren-yi",
+  "title": "Birds on Red Plum",
+  "date": "1892",
+  "year": 1892,
+  "medium": "Hanging scroll; ink and colors on paper",
+  "dimensions": "187.3 × 97.5 cm",
+  "museum": {
+    "name": "Art Institute of Chicago (1943.148)",
+    "url": "https://www.artic.edu/artworks/46466"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Ren_Yi_-_Birds_on_Red_Plum_-_1943.148_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1995,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ren Yi - Birds on Red Plum - 1943.148 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "wd": "Q20276044",
+    "aic": 46466
+  },
+  "phase": {
+    "label": "Late, more spontaneous style, 1890s",
+    "source": {
+      "label": "Art Institute of Chicago: the work “represents his mature, more spontaneous style”",
+      "url": "https://api.artic.edu/api/v1/artworks/46466?fields=id,title,description"
+    }
+  },
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “His highly sought-after bird-and-flower paintings”",
+        "url": "https://api.artic.edu/api/v1/artworks/46466?fields=id,title,description"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The plum blossom is seen as a symbol of winter and a harbinger of spring.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Prunus mume",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Prunus_mume",
+            "accessed": "2026-12-13",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xieyi",
+      "source": {
+        "label": "Shan Guolin: from about 1881 his style “combined broad, loose, expressionistic brushwork (xieyi) with fine-line detail”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Hanging scroll; ink and colors on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/46466?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Art Institute of Chicago: Ren Yi was among “Chinese painters of the so-called Shanghai School”",
+        "url": "https://api.artic.edu/api/v1/artworks/46466?fields=id,title,description"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This work represents his mature, more spontaneous style that is characterized by looser brushwork, more ink washes, and greater tonal variation.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Birds on Red Plum",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46466",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46466?fields=id,title,description",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By about 1881 he had created his own typical style, which combined broad, loose, expressionistic brushwork (xieyi) with fine-line detail (gongbi) in a free but instinctively controlled manner. Then began a decade of experimentation.",
+        "lead": "Shan Guolin, on the style Ren Yi arrived at in his forties:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "At the same time Shanghai became a huge art market, in which the great range of social classes showed an equally wide range of tastes in art and culture.",
+        "lead": "Shan Guolin, on Shanghai in the second half of the nineteenth century:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-13",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Shanghai-style marked the first major departure from traditionalist Chinese painting by breaking the elitist tradition of Chinese art, and focusing less on the symbolism emphasized by the Literati style and more on the visual content of the painting itself.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shanghai School (painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shanghai_School_(painting)",
+          "accessed": "2026-12-13",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Six pairs of sparrows are perched among the branches of a weathered plum tree that is partially obscured by a large, moss-covered boulder. Since the delicate, five-petal plum blossom appears at the earliest sign of spring, often when the ground is still covered with snow, it is interpreted both as a harbinger of spring and as a symbol for endurance and virtue in the face of adversity.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Birds on Red Plum",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46466",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46466?fields=id,title,description",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Here, Ren Yi captured the frenetic energy of the sparrows, also a sign of spring, by depicting each one in a unique pose.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Birds on Red Plum",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46466",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46466?fields=id,title,description",
+          "accessed": "2026-12-13",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-13",
+    "by": "claude-routine"
+  }
+}

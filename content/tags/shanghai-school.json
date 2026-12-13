@@ -1,0 +1,35 @@
+{
+  "id": "shanghai-school",
+  "kind": "movement",
+  "name": "Shanghai School (Haishang huapai)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The Shanghai School … is a style of Chinese art present in the late 19th century and centered in Shanghai.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Shanghai School (painting)",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Shanghai_School_(painting)",
+        "accessed": "2026-12-13",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The Shanghai school may be viewed as one response by the Chinese art world to the culture of modern urbanism.",
+      "source": {
+        "author": "Shan Guolin",
+        "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+        "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+        "year": "1998",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+        "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+        "accessed": "2026-12-13",
+        "tier": 2
+      }
+    }
+  ],
+  "archiveTerm": "Ren Yi Xugu"
+}

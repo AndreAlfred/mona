@@ -1,0 +1,115 @@
+{
+  "id": "ren-yi",
+  "name": "Ren Yi (Ren Bonian)",
+  "born": 1840,
+  "died": 1895,
+  "active": "1860–1895",
+  "nationality": "Chinese",
+  "period": "modern-life",
+  "movements": [
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Wikipedia: “In Shanghai he became a member of the Shanghai School”",
+        "url": "https://en.wikipedia.org/wiki/Ren_Bonian"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "chen-hongshou",
+      "name": "Chen Hongshou",
+      "source": {
+        "label": "Met: Scholar on a Rock shows “Ren Yi's mastery of the archaistic idiom of his fellow townsman Chen Hongshou”",
+        "url": "https://archive.org/details/mma_scholar_on_a_rock_39715"
+      }
+    },
+    {
+      "id": "bada-shanren",
+      "name": "Bada Shanren (Zhu Da)",
+      "source": {
+        "label": "Wikipedia: “later on he favored a freer style influenced by the works of Zhu Da”",
+        "url": "https://en.wikipedia.org/wiki/Ren_Bonian"
+      }
+    },
+    {
+      "id": "hua-yan",
+      "name": "Hua Yan",
+      "source": {
+        "label": "Shan Guolin: “The loose and simple style of Hua Yan and the bold and severe manner of Zhu Da particularly attracted him”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "xugu",
+      "name": "Xugu",
+      "source": {
+        "label": "James Cahill: Zhao Zhiqian, Xugu and Ren Yi are “generally recognized … as meriting positions in the first rank”",
+        "url": "https://archive.org/details/arsorient252719951997univ"
+      }
+    },
+    {
+      "id": "ren-yu",
+      "name": "Ren Yu",
+      "source": {
+        "label": "Wikipedia: “Ren Bonian ranked with Ren Xiong, Ren Xun and Ren Yu as the ‘Four Rens’”",
+        "url": "https://en.wikipedia.org/wiki/Ren_Bonian"
+      }
+    }
+  ],
+  "wikidata": "Q3028266",
+  "archive": {
+    "aic": 20727
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Ren Yi (1840-1895), who is most often known by his by-name of Bonian, was a native of Shanyin (present-day Shaoxing) in Zhejiang Province. … The family was poor. His father, Ren Hesheng, was a folk portrait painter who taught his son the outline technique of portrait drawing.",
+      "source": {
+        "author": "Shan Guolin",
+        "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+        "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+        "year": "1998",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+        "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+        "accessed": "2026-12-13",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Three painters are generally recognized … as meriting positions in the first rank: [Zhao Zhiqian, Xugu,] and Ren Yi …",
+      "lead": "James Cahill, on the nineteenth century in Chinese painting:",
+      "source": {
+        "author": "James Cahill",
+        "title": "Ren Xiong and His Self-Portrait",
+        "publisher": "Ars Orientalis 25 (Internet Archive scan)",
+        "year": "1995",
+        "url": "https://archive.org/details/arsorient252719951997univ",
+        "readAt": "https://archive.org/stream/arsorient252719951997univ/arsorient252719951997univ_djvu.txt",
+        "accessed": "2026-12-13",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "During the nineteenth century he was considered very unorthodox, but now his work is greatly admired. It gives an impression of swift characterization and rapid execution. Only the big aspects of things interested him.",
+      "lead": "Charles Fabens Kelley, curator at the Art Institute of Chicago, 1943:",
+      "source": {
+        "author": "Charles Fabens Kelley",
+        "title": "Oriental Exhibitions",
+        "publisher": "Bulletin of the Art Institute of Chicago 37, no. 4 (Internet Archive scan)",
+        "year": "1943",
+        "page": "53",
+        "url": "https://archive.org/details/sim_art-institute-of-chicago-bulletin_april-may-1943_37_4",
+        "readAt": "https://archive.org/stream/sim_art-institute-of-chicago-bulletin_april-may-1943_37_4/sim_art-institute-of-chicago-bulletin_april-may-1943_37_4_djvu.txt",
+        "accessed": "2026-12-13",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-13",
+    "by": "claude-routine"
+  }
+}
