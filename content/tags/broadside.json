@@ -1,0 +1,34 @@
+{
+  "id": "broadside",
+  "kind": "material",
+  "name": "Broadside",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "A broadside is a large sheet of paper printed on one side only. Historically in Europe, broadsides were used as posters, announcing events or proclamations, giving political views, commentary in the form of ballads, or simply advertisements.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Broadside (printing)",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Broadside_(printing)",
+        "accessed": "2026-12-14",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Posada illustrated thousands of colorful, eye-catching broadsides—cheap, ephemeral handbills directed at urban working- and middle-class audiences—that addressed current events, social and political scandals, and curiosities.",
+      "source": {
+        "author": "Art Institute of Chicago",
+        "title": "Revolutionary Calavera (1949.1101), collection description",
+        "publisher": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/49387",
+        "readAt": "https://api.artic.edu/api/v1/artworks/49387",
+        "accessed": "2026-12-14",
+        "tier": 4
+      }
+    }
+  ],
+  "archiveTerm": "broadside"
+}

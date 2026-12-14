@@ -1,0 +1,173 @@
+{
+  "id": "posada-calavera-maderista",
+  "artist": "jose-guadalupe-posada",
+  "title": "Calavera Maderista",
+  "date": "c. 1910",
+  "year": 1910,
+  "medium": "relief etching (zinc)",
+  "museum": {
+    "name": "National Gallery of Art, Washington (1944.5.130)",
+    "url": "https://www.nga.gov/collection/art-object-page.30476.html"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Jos%C3%A9_Guadalupe_Posada%2C_Calavera_Maderista%2C_NGA_30476.jpg/1280px-Jos%C3%A9_Guadalupe_Posada%2C_Calavera_Maderista%2C_NGA_30476.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2657,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (José Guadalupe Posada, Calavera Maderista, NGA 30476.jpg)"
+  },
+  "archive": {
+    "wd": "Q65022388"
+  },
+  "phase": {
+    "label": "Revolution years, 1910–13",
+    "source": {
+      "label": "Wikipedia: “From the outbreak of the Mexican Revolution in 1910 until his death in 1913, Posada worked tirelessly in the press”",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada"
+    }
+  },
+  "tags": [
+    {
+      "id": "calavera",
+      "source": {
+        "label": "Wikipedia (Francisco I. Madero): Posada’s “Calavera de Madero” portrays “Madero as a calavera”",
+        "url": "https://en.wikipedia.org/wiki/Francisco_I._Madero"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Mexican artist José Guadalupe Posada created an etching for a broadside, produced on the occasion of Madero's election in 1910, titled \"Calavera de Madero\" portraying Madero as a calavera.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Francisco I. Madero",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Francisco_I._Madero",
+            "accessed": "2026-12-14",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "caricature",
+      "source": {
+        "label": "Melody Mock: “Posada’s caricatures often changed with public opinion”",
+        "url": "https://archive.org/details/corrido-and-the-mexican-revolution"
+      }
+    },
+    {
+      "id": "relief-etching",
+      "source": {
+        "label": "National Gallery of Art record (via Wikimedia Commons): relief etching (zinc)",
+        "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Guadalupe_Posada%2C_Calavera_Maderista%2C_NGA_30476.jpg"
+      }
+    },
+    {
+      "id": "satire",
+      "source": {
+        "label": "Wikipedia: “He used skulls, calaveras, and bones to show political and cultural critiques”",
+        "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He garbs the dictator and his cabinet in the skull and skeleton of national carnival.",
+        "lead": "Anita Brenner, on Posada’s political calaveras, 1929:",
+        "source": {
+          "author": "Anita Brenner",
+          "title": "Idols Behind Altars",
+          "publisher": "Harcourt, Brace and Company, New York (Internet Archive scan)",
+          "year": "1929",
+          "url": "https://archive.org/details/idolsbehindaltar00bren",
+          "readAt": "https://archive.org/stream/idolsbehindaltar00bren/idolsbehindaltar00bren_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Posada’s caricatures … often changed with public opinion, favoring a person one day and satirizing them the next.",
+        "source": {
+          "author": "Melody Mock",
+          "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1996",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "When Porfirio Diaz stated that he planned to end his thirty-four-year leadership and open elections in 1910, Francisco Madero, a wealthy landowner from Coahuila, organized a political movement against the Diaz government.",
+        "source": {
+          "author": "Melody Mock",
+          "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1996",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Madero enters the capital and Posada makes him bow and smile like a puppet.",
+        "source": {
+          "author": "Anita Brenner",
+          "title": "Idols Behind Altars",
+          "publisher": "Harcourt, Brace and Company, New York (Internet Archive scan)",
+          "year": "1929",
+          "url": "https://archive.org/details/idolsbehindaltar00bren",
+          "readAt": "https://archive.org/stream/idolsbehindaltar00bren/idolsbehindaltar00bren_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Francisco Ignacio Madero González was born in 1873 into a large and wealthy family in northeastern Mexico at the hacienda of El Rosario, in Parras de la Fuente, Coahuila.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Francisco I. Madero",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Francisco_I._Madero",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Madero was captured and assassinated along with vice president José María Pino Suárez in a series of events now called the Ten Tragic Days",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Francisco I. Madero",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Francisco_I._Madero",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "The joke is in the costume: the wealthy landowner is drawn as a peasant skeleton in sombrero, serape and sandals, clutching a bottle labelled “Aguardiente de Parras”, a brandy named after his family’s home town."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "posada-skeleton-of-the-buses",
+  "artist": "jose-guadalupe-posada",
+  "title": "The Skeleton of the Buses",
+  "date": "c. 1900–10",
+  "year": 1900,
+  "medium": "relief etching and letterpress",
+  "dimensions": "Sheet: 39.4 x 29.3 cm (15 1/2 x 11 9/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2000.97"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2000.97/2000.97_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2000.97/2000.97_print.jpg",
+    "width": 666,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift from funds of various donors to the Department of Prints and Drawings"
+  },
+  "archive": {
+    "cma": 161744
+  },
+  "phase": {
+    "label": "Mexico City, illustrating for Antonio Vanegas Arroyo (1888–1913)",
+    "source": {
+      "label": "Wikipedia: he moved to Mexico City in 1888 and “later joined the staff of a publishing firm owned by Antonio Vanegas Arroyo”",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada"
+    }
+  },
+  "tags": [
+    {
+      "id": "calavera",
+      "source": {
+        "label": "Cleveland Museum of Art: “a series in which he used skeletons to humorously comment on current events”",
+        "url": "https://clevelandart.org/art/2000.97"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "This print is part of a series in which he used skeletons to humorously comment on current events, such as the danger of electric trams in Mexico City.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "The Skeleton of the Buses (2000.97), collection description",
+            "publisher": "Cleveland Museum of Art",
+            "url": "https://clevelandart.org/art/2000.97",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161744",
+            "accessed": "2026-12-14",
+            "tier": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "relief-etching",
+      "source": {
+        "label": "Cleveland Museum of Art record: relief etching and letterpress",
+        "url": "https://clevelandart.org/art/2000.97"
+      }
+    },
+    {
+      "id": "broadside",
+      "source": {
+        "label": "Cleveland Museum of Art: “Posada combined image and text” in “inexpensively printed works”",
+        "url": "https://clevelandart.org/art/2000.97"
+      }
+    },
+    {
+      "id": "memento-mori",
+      "source": {
+        "label": "Cleveland Museum of Art: the graveyard is “an inevitable stop on their journey”",
+        "url": "https://clevelandart.org/art/2000.97"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It has been generally accepted that Posada’s technique involved an etching process by which he either carved directly into a typemetal surface or drew an image with acid resist onto zinc, producing a relief surface that could be printed together with type.",
+        "source": {
+          "author": "Melody Mock",
+          "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1996",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Posada combined image and text in his depictions of social and political issues so that they were accessible to workers, many of whom were illiterate.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Skeleton of the Buses (2000.97), collection description",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/2000.97",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161744",
+          "accessed": "2026-12-14",
+          "tier": 4
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "… such as a miracle, a flood, a fire, the first street cars, a notable bullfight, the rise of a revolutionary leader, a battle, the poets wrote the story in quatrains and Posada made the illustrations.",
+        "lead": "Frances Toor, on what made news in the ballad-sheets Posada illustrated:",
+        "source": {
+          "author": "Frances Toor",
+          "title": "Mexican Folkways IV, no. 3 (1928), as quoted by Katharine Kuh in “Posada of Mexico”",
+          "publisher": "Bulletin of the Art Institute of Chicago 38, no. 3 (Internet Archive scan)",
+          "year": "1928",
+          "url": "https://archive.org/details/sim_art-institute-of-chicago-bulletin_1944-03_38_3",
+          "readAt": "https://archive.org/stream/sim_art-institute-of-chicago-bulletin_1944-03_38_3/sim_art-institute-of-chicago-bulletin_1944-03_38_3_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "January 15, 1900, was the first day of electric streetcar service between Chapultepec and Tacubaya.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Streetcars in Mexico City",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Trams_in_Mexico_City",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As Mexico City developed into a metropolitan center, Posada carried on a dialogue with its inhabitants about crime, sanitation, corrupt officials, the introduction of technology, and politics.",
+        "source": {
+          "author": "Melody Mock",
+          "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1996",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "[In] Posada’s illustrations some of the most hilarious satires are blithely clothed in the rags of death.",
+        "source": {
+          "author": "Katharine Kuh",
+          "title": "Posada of Mexico",
+          "publisher": "Bulletin of the Art Institute of Chicago 38, no. 3 (Internet Archive scan)",
+          "year": "1944",
+          "url": "https://archive.org/details/sim_art-institute-of-chicago-bulletin_1944-03_38_3",
+          "readAt": "https://archive.org/stream/sim_art-institute-of-chicago-bulletin_1944-03_38_3/sim_art-institute-of-chicago-bulletin_1944-03_38_3_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A streetcar delivers passengers to the figure of Death, who beckons them forward, suggesting that the graveyard where he stands is an inevitable stop on their journey.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Skeleton of the Buses (2000.97), collection description",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/2000.97",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161744",
+          "accessed": "2026-12-14",
+          "tier": 4
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}

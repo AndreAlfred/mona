@@ -1,0 +1,180 @@
+{
+  "id": "canaletto-lock-at-dolo",
+  "artist": "antonio-canaletto",
+  "title": "The Canal Lock at Dolo, from the Vedute",
+  "date": "1735–46",
+  "year": 1735,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1925.1239.6"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1925.1239.6/1925.1239.6_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1925.1239.6/1925.1239.6_print.jpg",
+    "width": 1263,
+    "height": 882,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 107277
+  },
+  "phase": {
+    "label": "The etched Vedute, c. 1735–44",
+    "source": {
+      "label": "Art Institute of Chicago: “Between 1735 and 1744, he focused on publishing etchings”",
+      "url": "https://www.artic.edu/artworks/93627"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art record: etching",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/107277"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Canaletto took up etching as an extension of his painting practice, which consisted of representing topographical views of Venice for wealthy patrons. … Etching provided the artist with a means of formal experimentation, and he became a master of describing Venice’s distinctive buildings and the reflections and shadows from its many canals.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Views: The Canal Lock at Dolo",
+            "publisher": "Cleveland Museum of Art",
+            "url": "https://clevelandart.org/art/1925.1239.6",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/107277",
+            "accessed": "2026-12-14",
+            "tier": 4,
+            "license": "CC0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "his eaux-fortes, of which he has left about thirty, are filled with light and breadth of treatment, and he is particularly happy in his brilliant, transparent water.",
+          "source": {
+            "author": "Evelyn March Phillipps",
+            "title": "The Venetian School of Painting",
+            "publisher": "Macmillan (Internet Archive scan)",
+            "year": "1912",
+            "page": "314–18",
+            "url": "https://archive.org/details/venetianschoolof00phil",
+            "readAt": "https://archive.org/stream/venetianschoolof00phil/venetianschoolof00phil_djvu.txt",
+            "accessed": "2026-12-14",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Cleveland Museum of Art record: series title Views (Vedute)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/107277"
+      }
+    },
+    {
+      "id": "grand-tour",
+      "source": {
+        "label": "Cleveland Museum of Art: the series “was likely marketed to affluent British tourists as a souvenir”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/107277"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This print belongs to a series he made of rural scenery outside the city—here, the village of Dolo and its canal.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Views: The Canal Lock at Dolo",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1925.1239.6",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/107277",
+          "accessed": "2026-12-14",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Thus Canaletto employs the camera obscura. Thus, too, engraving on copper, never using cross-lines, but letting the whiteness of the paper show through, and husbanding it with extreme care",
+        "source": {
+          "author": "Philippe Monnier",
+          "title": "Venice in the Eighteenth Century",
+          "publisher": "Chatto & Windus (Internet Archive scan)",
+          "year": "1910",
+          "url": "https://archive.org/details/cu31924095613836",
+          "readAt": "https://archive.org/stream/cu31924095613836/cu31924095613836_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Canaletto, along with his nephew and apprentice, Bernardo Bellotto, departed from Venice and traveled along the Brenta River to Padua around 1741. The exposure to the natural world engendered by this trip would affect the artist’s work for years afterward.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Tower of Malghera, from Vedute",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/159754",
+          "readAt": "https://api.artic.edu/api/v1/artworks/159754",
+          "accessed": "2026-12-14",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In order to meet the demand for the works of the popular Venetian artist Canaletto, the British consul to Venice, Joseph Smith, commissioned Vedute (Views), an album of etchings depicting Venetian landscapes.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Mestre, from Vedute",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/159755",
+          "readAt": "https://api.artic.edu/api/v1/artworks/159755",
+          "accessed": "2026-12-14",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Prints also provided the artist with a steady income; this series was likely marketed to affluent British tourists as a souvenir.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Views: The Canal Lock at Dolo",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1925.1239.6",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/107277",
+          "accessed": "2026-12-14",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The most distinguished Italian vista painter of the eighteenth century, Canaletto gave up painting in the early 1740s, focusing entirely on drawing and etching.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Landscape with the Pilgrim at Prayer, from Vedute",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/84298",
+          "readAt": "https://api.artic.edu/api/v1/artworks/84298",
+          "accessed": "2026-12-14",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "antonio-canaletto",
+  "name": "Canaletto (Giovanni Antonio Canal)",
+  "born": 1697,
+  "died": 1768,
+  "active": "c. 1720–1768",
+  "nationality": "Italian (Venetian)",
+  "period": "eighteenth-century",
+  "movements": [
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Wikipedia: “Painter of cityscapes or vedute, of Venice, Rome, and London”",
+        "url": "https://en.wikipedia.org/wiki/Canaletto"
+      }
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: “considered an important member of the 18th-century Venetian school”",
+        "url": "https://en.wikipedia.org/wiki/Canaletto"
+      }
+    },
+    {
+      "id": "capriccio",
+      "source": {
+        "label": "Wikipedia: “he also painted imaginary views (referred to as capricci)”",
+        "url": "https://en.wikipedia.org/wiki/Canaletto"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "francesco-guardi",
+      "name": "Francesco Guardi",
+      "source": {
+        "label": "Lanzi: “Francesco Guardi was recently esteemed a second Canaletto”",
+        "url": "https://archive.org/details/historyofpaintin02lanz_0"
+      }
+    },
+    {
+      "id": "michele-marieschi",
+      "name": "Michele Marieschi",
+      "source": {
+        "label": "Wikipedia: Marieschi “probably trained either with Gaspare Diziani, or Canaletto, or both”",
+        "url": "https://en.wikipedia.org/wiki/Michele_Marieschi"
+      }
+    },
+    {
+      "id": "giovanni-battista-tiepolo",
+      "name": "Giovanni Battista Tiepolo",
+      "source": {
+        "label": "Lanzi: “Tiepolo, who occasionally introduced figures into his pieces for him”",
+        "url": "https://archive.org/details/historyofpaintin02lanz_0"
+      }
+    },
+    {
+      "id": "giovanni-battista-piranesi",
+      "name": "Giovanni Battista Piranesi",
+      "source": {
+        "label": "Hind: “Piranesi has still not entirely broken with the style of the Venetian etchers, Canaletto and Tiepolo”",
+        "url": "https://archive.org/details/giovannibattist00hinduoft"
+      }
+    },
+    {
+      "id": "thomas-girtin",
+      "name": "Thomas Girtin",
+      "source": {
+        "label": "Finberg: “Canaletto’s worthiest disciple, however, was Thomas Girtin”",
+        "url": "https://archive.org/details/ninthvolumeofwal0000unse"
+      }
+    }
+  ],
+  "wikidata": "Q182664",
+  "archive": {
+    "aic": 40465,
+    "cma": [
+      11939
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Sprung from a painter of theatres of the name of Bernardo, he embraced the profession of his father … Disgusted with his first profession, he removed while still young to Rome, where he wholly devoted himself to drawing views from nature, and in particular from ancient ruins. On returning into Venice he continued in like manner to take views of that city",
+      "source": {
+        "author": "Luigi Lanzi",
+        "title": "The History of Painting in Italy, vol. II (trans. Thomas Roscoe)",
+        "publisher": "Bell and Daldy, Bohn's Standard Library (Internet Archive scan)",
+        "year": "1868",
+        "page": "317–18",
+        "url": "https://archive.org/details/historyofpaintin02lanz_0",
+        "readAt": "https://archive.org/stream/historyofpaintin02lanz_0/historyofpaintin02lanz_0_djvu.txt",
+        "accessed": "2026-12-14",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "came to London from Venice the Famous Painter of Views Cannal-letti of Venice. … he is much esteemed and no doubt but what Views and works he doth here, will give the same satisfaction",
+      "lead": "George Vertue notes the painter’s arrival in London, May 1746:",
+      "source": {
+        "author": "George Vertue",
+        "title": "Notebooks (British Museum Add. MSS 23079 and 23074), as printed in Hilda F. Finberg, “Canaletto in England”",
+        "publisher": "The Walpole Society, vol. IX (Internet Archive scan)",
+        "year": "1746–51",
+        "url": "https://archive.org/details/ninthvolumeofwal0000unse",
+        "readAt": "https://archive.org/stream/ninthvolumeofwal0000unse/ninthvolumeofwal0000unse_djvu.txt",
+        "accessed": "2026-12-14",
+        "tier": 3
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Canaletto’s work undoubtedly raised the standard of topographical and architectural painting in this country. … we look in vain in their productions for the imagination and the mastery of technique which the great Venetian brought to the service of ‘view-painting’.",
+      "source": {
+        "author": "Hilda F. Finberg",
+        "title": "Canaletto in England",
+        "publisher": "The Walpole Society, vol. IX (Internet Archive scan)",
+        "year": "1921",
+        "url": "https://archive.org/details/ninthvolumeofwal0000unse",
+        "readAt": "https://archive.org/stream/ninthvolumeofwal0000unse/ninthvolumeofwal0000unse_djvu.txt",
+        "accessed": "2026-12-14",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}

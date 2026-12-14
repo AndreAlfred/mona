@@ -1,0 +1,34 @@
+{
+  "id": "grand-tour",
+  "kind": "subject",
+  "name": "Grand Tour",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The Grand Tour was the principally 17th- to early 19th-century custom of a traditional trip through Europe, with Italy as a key destination, undertaken by upper-class young European men of sufficient means and rank when they had come of age",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Grand Tour",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Grand_Tour",
+        "accessed": "2026-12-14",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Artists who particularly thrived on the Grand Tour market included Carlo Maratti, who was first patronised by John Evelyn as early as 1645, Pompeo Batoni the portraitist, and the vedutisti such as Canaletto, Pannini and Guardi. The less well-off could return with an album of Piranesi etchings.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Grand Tour",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Grand_Tour",
+        "accessed": "2026-12-14",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "Grand Tour"
+}
