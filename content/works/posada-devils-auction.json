@@ -1,0 +1,149 @@
+{
+  "id": "posada-devils-auction",
+  "artist": "jose-guadalupe-posada",
+  "title": "Gallery of the Children’s Theatre The Devil’s Auction",
+  "date": "1910",
+  "year": 1910,
+  "medium": "ink on paper",
+  "dimensions": "142 × 97 mm",
+  "museum": {
+    "name": "Musea Brugge (2014.GRO0454.III)",
+    "url": "https://www.wikidata.org/wiki/Q123664343"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Musea_Brugge%2C_HUB%2C_2014_GRO0454_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2012,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Musea Brugge, HUB, 2014 GRO0454 III.jpg)"
+  },
+  "archive": {
+    "wd": "Q123664343"
+  },
+  "phase": {
+    "label": "Mexico City, illustrating for Antonio Vanegas Arroyo (1888–1913)",
+    "source": {
+      "label": "Wikipedia: he moved to Mexico City in 1888 and “later joined the staff of a publishing firm owned by Antonio Vanegas Arroyo”",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada"
+    }
+  },
+  "tags": [
+    {
+      "id": "caricature",
+      "source": {
+        "label": "Anita Brenner: “Posada’s fiends are extremely fiendish, caricatures, mockery”",
+        "url": "https://archive.org/details/idolsbehindaltar00bren"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Posada’s fiends are extremely fiendish, caricatures, mockery.",
+          "lead": "Anita Brenner, in 1929:",
+          "source": {
+            "author": "Anita Brenner",
+            "title": "Idols Behind Altars",
+            "publisher": "Harcourt, Brace and Company, New York (Internet Archive scan)",
+            "year": "1929",
+            "url": "https://archive.org/details/idolsbehindaltar00bren",
+            "readAt": "https://archive.org/stream/idolsbehindaltar00bren/idolsbehindaltar00bren_djvu.txt",
+            "accessed": "2026-12-14",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "printmaking",
+      "source": {
+        "label": "Musea Brugge record (via Wikimedia Commons): printed matter, ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:Musea_Brugge,_HUB,_2014_GRO0454_III.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The chap-books that Posada illustrated were stories which appealed to children and were probably purchased by women.",
+        "source": {
+          "author": "Melody Mock",
+          "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1996",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He later joined the staff of a publishing firm owned by Antonio Vanegas Arroyo and while at this firm he created a prolific number of book covers and illustrations.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "José Guadalupe Posada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Models of Speeches, Scripts for Clowns, Patriotic Speeches, Plays for Children or Puppets, and Charming Stories.",
+        "lead": "From an advertisement listing the wares of the Vanegas Arroyo press:",
+        "source": {
+          "author": "Melody Mock",
+          "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1996",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "… the children and grandchildren of the house of Vanegas Arroyo still edit its street-gazettes and print its hymns, plays, ballads and tales, tending its presses as if they were ancestral fields.",
+        "source": {
+          "author": "Anita Brenner",
+          "title": "Idols Behind Altars",
+          "publisher": "Harcourt, Brace and Company, New York (Internet Archive scan)",
+          "year": "1929",
+          "url": "https://archive.org/details/idolsbehindaltar00bren",
+          "readAt": "https://archive.org/stream/idolsbehindaltar00bren/idolsbehindaltar00bren_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His prints, which were made from etchings on zinc and engravings on wood, were used as illustrations for stories and ballads, for children’s games and news events, for music sheets and broadsides.",
+        "source": {
+          "author": "Katharine Kuh",
+          "title": "Posada of Mexico",
+          "publisher": "Bulletin of the Art Institute of Chicago 38, no. 3 (Internet Archive scan)",
+          "year": "1944",
+          "url": "https://archive.org/details/sim_art-institute-of-chicago-bulletin_1944-03_38_3",
+          "readAt": "https://archive.org/stream/sim_art-institute-of-chicago-bulletin_1944-03_38_3/sim_art-institute-of-chicago-bulletin_1944-03_38_3_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "On this cover for a little play, a grinning winged devil auctions off a table heaped with skulls and bones while a dandy in a ruff and the townspeople look on — death and damnation made into entertainment for young readers."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}

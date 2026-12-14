@@ -1,0 +1,155 @@
+{
+  "id": "posada-gran-alarma-escandalosa",
+  "artist": "jose-guadalupe-posada",
+  "title": "Gran Alarma Escandalosa",
+  "date": "1904",
+  "year": 1904,
+  "medium": "metalcut and letterpress on pink newsprint",
+  "dimensions": "29 × 19.5 cm",
+  "museum": {
+    "name": "National Gallery of Art, Washington (2010.89.1)",
+    "url": "https://www.nga.gov/collection/art-object-page.152826.html"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Jos%C3%A9_Guadalupe_Posada%2C_Gran_Alarma_Escandalosa%2C_1904%2C_NGA_152826.jpg/1280px-Jos%C3%A9_Guadalupe_Posada%2C_Gran_Alarma_Escandalosa%2C_1904%2C_NGA_152826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Jos%C3%A9_Guadalupe_Posada%2C_Gran_Alarma_Escandalosa%2C_1904%2C_NGA_152826.jpg/2560px-Jos%C3%A9_Guadalupe_Posada%2C_Gran_Alarma_Escandalosa%2C_1904%2C_NGA_152826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1822,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (José Guadalupe Posada, Gran Alarma Escandalosa, 1904, NGA 152826.jpg)"
+  },
+  "archive": {
+    "wd": "Q76555671"
+  },
+  "phase": {
+    "label": "Mexico City, illustrating for Antonio Vanegas Arroyo (1888–1913)",
+    "source": {
+      "label": "Wikipedia: he moved to Mexico City in 1888 and “later joined the staff of a publishing firm owned by Antonio Vanegas Arroyo”",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada"
+    }
+  },
+  "tags": [
+    {
+      "id": "broadside",
+      "source": {
+        "label": "National Gallery of Art record (via Wikimedia Commons): metalcut and letterpress on pink newsprint",
+        "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Guadalupe_Posada%2C_Gran_Alarma_Escandalosa%2C_1904%2C_NGA_152826.jpg"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Solferino, magenta, yellow, off-white, the frail sheets changed hands as heaps of small coins, most centavos, piled up on the counter.",
+          "lead": "Jean Charlot, recalling the Vanegas Arroyo shop:",
+          "source": {
+            "author": "Jean Charlot",
+            "title": "“José Guadalupe Posada and His Successors,” in Ron Tyler (ed.), Posada’s Mexico (1979), as quoted in Melody Mock, Hojas Volantes",
+            "publisher": "MA thesis, University of North Texas (Internet Archive)",
+            "year": "1979",
+            "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+            "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+            "accessed": "2026-12-14",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "printmaking",
+      "source": {
+        "label": "National Gallery of Art record (via Wikimedia Commons): metalcut",
+        "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Guadalupe_Posada%2C_Gran_Alarma_Escandalosa%2C_1904%2C_NGA_152826.jpg"
+      }
+    },
+    {
+      "id": "satire",
+      "ai": true
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The image and the word support and illustrate each other, doubling the psychological impact of the broadsheets on the reader.",
+        "lead": "Jas Reuter, on Posada and the publisher’s writers:",
+        "source": {
+          "author": "Jas Reuter",
+          "title": "“The Popular Traditions,” in Ron Tyler (ed.), Posada’s Mexico (1979), as quoted in Melody Mock, Hojas Volantes",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1979",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Printed on cheap colorful paper and sold in markets and on street corners, Posada’s broadsides appealed to the illiterate poor …",
+        "source": {
+          "author": "Melody Mock",
+          "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1996",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Posada soon joined the team of writers and engravers at the publishing house of Antonio Vanegas Arroyo, located around the corner from Posada’s workshop.",
+        "source": {
+          "author": "Melody Mock",
+          "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1996",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In his broad and varied work, Posada portrayed beliefs, the daily lifestyles of popular groups, the abuses of government, and the exploitation of the common people.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "José Guadalupe Posada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "… a patient crowd, restless a little in time of hunger, women holding their empty baskets …",
+        "lead": "Anita Brenner, listing the hard times Posada pictured:",
+        "source": {
+          "author": "Anita Brenner",
+          "title": "Idols Behind Altars",
+          "publisher": "Harcourt, Brace and Company, New York (Internet Archive scan)",
+          "year": "1929",
+          "url": "https://archive.org/details/idolsbehindaltar00bren",
+          "readAt": "https://archive.org/stream/idolsbehindaltar00bren/idolsbehindaltar00bren_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "The headline borrows the breathless tone of a sensational news-sheet — a “great scandalous alarm” in Chihuahua — but the verses are a comic lament: a man drawn as a little duck complains to Teresa of hunger and of sleeping on a poor petate."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}

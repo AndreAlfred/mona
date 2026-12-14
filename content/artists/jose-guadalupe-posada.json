@@ -1,0 +1,123 @@
+{
+  "id": "jose-guadalupe-posada",
+  "name": "José Guadalupe Posada",
+  "born": 1852,
+  "died": 1913,
+  "active": "c. 1871–1913",
+  "nationality": "Mexican",
+  "period": "fin-de-siecle",
+  "movements": [
+    {
+      "id": "caricature",
+      "source": {
+        "label": "Wikipedia: his work influenced cartoonists “because of its satirical acuteness and social engagement”",
+        "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada"
+      }
+    },
+    {
+      "id": "satire",
+      "source": {
+        "label": "Katharine Kuh (1944): “Posada, as a popular satirist, can be identified with Mexico as Hogarth was with England”",
+        "url": "https://archive.org/details/sim_art-institute-of-chicago-bulletin_1944-03_38_3"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "honore-daumier",
+      "name": "Honoré Daumier",
+      "source": {
+        "label": "Katharine Kuh (1944): Posada “can be identified with Mexico as … Daumier with France”",
+        "url": "https://archive.org/details/sim_art-institute-of-chicago-bulletin_1944-03_38_3"
+      }
+    },
+    {
+      "id": "francisco-de-goya",
+      "name": "Francisco de Goya",
+      "source": {
+        "label": "Melody Mock: “Posada’s prints have been compared to those of Francisco Goya and Honore Daumier”",
+        "url": "https://archive.org/details/corrido-and-the-mexican-revolution"
+      }
+    },
+    {
+      "id": "william-hogarth",
+      "name": "William Hogarth",
+      "source": {
+        "label": "Katharine Kuh (1944): Posada “can be identified with Mexico as Hogarth was with England”",
+        "url": "https://archive.org/details/sim_art-institute-of-chicago-bulletin_1944-03_38_3"
+      }
+    },
+    {
+      "id": "hans-holbein-the-younger",
+      "name": "Hans Holbein the Younger",
+      "source": {
+        "label": "Melody Mock: “his calaveras have been compared to Hans Holbein’s ‘Dance of Death’”",
+        "url": "https://archive.org/details/corrido-and-the-mexican-revolution"
+      }
+    },
+    {
+      "id": "edouard-manet",
+      "name": "Édouard Manet",
+      "source": {
+        "label": "Melody Mock: Posada’s execution scenes “are derived from Manet’s The Execution of Emperor Maximilian”",
+        "url": "https://archive.org/details/corrido-and-the-mexican-revolution"
+      }
+    }
+  ],
+  "wikidata": "Q732526",
+  "archive": {
+    "aic": 36247,
+    "cma": [
+      39061
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "José Guadalupe Posada was the most prolific and influential broadside illustrator working in late-19th- and early-20th-century Mexico, and the Taller de Gráfica Popular considered him their artistic forebear and a model of the popular, socially concerned artist.",
+      "source": {
+        "author": "Art Institute of Chicago",
+        "title": "Revolutionary Calavera (1949.1101), collection description",
+        "publisher": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/49387",
+        "readAt": "https://api.artic.edu/api/v1/artworks/49387",
+        "accessed": "2026-12-14",
+        "tier": 4
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Posada, as a popular satirist, can be identified with Mexico as Hogarth was with England, Goya with Spain, and Daumier with France.",
+      "lead": "Katharine Kuh, curator at the Art Institute of Chicago, in 1944:",
+      "source": {
+        "author": "Katharine Kuh",
+        "title": "Posada of Mexico",
+        "publisher": "Bulletin of the Art Institute of Chicago 38, no. 3 (Internet Archive scan)",
+        "year": "1944",
+        "url": "https://archive.org/details/sim_art-institute-of-chicago-bulletin_1944-03_38_3",
+        "readAt": "https://archive.org/stream/sim_art-institute-of-chicago-bulletin_1944-03_38_3/sim_art-institute-of-chicago-bulletin_1944-03_38_3_djvu.txt",
+        "accessed": "2026-12-14",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Posada used to work in full view, behind the shop windows, and on my way to school and back, four times a day, I would stop and spend a few enchanted minutes in watching him …",
+      "lead": "The muralist José Clemente Orozco, remembering his schooldays:",
+      "source": {
+        "author": "José Clemente Orozco",
+        "title": "An Autobiography (trans. 1962), as quoted in Melody Mock, Hojas Volantes",
+        "publisher": "MA thesis, University of North Texas (Internet Archive)",
+        "year": "1962",
+        "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+        "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+        "accessed": "2026-12-14",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}

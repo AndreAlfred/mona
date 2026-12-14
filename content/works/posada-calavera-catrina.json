@@ -1,0 +1,188 @@
+{
+  "id": "posada-calavera-catrina",
+  "artist": "jose-guadalupe-posada",
+  "title": "La Calavera Catrina",
+  "date": "c. 1910–13",
+  "year": 1910,
+  "museum": {
+    "name": "Museum of José Guadalupe Posada",
+    "url": "https://www.wikidata.org/wiki/Q1084690"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Posada2.Catrina.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 803,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Posada2.Catrina.jpeg)"
+  },
+  "archive": {
+    "wd": "Q1084690"
+  },
+  "phase": {
+    "label": "Late calaveras, c. 1910–13",
+    "source": {
+      "label": "Wikipedia: “The image is usually dated c. 1910–1913”",
+      "url": "https://en.wikipedia.org/wiki/La_Calavera_Catrina"
+    }
+  },
+  "tags": [
+    {
+      "id": "calavera",
+      "source": {
+        "label": "Wikipedia (Calavera): “The most famous one was Posada's Catrina”",
+        "url": "https://en.wikipedia.org/wiki/Calavera"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Satirical skeleton images called calaveras were produced for the Dia de los Muertos, or the Day of the Dead, celebrated in Mexico on November 2. The [calaveras] were accompanied by verses making fun of famous people, addressing them as though they were dead.",
+          "source": {
+            "author": "Melody Mock",
+            "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+            "publisher": "MA thesis, University of North Texas (Internet Archive)",
+            "year": "1996",
+            "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+            "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+            "accessed": "2026-12-14",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "relief-etching",
+      "source": {
+        "label": "Wikipedia: first published in 1913 in a broadside “as a photo-relief etching”",
+        "url": "https://en.wikipedia.org/wiki/La_Calavera_Catrina"
+      }
+    },
+    {
+      "id": "satire",
+      "source": {
+        "label": "Wikipedia: “Posada's print intended to satirize upper class women of the Porfiriato”",
+        "url": "https://en.wikipedia.org/wiki/La_Calavera_Catrina"
+      }
+    },
+    {
+      "id": "memento-mori",
+      "source": {
+        "label": "Melody Mock: Catrina is “a reminder that all eventually turns to dust”",
+        "url": "https://archive.org/details/corrido-and-the-mexican-revolution"
+      }
+    },
+    {
+      "id": "broadside",
+      "source": {
+        "label": "Wikipedia: in 1913 “it appeared in a satiric broadside”",
+        "url": "https://en.wikipedia.org/wiki/La_Calavera_Catrina"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Calavera Catrina, a skull adorned with flowers, feathers, and bows, is a criticism of vanity as well as a reminder that all eventually turns to dust",
+        "source": {
+          "author": "Melody Mock",
+          "title": "Hojas Volantes: José Guadalupe Posada, the Corrido, and the Mexican Revolution",
+          "publisher": "MA thesis, University of North Texas (Internet Archive)",
+          "year": "1996",
+          "url": "https://archive.org/details/corrido-and-the-mexican-revolution",
+          "readAt": "https://archive.org/stream/corrido-and-the-mexican-revolution/Hojas%20Volantes%20Jos%C3%A9%20Guadalupe%20Posada%20the%20Corrido%20and%20the%20Mexican%20Revolution_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Posada's best known works are his calaveras. His most famous and influential work is the La Calavera Catrina, which was first published posthumously in a 1913 broadside.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "José Guadalupe Posada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Posada worked in the period just before the revolution; in the air of Mexico’s age of gilt.",
+        "lead": "Anita Brenner, in 1929:",
+        "source": {
+          "author": "Anita Brenner",
+          "title": "Idols Behind Altars",
+          "publisher": "Harcourt, Brace and Company, New York (Internet Archive scan)",
+          "year": "1929",
+          "url": "https://archive.org/details/idolsbehindaltar00bren",
+          "readAt": "https://archive.org/stream/idolsbehindaltar00bren/idolsbehindaltar00bren_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Though Posada had made his print as a criticism of the wealthy elite, the text of the 1913 broadside was a vicious attack on working class women who sold garbanzo beans (instead of foods native to Mexico).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "La Calavera Catrina",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/La_Calavera_Catrina",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He had sketched in two inches monumental figures, national epics, that later grew to ten and fifteen feet high on frescoed walls.",
+        "source": {
+          "author": "Anita Brenner",
+          "title": "Idols Behind Altars",
+          "publisher": "Harcourt, Brace and Company, New York (Internet Archive scan)",
+          "year": "1929",
+          "url": "https://archive.org/details/idolsbehindaltar00bren",
+          "readAt": "https://archive.org/stream/idolsbehindaltar00bren/idolsbehindaltar00bren_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Whereas Posada's print intended to satirize upper class women of the Porfiriato, Rivera, through various iconographic attributes that referenced indigenous cultures, rehabilitated her into a Mexican national symbol.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "La Calavera Catrina",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/La_Calavera_Catrina",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Catrina is now the most widespread image associated with the Day of the Dead.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "José Guadalupe Posada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}
