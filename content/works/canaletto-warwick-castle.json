@@ -1,0 +1,148 @@
+{
+  "id": "canaletto-warwick-castle",
+  "artist": "antonio-canaletto",
+  "title": "Warwick Castle, East Front from the Courtyard",
+  "date": "1752",
+  "year": 1752,
+  "medium": "oil paint on canvas",
+  "dimensions": "75 × 122 cm",
+  "museum": {
+    "name": "Birmingham Museums Trust (1978P174)",
+    "url": "https://www.birminghammuseums.org.uk/explore-art/items/1978P174/warwick-castle-east-front-from-the-courtyard"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Birmingham_Museum_and_Art_Gallery_-_Warwick_Castle%2C_the_East_Front_from_the_Courtyard_-_Canaletto.jpg/1280px-Birmingham_Museum_and_Art_Gallery_-_Warwick_Castle%2C_the_East_Front_from_the_Courtyard_-_Canaletto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Birmingham_Museum_and_Art_Gallery_-_Warwick_Castle%2C_the_East_Front_from_the_Courtyard_-_Canaletto.jpg/2560px-Birmingham_Museum_and_Art_Gallery_-_Warwick_Castle%2C_the_East_Front_from_the_Courtyard_-_Canaletto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 717,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Birmingham Museum and Art Gallery - Warwick Castle, the East Front from the Courtyard - Canaletto.jpg)"
+  },
+  "archive": {
+    "wd": "Q40457051"
+  },
+  "phase": {
+    "label": "England, 1746–55: country-house views",
+    "source": {
+      "label": "Wikipedia: “Greville commissioned Italian painter Antonio Canaletto to paint Warwick Castle in 1747”",
+      "url": "https://en.wikipedia.org/wiki/Warwick_Castle"
+    }
+  },
+  "tags": [
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Finberg: Canaletto “painted several views of the Castle and its surroundings”",
+        "url": "https://archive.org/details/ninthvolumeofwal0000unse"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: painted “while the castle grounds and gardens were undergoing landscaping by Brown”",
+        "url": "https://en.wikipedia.org/wiki/Warwick_Castle"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The Venetian could hardly be expected to paint English scenes with the same freedom that he had used in his pictures of Venice. What could he know of trees and woods, and the prospects of noblemen’s parks as they existed on the English countryside?",
+          "source": {
+            "author": "Hilda F. Finberg",
+            "title": "Canaletto in England",
+            "publisher": "The Walpole Society, vol. IX (Internet Archive scan)",
+            "year": "1921",
+            "url": "https://archive.org/details/ninthvolumeofwal0000unse",
+            "readAt": "https://archive.org/stream/ninthvolumeofwal0000unse/ninthvolumeofwal0000unse_djvu.txt",
+            "accessed": "2026-12-14",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q40457051"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Five paintings and three drawings of the castle by Canaletto are known, making it the artist's most often represented building in Britain. Canaletto's work on Warwick Castle has been described as \"unique in the history of art as a series of views of an English house by a major continental master\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Warwick Castle",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Warwick_Castle",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Greville commissioned Italian painter Antonio Canaletto to paint Warwick Castle in 1747, while the castle grounds and gardens were undergoing landscaping by Brown.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Warwick Castle",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Warwick_Castle",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "But Canaletto painted things as he saw them: in McSwiny’s words, his excellence lay in painting things which fell immediately under his eye. Therefore when he came to England and saw a grey sky, he did not try to paint one of Venetian blue.",
+        "source": {
+          "author": "Hilda F. Finberg",
+          "title": "Canaletto in England",
+          "publisher": "The Walpole Society, vol. IX (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/ninthvolumeofwal0000unse",
+          "readAt": "https://archive.org/stream/ninthvolumeofwal0000unse/ninthvolumeofwal0000unse_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He remained in England until 1755, producing views of London (including several of the new Westminster Bridge, which was completed during his stay) and of his patrons' houses and castles.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Canaletto",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Canaletto",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was often expected to paint England in the fashion with which he had painted his native city.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Canaletto",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Canaletto",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}

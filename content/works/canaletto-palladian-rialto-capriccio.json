@@ -1,0 +1,150 @@
+{
+  "id": "canaletto-palladian-rialto-capriccio",
+  "artist": "antonio-canaletto",
+  "title": "Capriccio: a Palladian Design for the Rialto Bridge, with Buildings at Vicenza",
+  "date": "c. 1750",
+  "year": 1750,
+  "medium": "oil paint on canvas",
+  "dimensions": "60.5 × 82 cm",
+  "museum": {
+    "name": "Galleria nazionale di Parma (284)",
+    "url": "https://arte.cini.it/Opere/531487"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Giovanni_Antonio_Canal%2C_il_Canaletto_-_Capriccio_-_a_Palladian_Design_for_the_Rialto_Bridge%2C_with_Buildings_at_Vicenza_-_WGA03938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 665,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Giovanni Antonio Canal, il Canaletto - Capriccio - a Palladian Design for the Rialto Bridge, with Buildings at Vicenza - WGA03938.jpg)"
+  },
+  "archive": {
+    "wd": "Q16536592"
+  },
+  "phase": {
+    "label": "Inventive pieces: Palladian capricci",
+    "source": {
+      "label": "Lanzi: “the most novel and instructive of any … is the production in which the grand bridge of Rialto, designed by Palladio … overlooks the great canal”",
+      "url": "https://archive.org/details/historyofpaintin02lanz_0"
+    }
+  },
+  "tags": [
+    {
+      "id": "capriccio",
+      "source": {
+        "label": "Wikipedia: Canaletto “also painted imaginary views (referred to as capricci)”",
+        "url": "https://en.wikipedia.org/wiki/Canaletto"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In painting, a capriccio … is an architectural fantasy, placing together buildings, archaeological ruins and other architectural elements in fictional and often fantastical combinations.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Capriccio (art)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Capriccio_(art)",
+            "accessed": "2026-12-14",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q16536592"
+      }
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Canaletto, “an important member of the 18th-century Venetian school”",
+        "url": "https://en.wikipedia.org/wiki/Canaletto"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He moreover composed a great number of inventive pieces, forming a graceful union of the modern and the antique, of truth and fancy together. Several of these he produced for Algarotti ; but the most novel and instructive of any, as it seems to me, is the production in which the grand bridge of Rialto, designed by Palladio, instead of that which at present is seen, overlooks the great canal",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, vol. II (trans. Thomas Roscoe)",
+          "publisher": "Bell and Daldy, Bohn's Standard Library (Internet Archive scan)",
+          "year": "1868",
+          "page": "317–18",
+          "url": "https://archive.org/details/historyofpaintin02lanz_0",
+          "readAt": "https://archive.org/stream/historyofpaintin02lanz_0/historyofpaintin02lanz_0_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Smith, who was in correspondence with the \"architect earl\", Lord Burlington, was as devoted to Palladio as any of his British visitors: in the 1740s he asked Canaletto (whose agent he had been for many years) to paint the principal buildings by Palladio in Venice.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Joseph Smith (art collector)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Joseph_Smith_(art_collector)",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "crowned beyond with the cathedral of Vicenza, and the Palazzo Chericato, Palladio's own works, along with other choice edifices, disposed according to the taste of that learned writer, who has so much contributed to improve that of all Italy",
+        "lead": "Lanzi on the same picture, arranged to the taste of the critic Francesco Algarotti:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, vol. II (trans. Thomas Roscoe)",
+          "publisher": "Bell and Daldy, Bohn's Standard Library (Internet Archive scan)",
+          "year": "1868",
+          "page": "317–18",
+          "url": "https://archive.org/details/historyofpaintin02lanz_0",
+          "readAt": "https://archive.org/stream/historyofpaintin02lanz_0/historyofpaintin02lanz_0_djvu.txt",
+          "accessed": "2026-12-14",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Painter of cityscapes or vedute, of Venice, Rome, and London, he also painted imaginary views (referred to as capricci), although the demarcation in his works between the real and the imaginary is never quite clearcut.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Canaletto",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Canaletto",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was willing to make subtle alterations to topography for artistic effect.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Canaletto",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Canaletto",
+          "accessed": "2026-12-14",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-14",
+    "by": "claude-routine"
+  }
+}
