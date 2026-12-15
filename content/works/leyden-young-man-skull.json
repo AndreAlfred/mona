@@ -1,0 +1,123 @@
+{
+  "id": "leyden-young-man-skull",
+  "artist": "lucas-van-leyden",
+  "title": "Portrait of a Young Man with a Skull",
+  "date": "c. 1519",
+  "year": 1514,
+  "medium": "engraving",
+  "dimensions": "Sheet: 18.6 x 14.6 cm (7 5/16 x 5 3/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1941.297"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1941.297/1941.297_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1941.297/1941.297_print.jpg",
+    "width": 714,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, The Mary Spedding Milliken Memorial Collection, Gift of William Mathewson Milliken"
+  },
+  "archive": {
+    "cma": 120480
+  },
+  "phase": {
+    "label": "Mature period, c. 1519",
+    "source": {
+      "label": "Hind: the Christ and the Magdalene of 1519, “a work of his most mature period”",
+      "url": "https://archive.org/details/shorthistoryofen00hinduoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/120480"
+      }
+    },
+    {
+      "id": "memento-mori",
+      "source": {
+        "label": "Cleveland Museum of Art: the skull’s message that “the bravado of youth is ephemeral”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/120480"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The juxtaposition of the skull and the lavish clothing is a message that frivolous pleasures are misguided and the bravado of youth is ephemeral.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Portrait of a Young Man with a Skull",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/120480",
+            "accessed": "2026-12-15",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Cleveland Museum of Art record: title Portrait of a Young Man with a Skull",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/120480"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Dressed in exceptionally fine attire––fancy plumes, brocade collar, and slashed sleeves––this young man solemnly points at a skull he is carrying in his cloak.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Portrait of a Young Man with a Skull",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/120480",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It was popular to include skulls in vanitas paintings as a symbol of the ephemeral nature of life.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Vanitas",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Vanitas",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The engraving B. 174, attributed to our artist, was copied by Hondius as a portrait of Lucas. The youth appears to be some 25 years old, perhaps less, but the facial proportions negative the ascription.",
+        "lead": "Long taken for a self-portrait (Bartsch/Hollstein 174):",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "467"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

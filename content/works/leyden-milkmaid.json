@@ -1,0 +1,124 @@
+{
+  "id": "leyden-milkmaid",
+  "artist": "lucas-van-leyden",
+  "title": "The Milkmaid",
+  "date": "1510",
+  "year": 1510,
+  "medium": "engraving",
+  "dimensions": "Image: 11.4 x 15.6 cm (4 1/2 x 6 1/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1935.20"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1935.20/1935.20_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1935.20/1935.20_print.jpg",
+    "width": 1210,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 115032
+  },
+  "phase": {
+    "label": "The prolific year 1510",
+    "source": {
+      "label": "Conway: “the fury of production that raged within Lucas in this most brilliant period of his youth”",
+      "url": "https://archive.org/details/vaneyckstheirfol00conwuoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/115032"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Conway: “the first farmyard scene … ever depicted by an artist for its own sake”",
+        "url": "https://archive.org/details/vaneyckstheirfol00conwuoft"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Mayor: Dutch etchers of farm animals “took their hint from Lucas of Leiden's Milkmaid”",
+        "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The cow-herd and rear half of a cow just passing out of the plate were his very own, and so pleased was he with them that he forthwith gave a whole plate to a cow (B. 158) with cow-herd and milkmaid at the two ends of her and a couple more beasts behind. It is the first farmyard scene, pure and simple … ever depicted by an artist for its own sake.",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "473"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In the study of humanity in its most varying moods and in its simplest dress, Lucas strikes the key-note of his country's art. It is deplorable that he lacked the strength to resist the current of classicism and to continue in the vein which makes his early print of the [Cowherd and Milkmaid] … so striking an anticipation of the best Dutch work of the next century, and, as a study of animals, almost unequalled.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "87"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "[Paul] Potter and many other Dutch etchers of farm animals took their hint from Lucas of Leiden's Milkmaid.",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Although Dutch art was ultimately to base itself on Lucas' robust welcome to everyday things, in his mid-life such endearing homeliness was banished as an embarrassing leftover from the dying Middle Ages.",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

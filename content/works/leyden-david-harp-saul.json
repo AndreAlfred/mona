@@ -1,0 +1,120 @@
+{
+  "id": "leyden-david-harp-saul",
+  "artist": "lucas-van-leyden",
+  "title": "David Playing the Harp before Saul",
+  "date": "c. 1508",
+  "year": 1503,
+  "medium": "engraving",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1923.774"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1923.774/1923.774_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1923.774/1923.774_print.jpg",
+    "width": 663,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Ralph King"
+  },
+  "archive": {
+    "cma": 105672
+  },
+  "phase": {
+    "label": "Early engravings, c. 1508",
+    "source": {
+      "label": "Hind: “The early David playing before Saul”",
+      "url": "https://archive.org/details/shorthistoryofen00hinduoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/105672"
+      }
+    },
+    {
+      "id": "chiaroscuro",
+      "source": {
+        "label": "Conway: “the background is again black, the heads behind in a half-light, those in front fully illumined”",
+        "url": "https://archive.org/details/vaneyckstheirfol00conwuoft"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Yet more notable alike for composition and the elaborateness of the delicate line-work and gradations of tone is the David harping before Saul … in which the [background] is again black, the heads behind in a half-light, those in front fully illumined.",
+          "source": {
+            "author": "Sir Martin Conway",
+            "title": "The Van Eycks and Their Followers",
+            "publisher": "John Murray (Internet Archive scan)",
+            "year": "1921",
+            "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+            "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+            "accessed": "2026-12-15",
+            "tier": 2,
+            "page": "470"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The early David playing before Saul … well exemplify his peculiar power of expressing human emotion, linked with a certain deficiency, which he never wholly escaped, in the rendering of human form.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "87"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Afterwards he published a Samson, a David on horseback, and a S. Peter Martyr, with his tormentors; and then he made a copper-plate engraving of Saul seated with the young David playing in his presence.",
+        "lead": "Vasari, listing Lucas's prints in rivalry with Dürer's:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, vol. 6 (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine06vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine06vasauoft/livesofmostemine06vasauoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "97"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A skillful player of the harp, David was summoned to the court of King Saul in order to console the king who was often tormented by melancholy. Lucas van Leyden masterfully captured the despair of the king who sits uncomfortably upon his throne, his right foot angled convulsively over the left one, his gaze a blank stare.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "David Playing the Harp before Saul",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/105672",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "leyden-dentist",
+  "artist": "lucas-van-leyden",
+  "title": "The Dentist",
+  "date": "1523",
+  "year": 1523,
+  "medium": "engraving",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1928.768"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1928.768/1928.768_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1928.768/1928.768_print.jpg",
+    "width": 592,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 110142
+  },
+  "phase": {
+    "label": "Peasant subjects after meeting Dürer, 1523–24",
+    "source": {
+      "label": "Conway: “The peasant subjects of 1523 and 1524 were likewise suggested by Dürer's prints”",
+      "url": "https://archive.org/details/vaneyckstheirfol00conwuoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/110142"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Vasari: “a peasant who is having a tooth drawn”",
+        "url": "https://archive.org/details/livesofmostemine06vasauoft"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "From about 1520 the stronger style of [Dürer] begins to quash the originality of the more yielding nature, and personal contact with the master must have greatly served to strengthen the [influence].",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "87"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The peasant subjects of 1523 and 1524 were likewise suggested by [Dürer's] prints … It was not, I imagine, a motive of artistic admiration but of commercial rivalry that drew these products from the hand of Lucas.",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "479"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "All these works of Albrecht and Lucas have brought it about that many other Flemings and Germans after them have printed similar sheets of great beauty.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, vol. 6 (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine06vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine06vasauoft/livesofmostemine06vasauoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "99"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Very beautiful is a peasant who is having a tooth drawn, and is feeling such pain, that he does not notice that meanwhile a woman is robbing his purse.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, vol. 6 (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1912–15",
+          "url": "https://archive.org/details/livesofmostemine06vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine06vasauoft/livesofmostemine06vasauoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "99"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "leyden-adoration-magi",
+  "artist": "lucas-van-leyden",
+  "title": "Adoration of the Magi",
+  "date": "1513",
+  "year": 1513,
+  "medium": "engraving",
+  "dimensions": "Sheet: 30.4 x 43.3 cm (11 15/16 x 17 1/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1923.274"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1923.274/1923.274_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1923.274/1923.274_print.jpg",
+    "width": 900,
+    "height": 632,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Charles W. Harkness Endowment Fund"
+  },
+  "archive": {
+    "cma": 105052
+  },
+  "phase": {
+    "label": "The engravings of 1512–13",
+    "source": {
+      "label": "Conway: “In 1512 the series of engravings takes a new start”",
+      "url": "https://archive.org/details/vaneyckstheirfol00conwuoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/105052"
+      }
+    },
+    {
+      "id": "northern-renaissance",
+      "source": {
+        "label": "Wikipedia: Lucas van Leyden listed among the painters of the Dutch and Flemish Renaissance",
+        "url": "https://en.wikipedia.org/wiki/Dutch_and_Flemish_Renaissance_painting"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The large Magi print of 1513 (B. 37) is one of Lucas' best. It is a more advanced composition than the painting of two or three years before, but what it has gained in learning and [complexity] it has lost in charm.",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "476"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Here the kings enter the holy birthplace with great fanfare, accompanied by a large retinue. A wide variety of costumes, poses, figural types, and facial expressions enhance the theatricality and visual interest of the scene.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Adoration of the Magi",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/105052",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The figure of the central king seems not entirely unconnected with that of Abraham in Engebrechtsen's picture in the Auspitz Collection, but I suspect the latter to have been the borrower.",
+        "lead": "Cornelis Engebrechtsen was Lucas's teacher in Leiden.",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "476"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Particularly luxurious are the costumes of the Magi and the priceless gifts they have brought. Amid the noise and splendor, the infant Jesus is distinguished by the brilliant light that emanates from his head.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Adoration of the Magi",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/105052",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}
