@@ -1,0 +1,117 @@
+{
+  "id": "kano-tan-yu",
+  "name": "Kanō Tan'yū",
+  "born": 1602,
+  "died": 1674,
+  "active": "1617–1674",
+  "nationality": "Japanese",
+  "period": "baroque",
+  "movements": [
+    {
+      "id": "kano-school",
+      "source": {
+        "label": "Wikipedia: “a Japanese painter of the Kanō school”",
+        "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_Tan%27y%C5%AB"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "kano-eitoku",
+      "name": "Kanō Eitoku",
+      "source": {
+        "label": "Wikipedia: Tan'yū was the “grandson of Kanō Eitoku”",
+        "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_Tan%27y%C5%AB"
+      }
+    },
+    {
+      "id": "kano-naonobu",
+      "name": "Kanō Naonobu",
+      "source": {
+        "label": "Wikipedia: Naonobu “was the younger brother of Kanō Tan'yū, with whom he completed a number of prominent commissions”",
+        "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_Naonobu"
+      }
+    },
+    {
+      "id": "kano-tsunenobu",
+      "name": "Kanō Tsunenobu",
+      "source": {
+        "label": "Wikipedia: Tsunenobu studied under “his uncle, Kanō Tan'yū” and succeeded him as head of the school in 1674",
+        "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_Tsunenobu"
+      }
+    },
+    {
+      "id": "sesshu-toyo",
+      "name": "Sesshū Tōyō",
+      "source": {
+        "label": "Anderson: Tan'yū's style “approached more nearly to the manner of Sesshiu than to that of Motonobu”",
+        "url": "https://archive.org/details/pictorialartsofj00ande"
+      }
+    },
+    {
+      "id": "muqi",
+      "name": "Muqi",
+      "source": {
+        "label": "Fenollosa praises “the beautiful Mokkei-ish spray of sparrow and bamboo” among Tan'yū's early works",
+        "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft"
+      }
+    }
+  ],
+  "wikidata": "Q961405",
+  "archive": {
+    "cma": [
+      35680
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Kano Tanyu, the great genius of the sixth generation of the Kano family, leaped into rapid prominence soon after 1630 by absorbing, consolidating and extending the new method of work outlined by his teacher, Koi.",
+      "source": {
+        "author": "Ernest F. Fenollosa",
+        "title": "Epochs of Chinese and Japanese Art, Vol. II",
+        "publisher": "William Heinemann (Internet Archive scan)",
+        "year": "1912",
+        "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+        "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+        "accessed": "2026-12-15",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "117"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In 1617, Tan'yū was appointed by the Tokugawa shogunate to become the shogunate's first official painter. Over the following years, he was given many highly prestigious commissions.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Kanō Tan'yū",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Kan%C5%8D_Tan%27y%C5%AB",
+        "accessed": "2026-12-15",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He attacked every motive, from caricatures to Buddhist gods, and displayed in all he touched a fertility of invention and vigour of design that appears to have exhausted the higher capabilities of the school, for after him we meet with talent and industry, but never with genius.",
+      "source": {
+        "author": "William Anderson",
+        "title": "The Pictorial Arts of Japan",
+        "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+        "year": "1886",
+        "url": "https://archive.org/details/pictorialartsofj00ande",
+        "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+        "accessed": "2026-12-15",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "57"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

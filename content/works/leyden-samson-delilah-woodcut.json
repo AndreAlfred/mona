@@ -1,0 +1,140 @@
+{
+  "id": "leyden-samson-delilah-woodcut",
+  "artist": "lucas-van-leyden",
+  "title": "The Power of Women: Samson and Delilah",
+  "date": "c. 1512",
+  "year": 1507,
+  "medium": "woodcut",
+  "dimensions": "Image: 41.1 x 28.7 cm (16 3/16 x 11 5/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1935.117"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1935.117/1935.117_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1935.117/1935.117_print.jpg",
+    "width": 635,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of the Print Club of Cleveland in memory of Charles T. Brooks"
+  },
+  "archive": {
+    "cma": 114942
+  },
+  "phase": {
+    "label": "The Power of Women woodcuts, 1510s",
+    "source": {
+      "label": "Wikipedia: “From 1513 to 1517, Lucas created a series of woodcuts called ‘The Power of Women’”",
+      "url": "https://en.wikipedia.org/wiki/Lucas_van_Leyden"
+    }
+  },
+  "tags": [
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium woodcut",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/114942"
+      }
+    },
+    {
+      "id": "power-of-women",
+      "source": {
+        "label": "Cleveland Museum of Art: “six large images whose theme was the power of women”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/114942"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The Power of Women subjects are seen in painting and other media, but prints were their special home. Lucas van Leyden made two sets of woodcuts known as The Large and Small Power of Women.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Power of Women",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Power_of_Women",
+            "accessed": "2026-12-15",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Lucas's first major designs for woodcuts were six large images whose theme was the power of women, that is, women's ability to dominate man by using wiles and beauty was a subject with broad, popular appeal at the time. … In size, these woodcuts rival Dürer's largest sheets. The motionless figures possess a monumentality that contributes to the dramatic impact.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Power of Women: Samson and Delilah",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/114942",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The publication of Albrecht Dürer's three impressive woodcut series in 1511—The Large Passion, The Apocalypse, and The Life of the Virgin—had an immediate impact on Northern painters such as Lucas.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Power of Women: Samson and Delilah",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/114942",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is a pity that his big woodcuts are the rarest of his prints, for in them he drew with his finest control",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The moment representing woman's treachery is always depicted as a restrained confrontation: here, Delilah cuts Samson's hair, sapping his extraordinary strength and leaving him vulnerable to the Philistines who wait in the background to seize him.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Power of Women: Samson and Delilah",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/114942",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The purpose of the \"Power of Women\" theme was to demonstrate that even the strongest and wisest of men were not resistant to the sexuality of women.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lucas van Leyden",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lucas_van_Leyden",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

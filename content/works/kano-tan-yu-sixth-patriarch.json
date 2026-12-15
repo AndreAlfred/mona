@@ -1,0 +1,121 @@
+{
+  "id": "kano-tan-yu-sixth-patriarch",
+  "artist": "kano-tan-yu",
+  "title": "The Sixth Patriarch of Zen at the Moment of Enlightenment",
+  "date": "1640",
+  "year": 1640,
+  "museum": {
+    "name": "Metropolitan Museum of Art (2006.174)",
+    "url": "https://www.metmuseum.org/art/collection/search/73193"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/MET_DP140150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 4328,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (MET DP140150.jpg)"
+  },
+  "archive": {
+    "wd": "Q78712679"
+  },
+  "phase": {
+    "label": "Rise to prominence in Edo, 1630s–40s (1640)",
+    "source": {
+      "label": "Fenollosa: Tan'yū “leaped into rapid prominence soon after 1630”",
+      "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Metropolitan Museum of Art data on Wikimedia Commons: hanging scroll; ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:MET_DP140150.jpg"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Metropolitan Museum of Art data on Wikimedia Commons: ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:MET_DP140150.jpg"
+      }
+    },
+    {
+      "id": "chan-painting",
+      "source": {
+        "label": "Wikipedia: Huineng, the Sixth Patriarch, “is regarded as the founder of the \"Sudden Enlightenment\" Southern Chan school”",
+        "url": "https://en.wikipedia.org/wiki/Huineng"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Tanyu has the merit, too, of going behind Sesshu, to the Chinese themselves. He began to explore the treasures of yashiki ; and he and his brother, after the fire in Kioto which destroyed all earlier copies, set to work to make transcripts of old masterpieces, Chinese and Japanese.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "118"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In Japan, the style was introduced in the 14th century, during the Muromachi period (1333–1573) through Zen Buddhist monasteries …",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ink wash painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ink_wash_painting",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Tanyu, too, was willing to transfer his whole atelier from the ancient seats of the Kano family in Kioto to the new capital at Yedo; and thus to become “Court painter” …",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "118"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "According to tradition Huineng was an uneducated layman who suddenly attained awakening (見性; jianxing) upon hearing the Diamond Sutra. Despite his lack of formal training, he demonstrated his understanding to the fifth patriarch, Daman Hongren, who then supposedly chose Huineng as his true successor",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Huineng",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Huineng",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

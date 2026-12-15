@@ -1,0 +1,122 @@
+{
+  "id": "kano-tan-yu-landscape-moonlight",
+  "artist": "kano-tan-yu",
+  "title": "Landscape in Moonlight",
+  "date": "1668",
+  "year": 1668,
+  "museum": {
+    "name": "Metropolitan Museum of Art (1975.268.51)",
+    "url": "https://www.metmuseum.org/art/collection/search/45420"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%E6%9C%88%E5%A4%9C%E5%B1%B1%E6%B0%B4%E5%9B%B3-Landscape_in_Moonlight_MET_DP276502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2249,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (月夜山水図-Landscape in Moonlight MET DP276502.jpg)"
+  },
+  "archive": {
+    "wd": "Q78847634"
+  },
+  "phase": {
+    "label": "Last decade, aged sixty and over (1668)",
+    "source": {
+      "label": "Wikipedia: Tan'yū lived 1602–1674; the museum record dates the work 1668",
+      "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_Tan%27y%C5%AB"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Metropolitan Museum of Art data on Wikimedia Commons: one of a triptych of hanging scrolls; ink on silk",
+        "url": "https://commons.wikimedia.org/wiki/File:月夜山水図-Landscape_in_Moonlight_MET_DP276502.jpg"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Metropolitan Museum of Art data on Wikimedia Commons: ink on silk",
+        "url": "https://commons.wikimedia.org/wiki/File:月夜山水図-Landscape_in_Moonlight_MET_DP276502.jpg"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Metropolitan Museum of Art title: Landscape in Moonlight",
+        "url": "https://commons.wikimedia.org/wiki/File:月夜山水図-Landscape_in_Moonlight_MET_DP276502.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The most “impressionistic” of these sketches were landscapes, many of which offer an extraordinary combination of artistic treatment with a dexterity that approached dangerously near to pictorial jugglery.",
+        "lead": "William Anderson on the rapid ink manner that peaked with Tan'yū:",
+        "source": {
+          "author": "William Anderson",
+          "title": "Descriptive and Historical Catalogue of a Collection of Japanese and Chinese Paintings in the British Museum",
+          "publisher": "British Museum (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/descriptivehist00ande",
+          "readAt": "https://archive.org/stream/descriptivehist00ande/descriptivehist00ande_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The use of negative space to indicate distance, and to imply mist, clouds, sky or sea is drawn from traditional Chinese modes and is used beautifully by the Kanō artists.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Kanō school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kan%C5%8D_school",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Tan'yū headed the Kajibashi branch of the school in Edo and painted in many castles and the Imperial palace, in a less bold but extremely elegant style, which however tended to become stiff and academic in the hands of less-talented imitators.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Kanō school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kan%C5%8D_school",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The recorded professional artists whose names are on the registers of 1700, and whose style was a pure continuation of Tanyu's, number more than 200. Thus Tanyu, in absorbing all function and style into himself, imposed absolute … domination upon several generations of Tokugawa art.",
+        "lead": "Fenollosa on the reach of Tan'yū's late manner:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "119"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

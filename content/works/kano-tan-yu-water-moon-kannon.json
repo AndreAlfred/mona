@@ -1,0 +1,106 @@
+{
+  "id": "kano-tan-yu-water-moon-kannon",
+  "artist": "kano-tan-yu",
+  "title": "Water-Moon Kannon",
+  "date": "1650",
+  "year": 1650,
+  "museum": {
+    "name": "Los Angeles County Museum of Art (M.91.148.3)",
+    "url": "https://www.wikidata.org/wiki/Q20879885"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Water-Moon_Kannon_LACMA_M.91.148.3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1299,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Water-Moon Kannon LACMA M.91.148.3.jpg)"
+  },
+  "archive": {
+    "wd": "Q20879885"
+  },
+  "phase": {
+    "label": "Mature years in Edo (c. 1650)",
+    "source": {
+      "label": "Wikidata dates the LACMA painting to 1650",
+      "url": "https://www.wikidata.org/wiki/Q20879885"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "LACMA data on Wikimedia Commons: hanging scroll; ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:Water-Moon_Kannon_LACMA_M.91.148.3.jpg"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "LACMA data on Wikimedia Commons: ink on paper",
+        "url": "https://commons.wikimedia.org/wiki/File:Water-Moon_Kannon_LACMA_M.91.148.3.jpg"
+      }
+    },
+    {
+      "id": "buddhist-painting",
+      "source": {
+        "label": "Wikipedia: the Water-Moon Guanyin is a form of the bodhisattva Guanyin (Kannon)",
+        "url": "https://en.wikipedia.org/wiki/Guanyin"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "A large portrait of the goddess Kwanyin, a pair of falcons, a dragon, and a pair of impressionistic landscapes in the British Museum are unquestionable originals.",
+        "lead": "William Anderson, on the Tan'yū paintings he trusted in London:",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "57"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The image of Muqi's \"white-robed Guanyin\" has also conveyed a unique situation when Guanyin was sitting by the water under the moon.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muqi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muqi",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "[The Water-Moon Guanyin] is usually portrayed in statues and paintings as a young man or woman in a relaxed lalitasana pose beside a pond or lake with the moon reflected in the water, with the moon in the water being a metaphor for the Buddhist tenet of Śūnyatā.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Guanyin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Guanyin",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

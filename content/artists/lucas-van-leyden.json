@@ -1,0 +1,108 @@
+{
+  "id": "lucas-van-leyden",
+  "name": "Lucas van Leyden",
+  "born": 1494,
+  "died": 1533,
+  "active": "c. 1508–1533",
+  "nationality": "Netherlandish (Dutch)",
+  "period": "renaissance",
+  "movements": [
+    {
+      "id": "northern-renaissance",
+      "source": {
+        "label": "Wikipedia: listed among the painters of the Dutch and Flemish Renaissance",
+        "url": "https://en.wikipedia.org/wiki/Dutch_and_Flemish_Renaissance_painting"
+      }
+    },
+    {
+      "id": "early-netherlandish",
+      "source": {
+        "label": "Wikipedia: listed among the Early Netherlandish painters active mainly in the Northern Netherlands",
+        "url": "https://en.wikipedia.org/wiki/Early_Netherlandish_painting"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "albrecht-durer",
+      "name": "Albrecht Dürer",
+      "source": {
+        "label": "Dürer’s diary, 1521: “I have drawn Master Lucas von Leyden in silverpoint”",
+        "url": "https://archive.org/details/recordsofjourney00drer"
+      }
+    },
+    {
+      "id": "marcantonio-raimondi",
+      "name": "Marcantonio Raimondi",
+      "source": {
+        "label": "Wikipedia: “he took advantage of the works of Marcantonio Raimondi”",
+        "url": "https://en.wikipedia.org/wiki/Lucas_van_Leyden"
+      }
+    },
+    {
+      "id": "rembrandt-van-rijn",
+      "name": "Rembrandt van Rijn",
+      "source": {
+        "label": "Mayor: “Rembrandt later studied the Christ Presented that Lucas of Leiden had engraved”",
+        "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures"
+      }
+    }
+  ],
+  "wikidata": "Q320980",
+  "archive": {
+    "cma": [
+      22613
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Lucas of Leiden was probably the town's first engraver and was certainly the first engraver in the Netherlands to make an impact on the world at large.",
+      "source": {
+        "author": "A. Hyatt Mayor",
+        "title": "Prints & People: A Social History of Printed Pictures",
+        "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "1971",
+        "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+        "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+        "accessed": "2026-12-15",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Albrecht returned to Flanders, where he found that another rival had already begun to execute many most delicate engravings in competition with him. This was Lucas of [Holland], who, although he was not as fine a master of design as Albrecht, was yet in many respects his equal with the burin.",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Lives of the Most Eminent Painters, Sculptors and Architects, vol. 6 (trans. Gaston du C. de Vere)",
+        "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+        "year": "1912–15",
+        "url": "https://archive.org/details/livesofmostemine06vasauoft",
+        "readAt": "https://archive.org/stream/livesofmostemine06vasauoft/livesofmostemine06vasauoft_djvu.txt",
+        "accessed": "2026-12-15",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "96–97"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "His work was his life and his production its events.",
+      "source": {
+        "author": "Sir Martin Conway",
+        "title": "The Van Eycks and Their Followers",
+        "publisher": "John Murray (Internet Archive scan)",
+        "year": "1921",
+        "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+        "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+        "accessed": "2026-12-15",
+        "tier": 2,
+        "page": "468"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

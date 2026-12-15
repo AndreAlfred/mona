@@ -1,0 +1,144 @@
+{
+  "id": "kano-tan-yu-gibbons-moon",
+  "artist": "kano-tan-yu",
+  "title": "Gibbons Reaching for the Moon",
+  "date": "1600s",
+  "year": 1602,
+  "medium": "Hanging scroll; ink and light color on silk",
+  "dimensions": "Painting: 170 x 33.9 cm (66 15/16 x 13 3/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2015.478"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2015.478/2015.478_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2015.478/2015.478_print.jpg",
+    "width": 182,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift from the Collection of George Gund III"
+  },
+  "archive": {
+    "cma": 79586
+  },
+  "phase": {
+    "label": "Head of the Kajibashi Kanō workshop in Edo",
+    "source": {
+      "label": "Wikipedia (Kanō school): “Tan'yū headed the Kajibashi branch of the school in Edo”",
+      "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_school"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: hanging scroll",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/79586"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art record: ink and light color on silk",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/79586"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “Long-armed gibbons form a chain to reach down from a tree”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/79586"
+      }
+    },
+    {
+      "id": "kano-school",
+      "source": {
+        "label": "Cleveland Museum of Art record: Kano Tan’yū",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/79586"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Long-armed gibbons form a chain to reach down from a tree, hoping to touch what they believe is the moon. In fact, the orb remaining beyond their grasp is the full moon’s reflection in the still surface of a pond or lake.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Gibbons Reaching for the Moon",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/79586",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The older artists of the Kano and Chinese schools rarely painted the native monkey, but prepared imaginative renderings of a long-armed foreign species, the figure of which was probably copied from the works of the Chinese masters.",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "plate 30"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Gibbons do not live in Japan but were known to Japanese painters of the premodern era through paintings brought from China.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Gibbons Reaching for the Moon",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/79586",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The largest paintings by Mokkei are a set of five on silk, which are the chief treasures of the Daitokoji temple in Kioto. … A fourth shows a mother and baby monkey of the long-armed hairy Chinese species, perched near the top of a great vine-hung tree that seems to overhang an abyss.",
+        "lead": "Fenollosa on the Chinese gibbons of Muqi (Mokkei) that Kanō painters revered:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The image is a common metaphor for the deluded mind in Buddhist thought.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Gibbons Reaching for the Moon",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/79586",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

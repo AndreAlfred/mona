@@ -1,0 +1,114 @@
+{
+  "id": "kano-tan-yu-winter-landscape",
+  "artist": "kano-tan-yu",
+  "title": "Winter Landscape",
+  "date": "1662",
+  "year": 1662,
+  "dimensions": "113 × 39.4 cm",
+  "museum": {
+    "name": "Metropolitan Museum of Art (14.76.26)",
+    "url": "https://www.metmuseum.org/art/collection/search/45698"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/%E7%A5%9E%E8%BE%B2%E3%83%BB%E5%A4%8F%E5%86%AC%E5%B1%B1%E6%B0%B4%E5%9B%B3-Winter_Landscape_MET_DP231173.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 4129,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (神農・夏冬山水図-Winter Landscape MET DP231173.jpg)"
+  },
+  "archive": {
+    "wd": "Q78842202"
+  },
+  "phase": {
+    "label": "Last decade, aged sixty and over (1662)",
+    "source": {
+      "label": "Wikipedia: Tan'yū lived 1602–1674; the museum record dates the work 1662",
+      "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_Tan%27y%C5%AB"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Metropolitan Museum of Art data on Wikimedia Commons: one from a set of three hanging scrolls; ink and color on silk",
+        "url": "https://commons.wikimedia.org/wiki/File:神農・夏冬山水図-Winter_Landscape_MET_DP231173.jpg"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Metropolitan Museum of Art title: Winter Landscape",
+        "url": "https://commons.wikimedia.org/wiki/File:神農・夏冬山水図-Winter_Landscape_MET_DP231173.jpg"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Metropolitan Museum of Art data on Wikimedia Commons: ink and color on silk",
+        "url": "https://commons.wikimedia.org/wiki/File:神農・夏冬山水図-Winter_Landscape_MET_DP231173.jpg"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The roughest strokes which Sesshu had made upon paper … now became a deliberate system of beautiful clouding by washes upon silk, so clear, luminous and irregular in shape that they seemed like waving clouds.",
+          "source": {
+            "author": "Ernest F. Fenollosa",
+            "title": "Epochs of Chinese and Japanese Art, Vol. II",
+            "publisher": "William Heinemann (Internet Archive scan)",
+            "year": "1912",
+            "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+            "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+            "accessed": "2026-12-15",
+            "tier": 2,
+            "license": "Public domain",
+            "page": "117"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "ai",
+        "text": "This winter scene is one of a set of three hanging scrolls; the file names of the museum's photographs pair it with a summer landscape and a figure of Shennong, the legendary Chinese “Divine Farmer.”"
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The works of the academy exhibit two distinct manners with many intermediate gradations; the one characterized by rapidity of execution and simplicity of material, the other by decorative effect, in which full play was given for complexity of design",
+        "source": {
+          "author": "William Anderson",
+          "title": "Descriptive and Historical Catalogue of a Collection of Japanese and Chinese Paintings in the British Museum",
+          "publisher": "British Museum (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/descriptivehist00ande",
+          "readAt": "https://archive.org/stream/descriptivehist00ande/descriptivehist00ande_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Shennong has been thought to have taught the ancient Chinese not only their practices of agriculture, but also the use of herbal medicine.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shennong",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shennong",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

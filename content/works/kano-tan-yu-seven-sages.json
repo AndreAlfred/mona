@@ -1,0 +1,168 @@
+{
+  "id": "kano-tan-yu-seven-sages",
+  "artist": "kano-tan-yu",
+  "title": "Seven Sages of the Bamboo Grove",
+  "date": "1600s",
+  "year": 1625,
+  "medium": "One of a pair of six-panel folding screens; ink on paper",
+  "dimensions": "Overall: 161 x 339 cm (63 3/8 x 133 7/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1979.78.1"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1979.78.1/1979.78.1_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1979.78.1/1979.78.1_print.jpg",
+    "width": 1263,
+    "height": 645,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Osborne and Gratia Hauge and Victor and Takako Hauge"
+  },
+  "archive": {
+    "cma": 149765
+  },
+  "phase": {
+    "label": "Leader of the Edo Kanō school",
+    "source": {
+      "label": "Cleveland Museum of Art: “A leader of the Edo Kano school, Kano Tanyu paired Seven Sages … and Four Elders”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/149765"
+    }
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Cleveland Museum of Art record: one of a pair of six-panel folding screens",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/149765"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art record: ink on paper",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/149765"
+      }
+    },
+    {
+      "id": "kano-school",
+      "source": {
+        "label": "Cleveland Museum of Art: “A leader of the Edo Kano school”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/149765"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The motives favoured by the Kano artists were mostly classical— Chinese sages, Chinese landscapes, Buddhist divinities in the style of the old Chinese masters",
+          "source": {
+            "author": "William Anderson",
+            "title": "Descriptive and Historical Catalogue of a Collection of Japanese and Chinese Paintings in the British Museum",
+            "publisher": "British Museum (Internet Archive scan)",
+            "year": "1886",
+            "url": "https://archive.org/details/descriptivehist00ande",
+            "readAt": "https://archive.org/stream/descriptivehist00ande/descriptivehist00ande_djvu.txt",
+            "accessed": "2026-12-15",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "A leader of the Edo Kano school, Kano Tanyu paired Seven Sages of the Bamboo Grove and Four Elders of Mt. Shang to reference a painting of the same theme attributed to Kano Motonobu.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Seven Sages of the Bamboo Grove",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149765",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Amongst his most noted works were … a series of Chinese sages painted to decorate the sliding panels of the Imperial palace.",
+        "lead": "William Anderson, listing Tan'yū's best-known commissions:",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "57"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Kano school was a group of professional artists patronized by the shogun from the late Muromachi period to the Edo period. The group adopted themes of reclusiveness to convey the importance of loyalty to the shogunate.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Seven Sages of the Bamboo Grove",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149765",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The whole samurai world liked those pretty Chinese poets and sages in Tanyu's transcripts, those glimpses of Seiko lake and other famous scenes, much as we like in modern poetry half-understood references to \"Helian,\" \"Pierian Springs,\" \"Mount Ida,\" and \"The Vale of Tempe.\"",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "118"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Seven Sages of the Bamboo Grove refers to the elites who escaped the social chaos of China’s Wei-Jin period (AD 200s–400s); they fled to a secluded bamboo grove where they could express themselves freely, enjoying pure conversation, music, and wine.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Seven Sages of the Bamboo Grove",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149765",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The group's rural life became a common theme for art, and they inspired other artists who wished to retreat during times of political upheavals.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Seven Sages of the Bamboo Grove",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Seven_Sages_of_the_Bamboo_Grove",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

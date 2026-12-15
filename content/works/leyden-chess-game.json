@@ -1,0 +1,134 @@
+{
+  "id": "leyden-chess-game",
+  "artist": "lucas-van-leyden",
+  "title": "A Game of Chess (Die Schachpartie)",
+  "date": "c. 1508",
+  "year": 1508,
+  "medium": "oil paint, paint on oak panel, panel",
+  "dimensions": "27 × 35 cm",
+  "museum": {
+    "name": "Gemäldegalerie Berlin (574A)",
+    "url": "https://www.wikidata.org/wiki/Q9019496"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1518_van_Leyden_Die_Schachpartie_anagoria.JPG/1280px-1518_van_Leyden_Die_Schachpartie_anagoria.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1518_van_Leyden_Die_Schachpartie_anagoria.JPG/2560px-1518_van_Leyden_Die_Schachpartie_anagoria.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 880,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (1518 van Leyden Die Schachpartie anagoria.JPG)"
+  },
+  "archive": {
+    "wd": "Q9019496"
+  },
+  "phase": {
+    "label": "Early half-length figure paintings, c. 1506–12",
+    "source": {
+      "label": "Wikipedia, after Elise Lawton Smith: “his early half-length figures (c 1506–1512)”",
+      "url": "https://en.wikipedia.org/wiki/Lucas_van_Leyden"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on oak panel",
+        "url": "https://www.wikidata.org/wiki/Q9019496"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: “among the first Dutch exponents of genre painting”",
+        "url": "https://en.wikipedia.org/wiki/Lucas_van_Leyden"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Lucas van Leyden (1494 – 8 August 1533), was a Dutch painter and printmaker in engraving and woodcut. Lucas van Leyden was among the first Dutch exponents of genre painting and was a very accomplished engraver.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Lucas van Leyden",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Lucas_van_Leyden",
+            "accessed": "2026-12-15",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "I have named this picture first because of its charm, but the Chess-players at Berlin (No. 105) is probably earlier. Lucas was ignorant of the game or would not have made the board oblong with twelve squares in one direction and eight in the other !",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "472"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It was not the game that interested him, but the players and onlookers, their heads and their expressions.",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "472"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Seventeen paintings surely by Lucas survive, and a further twenty-seven are known from descriptions by Karel van Mander, from contemporary copies or from drawings of them made by Jan de Bisschop in the later 17th century.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lucas van Leyden",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lucas_van_Leyden",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "ai",
+        "text": "Around 1508, Netherlandish panel painting was still largely altarpieces, devotional pictures and portraits. A small panel given over to people absorbed in a game looks ahead to the genre scenes Dutch painters made a speciality a century later."
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Karel van Mander characterises Lucas as a tireless artist, who as a child annoyed his mother by working long hours after nightfall, which she forbade not only for the cost of candlelight, but also because she felt that too much study was bad for his sensibilities.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lucas van Leyden",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lucas_van_Leyden",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

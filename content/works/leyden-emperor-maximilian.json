@@ -1,0 +1,159 @@
+{
+  "id": "leyden-emperor-maximilian",
+  "artist": "lucas-van-leyden",
+  "title": "Emperor Maximilian I",
+  "date": "1520",
+  "year": 1520,
+  "medium": "engraving and etching",
+  "dimensions": "Sheet: 26.1 x 19.5 cm (10 1/4 x 7 11/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1942.747"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1942.747/1942.747_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1942.747/1942.747_print.jpg",
+    "width": 670,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of John L. Severance"
+  },
+  "archive": {
+    "cma": 122480
+  },
+  "phase": {
+    "label": "Contact with Dürer, 1520–21",
+    "source": {
+      "label": "Hind: “From about 1520 the stronger style of Dürer begins to quash the originality of the more yielding nature”",
+      "url": "https://archive.org/details/shorthistoryofen00hinduoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving and etching",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/122480"
+      }
+    },
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving and etching",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/122480"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Lucas rapidly etched most of the picture, reserving the slow graver for the head and hands. By introducing copper instead of the usual iron, he managed to etch lines neat enough to blend with the engraved additions. This mixed technique was to become standard for reproductive copperplates.",
+          "source": {
+            "author": "A. Hyatt Mayor",
+            "title": "Prints & People: A Social History of Printed Pictures",
+            "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+            "year": "1971",
+            "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+            "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+            "accessed": "2026-12-15",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Hind: “the Portrait of Maximilian of the same year”",
+        "url": "https://archive.org/details/shorthistoryofen00hinduoft"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Portrait of Maximilian of the same year shows a successful medley of the two processes, the face being entirely done with the graver, while most of the secondary work is etched.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "88"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1520 we find him adopting that mixture of engraving and etching employed by [Dürer]. One of the uses to which he put it was to make an engraved translation (B. 172) of that master's great portrait woodcut of the Emperor Maximilian.",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "478"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Lucas of Leiden copied [Dürer's] woodcut of Maximilian … to put a print … on sale while the emperor's death, in 1519, was still news.",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Master Lucas, who engraves in copper, invited me as his guest. He is a little man, born at Leyden, in Holland, and was at Antwerp. … I have drawn Master Lucas von Leyden in silverpoint.",
+        "lead": "Dürer, in the diary of his Netherlands journey, 1521:",
+        "source": {
+          "author": "Albrecht Dürer",
+          "title": "Records of Journeys to Venice and the Low Countries (trans. Rudolf Tombo, ed. Roger Fry)",
+          "publisher": "Merrymount Press (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/recordsofjourney00drer",
+          "readAt": "https://archive.org/stream/recordsofjourney00drer/recordsofjourney00drer_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "93"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I gave 8 florins' worth of my prints for a whole set of Lucas's [engravings]",
+        "source": {
+          "author": "Albrecht Dürer",
+          "title": "Records of Journeys to Venice and the Low Countries (trans. Rudolf Tombo, ed. Roger Fry)",
+          "publisher": "Merrymount Press (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/recordsofjourney00drer",
+          "readAt": "https://archive.org/stream/recordsofjourney00drer/recordsofjourney00drer_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "94"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

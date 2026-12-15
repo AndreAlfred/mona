@@ -1,0 +1,101 @@
+{
+  "id": "leyden-prodigal-son",
+  "artist": "lucas-van-leyden",
+  "title": "Return of the Prodigal Son",
+  "date": "c. 1510",
+  "year": 1505,
+  "medium": "engraving",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1927.361"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1927.361/1927.361_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1927.361/1927.361_print.jpg",
+    "width": 1182,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 109210
+  },
+  "phase": {
+    "label": "The prolific year 1510",
+    "source": {
+      "label": "Conway: “Another large plate engraved about this time (c. 1510) is the Return of the Prodigal Son”",
+      "url": "https://archive.org/details/vaneyckstheirfol00conwuoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/109210"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “Lucas created a plausible yet imaginary setting”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/109210"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "A leading 16th-century Dutch printmaker and painter, Lucas van Leyden is credited with bringing a high degree of naturalism to the craft of printmaking. Although the landscape never became the primary subject, in prints such as Return of the Prodigal Son Lucas created a plausible yet imaginary setting.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Return of the Prodigal Son",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109210",
+          "accessed": "2026-12-15",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It is the advance in landscape that arrests attention. The steep hill in the [background] with the faintly outlined mountains behind projected against a darkened sky was suggested by the landscape from near Lake Garda which [Dürer] drew in Italy … Lucas had beheld nothing like it in nature.",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "473"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The calm river in his middle distance with village and castle embowered in trees was a kind of sight he may have known, though scarcely thus looked down upon in his flat homeland.",
+        "source": {
+          "author": "Sir Martin Conway",
+          "title": "The Van Eycks and Their Followers",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1921",
+          "url": "https://archive.org/details/vaneyckstheirfol00conwuoft",
+          "readAt": "https://archive.org/stream/vaneyckstheirfol00conwuoft/vaneyckstheirfol00conwuoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "page": "473"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}
