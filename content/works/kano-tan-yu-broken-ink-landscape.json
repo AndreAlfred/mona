@@ -1,0 +1,141 @@
+{
+  "id": "kano-tan-yu-broken-ink-landscape",
+  "artist": "kano-tan-yu",
+  "title": "Broken-Ink Landscape (Haboku sansui zu)",
+  "date": "",
+  "year": 0,
+  "dimensions": "53.6 × 29.9 cm",
+  "museum": {
+    "name": "Harvard Art Museums (1976.66)",
+    "url": "https://www.wikidata.org/wiki/Q106858399"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Kano_Tan%27y%C5%AB_-_Broken-Ink_Landscape_%28Haboku_sansui_zu%29_-_1976.66_-_Arthur_M._Sackler_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 960,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Kano Tan'yū - Broken-Ink Landscape (Haboku sansui zu) - 1976.66 - Arthur M. Sackler Museum.jpg)"
+  },
+  "archive": {
+    "wd": "Q106858399"
+  },
+  "phase": {
+    "label": "Head of the Kajibashi Kanō workshop in Edo",
+    "source": {
+      "label": "Wikipedia (Kanō school): “Tan'yū headed the Kajibashi branch of the school in Edo”",
+      "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_school"
+    }
+  },
+  "tags": [
+    {
+      "id": "haboku",
+      "source": {
+        "label": "Harvard Art Museums title: Broken-Ink Landscape (Haboku sansui zu)",
+        "url": "https://commons.wikimedia.org/wiki/File:Kano_Tan'yū_-_Broken-Ink_Landscape_(Haboku_sansui_zu)_-_1976.66_-_Arthur_M._Sackler_Museum.jpg"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In Japan, these styles of painting were spread by the Japanese painter Sesshū Tōyō. Later, the Kano school of painting also made many paintings in this style.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Haboku",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Haboku",
+            "accessed": "2026-12-15",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia: haboku is a technique of suiboku (ink-wash painting)",
+        "url": "https://en.wikipedia.org/wiki/Haboku"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Harvard Art Museums title: Haboku sansui zu (broken-ink landscape)",
+        "url": "https://commons.wikimedia.org/wiki/File:Kano_Tan'yū_-_Broken-Ink_Landscape_(Haboku_sansui_zu)_-_1976.66_-_Arthur_M._Sackler_Museum.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Like Sesshiu he was a daring and successful impressionist, but he occasionally reduced his suggestions of scenery to an apparently chaotic assemblage of blotches that could only be solved into order by the most powerful exercise of imagination",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "56–57"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Leaves, and other shapeless touches of pure accent, are like exploding bombs of ink. It was a personal style, a new technique, a manner far less careful than his great-grandfather, Motonobu's — striking and impressionistic, yet relatively superficial.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "117"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Generally, haboku relies on a layered contrast black, gray and white, whereas hatsuboku utilizes \"splashes\" of ink, without leaving clear contours or outlines.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Haboku",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Haboku",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His court-painters — Tannyu and his brothers, Naonobu and Yasunobu, with their nephew, Tsunenobu— made it their aim to imitate the purity of Sesshu",
+        "lead": "Okakura Kakuzō, more sceptical, on the Tokugawa court painters:",
+        "source": {
+          "author": "Kakuzo Okakura",
+          "title": "The Ideals of the East, with Special Reference to the Art of Japan",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/idealseastwiths00okakgoog",
+          "readAt": "https://archive.org/stream/idealseastwiths00okakgoog/idealseastwiths00okakgoog_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "190"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}

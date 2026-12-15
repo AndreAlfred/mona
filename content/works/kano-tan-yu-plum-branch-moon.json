@@ -1,0 +1,90 @@
+{
+  "id": "kano-tan-yu-plum-branch-moon",
+  "artist": "kano-tan-yu",
+  "title": "Blossoming Plum Branch and Moon",
+  "date": "",
+  "year": 0,
+  "dimensions": "40 × 84 cm",
+  "museum": {
+    "name": "Harvard Art Museums (1976.67)",
+    "url": "https://www.wikidata.org/wiki/Q106875610"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Kano_Tan%27y%C5%AB_-_Blossoming_Plum_Branch_and_Moon_-_1976.67_-_Arthur_M._Sackler_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 960,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Kano Tan'yū - Blossoming Plum Branch and Moon - 1976.67 - Arthur M. Sackler Museum.jpg)"
+  },
+  "archive": {
+    "wd": "Q106875610"
+  },
+  "phase": {
+    "label": "Head of the Kajibashi Kanō workshop in Edo",
+    "source": {
+      "label": "Wikipedia (Kanō school): “Tan'yū headed the Kajibashi branch of the school in Edo”",
+      "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_school"
+    }
+  },
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Harvard Art Museums title: Blossoming Plum Branch and Moon",
+        "url": "https://commons.wikimedia.org/wiki/File:Kano_Tan'yū_-_Blossoming_Plum_Branch_and_Moon_-_1976.67_-_Arthur_M._Sackler_Museum.jpg"
+      }
+    },
+    {
+      "id": "kano-school",
+      "source": {
+        "label": "Wikipedia: Tan'yū was “a Japanese painter of the Kanō school”",
+        "url": "https://en.wikipedia.org/wiki/Kan%C5%8D_Tan%27y%C5%AB"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this connection we must also speak of Tanyu's work in planning gardens. That of the late Count Katsu, at Kinegawa, near Tokio, has still growing in it ancient plum trees, nearly two hundred years old, that still shoot out single branches, and grow sparse gems of buds, exactly as Tanyu painted them on his finest silk kakemono.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-15",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "120"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Kanō ink painters composed very flat pictures but they balanced impeccably detailed realistic depictions of animals and other subjects in the foreground with abstract, often entirely blank, clouds and other background elements.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Kanō school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kan%C5%8D_school",
+          "accessed": "2026-12-15",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "ai",
+        "text": "The plum blossoms in late winter, before any other flower, and in East Asian poetry and painting it stood for endurance and renewal; paired here with the moon, it is a classic subject of quiet night-time contemplation."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-15",
+    "by": "claude-routine"
+  }
+}
