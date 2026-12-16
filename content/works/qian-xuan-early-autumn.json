@@ -1,0 +1,113 @@
+{
+  "id": "qian-xuan-early-autumn",
+  "artist": "qian-xuan",
+  "title": "Early Autumn",
+  "date": "c. 1250–75",
+  "year": 1260,
+  "museum": {
+    "name": "Detroit Institute of Arts (29.1)",
+    "url": "https://www.wikidata.org/wiki/Q64513608"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Qian_Xuan_-_Early_Autumn_-_29.1_-_Detroit_Institute_of_Arts.jpg/1280px-Qian_Xuan_-_Early_Autumn_-_29.1_-_Detroit_Institute_of_Arts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 800,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Qian Xuan - Early Autumn - 29.1 - Detroit Institute of Arts.jpg)"
+  },
+  "archive": {
+    "wd": "Q64513608"
+  },
+  "phase": {
+    "label": "Attributed; Southern Song, c. 1250–75",
+    "source": {
+      "label": "John Hay: “surely a work of ca. 1250–75”",
+      "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting"
+    }
+  },
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Wikipedia, Bird-and-flower painting: illustrated with Early Autumn, “perhaps by the Song loyalist painter Qian Xuan”",
+        "url": "https://en.wikipedia.org/wiki/Bird-and-flower_painting"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Wikipedia: “dragonflies hovering over stagnant water”",
+        "url": "https://en.wikipedia.org/wiki/Bird-and-flower_painting"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "the Early Autumn … Detroit Institute of Arts, [bearing] an inscription purporting to be from Ch'ien's hand and surely a work of ca. 1250–75. Early Autumn has been the subject of lengthy analysis and argument. … Despite the problems and even if the current signature is an addition, the value of this scroll should be reexamined.",
+        "source": {
+          "author": "John Hay",
+          "title": "Poetic Space: Ch'ien Hsüan and the Association of Painting and Poetry, in Words and Images: Chinese Poetry, Calligraphy, and Painting (ed. Alfreda Murck and Wen C. Fong)",
+          "publisher": "The Metropolitan Museum of Art and Princeton University Press (Internet Archive scan)",
+          "year": "1991",
+          "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting",
+          "readAt": "https://archive.org/stream/WordsandImagesChinesePoetryCalligraphyandPainting/WordsandImagesChinesePoetryCalligraphyandPainting_djvu.txt",
+          "accessed": "2026-12-16",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "[Qian Xuan] was also a famous painter of flowers and fruit. In the art of this time we note a stronger naturalism, and in the flower-pieces a greater solidity of treatment.",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/paintinginfareas00biny",
+          "readAt": "https://archive.org/stream/paintinginfareas00biny/paintinginfareas00biny_djvu.txt",
+          "accessed": "2026-12-16",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "160"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He painted human figures, landscapes, flowers, and birds.",
+        "source": {
+          "author": "Herbert A. Giles",
+          "title": "An Introduction to the History of Chinese Pictorial Art",
+          "publisher": "Kelly and Walsh (Internet Archive scan)",
+          "url": "https://archive.org/details/introductiontohi00gile",
+          "readAt": "https://archive.org/stream/introductiontohi00gile/introductiontohi00gile_djvu.txt",
+          "accessed": "2026-12-16",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "[Early Autumn,] 13th century, perhaps by the Song loyalist painter Qian Xuan. The decaying lotus leaves and dragonflies hovering over stagnant water are likely a veiled criticism of Mongol rule.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Bird-and-flower painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Bird-and-flower_painting",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-16",
+    "by": "claude-routine"
+  }
+}

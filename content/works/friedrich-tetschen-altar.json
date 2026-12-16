@@ -1,0 +1,170 @@
+{
+  "id": "friedrich-tetschen-altar",
+  "artist": "caspar-david-friedrich",
+  "title": "Cross in the Mountains",
+  "date": "1807",
+  "year": 1807,
+  "medium": "oil paint on canvas",
+  "dimensions": "115 × 110 cm",
+  "museum": {
+    "name": "Staatliche Kunstsammlungen Dresden (Gal.-Nr. 2197 D)",
+    "url": "https://www.wikidata.org/wiki/Q884782"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Caspar_David_Friedrich_-_Das_Kreuz_im_Gebirge.jpg/1280px-Caspar_David_Friedrich_-_Das_Kreuz_im_Gebirge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1251,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Caspar David Friedrich - Das Kreuz im Gebirge.jpg)"
+  },
+  "archive": {
+    "wd": "Q884782"
+  },
+  "phase": {
+    "label": "Breakthrough years, 1808–10",
+    "source": {
+      "label": "Wikipedia: “Friedrich completed the first of his major paintings in 1808”",
+      "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+    }
+  },
+  "tags": [
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Wikipedia: “an oil painting … designed as an altarpiece”",
+        "url": "https://en.wikipedia.org/wiki/Cross_in_the_Mountains"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Among Friedrich's first major works, the 1808 painting marked an important break with the conventions of landscape painting by including Christian iconography.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Cross in the Mountains",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Cross_in_the_Mountains",
+            "accessed": "2026-12-16",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q884782"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: Friedrich was a “German Romantic landscape painter”",
+        "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+      }
+    },
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: painting by the German Romantic artist Caspar David Friedrich",
+        "url": "https://en.wikipedia.org/wiki/Cross_in_the_Mountains"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Friedrich completed the first of his major paintings in 1808, at the age of 34.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Caspar David Friedrich",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This statement marked the only time Friedrich recorded a detailed interpretation of his own work, and the painting was among the few commissions the artist ever received.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Caspar David Friedrich",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Friedrich’s picture deviates from the usual path. It opens a new, hitherto unknown, at least to me, notion of the art of landscape.",
+        "lead": "The critic Basilius von Ramdohr, attacking the painting in 1808:",
+        "source": {
+          "author": "Basilius von Ramdohr",
+          "title": "1808 review, as quoted by Boris I. Asvarishch, in The Romantic Vision of Caspar David Friedrich: Paintings and Drawings from the U.S.S.R.",
+          "publisher": "The Metropolitan Museum of Art and The Art Institute of Chicago (Internet Archive scan)",
+          "year": "1990",
+          "url": "https://archive.org/details/the-romantic-vision-of-caspar-david-friedrich.-paintings-and-drawings-from-the-ussr",
+          "readAt": "https://archive.org/stream/the-romantic-vision-of-caspar-david-friedrich.-paintings-and-drawings-from-the-ussr/The%20Romantic%20Vision%20of%20Caspar%20David%20Friedrich.%20Paintings%20and%20Drawings%20from%20the%20USSR_djvu.txt",
+          "accessed": "2026-12-16",
+          "tier": 3,
+          "page": "31"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Just as Cross in the Mountains constitutes a revolution in landscape painting, its Romantic defense signals a revolution in the language and practice of art criticism",
+        "source": {
+          "author": "Joseph Leo Koerner",
+          "title": "Caspar David Friedrich and the Subject of Landscape",
+          "publisher": "quoted in Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cross_in_the_Mountains",
+          "accessed": "2026-12-16",
+          "tier": 2,
+          "license": "CC BY-SA 4.0",
+          "year": "1990"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Jesus Christ, nailed to the Cross, is turned to the setting sun, here the image of the totally enlivening Father. With Christ dies the wisdom of the old world, the time when God the Father wandered directly on Earth. This sun set and the world was no longer able to apprehend the departed light.",
+        "lead": "Friedrich's answer to his critics:",
+        "source": {
+          "author": "Caspar David Friedrich",
+          "title": "Programme for Cross in the Mountains, 1809, as translated on Wikipedia",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cross_in_the_Mountains",
+          "accessed": "2026-12-16",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Around the Cross stand the evergreens, enduring through all seasons, as does the belief of Man in Him, the crucified.",
+        "source": {
+          "author": "Caspar David Friedrich",
+          "title": "Programme for Cross in the Mountains, 1809, as translated on Wikipedia",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cross_in_the_Mountains",
+          "accessed": "2026-12-16",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-16",
+    "by": "claude-routine"
+  }
+}

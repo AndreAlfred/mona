@@ -1,0 +1,92 @@
+{
+  "id": "caspar-david-friedrich",
+  "name": "Caspar David Friedrich",
+  "born": 1774,
+  "died": 1840,
+  "active": "1798–1840",
+  "nationality": "German",
+  "period": "romantic",
+  "movements": [
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: “a German Romantic landscape painter, generally considered the most important German artist of his generation”",
+        "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "joseph-mallord-william-turner",
+      "name": "J. M. W. Turner",
+      "source": {
+        "label": "Wikipedia: “artists such as Friedrich, J. M. W. Turner and John Constable sought to depict nature as a ‘divine creation’”",
+        "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+      }
+    },
+    {
+      "id": "john-constable",
+      "name": "John Constable",
+      "source": {
+        "label": "Wikipedia: “artists such as Friedrich, J. M. W. Turner and John Constable”",
+        "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+      }
+    },
+    {
+      "id": "theodore-gericault",
+      "name": "Théodore Géricault",
+      "source": {
+        "label": "Wikipedia: The Sea of Ice “may have been inspired by Théodore Géricault's The Raft of the Medusa”",
+        "url": "https://en.wikipedia.org/wiki/The_Sea_of_Ice"
+      }
+    }
+  ],
+  "wikidata": "Q104884",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "The artist should paint not only what he sees before him, but also what he sees within him. If, however, he sees nothing within him, then he should also refrain from painting that which he sees before him.",
+      "source": {
+        "author": "Caspar David Friedrich",
+        "title": "Aphorism on art, as translated on Wikipedia",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich",
+        "accessed": "2026-12-16",
+        "tier": 1,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Friedrich was instrumental in transforming landscape in art from a backdrop subordinated to human drama to a self-contained emotive subject.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Caspar David Friedrich",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich",
+        "accessed": "2026-12-16",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "the full force and historical amplitude of Friedrich’s [innovative] genius have finally earned him international acceptance in the loftiest pantheon of great Romantic artists, in the company of Goya and Blake, Turner and Constable, Géricault and Delacroix.",
+      "lead": "Robert Rosenblum, in 1990:",
+      "source": {
+        "author": "Robert Rosenblum",
+        "title": "Friedrichs from Russia: An Introduction, in The Romantic Vision of Caspar David Friedrich: Paintings and Drawings from the U.S.S.R.",
+        "publisher": "The Metropolitan Museum of Art and The Art Institute of Chicago (Internet Archive scan)",
+        "year": "1990",
+        "url": "https://archive.org/details/the-romantic-vision-of-caspar-david-friedrich.-paintings-and-drawings-from-the-ussr",
+        "readAt": "https://archive.org/stream/the-romantic-vision-of-caspar-david-friedrich.-paintings-and-drawings-from-the-ussr/The%20Romantic%20Vision%20of%20Caspar%20David%20Friedrich.%20Paintings%20and%20Drawings%20from%20the%20USSR_djvu.txt",
+        "accessed": "2026-12-16",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-16",
+    "by": "claude-routine"
+  }
+}

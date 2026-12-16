@@ -1,0 +1,99 @@
+{
+  "id": "qian-xuan",
+  "name": "Qian Xuan",
+  "born": 1235,
+  "died": 1305,
+  "active": "c. 1260–1300",
+  "nationality": "Chinese",
+  "period": "medieval",
+  "movements": [
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "John Hay: Qian Xuan and Zhao Mengfu discussing “scholar-amateur painting”",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    },
+    {
+      "id": "southern-song-academy",
+      "source": {
+        "label": "Wen C. Fong: in an early work “Ch'ien Hsüan paints in the Southern Sung Academy tradition”",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "zhao-mengfu",
+      "name": "Zhao Mengfu",
+      "source": {
+        "label": "Wikipedia: “In 1286, his friend Zhao Mengfu found and accepted a position there”",
+        "url": "https://en.wikipedia.org/wiki/Qian_Xuan"
+      }
+    },
+    {
+      "id": "ni-zan",
+      "name": "Ni Zan",
+      "source": {
+        "label": "Wen C. Fong: Qian Xuan's archaic calligraphy became popular among Yuan recluse artists, “most notably Ni Tsan”",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    },
+    {
+      "id": "emperor-huizong",
+      "name": "Emperor Huizong of Song",
+      "source": {
+        "label": "Wen C. Fong: Qian Xuan's sparrow is “a direct descendant of Hui-tsung's Finches and Bamboo”",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    }
+  ],
+  "wikidata": "Q951585",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "He was determined, however, not to cooperate with the Mongols, and he refused to register as the head of a Confucian household … To support himself, he turned to selling his paintings in Wu-hsing. Trying to lose himself in his art, he would drink heavily before he painted.",
+      "source": {
+        "author": "Wen C. Fong",
+        "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+        "publisher": "The Metropolitan Museum of Art and Yale University Press (Internet Archive scan)",
+        "year": "1992",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+        "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+        "accessed": "2026-12-16",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He required the stimulus of wine: “only when he was beginning to get drunk was there co-ordination of mind and hand.” When his paintings were finished, he troubled no more about them, and connoisseurs used to carry them away.",
+      "source": {
+        "author": "Herbert A. Giles",
+        "title": "An Introduction to the History of Chinese Pictorial Art",
+        "publisher": "Kelly and Walsh (Internet Archive scan)",
+        "url": "https://archive.org/details/introductiontohi00gile",
+        "readAt": "https://archive.org/stream/introductiontohi00gile/introductiontohi00gile_djvu.txt",
+        "accessed": "2026-12-16",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He is known for landscapes that hinted at a longing for a return of native Chinese rule, such as in the work Home Again. He mixed Song realism with an archaic Tang style.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Qian Xuan",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Qian_Xuan",
+        "accessed": "2026-12-16",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-16",
+    "by": "claude-routine"
+  }
+}
