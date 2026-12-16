@@ -1,0 +1,152 @@
+{
+  "id": "friedrich-cairn-in-snow",
+  "artist": "caspar-david-friedrich",
+  "title": "Cairn in Snow (Hünengrab im Schnee)",
+  "date": "1807",
+  "year": 1807,
+  "medium": "oil paint on canvas",
+  "dimensions": "61 × 80 cm",
+  "museum": {
+    "name": "Staatliche Kunstsammlungen Dresden (Gal.-Nr. 2196)",
+    "url": "https://www.wikidata.org/wiki/Q1652361"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Caspar_David_Friedrich_-_Cairn_in_Snow_-_Google_Art_Project.jpg/1280px-Caspar_David_Friedrich_-_Cairn_in_Snow_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Caspar_David_Friedrich_-_Cairn_in_Snow_-_Google_Art_Project.jpg/2560px-Caspar_David_Friedrich_-_Cairn_in_Snow_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 910,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Caspar David Friedrich - Cairn in Snow - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q1652361"
+  },
+  "phase": {
+    "label": "Early Dresden years: first oils, 1807–08",
+    "source": {
+      "label": "Wikipedia: “among Friedrich's first oil paintings”",
+      "url": "https://en.wikipedia.org/wiki/Cairn_in_Snow"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q1652361"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: Friedrich was a “German Romantic landscape painter”",
+        "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+      }
+    },
+    {
+      "id": "memento-mori",
+      "source": {
+        "label": "Wikipedia: “a meditation on life and death”",
+        "url": "https://en.wikipedia.org/wiki/Cairn_in_Snow"
+      }
+    },
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: painting by the German Romantic artist Caspar David Friedrich",
+        "url": "https://en.wikipedia.org/wiki/Cairn_in_Snow"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It was probably painted around 1807, making it among Friedrich's first oil paintings.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Cairn in Snow",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cairn_in_Snow",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "With the exception of a few early pieces, such as Landscape with Temple in Ruins (1797), he did not work extensively with oils until his reputation was more established.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Caspar David Friedrich",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Art critics have interpreted the painting as a meditation on life and death, and on the political situation in Germany following the defeats of Prussia by Napoleon's French army at the twin battles of Jena and Auerstedt in 1806.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Cairn in Snow",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cairn_in_Snow",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was one of the first artists to portray winter landscapes in which the land is rendered as stark and dead.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Caspar David Friedrich",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Why, the question is often asked of me / Do you choose as subjects for painting / So often death, perishing and the grave? / In order to one day live eternally / One must often submit oneself to death.",
+        "lead": "Friedrich, in verse, c. 1812:",
+        "source": {
+          "author": "Caspar David Friedrich",
+          "title": "Verse, c. 1812, as quoted in William Vaughan, Caspar David Friedrich (Tate Gallery, 1972)",
+          "publisher": "Wikiquote",
+          "readAt": "https://en.wikiquote.org/wiki/Caspar_David_Friedrich",
+          "accessed": "2026-12-16",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The three trees around the cairn recalls the three wooden crosses on Golgotha at the crucifixion of Jesus, and the stone chamber where Christ's body was entombed.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Cairn in Snow",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cairn_in_Snow",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-16",
+    "by": "claude-routine"
+  }
+}

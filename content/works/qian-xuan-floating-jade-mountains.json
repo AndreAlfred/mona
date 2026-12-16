@@ -1,0 +1,108 @@
+{
+  "id": "qian-xuan-floating-jade-mountains",
+  "artist": "qian-xuan",
+  "title": "Dwelling in the Floating Jade Mountains",
+  "date": "probably before 1276",
+  "year": 1275,
+  "medium": "Handscroll, ink and color on paper",
+  "dimensions": "23.2 × 101.7 cm",
+  "museum": {
+    "name": "Shanghai Museum",
+    "url": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00001015"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/1_Qian_Xiuan._Dwelling_in_the_Floating_Jade_Mountains._%2829%2C6x98%2C7cm%29_Shanghai_Museum.jpg/1280px-1_Qian_Xiuan._Dwelling_in_the_Floating_Jade_Mountains._%2829%2C6x98%2C7cm%29_Shanghai_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 343,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (1 Qian Xiuan. Dwelling in the Floating Jade Mountains. (29,6x98,7cm) Shanghai Museum.jpg)"
+  },
+  "archive": {
+    "wd": "Q123366255"
+  },
+  "phase": {
+    "label": "Late Song, probably before 1276",
+    "source": {
+      "label": "John Hay, after Shou-chien Shih: the scroll “must predate Chia's death in 1276”",
+      "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting"
+    }
+  },
+  "tags": [
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Wikipedia: Qian Xuan was adept at “landscape painting (shan shui)”",
+        "url": "https://en.wikipedia.org/wiki/Qian_Xuan"
+      }
+    },
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "John Hay: “Handscroll, ink and colors on paper”",
+        "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting"
+      }
+    },
+    {
+      "id": "three-perfections",
+      "source": {
+        "label": "Wen C. Fong: Qian Xuan combined “painting with poetry and calligraphy to create a single work”",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Shih has argued convincingly for the fascinating … that this painting was done for the reviled prime minister Chia Ssu-tao … in which case it must predate Chia's death in 1276. This not only places the work very early in Ch'ien's oeuvre but also must affect our judgment of the inscription's role.",
+        "source": {
+          "author": "John Hay",
+          "title": "Poetic Space: Ch'ien Hsüan and the Association of Painting and Poetry, in Words and Images: Chinese Poetry, Calligraphy, and Painting (ed. Alfreda Murck and Wen C. Fong)",
+          "publisher": "The Metropolitan Museum of Art and Princeton University Press (Internet Archive scan)",
+          "year": "1991",
+          "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting",
+          "readAt": "https://archive.org/stream/WordsandImagesChinesePoetryCalligraphyandPainting/WordsandImagesChinesePoetryCalligraphyandPainting_djvu.txt",
+          "accessed": "2026-12-16",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "[The artist's own inscription] comes near the opening of the picture and thus functions more like an introduction than do his inscriptions on Returning Home and Watching Geese.",
+        "source": {
+          "author": "John Hay",
+          "title": "Poetic Space: Ch'ien Hsüan and the Association of Painting and Poetry, in Words and Images: Chinese Poetry, Calligraphy, and Painting (ed. Alfreda Murck and Wen C. Fong)",
+          "publisher": "The Metropolitan Museum of Art and Princeton University Press (Internet Archive scan)",
+          "year": "1991",
+          "url": "https://archive.org/details/WordsandImagesChinesePoetryCalligraphyandPainting",
+          "readAt": "https://archive.org/stream/WordsandImagesChinesePoetryCalligraphyandPainting/WordsandImagesChinesePoetryCalligraphyandPainting_djvu.txt",
+          "accessed": "2026-12-16",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "and quickly won a place for himself in the [literary] circles in Wu-hsing, as well as in the Southern Sung capital, Lin-an. [Qian] was just over forty in 1276, when the capital fell to the Mongols.",
+        "lead": "Before the fall of the Song, Qian Xuan",
+        "source": {
+          "author": "Wen C. Fong",
+          "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+          "publisher": "The Metropolitan Museum of Art and Yale University Press (Internet Archive scan)",
+          "year": "1992",
+          "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+          "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+          "accessed": "2026-12-16",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-16",
+    "by": "claude-routine"
+  }
+}

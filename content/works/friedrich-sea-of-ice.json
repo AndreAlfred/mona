@@ -1,0 +1,153 @@
+{
+  "id": "friedrich-sea-of-ice",
+  "artist": "caspar-david-friedrich",
+  "title": "The Sea of Ice",
+  "date": "1823–24",
+  "year": 1823,
+  "medium": "oil paint on canvas",
+  "dimensions": "96.7 × 126.9 cm",
+  "museum": {
+    "name": "Hamburger Kunsthalle (HK-1051)",
+    "url": "https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-1051"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/1823_Friedrich_Das_Eismeer_anagoria.JPG/1280px-1823_Friedrich_Das_Eismeer_anagoria.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/1823_Friedrich_Das_Eismeer_anagoria.JPG/2560px-1823_Friedrich_Das_Eismeer_anagoria.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 912,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (1823 Friedrich Das Eismeer anagoria.JPG)"
+  },
+  "archive": {
+    "wd": "Q194137"
+  },
+  "phase": {
+    "label": "Later Dresden years, 1820s",
+    "source": {
+      "label": "Wikipedia: “Friedrich's reputation steadily declined over the final fifteen years of his life”",
+      "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q194137"
+      }
+    },
+    {
+      "id": "marine-painting",
+      "source": {
+        "label": "Wikipedia: “an Arctic landscape, with a shipwreck half-buried in the ice”",
+        "url": "https://en.wikipedia.org/wiki/The_Sea_of_Ice"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: Friedrich was a “German Romantic landscape painter”",
+        "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+      }
+    },
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: painting by the German Romantic artist Caspar David Friedrich",
+        "url": "https://en.wikipedia.org/wiki/The_Sea_of_Ice"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Its radical composition and subject matter were unusual for their time and the work was met with incomprehension. It has been retrospectively considered one of Friedrich's masterpieces.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Sea of Ice",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Sea_of_Ice",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painting was still unsold when Friedrich died in 1840.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Sea of Ice",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Sea_of_Ice",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Accounts of expeditions to the North Pole were occasionally published during those years which is probably how Friedrich became familiar with William Edward Parry's 1819–1820 expedition to find the Northwest Passage.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Sea of Ice",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Sea_of_Ice",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The work may have been inspired by Théodore Géricault's The Raft of the Medusa (1818–19). Friedrich's work shares with Géricault's a similar compositional framework and bleak metaphorical outlook in relation to the unforgiving sea.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Sea of Ice",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Sea_of_Ice",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Friedrich has a somber spirit. He has understood completely how to represent in landscape the great struggles of nature.",
+        "lead": "The French sculptor David d'Angers, after seeing the picture in 1834:",
+        "source": {
+          "author": "David d'Angers",
+          "title": "Account of a visit to Dresden, 1834",
+          "publisher": "quoted in Wikipedia",
+          "year": "1834",
+          "readAt": "https://en.wikipedia.org/wiki/The_Sea_of_Ice",
+          "accessed": "2026-12-16",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As a child, Friedrich suffered a traumatic experience which involved his brother, Johann Christoffer, who on 8 December 1787 fell through the ice on a body of water and died.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Sea of Ice",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Sea_of_Ice",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-16",
+    "by": "claude-routine"
+  }
+}

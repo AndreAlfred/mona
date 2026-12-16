@@ -1,0 +1,156 @@
+{
+  "id": "friedrich-woman-window",
+  "artist": "caspar-david-friedrich",
+  "title": "Woman at a Window (Frau am Fenster)",
+  "date": "1822",
+  "year": 1822,
+  "medium": "oil paint on canvas",
+  "dimensions": "44.1 × 37 cm",
+  "museum": {
+    "name": "Alte Nationalgalerie (A I 918)",
+    "url": "https://www.wikidata.org/wiki/Q1451490"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Caspar_David_Friedrich_-_Frau_am_Fenster_-_Google_Art_Project.jpg/1280px-Caspar_David_Friedrich_-_Frau_am_Fenster_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Caspar_David_Friedrich_-_Frau_am_Fenster_-_Google_Art_Project.jpg/2560px-Caspar_David_Friedrich_-_Frau_am_Fenster_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1697,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Caspar David Friedrich - Frau am Fenster - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q1451490"
+  },
+  "phase": {
+    "label": "Marriage and mature years, 1818–1824",
+    "source": {
+      "label": "Wikipedia: Friedrich's marriage in 1818 and the works of this period",
+      "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+    }
+  },
+  "tags": [
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Wikipedia: “The painting depicts an interior with a woman, seen from behind”",
+        "url": "https://en.wikipedia.org/wiki/Woman_at_a_Window"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In this painting, the viewer is invited to look beyond the interior into the external world, as the woman does, experiencing her sense of yearning.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Woman at a Window",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Woman_at_a_Window",
+            "accessed": "2026-12-16",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ruckenfigur",
+      "source": {
+        "label": "Wikipedia: “This painting employs the motif of the Rückenfigur”",
+        "url": "https://en.wikipedia.org/wiki/Woman_at_a_Window"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q1451490"
+      }
+    },
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: painting by the German Romantic artist Caspar David Friedrich",
+        "url": "https://en.wikipedia.org/wiki/Woman_at_a_Window"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He was fond, however, of placing pensive figures in the foregrounds of his works. Usually seen from the back, these figures—mostly men— serve as allegories for Romantic yearning. … After his marriage, equally pensive women—shown in profile or from the back—began to appear in his works, as in this rare interior.",
+        "source": {
+          "author": "Sabine Rewald",
+          "title": "Rooms with a View: The Open Window in the 19th Century",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2011",
+          "url": "https://archive.org/details/rooms-with-a-view-the-open-window-in-the-19th-century-rewald-sabine",
+          "readAt": "https://archive.org/stream/rooms-with-a-view-the-open-window-in-the-19th-century-rewald-sabine/Rooms%20with%20a%20view%20_%20the%20open%20window%20in%20the%2019th%20century%20--%20Rewald%2C%20Sabine_djvu.txt",
+          "accessed": "2026-12-16",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Friedrich’s two views inaugurated the motif of the open window in Romantic painting. In it, the Romantics found a potent symbol for the experience of standing on the threshold between an interior and the outside world.",
+        "lead": "On Friedrich's sepia views from his studio window, c. 1805–6:",
+        "source": {
+          "author": "Sabine Rewald",
+          "title": "Rooms with a View: The Open Window in the 19th Century",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2011",
+          "url": "https://archive.org/details/rooms-with-a-view-the-open-window-in-the-19th-century-rewald-sabine",
+          "readAt": "https://archive.org/stream/rooms-with-a-view-the-open-window-in-the-19th-century-rewald-sabine/Rooms%20with%20a%20view%20_%20the%20open%20window%20in%20the%2019th%20century%20--%20Rewald%2C%20Sabine_djvu.txt",
+          "accessed": "2026-12-16",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This painting employs the motif of the Rückenfigur, or a figure seen from behind, which is commonly associated with Friedrich who notoriously made use of this compositional device in many of his pieces.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Woman at a Window",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Woman_at_a_Window",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The woman in the piece is Friedrich's wife Caroline and the view from the window is from his studio overlooking the Elbe river in Dresden.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Woman at a Window",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Woman_at_a_Window",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Friedrich depicts a woman in silent contemplation, evoking a sense of longing and uncertainty.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Woman at a Window",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Woman_at_a_Window",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-16",
+    "by": "claude-routine"
+  }
+}

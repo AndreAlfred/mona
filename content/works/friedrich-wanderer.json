@@ -1,0 +1,180 @@
+{
+  "id": "friedrich-wanderer",
+  "artist": "caspar-david-friedrich",
+  "title": "Wanderer above the Sea of Fog (Der Wanderer über dem Nebelmeer)",
+  "date": "c. 1817–18",
+  "year": 1818,
+  "medium": "oil paint on canvas",
+  "dimensions": "94.8 × 74.8 cm",
+  "museum": {
+    "name": "Hamburger Kunsthalle (HK-5161)",
+    "url": "https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-5161"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Friedrich%2C_Caspar_David_-_Wanderer_%C3%BCber_dem_Nebelmeer.jpg/1280px-Friedrich%2C_Caspar_David_-_Wanderer_%C3%BCber_dem_Nebelmeer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1529,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Friedrich, Caspar David - Wanderer über dem Nebelmeer.jpg)"
+  },
+  "archive": {
+    "wd": "Q311243"
+  },
+  "phase": {
+    "label": "Marriage and mature years, 1818–1824",
+    "source": {
+      "label": "Wikipedia: Friedrich's marriage in 1818 and the works of this period",
+      "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+    }
+  },
+  "tags": [
+    {
+      "id": "ruckenfigur",
+      "source": {
+        "label": "Wikipedia: “perhaps the most famous Rückenfigur in art”",
+        "url": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Wanderer Above the Sea of Fog is perhaps the most famous Rückenfigur in art due to the subject's prominence. The figure changes the sense and focus of the painting.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Wanderer above the Sea of Fog",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+            "accessed": "2026-12-16",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "It is harder to imagine this landscape without a figure than it is in any other painting.",
+          "source": {
+            "author": "Helmut Börsch-Supan",
+            "title": "on Wanderer above the Sea of Fog",
+            "publisher": "quoted in Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+            "accessed": "2026-12-16",
+            "tier": 2,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q311243"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: Friedrich was a “German Romantic landscape painter”",
+        "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"
+      }
+    },
+    {
+      "id": "romanticism",
+      "source": {
+        "label": "Wikipedia: painting by the German Romantic artist Caspar David Friedrich",
+        "url": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The painting is composed of various elements from the Elbe Sandstone Mountains in Saxony and Bohemia, sketched in the field but in accordance with his usual practice, rearranged by Friedrich himself in the studio for the painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wanderer above the Sea of Fog",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is considered to be one of the masterpieces of the Romantic movement and one of its most representative works.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wanderer above the Sea of Fog",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Werner Hofmann wrote that Wanderer was more open-ended and questioning than typical Romantic works.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wanderer above the Sea of Fog",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The art historian Norbert Wolf, following Koerner and others, has stated that the figure in Wanderer Above the Sea of Fog wears just such an Altdeutsches outfit, a political statement in the era when the painting was created.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wanderer above the Sea of Fog",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+          "accessed": "2026-12-16",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I must stay alone and know that I am alone to contemplate and feel nature in full; I have to surrender myself to what encircles me, I have to merge with my clouds and rocks in order to be what I am.",
+        "lead": "Friedrich to the poet Vasily Zhukovsky, 1821:",
+        "source": {
+          "author": "Caspar David Friedrich",
+          "title": "Remark recorded by Vasily Zhukovsky, 1821, as cited in Andreas Schönle, Authenticity and Fiction in the Russian Literary Journey (2000)",
+          "publisher": "Wikiquote",
+          "readAt": "https://en.wikiquote.org/wiki/Caspar_David_Friedrich",
+          "accessed": "2026-12-16",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "When a region cloaks itself in mist, it appears larger and more sublime, elevating the imagination, and rousing the expectations like a veiled girl.",
+        "lead": "Friedrich on fog:",
+        "source": {
+          "author": "Caspar David Friedrich",
+          "title": "On mist, as quoted on Wikipedia",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+          "accessed": "2026-12-16",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-16",
+    "by": "claude-routine"
+  }
+}
