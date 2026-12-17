@@ -1,0 +1,174 @@
+{
+  "id": "klimt-death-and-life",
+  "artist": "gustav-klimt",
+  "title": "Death and Life",
+  "date": "1910",
+  "year": 1910,
+  "medium": "oil paint on canvas",
+  "dimensions": "1805 × 2005 mm",
+  "museum": {
+    "name": "Leopold Museum (LM 630)",
+    "url": "https://www.leopoldmuseum.org/en/collection/gustav-klimt"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg/1280px-Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg/2560px-Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1044,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Gustav Klimt - Death and Life - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q17001535"
+  },
+  "phase": {
+    "label": "Late work: the break with the “golden style” (1910–15)",
+    "source": {
+      "label": "Guggenheim chronology (1965): “1910 Break with the ‘golden style’”; “The repainted Death and Life received a gold medal”",
+      "url": "https://archive.org/stream/gustavklimtegons00mess/gustavklimtegons00mess_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia: “It depicts an allegorical subject in Art Nouveau style”",
+        "url": "https://en.wikipedia.org/wiki/Death_and_Life"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Themes of the artwork include the expectations preceding physical unions, serenity, aging, closeness of death, and youth.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Death and Life",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Death_and_Life",
+            "accessed": "2026-12-17",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "memento-mori",
+      "source": {
+        "label": "Wikipedia: “The relationship of death and life is one of Klimt's central themes”",
+        "url": "https://en.wikipedia.org/wiki/Death_and_Life"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas painting”",
+        "url": "https://en.wikipedia.org/wiki/Death_and_Life"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Around 1910 he loosened his bond to the ornamental, allegedly because of the liberating influence of a visit to Paris. Whatever the cause, the transformation of Klimt's art was critical and rapid. At this time, he repainted one of the principal works of his \"golden period,\" Death and Life, changing the gold background to blue and replacing precise ornament with looser block-like forms reminiscent of huge cells.",
+        "source": {
+          "author": "Johannes Dobai",
+          "title": "Gustav Klimt (catalogue essay, trans. Avram Kampf and Winifred Mason)",
+          "publisher": "in Gustav Klimt and Egon Schiele, Solomon R. Guggenheim Museum (Internet Archive scan)",
+          "year": "1965",
+          "url": "https://archive.org/details/gustavklimtegons00mess",
+          "readAt": "https://archive.org/stream/gustavklimtegons00mess/gustavklimtegons00mess_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Klimt made changes to the painting in 1915, after the first five exhibitions of the painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Death and Life",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Death_and_Life",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The relationship of death and life is one of Klimt's central themes, central also to his time and to his contemporaries, among them Edvard Munch and Egon Schiele.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Death and Life",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Death_and_Life",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1911 Death and Life received first prize in the world exhibitions in Rome.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Death and Life",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Death_and_Life",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Klimt and Schiele established an autonomous world within Viennese modern painting, shared only with the young Kokoschka. Their world is strongly colored by death",
+        "source": {
+          "author": "Johannes Dobai",
+          "title": "Gustav Klimt (catalogue essay, trans. Avram Kampf and Winifred Mason)",
+          "publisher": "in Gustav Klimt and Egon Schiele, Solomon R. Guggenheim Museum (Internet Archive scan)",
+          "year": "1965",
+          "url": "https://archive.org/details/gustavklimtegons00mess",
+          "readAt": "https://archive.org/stream/gustavklimtegons00mess/gustavklimtegons00mess_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1915 Klimt's mother, Anna, died.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustav Klimt",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "On 11 January 1918, Klimt suffered a stroke that paralysed his right side and required hospitalisation. While hospitalised, he died in Vienna on 6 February from pneumonia brought about by an early case of the Spanish flu, aged 55.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustav Klimt",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gold-leaf",
+  "kind": "material",
+  "name": "Gold leaf",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Gold leaf is gold that has been hammered into thin sheets (usually around 0.1 μm thick) by a process known as goldbeating, for use in gilding.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Gold leaf",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Gold_leaf",
+        "accessed": "2026-12-17",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Klimt exploited metallic color as an anti-illusionistic element; applied with the brush or as foil, it sparkles or absorbs light depending on the spectator's point of view.",
+      "source": {
+        "author": "Johannes Dobai",
+        "title": "Gustav Klimt (catalogue essay, trans. Avram Kampf and Winifred Mason)",
+        "publisher": "in Gustav Klimt and Egon Schiele, Solomon R. Guggenheim Museum (Internet Archive scan)",
+        "year": "1965",
+        "url": "https://archive.org/details/gustavklimtegons00mess",
+        "readAt": "https://archive.org/stream/gustavklimtegons00mess/gustavklimtegons00mess_djvu.txt",
+        "accessed": "2026-12-17",
+        "tier": 2
+      }
+    }
+  ],
+  "archiveTerm": "gold leaf"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "gustav-klimt",
+  "name": "Gustav Klimt",
+  "born": 1862,
+  "died": 1918,
+  "active": "1880s–1918",
+  "nationality": "Austrian",
+  "period": "fin-de-siecle",
+  "movements": [
+    {
+      "id": "vienna-secession",
+      "source": {
+        "label": "Wikipedia: “an Austrian symbolist painter and a founding member of the Vienna Secession movement”",
+        "url": "https://en.wikipedia.org/wiki/Gustav_Klimt"
+      }
+    },
+    {
+      "id": "art-nouveau",
+      "source": {
+        "label": "Wikipedia: “His work helped define the Art Nouveau style in Europe”",
+        "url": "https://en.wikipedia.org/wiki/Gustav_Klimt"
+      }
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: “an Austrian symbolist painter”",
+        "url": "https://en.wikipedia.org/wiki/Gustav_Klimt"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "edvard-munch",
+      "name": "Edvard Munch",
+      "source": {
+        "label": "Johannes Dobai (Guggenheim, 1965): “Klimt shares these formulae with the great painters of ideas, Hodler and Munch”",
+        "url": "https://archive.org/stream/gustavklimtegons00mess/gustavklimtegons00mess_djvu.txt"
+      }
+    },
+    {
+      "id": "max-klinger",
+      "name": "Max Klinger",
+      "source": {
+        "label": "Wikipedia (Beethoven Frieze): shown “alongside a monumental polychrome sculpture by Max Klinger”",
+        "url": "https://en.wikipedia.org/wiki/Beethoven_Frieze"
+      }
+    },
+    {
+      "id": "alphonse-mucha",
+      "name": "Alphonse Mucha",
+      "source": {
+        "label": "Wikipedia (Vienna Secession): early members included “the painters Max Kurzweil and Alphonse Mucha”",
+        "url": "https://en.wikipedia.org/wiki/Vienna_Secession"
+      }
+    }
+  ],
+  "wikidata": "Q34661",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I have never painted a self-portrait. I am less interested in myself as a subject for a painting than I am in other people, above all women.... There is nothing special about me. I am a painter who paints day after day from morning to night.... Whoever wants to know something about me ... ought to look carefully at my pictures.",
+      "lead": "Klimt, who wrote almost nothing about his art:",
+      "source": {
+        "author": "Gustav Klimt",
+        "title": "Commentary on a non-existent self-portrait",
+        "publisher": "quoted in Wikipedia, “Gustav Klimt”",
+        "readAt": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+        "accessed": "2026-12-17",
+        "tier": 1,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Gustav Klimt (14 July 1862 – 6 February 1918) was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Gustav Klimt",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+        "accessed": "2026-12-17",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "As the president of the Viennese Secession, an important modern artists' league at the turn of the century, this painter was once an outstanding figure on the international stage of Art Nouveau.",
+      "source": {
+        "author": "Johannes Dobai",
+        "title": "Gustav Klimt (catalogue essay, trans. Avram Kampf and Winifred Mason)",
+        "publisher": "in Gustav Klimt and Egon Schiele, Solomon R. Guggenheim Museum (Internet Archive scan)",
+        "year": "1965",
+        "url": "https://archive.org/details/gustavklimtegons00mess",
+        "readAt": "https://archive.org/stream/gustavklimtegons00mess/gustavklimtegons00mess_djvu.txt",
+        "accessed": "2026-12-17",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

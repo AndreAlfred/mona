@@ -1,0 +1,124 @@
+{
+  "id": "xu-wei-ink-grapes",
+  "artist": "xu-wei",
+  "title": "Ink Grapes",
+  "date": "undated",
+  "year": 1580,
+  "medium": "Hanging scroll, ink on paper",
+  "dimensions": "165.4 × 64.5 cm",
+  "museum": {
+    "name": "The Palace Museum (新00052537)",
+    "url": "https://minghuaji.dpm.org.cn/paint/detail?id=i64tf10rqz8la0jtzkz7tcp9shmg9vfw"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png/1280px-%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png/2560px-%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E8%91%A1%E8%90%84%E5%9B%BE%E8%BD%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 3042,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (徐渭水墨葡萄图轴.png)"
+  },
+  "archive": {
+    "wd": "Q116459655"
+  },
+  "phase": {
+    "label": "Undated; Xu rarely dated his pictures",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "xieyi",
+      "source": {
+        "label": "Wikipedia (Ming dynasty painting): Xu Wei “developed the \"enjoyable style\" of Chinese painting (Xieyi…) considerably”",
+        "url": "https://en.wikipedia.org/wiki/Ming_dynasty_painting"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Xu Wei … from Shaoxing, Zhejiang Province developed the \"enjoyable style\" of Chinese painting (Xieyi … ) considerably, especially the \"great enjoyable style\" (Daxieyi … ). As an outstanding scholar, his accomplishments are mainly in the field of scholar-artist painting, especially in bird-and-flower painting.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ming dynasty painting",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Ming_dynasty_painting",
+            "accessed": "2026-12-17",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "haboku",
+      "source": {
+        "label": "Wikipedia: “Xu Wei used \"splattered ink\"”",
+        "url": "https://en.wikipedia.org/wiki/Xu_Wei"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Museum record title: 徐渭水墨葡萄图轴 (轴, hanging scroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:徐渭水墨葡萄图轴.png"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "… perhaps Mu-ch'i's unhappy, eccentric heir, Hsu Wei, is the one painter after the tenth century who achieved the highest stature through the painting of flowers alone.",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Peach Blossom Spring: Gardens and Flowers in Chinese Paintings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/PeachBlossomSpringGardensAndFlowersInChinesePainting",
+          "readAt": "https://archive.org/stream/PeachBlossomSpringGardensAndFlowersInChinesePainting/Peach_Blossom_Spring_Gardens_and_Flowers_in_Chinese_Painting_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2,
+          "page": "81"
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "Mona's translation of the poem Xu wrote at upper left: “Half my life adrift, now an old man, I stand alone in my study, whistling into the evening wind. The bright pearls from my brush have nowhere to be sold; idly I toss them among the wild vines.”"
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "On the other hand, Xu Wei broke away from academicism and created freely and independently. His paintings were characterized by a deliberate carelessness and simplification of form, resulting in exceptional credibility and expressiveness in his compositions.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Culture of the Ming dynasty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Culture_of_the_Ming_dynasty",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He drank to excess, managed a precarious living by selling his paintings and calligraphy, and treated most of his fellow townspeople with rudeness and contempt. “People thought he was too strange,” we read in his biography, “and nobody liked him.” He died penniless at the age of seventy-three.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

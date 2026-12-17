@@ -1,0 +1,123 @@
+{
+  "id": "xu-wei-lotus-fifth-month",
+  "artist": "xu-wei",
+  "title": "Lotus in the Fifth Month",
+  "date": "undated",
+  "year": 1580,
+  "medium": "Hanging scroll, ink on paper",
+  "dimensions": "103 × 51 cm",
+  "museum": {
+    "name": "Shanghai Museum",
+    "url": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000930"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%E5%BE%90%E6%B8%AD_%E4%BA%94%E6%9C%88%E8%8E%B2%E8%8A%B1%E5%9B%BE%E8%BD%B4.jpg/1280px-%E5%BE%90%E6%B8%AD_%E4%BA%94%E6%9C%88%E8%8E%B2%E8%8A%B1%E5%9B%BE%E8%BD%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2943,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (徐渭 五月莲花图轴.jpg)"
+  },
+  "archive": {
+    "wd": "Q132599184"
+  },
+  "phase": {
+    "label": "Undated; Xu rarely dated his pictures",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "haboku",
+      "source": {
+        "label": "Wikipedia: “Xu Wei used \"splattered ink\"”",
+        "url": "https://en.wikipedia.org/wiki/Xu_Wei"
+      }
+    },
+    {
+      "id": "xieyi",
+      "source": {
+        "label": "Wikipedia (Ming dynasty painting): Xu Wei “developed the \"enjoyable style\" of Chinese painting (Xieyi…) considerably”",
+        "url": "https://en.wikipedia.org/wiki/Ming_dynasty_painting"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Museum record title: 徐渭 五月莲花图轴 (轴, hanging scroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:徐渭_五月莲花图轴.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Out of ten units in Hsu Wei, nine are uninhibited personality, only one part luck; yet he moved between the two, a sage perhaps, a saint, a demon, or a devil.",
+        "lead": "Quoting Hu Ting's preface of 1617 to Xu's writings:",
+        "source": {
+          "author": "I-cheng Liang and L. Carrington Goodrich",
+          "title": "Hsü Wei",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "609–612",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "The poem, signed Tianchi (Heavenly Pond), pictures fifth-month lotuses crowding the shore and asks: even if the leaves could hide the face of the legendary beauty Xi Shi, could they stop her song from carrying across them?"
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "… we might well pause and try to understand why Chinese critics have preferred the disciplined art of Shen Chou, Wen Cheng-ming and their school to the unrestrained styles of such “wild” masters as [Xu Wei]",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I love the lotus because while growing from mud, it is unstained.",
+        "lead": "The Song Confucian Zhou Dunyi (1017–1073), in lines every educated reader knew:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lotus (symbolism)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lotus_(symbolism)",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In Neo-Confucianism, the lotus is regarded as a symbol of Junzi or noble character, according to the Song dynasty scholar Zhou Dunyi.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nelumbo nucifera",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

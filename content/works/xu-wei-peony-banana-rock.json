@@ -1,0 +1,132 @@
+{
+  "id": "xu-wei-peony-banana-rock",
+  "artist": "xu-wei",
+  "title": "Peony, Banana Plant and Rock",
+  "date": "undated",
+  "year": 1580,
+  "medium": "Hanging scroll, ink on paper",
+  "dimensions": "120.6 × 58.4 cm",
+  "museum": {
+    "name": "Shanghai Museum",
+    "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00004708"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%E5%BE%90%E6%B8%AD_%E8%95%89%E7%9F%B3%E7%89%A1%E4%B8%B9%E5%9B%BE%E8%BD%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2467,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (徐渭 蕉石牡丹图轴.jpg)"
+  },
+  "archive": {
+    "wd": "Q110106426"
+  },
+  "phase": {
+    "label": "Undated; Xu rarely dated his pictures",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia (Ink wash painting): “their ink wash painting is characterized by the incisive and fluent ink and wash”",
+        "url": "https://en.wikipedia.org/wiki/Ink_wash_painting"
+      }
+    },
+    {
+      "id": "xieyi",
+      "source": {
+        "label": "Wikipedia (Ming dynasty painting): Xu Wei “developed the \"enjoyable style\" of Chinese painting (Xieyi…) considerably”",
+        "url": "https://en.wikipedia.org/wiki/Ming_dynasty_painting"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Museum record title: 徐渭 蕉石牡丹图轴 (轴, hanging scroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:徐渭_蕉石牡丹图轴.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Xu Wei … from Shaoxing, Zhejiang Province developed the \"enjoyable style\" of Chinese painting (Xieyi … ) considerably, especially the \"great enjoyable style\" (Daxieyi … ). As an outstanding scholar, his accomplishments are mainly in the field of scholar-artist painting, especially in bird-and-flower painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ming dynasty painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ming_dynasty_painting",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "To the eye of a non-artist, it would seem that he was really the founder of a school of modern Chinese painting, later carried on by Wu Ch’ang-shih … and Ch’i Pai-shih … whose works have become extremely popular.",
+        "source": {
+          "author": "I-cheng Liang and L. Carrington Goodrich",
+          "title": "Hsü Wei",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "609–612",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Such classical artists as Ching-teng [Xu Wei], Hsueh-ko and Ta-ti-tzu dared to make bold strokes in their paintings, for which I admire them tremendously. My one regret is that I was not born three hundred years ago, for then I could have asked to grind ink or hold the paper for those gentleman",
+        "lead": "Qi Baishi (1864–1957), calling Xu by his studio name, Qingteng:",
+        "source": {
+          "author": "Qi Baishi",
+          "title": "Qi Baishi (Wikipedia article, quoting the painter)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Qi_Baishi",
+          "accessed": "2026-12-17",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "On emerging from his long [confinement] (1573)[, Xu] returned to his [profession] of writing and painting.",
+        "source": {
+          "author": "I-cheng Liang and L. Carrington Goodrich",
+          "title": "Hsü Wei",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "609–612",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Xu spent the rest of his life painting, but with little financial success.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Xu Wei",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Xu_Wei",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

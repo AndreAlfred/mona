@@ -1,0 +1,117 @@
+{
+  "id": "xu-wei-ink-peony",
+  "artist": "xu-wei",
+  "title": "Ink Peony",
+  "date": "undated",
+  "year": 1580,
+  "medium": "Hanging scroll, ink on paper",
+  "dimensions": "109.2 × 33 cm",
+  "museum": {
+    "name": "The Palace Museum (新00199409)",
+    "url": "https://www.dpm.org.cn/collection/paint/232123.html"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E7%89%A1%E4%B8%B9%E5%9B%BE%E8%BD%B4.jpg/1280px-%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E7%89%A1%E4%B8%B9%E5%9B%BE%E8%BD%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E7%89%A1%E4%B8%B9%E5%9B%BE%E8%BD%B4.jpg/2560px-%E5%BE%90%E6%B8%AD%E6%B0%B4%E5%A2%A8%E7%89%A1%E4%B8%B9%E5%9B%BE%E8%BD%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 3649,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (徐渭水墨牡丹图轴.jpg)"
+  },
+  "archive": {
+    "wd": "Q116489116"
+  },
+  "phase": {
+    "label": "Undated; Xu rarely dated his pictures",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "haboku",
+      "source": {
+        "label": "Wikipedia: “Xu Wei used \"splattered ink\"”",
+        "url": "https://en.wikipedia.org/wiki/Xu_Wei"
+      }
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Wikipedia (Ming dynasty painting): “especially in bird-and-flower painting”",
+        "url": "https://en.wikipedia.org/wiki/Ming_dynasty_painting"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Museum record title: 徐渭水墨牡丹图轴 (轴, hanging scroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:徐渭水墨牡丹图轴.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Xu Wei used \"splattered ink [that] utilises considerable quantities of ink that are practically poured onto the painting surface\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Xu Wei",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Xu_Wei",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He painted according to the literati tradition, studying the styles of past painters like Shen Zhou and Xu Wei.",
+        "lead": "Of Bada Shanren, born a generation after Xu's death:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Bada Shanren",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Bada_Shanren",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The accounts of Chu Ta’s madness and drunkenness recall the life of [Xu Wei], and there are similarities also in their paintings, which suggest that some part of Chu’s style was taken from the deranged Ming painter.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It is also known as … \"flower of riches and honour\" or … \"king of the flowers\", and is used symbolically in Chinese art.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Peony",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Peony",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}
