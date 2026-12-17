@@ -1,0 +1,100 @@
+{
+  "id": "xu-wei",
+  "name": "Xu Wei",
+  "born": 1521,
+  "died": 1593,
+  "active": "1540s–1593",
+  "nationality": "Chinese",
+  "period": "late-renaissance",
+  "movements": [
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Wikipedia (Ink wash painting): Xu Wei and Chen Chun “are the main painters of the bold and unconstrained style of literati painting”",
+        "url": "https://en.wikipedia.org/wiki/Ink_wash_painting"
+      }
+    },
+    {
+      "id": "xieyi",
+      "source": {
+        "label": "Wikipedia (Ming dynasty painting): Xu Wei “developed the \"enjoyable style\" of Chinese painting (Xieyi…) considerably”",
+        "url": "https://en.wikipedia.org/wiki/Ming_dynasty_painting"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "chen-chun",
+      "name": "Chen Chun",
+      "source": {
+        "label": "Barnhart, Peach Blossom Spring: “Ch'en, like Hsu Wei who followed him, was attracted to the florid, extreme, loose, wet realm”",
+        "url": "https://archive.org/stream/PeachBlossomSpringGardensAndFlowersInChinesePainting/Peach_Blossom_Spring_Gardens_and_Flowers_in_Chinese_Painting_djvu.txt"
+      }
+    },
+    {
+      "id": "bada-shanren",
+      "name": "Bada Shanren",
+      "source": {
+        "label": "Cahill: “some part of Chu’s style was taken from the deranged Ming painter”",
+        "url": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt"
+      }
+    },
+    {
+      "id": "shitao",
+      "name": "Shitao",
+      "source": {
+        "label": "Qi Baishi names “Ching-teng, Hsueh-ko and Ta-ti-tzu” [Xu Wei, Bada Shanren, Shitao] together",
+        "url": "https://en.wikipedia.org/wiki/Qi_Baishi"
+      }
+    }
+  ],
+  "wikidata": "Q890211",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Xu Wei … also known as Qingteng Shanren … was a Chinese painter, playwright, poet, and tea master during the Ming dynasty.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Xu Wei",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Xu_Wei",
+        "accessed": "2026-12-17",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "[Xu Wei] was, like T’ang Yin, a child prodigy, showing outstanding literary ability by the time he was ten. Attaching himself as secretary to an ambitious governor, he rose rapidly to prominence, but fell even more rapidly when the governor was imprisoned for political intrigue. [Xu] feared for his own life, and pretended madness.",
+      "source": {
+        "author": "James Cahill",
+        "title": "Chinese Painting (Treasures of Asia)",
+        "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+        "year": "1960 (1977 printing)",
+        "url": "https://archive.org/details/dli.ministry.27328",
+        "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+        "accessed": "2026-12-17",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "[Xu] appears to have been as prolific in painting as he was in prose and poetry. His subjects included landscapes, figures, flowers, bamboos, and rocks. Examples are known in many museums in China, Japan, and abroad.",
+      "source": {
+        "author": "I-cheng Liang and L. Carrington Goodrich",
+        "title": "Hsü Wei",
+        "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+        "year": "1976",
+        "page": "609–612",
+        "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+        "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+        "accessed": "2026-12-17",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "klimt-pallas-athena",
+  "artist": "gustav-klimt",
+  "title": "Pallas Athena",
+  "date": "1899",
+  "year": 1899,
+  "medium": "oil paint on canvas",
+  "dimensions": "75 × 75 cm",
+  "museum": {
+    "name": "Vienna Museum (100686)",
+    "url": "https://sammlung.wienmuseum.at/en/object/102991/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gustav_Klimt_045.jpg/1280px-Gustav_Klimt_045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1229,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Gustav Klimt 045.jpg)"
+  },
+  "archive": {
+    "wd": "Q6058798"
+  },
+  "phase": {
+    "label": "First Secession years; start of the golden phase, 1898",
+    "source": {
+      "label": "Wikipedia: “often considered to be the earliest piece from Klimt's golden phase and a key symbol of the Vienna Secession”",
+      "url": "https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)"
+    }
+  },
+  "tags": [
+    {
+      "id": "vienna-secession",
+      "source": {
+        "label": "Wikipedia: “a key symbol of the Vienna Secession”",
+        "url": "https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The group's symbol was Pallas Athena, the Greek goddess of just causes, wisdom, and the arts—of whom Klimt painted his radical version in 1898.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Gustav Klimt",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "accessed": "2026-12-17",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gold-leaf",
+      "source": {
+        "label": "Wikipedia: “With its bold use of gold leaf, the painting is often considered as the earliest piece from Klimt's ‘golden phase’”",
+        "url": "https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)"
+      }
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: Klimt “opts for a more stylised approach”; the goddess holds Nuda Veritas, “naked truth”",
+        "url": "https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q6058798"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Pallas Athena exhibits Klimt's shift away from traditional historical painting, as he combines the human body with patterns of scales, spirals and waves. Rather than adhering to a strictly figurative representation, Klimt opts for a more stylised approach. With its bold use of gold leaf, the painting is often considered as the earliest piece from Klimt's 'golden phase', which continued until 1909.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pallas Athena (Klimt)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "a Pallas of today, of her time, of her place, and of her creator",
+        "lead": "The critic Ludwig Hevesi, who championed the Secession:",
+        "source": {
+          "author": "Ludwig Hevesi",
+          "title": "review, quoted in “Pallas Athena (Klimt)”",
+          "publisher": "quoted in Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)",
+          "accessed": "2026-12-17",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Pallas Athena was first exhibited in the second exhibition of the Vienna Secession in November 1898. … Some contemporary audiences were shocked by Athena’s modern portrayal, as reported by the art magazine Kunst und Kunsthandwerk.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pallas Athena (Klimt)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In Pallas Athena, in the goddess' right hand a traditional figure of Nike is replaced by a nude figure embodying Nuda Veritas, or \"naked truth\", holding a mirror. This emphasises Klimt's portrayal of Athena as a symbol of freedom, strength and victory.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pallas Athena (Klimt)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Athena’s breastplate features an archaic-style Medusa head with a protruding tongue, a detail that some interpreters view as ridiculing opponents of the Secession movement.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pallas Athena (Klimt)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

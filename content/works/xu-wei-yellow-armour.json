@@ -1,0 +1,111 @@
+{
+  "id": "xu-wei-yellow-armour",
+  "artist": "xu-wei",
+  "title": "Yellow Armour",
+  "date": "undated",
+  "year": 1580,
+  "medium": "Hanging scroll, ink on paper",
+  "dimensions": "114.6 × 29.7 cm",
+  "museum": {
+    "name": "The Palace Museum (新00146668)",
+    "url": "https://minghuaji.dpm.org.cn/paint/detail?id=32eb08109a5e453d986945094daacc82"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%E5%BE%90%E6%B8%AD%E9%BB%84%E7%94%B2%E5%9B%BE%E8%BD%B4.png/1280px-%E5%BE%90%E6%B8%AD%E9%BB%84%E7%94%B2%E5%9B%BE%E8%BD%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%E5%BE%90%E6%B8%AD%E9%BB%84%E7%94%B2%E5%9B%BE%E8%BD%B4.png/2560px-%E5%BE%90%E6%B8%AD%E9%BB%84%E7%94%B2%E5%9B%BE%E8%BD%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 3677,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (徐渭黄甲图轴.png)"
+  },
+  "archive": {
+    "wd": "Q116459377"
+  },
+  "phase": {
+    "label": "Undated; Xu rarely dated his pictures",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "haboku",
+      "source": {
+        "label": "Wikipedia: “Xu Wei used \"splattered ink\"”",
+        "url": "https://en.wikipedia.org/wiki/Xu_Wei"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Xu Wei used \"splattered ink [that] utilises considerable quantities of ink that are practically poured onto the painting surface\".",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Xu Wei",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Xu_Wei",
+            "accessed": "2026-12-17",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Wikipedia (Ming dynasty painting): “especially in bird-and-flower painting”",
+        "url": "https://en.wikipedia.org/wiki/Ming_dynasty_painting"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Museum record title: 徐渭黄甲图轴 (轴, hanging scroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:徐渭黄甲图轴.png"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "ai",
+        "text": "A crab crouches beneath wet, splashed lotus leaves. The title, huangjia or “yellow armour”, names the crab's shell and puns on the list of top graduates of the imperial examinations; Xu's poem above is usually read as a jab at swaggering men who rose that way."
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "… that long lineage which extends from the drunken ink-splashers of the late T’ang to [Xu Wei] and Chu Ta in the late Ming and Ch’ing dynasties.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira; Macmillan, London (Internet Archive scan)",
+          "year": "1960 (1977 printing)",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "[Xu Wei] achieved the [xiucai degree] in 1540, but, in spite of numerous tries (eight in all), he failed in the higher [examinations].",
+        "source": {
+          "author": "I-cheng Liang and L. Carrington Goodrich",
+          "title": "Hsü Wei",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "609–612",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

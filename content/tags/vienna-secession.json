@@ -1,0 +1,36 @@
+{
+  "id": "vienna-secession",
+  "kind": "movement",
+  "name": "Vienna Secession",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The Vienna Secession (German: Wiener Secession; also known as the Union of Austrian Artists or Vereinigung Bildender Künstler Österreichs) is an art movement, closely related to Art Nouveau, that was formed in 1897 by a group of Austrian painters, graphic artists, sculptors and architects",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Vienna Secession",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Vienna_Secession",
+        "accessed": "2026-12-17",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Our art is not a combat of modern artists against those of the past, but the promotion of the arts against the peddlers who pose as artists and who have a commercial interest in not letting art bloom.",
+      "lead": "The critic Hermann Bahr, in the group's journal:",
+      "source": {
+        "author": "Hermann Bahr",
+        "title": "Ver Sacrum, first issue",
+        "publisher": "quoted in Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Vienna_Secession",
+        "accessed": "2026-12-17",
+        "tier": 3,
+        "license": "CC BY-SA 4.0",
+        "year": "1898"
+      }
+    }
+  ],
+  "archiveTerm": "Vienna Secession"
+}

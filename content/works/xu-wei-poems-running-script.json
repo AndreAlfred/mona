@@ -1,0 +1,97 @@
+{
+  "id": "xu-wei-poems-running-script",
+  "artist": "xu-wei",
+  "title": "Poems in Running Script",
+  "date": "undated",
+  "year": 1580,
+  "medium": "Handscroll, ink on silk",
+  "dimensions": "22.5 × 269 cm",
+  "museum": {
+    "name": "Shanghai Museum",
+    "url": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00004700"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%E5%BE%90%E6%B8%AD_%E8%A1%8C%E4%B9%A6%E8%AF%97%E8%AF%8D%E5%8D%B7_1.jpg/1280px-%E5%BE%90%E6%B8%AD_%E8%A1%8C%E4%B9%A6%E8%AF%97%E8%AF%8D%E5%8D%B7_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%E5%BE%90%E6%B8%AD_%E8%A1%8C%E4%B9%A6%E8%AF%97%E8%AF%8D%E5%8D%B7_1.jpg/2560px-%E5%BE%90%E6%B8%AD_%E8%A1%8C%E4%B9%A6%E8%AF%97%E8%AF%8D%E5%8D%B7_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 199,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (徐渭 行书诗词卷 1.jpg)"
+  },
+  "archive": {
+    "wd": "Q132604296"
+  },
+  "phase": {
+    "label": "Undated; Xu rarely dated his pictures",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "calligraphy",
+      "source": {
+        "label": "Wikipedia: “Xu cared most about calligraphy and then poetry”",
+        "url": "https://en.wikipedia.org/wiki/Xu_Wei"
+      }
+    },
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "Museum record title: 明 徐渭 行书诗卷 (卷, handscroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:徐渭_行书诗词卷_1.jpg"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Xu cared most about calligraphy and then poetry.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Xu Wei",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Xu_Wei",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Xu Wei was known for his \"flower and bird\" paintings and also wrote calligraphy in the \"crazy conceptual script\", which had a style similar to abstract painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Culture of the Ming dynasty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Culture_of_the_Ming_dynasty",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "About 1557 his name came to the attention of Hu Tsung-hsien … then commander-in-chief of the armies defending the southeastern provinces, who asked him to join his staff. [Xu] accepted with some hesitation, and in the end became his secretary. His reports to the court, written in the name of Hu, are said to have delighted the emperor.",
+        "source": {
+          "author": "I-cheng Liang and L. Carrington Goodrich",
+          "title": "Hsü Wei",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "609–612",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

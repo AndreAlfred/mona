@@ -1,0 +1,118 @@
+{
+  "id": "xu-wei-sixteen-flowers",
+  "artist": "xu-wei",
+  "title": "Sixteen Flowers",
+  "date": "16th century",
+  "year": 1575,
+  "medium": "Hanging scroll, ink on paper",
+  "dimensions": "3329.94 × 991.87 mm",
+  "museum": {
+    "name": "Philadelphia Museum of Art (1968-29-1)",
+    "url": "https://www.wikidata.org/wiki/Q18689529"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Xu_Wei%2C_Chinese_-_Sixteen_Flowers_-_Google_Art_Project.jpg/1280px-Xu_Wei%2C_Chinese_-_Sixteen_Flowers_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 3846,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xu Wei, Chinese - Sixteen Flowers - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q18689529"
+  },
+  "phase": {
+    "label": "Undated; Xu rarely dated his pictures",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Wikipedia (Ming dynasty painting): “especially in bird-and-flower painting”",
+        "url": "https://en.wikipedia.org/wiki/Ming_dynasty_painting"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikidata record: made of ink and paper",
+        "url": "https://www.wikidata.org/wiki/Q18689529"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "ai": true
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "A gift for you should not be vulgar, I paint for you bamboo in the wind. Just listen to the topmost branches, Is it the wind or someone weeping?",
+        "lead": "Xu Wei, inscribing a painting of bamboo for a friend:",
+        "source": {
+          "author": "Xu Wei",
+          "title": "Inscribed on a Painting of Windy Bamboo, to Be Presented to Tzu-kan (tr. Chiang Yee)",
+          "publisher": "quoted in Richard M. Barnhart, Peach Blossom Spring, The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "16th century",
+          "url": "https://archive.org/details/PeachBlossomSpringGardensAndFlowersInChinesePainting",
+          "readAt": "https://archive.org/stream/PeachBlossomSpringGardensAndFlowersInChinesePainting/Peach_Blossom_Spring_Gardens_and_Flowers_in_Chinese_Painting_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 1,
+          "license": "Public domain (poem)"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His [investment] of energy and emotion in his art is suggested by one of his poems on the painting of bamboo",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Peach Blossom Spring: Gardens and Flowers in Chinese Paintings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/PeachBlossomSpringGardensAndFlowersInChinesePainting",
+          "readAt": "https://archive.org/stream/PeachBlossomSpringGardensAndFlowersInChinesePainting/Peach_Blossom_Spring_Gardens_and_Flowers_in_Chinese_Painting_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2,
+          "page": "81"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Compositions of this extravagant type had often been painted by the Che school masters, and Ch'en, like Hsu Wei who followed him, was attracted to the florid, extreme, loose, wet realm of artistic expression.",
+        "lead": "Richard Barnhart, on Xu's forerunner Chen Chun (Ch'en Shun) and his garden-flower album:",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Peach Blossom Spring: Gardens and Flowers in Chinese Paintings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/PeachBlossomSpringGardensAndFlowersInChinesePainting",
+          "readAt": "https://archive.org/stream/PeachBlossomSpringGardensAndFlowersInChinesePainting/Peach_Blossom_Spring_Gardens_and_Flowers_in_Chinese_Painting_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It is one of the \"Flowers of the Four Seasons\", which consist of the orchid (spring), the lotus (summer), the chrysanthemum (autumn) and the plum blossom (winter). These groupings are seen repeatedly in the Chinese aesthetic of art, painting, literature, and garden design.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Plum blossom",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Plum_blossom",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

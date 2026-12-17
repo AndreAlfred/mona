@@ -1,0 +1,155 @@
+{
+  "id": "klimt-emilie-floge",
+  "artist": "gustav-klimt",
+  "title": "Portrait of Emilie Flöge",
+  "date": "1902",
+  "year": 1902,
+  "medium": "oil paint on canvas",
+  "dimensions": "181 × 84 cm",
+  "museum": {
+    "name": "Vienna Museum",
+    "url": "https://www.wikidata.org/wiki/Q102320121"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Klimt_-_Portr%C3%A4t_Emilie_Fl%C3%B6ge_-_1902.jpeg/1280px-Klimt_-_Portr%C3%A4t_Emilie_Fl%C3%B6ge_-_1902.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2732,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Klimt - Porträt Emilie Flöge - 1902.jpeg)"
+  },
+  "archive": {
+    "wd": "Q102320121"
+  },
+  "phase": {
+    "label": "Secession years; the turn to decoration (1902)",
+    "source": {
+      "label": "Wikipedia: the portrait “provides evidence of a significant shift in Klimt's work”",
+      "url": "https://en.wikipedia.org/wiki/Portrait_of_Emilie_Fl%C3%B6ge"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “The life-size portrait depicts Klimt's close friend and companion Emilie Louise Flöge”",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Emilie_Fl%C3%B6ge"
+      }
+    },
+    {
+      "id": "japonisme",
+      "source": {
+        "label": "Wikipedia: Whitford notes “the influence of Japanese woodblock prints”",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Emilie_Fl%C3%B6ge"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Art historian Frank Whitford noted these motifs recall Japanese signature seals, and that the painting as a whole shows the influence of Japanese woodblock prints of women wearing richly patterned kimonos.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Portrait of Emilie Flöge",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Emilie_Fl%C3%B6ge",
+            "accessed": "2026-12-17",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gold-leaf",
+      "source": {
+        "label": "Wikipedia: “Klimt applied individual decorative pieces in genuine silver and gold leaf”",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Emilie_Fl%C3%B6ge"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q102320121"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Whitford notes that Portrait of Emilie Flöge provides evidence of a significant shift in Klimt's work \"towards a highly individual, intricately decorated style\". As Klimt was close to the sitter and the portrait was not a commission, he was free to abandon the conventions of his earlier work that he still observed in more formal portraits.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Emilie Flöge",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Emilie_Fl%C3%B6ge",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Around the head, there is a green-blue wreath of blossoms with all the colour mysticism of Byzantine backgrounds.",
+        "lead": "The critic Berta Zuckerkandl:",
+        "source": {
+          "author": "Berta Zuckerkandl",
+          "title": "review, quoted in “Portrait of Emilie Flöge”",
+          "publisher": "quoted in Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Emilie_Fl%C3%B6ge",
+          "accessed": "2026-12-17",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The dress is a typical example of ‘reform dress' (Reformkleid): artistic, free-flowing clothing that offered a radical alternative to corsets and conventional women's fashion of the period.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Emilie Flöge",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Emilie_Fl%C3%B6ge",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Klimt spent twenty summers there in the company of Emilie Flöge, whom he never married, as Tietze explains, out of his fear of turning happiness into routine.",
+        "lead": "Johannes Dobai, on the summers at the Attersee:",
+        "source": {
+          "author": "Johannes Dobai",
+          "title": "Gustav Klimt (catalogue essay, trans. Avram Kampf and Winifred Mason)",
+          "publisher": "in Gustav Klimt and Egon Schiele, Solomon R. Guggenheim Museum (Internet Archive scan)",
+          "year": "1965",
+          "url": "https://archive.org/details/gustavklimtegons00mess",
+          "readAt": "https://archive.org/stream/gustavklimtegons00mess/gustavklimtegons00mess_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Neither Flöge nor Klimt were fully satisfied with the painting. Klimt felt he had failed to capture Flöge's charm, and her family likewise disliked the work, declining to hang it.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Portrait of Emilie Flöge",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Portrait_of_Emilie_Fl%C3%B6ge",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

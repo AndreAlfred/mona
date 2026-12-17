@@ -1,0 +1,179 @@
+{
+  "id": "klimt-burgtheater",
+  "artist": "gustav-klimt",
+  "title": "Auditorium of the old Burgtheater (Zuschauerraum im Alten Burgtheater in Wien)",
+  "date": "1888",
+  "year": 1888,
+  "medium": "gouache paint on paper",
+  "dimensions": "91.2 × 103 cm",
+  "museum": {
+    "name": "Vienna Museum (31813/1)",
+    "url": "https://sammlung.wienmuseum.at/en/object/61382"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Klimt_-_Burgtheater_Auditorium.jpg/1280px-Klimt_-_Burgtheater_Auditorium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Klimt_-_Burgtheater_Auditorium.jpg/2560px-Klimt_-_Burgtheater_Auditorium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1064,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Klimt - Burgtheater Auditorium.jpg)"
+  },
+  "archive": {
+    "wd": "Q107534436"
+  },
+  "phase": {
+    "label": "Künstlercompagnie years: theatre and Ringstrasse commissions, 1880s",
+    "source": {
+      "label": "Wikipedia: Klimt, his brother Ernst and Matsch “had formed a team called the Künstlercompagnie” and painted murals for the Burgtheater",
+      "url": "https://en.wikipedia.org/wiki/Gustav_Klimt"
+    }
+  },
+  "tags": [
+    {
+      "id": "opaque-watercolour",
+      "source": {
+        "label": "Wikidata record: gouache paint on paper",
+        "url": "https://www.wikidata.org/wiki/Q107534436"
+      }
+    },
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Wikipedia: “The work depicts the interior of the old Burgtheater as seen from the stage”",
+        "url": "https://en.wikipedia.org/wiki/Auditorium_of_the_Old_Burgtheater"
+      }
+    },
+    {
+      "id": "academic-art",
+      "source": {
+        "label": "Wikipedia: the composition “reflects Klimt's early academic style and the influence of Hans Makart”",
+        "url": "https://en.wikipedia.org/wiki/Auditorium_of_the_Old_Burgtheater"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Klimt received a basic education at an ordinary Bürgerschule, where his drawing ability was recognised as remarkable. … Klimt revered Vienna's foremost history painter of the time, Hans Makart, and aspired to replicate his success. Klimt readily accepted the principles of conservative training; his early work may be classified as academic.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Gustav Klimt",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "accessed": "2026-12-17",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “The painting includes almost 200 miniature portraits of audience members”",
+        "url": "https://en.wikipedia.org/wiki/Auditorium_of_the_Old_Burgtheater"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In Auditorium of the Old Burgtheater, Klimt depicts the auditorium viewed from the stage, whereas Matsch chose to render the stage from the auditorium. The composition shows a full view of the auditorium, and according to The Art Story, reflects Klimt's early academic style and the influence of Hans Makart.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Auditorium of the Old Burgtheater",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Auditorium_of_the_Old_Burgtheater",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Jane Rogoyska writes that despite the near photographic realism of the audience, the painting's overall effect is \"curiously stilted and artificial as if it were an elaborate collage\" and \"far removed from the exciting and innovative styles that Klimt would develop a decade later\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Auditorium of the Old Burgtheater",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Auditorium_of_the_Old_Burgtheater",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The painting includes almost 200 miniature portraits of audience members, of whom 133 can be identified as prominent members of Viennese society. Among them are composers Johannes Brahms and Karl Goldmark; the Emperor's mistress and actor Katharina Schratt; Klimt's brother Ernst … physician Theodor Billroth … and many of Klimt's later patrons, such as Serena Lederer.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Auditorium of the Old Burgtheater",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Auditorium_of_the_Old_Burgtheater",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "During its first official exhibition at the nineteenth annual exhibition of the Vienna Künstlerhaus in March 1890, around 60,000 onlookers viewed the work. Following the exhibition, on 25 April, Klimt was awarded the Emperor's Prize (Kaiserpreis) of 400 ducats",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Auditorium of the Old Burgtheater",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Auditorium_of_the_Old_Burgtheater",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "That same year, Klimt and Franz von Matsch were each commissioned by the City of Vienna to paint the interior of the auditorium before its demolition, to create a record of the building's existence.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Auditorium of the Old Burgtheater",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Auditorium_of_the_Old_Burgtheater",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Klimt's father often struggled to find work, and Klimt lived in poverty while growing up. Between 1862 and 1884, the family had no fewer than five different addresses, forced to move in search of cheaper accommodation.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustav Klimt",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His painting Audience at the Old Burgtheater helped him obtain recognition among Vienna's high society, and he received public acclaim.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustav Klimt",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

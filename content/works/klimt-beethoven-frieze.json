@@ -1,0 +1,161 @@
+{
+  "id": "klimt-beethoven-frieze",
+  "artist": "gustav-klimt",
+  "title": "Beethoven Frieze",
+  "date": "1901",
+  "year": 1901,
+  "medium": "casein paint, chalk, paint, graphite",
+  "dimensions": "215 × 3414 cm",
+  "museum": {
+    "name": "Belvedere (on view in the Secession Building, Vienna)",
+    "url": "https://www.wikidata.org/wiki/Q684689"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Gustav_Klimt_-_Beethovenfries%2C_%22Die_Sehnsucht_nach_dem_Gl%C3%BCck%22_%28nach_Richard_Wagners_Interpretation_der_IX._Sinfonie_von_Ludwig_van_Beethoven%29_-_5987_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Gustav_Klimt_-_Beethovenfries%2C_%22Die_Sehnsucht_nach_dem_Gl%C3%BCck%22_%28nach_Richard_Wagners_Interpretation_der_IX._Sinfonie_von_Ludwig_van_Beethoven%29_-_5987_-_%C3%96sterreichische_Galerie_Belvedere.jpg/2560px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 852,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Gustav Klimt - Beethovenfries, \"Die Sehnsucht nach dem Glück\" (nach Richard Wagners Interpretation der IX. Sinfonie von Ludwig van Beethoven) - 5987 - Österreichische Galerie Belvedere.jpg)"
+  },
+  "archive": {
+    "wd": "Q684689"
+  },
+  "phase": {
+    "label": "Secession years; the golden phase (1902)",
+    "source": {
+      "label": "Wikipedia: “In 1902, Klimt finished the Beethoven Frieze for the Fourteenth Vienna Secessionist Exhibition”",
+      "url": "https://en.wikipedia.org/wiki/Gustav_Klimt"
+    }
+  },
+  "tags": [
+    {
+      "id": "vienna-secession",
+      "source": {
+        "label": "Wikipedia: painted “for the Fourteenth Vienna Secession exhibition”",
+        "url": "https://en.wikipedia.org/wiki/Beethoven_Frieze"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The 14th Secession exhibition in 1902, designed by Josef Hoffmann and dedicated to Ludwig van Beethoven, was especially famous. A statue of Beethoven by Max Klinger stood at the centre, with Klimt's Beethoven Frieze mounted around it.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Vienna Secession",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Vienna_Secession",
+            "accessed": "2026-12-17",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia: “The symbolism of the frieze was laid out in great detail to the original public through a published exhibition brochure”",
+        "url": "https://en.wikipedia.org/wiki/Beethoven_Frieze"
+      }
+    },
+    {
+      "id": "gold-leaf",
+      "source": {
+        "label": "Wikipedia: “incorporating Klimt's characteristic use of gold leaf”",
+        "url": "https://en.wikipedia.org/wiki/Beethoven_Frieze"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The frieze combined Ancient Greek, Byzantine, early medieval, and Japanese art styles, while incorporating Klimt's characteristic use of gold leaf. Its left side begins with genii floating toward a knight, driving him to champion the driving force: happiness.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Beethoven Frieze",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Beethoven_Frieze",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1902, Klimt finished the Beethoven Frieze for the Fourteenth Vienna Secessionist Exhibition, which was intended to be a celebration of the composer and featured the monumental polychrome sculpture Beethoven by Max Klinger. Intended solely for the exhibition, the frieze was painted directly on the walls with light materials.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gustav Klimt",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "the yearning for happiness is assuaged in poetry. The arts lead us to the ideal realm in which we all can find pure joy, pure happiness, pure love.",
+        "lead": "The 1902 exhibition brochure, explaining the right wall:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Beethoven Frieze",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Beethoven_Frieze",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is inspired by the composer Richard Wagner's interpretation of Beethoven's Ninth symphony.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Beethoven Frieze",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Beethoven_Frieze",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I've had enough of censorship ... I reject all state support, I don't want any of it.",
+        "lead": "Klimt, as the scandal over his University paintings ran alongside this work:",
+        "source": {
+          "author": "Gustav Klimt",
+          "title": "remark on the University paintings, quoted in “Klimt University of Vienna Ceiling Paintings”",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Faculty_Paintings",
+          "accessed": "2026-12-17",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "During the 1938 German annexation of Austria, the widowed Serena Lederer was forced to abandon her art collection as she fled to Hungary to avoid Nazi persecution for her Jewish origin.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Beethoven Frieze",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Beethoven_Frieze",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}

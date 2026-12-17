@@ -1,0 +1,125 @@
+{
+  "id": "xu-wei-plum-blossom-banana-leaf",
+  "artist": "xu-wei",
+  "title": "Plum Blossom and Banana Leaf",
+  "date": "undated",
+  "year": 1580,
+  "medium": "Hanging scroll, ink on paper",
+  "museum": {
+    "name": "The Palace Museum (故00005416)",
+    "url": "https://minghuaji.dpm.org.cn/paint/detail?id=cb4646c6ee0942ea9b59332013436644"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%E5%BE%90%E6%B8%AD%E6%A2%85%E8%8A%B1%E8%95%89%E5%8F%B6%E5%9B%BE%E8%BD%B4.png/1280px-%E5%BE%90%E6%B8%AD%E6%A2%85%E8%8A%B1%E8%95%89%E5%8F%B6%E5%9B%BE%E8%BD%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%E5%BE%90%E6%B8%AD%E6%A2%85%E8%8A%B1%E8%95%89%E5%8F%B6%E5%9B%BE%E8%BD%B4.png/2560px-%E5%BE%90%E6%B8%AD%E6%A2%85%E8%8A%B1%E8%95%89%E5%8F%B6%E5%9B%BE%E8%BD%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 4348,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (徐渭梅花蕉叶图轴.png)"
+  },
+  "archive": {
+    "wd": "Q116459234"
+  },
+  "phase": {
+    "label": "Undated; Xu rarely dated his pictures",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia (Ink wash painting): “their ink wash painting is characterized by the incisive and fluent ink and wash”",
+        "url": "https://en.wikipedia.org/wiki/Ink_wash_painting"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Xu Wei (1521–1593) and Chen Chun (1483–1544) are the main painters of the bold and unconstrained style of literati painting, and their ink wash painting is characterized by the incisive and fluent ink and wash.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ink wash painting",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Ink_wash_painting",
+            "accessed": "2026-12-17",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Wikipedia (Ink wash painting): Xu Wei among “the main painters of the bold and unconstrained style of literati painting”",
+        "url": "https://en.wikipedia.org/wiki/Ink_wash_painting"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Museum record title: 徐渭梅花蕉叶图轴 (轴, hanging scroll)",
+        "url": "https://commons.wikimedia.org/wiki/File:徐渭梅花蕉叶图轴.png"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He bursts out; his words are replete with feverish impetus. Even rational aesthetic theories are handled by him in a totally irrational way. His paintings are turbulence itself.",
+        "lead": "Quoting the scholar Tseng Yu-ho Ecke:",
+        "source": {
+          "author": "I-cheng Liang and L. Carrington Goodrich",
+          "title": "Hsü Wei",
+          "publisher": "in L. Carrington Goodrich and Chaoying Fang (eds.), Dictionary of Ming Biography, 1368–1644, Columbia University Press (Internet Archive scan)",
+          "year": "1976",
+          "page": "609–612",
+          "url": "https://archive.org/details/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976",
+          "readAt": "https://archive.org/stream/dictionary-of-ming-biography-1368-1644.-vol.l-ii-1976/Dictionary%20of%20Ming%20Biography%201368-1644.%20vol.l-II%201976_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "The inscription reads “Banana with plum blossom: this is a Wang Wei painting” — a nod to the Tang poet-painter Wang Wei, famous for painting a banana plant in snow. Banana leaves and winter plum never meet in nature; here they share one scroll."
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It also records the unconventional splashed-ink style of Hsu Wei, tracing it back to such late Sung Buddhist painters as Liang K'ai and Mu-ch'i.",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Peach Blossom Spring: Gardens and Flowers in Chinese Paintings",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/PeachBlossomSpringGardensAndFlowersInChinesePainting",
+          "readAt": "https://archive.org/stream/PeachBlossomSpringGardensAndFlowersInChinesePainting/Peach_Blossom_Spring_Gardens_and_Flowers_in_Chinese_Painting_djvu.txt",
+          "accessed": "2026-12-17",
+          "tier": 2,
+          "page": "81"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The plum blossom is seen as a symbol of winter and a harbinger of spring. The blossoms are so beloved because they are viewed as blooming most vibrantly amidst the winter snow",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Plum blossom",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Plum_blossom",
+          "accessed": "2026-12-17",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-17",
+    "by": "claude-routine"
+  }
+}
