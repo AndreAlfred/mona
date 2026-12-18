@@ -1,0 +1,109 @@
+{
+  "id": "isoda-koryusai",
+  "name": "Isoda Koryūsai",
+  "born": 1735,
+  "died": 1790,
+  "active": "1769–1790",
+  "nationality": "Japanese",
+  "period": "eighteenth-century",
+  "movements": [
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese ukiyo-e print designer and painter active from 1769 to 1790”",
+        "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "suzuki-harunobu",
+      "name": "Suzuki Harunobu",
+      "source": {
+        "label": "Gookin: “The most important pupil of Harunobu”",
+        "url": "https://www.gutenberg.org/ebooks/42811"
+      }
+    },
+    {
+      "id": "torii-kiyonaga",
+      "name": "Torii Kiyonaga",
+      "source": {
+        "label": "Wikipedia: his Hinagata series “included eleven designs contributed by Torii Kiyonaga”",
+        "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+      }
+    },
+    {
+      "id": "kitao-shigemasa",
+      "name": "Kitao Shigemasa",
+      "source": {
+        "label": "Wikipedia (Ukiyo-e): “Sometime-collaborators Koryūsai … and Kitao Shigemasa”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    },
+    {
+      "id": "nishimura-shigenaga",
+      "name": "Nishimura Shigenaga",
+      "source": {
+        "label": "Morrison: “For a little while he was a pupil of Shigenaga”",
+        "url": "https://archive.org/details/paintersjapan2morr"
+      }
+    }
+  ],
+  "wikidata": "Q3155497",
+  "archive": {
+    "aic": 35327,
+    "cma": [
+      23427
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "The most important pupil of Harunobu, whose style he followed closely in his early works. Later he developed a manner of his own. As a designer of pillar prints and of prints of birds, he was especially successful. He was a samurai and associated with samurai of the superior class.",
+      "source": {
+        "author": "Frederick W. Gookin",
+        "title": "Japanese Colour-Prints and Their Designers",
+        "publisher": "Japan Society of New York (Project Gutenberg edition)",
+        "year": "1913",
+        "url": "https://www.gutenberg.org/ebooks/42811",
+        "readAt": "https://www.gutenberg.org/cache/epub/42811/pg42811.txt",
+        "accessed": "2026-12-18",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "If Koriusai were not overshadowed by two giants, Harunobu and Kiyonaga, at either end of his career, his reputation might be that of Ukioye's most beautiful designer.",
+      "lead": "Fenollosa, who spelled the name “Koriusai”:",
+      "source": {
+        "author": "Ernest F. Fenollosa",
+        "title": "The Masters of Ukioye",
+        "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+        "year": "1896",
+        "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+        "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+        "accessed": "2026-12-18",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Koryūsai created a total of 2,500 known designs, or an average of four a week. According to art historian Allen Hockley, \"Koryūsai may ... have been the most productive artist of the eighteenth century\".",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Koryūsai",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Kory%C5%ABsai",
+        "accessed": "2026-12-18",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

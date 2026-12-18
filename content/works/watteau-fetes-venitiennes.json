@@ -1,0 +1,149 @@
+{
+  "id": "watteau-fetes-venitiennes",
+  "artist": "jean-antoine-watteau",
+  "title": "Fêtes Vénitiennes",
+  "date": "1719",
+  "year": 1719,
+  "medium": "oil paint on canvas",
+  "dimensions": "56 × 46 cm",
+  "museum": {
+    "name": "National Galleries Scotland (NG 439)",
+    "url": "https://www.wikidata.org/wiki/Q5861788"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Jean-Antoine_Watteau_-_F%C3%AAtes_Venitiennes_-_Google_Art_Project.jpg/1280px-Jean-Antoine_Watteau_-_F%C3%AAtes_Venitiennes_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Jean-Antoine_Watteau_-_F%C3%AAtes_Venitiennes_-_Google_Art_Project.jpg/2560px-Jean-Antoine_Watteau_-_F%C3%AAtes_Venitiennes_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1483,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Jean-Antoine Watteau - Fêtes Venitiennes - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q5861788"
+  },
+  "phase": {
+    "label": "Late fêtes galantes, c. 1718–1719",
+    "source": {
+      "label": "Wikipedia: “Fêtes Vénitiennes, c. 1718–1719, National Galleries of Scotland”",
+      "url": "https://en.wikipedia.org/wiki/Antoine_Watteau"
+    }
+  },
+  "tags": [
+    {
+      "id": "fete-galante",
+      "source": {
+        "label": "Wikipedia: “It belongs to the fêtes galantes genre created by Watteau”",
+        "url": "https://en.wikipedia.org/wiki/F%C3%AAtes_V%C3%A9nitiennes"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Fête galante paintings are an important part of the Rococo period of art, which saw the focus of European arts move away from the hierarchical, standardized grandeur of the church and royal court and toward an appreciation for intimacy and personal pleasures.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Fête galante",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/F%C3%AAte_galante",
+            "accessed": "2026-12-18",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q5861788"
+      }
+    },
+    {
+      "id": "commedia-dell-arte",
+      "source": {
+        "label": "Wikipedia: Venetian styles of dress “inspired by the commedia dell'arte”",
+        "url": "https://en.wikipedia.org/wiki/F%C3%AAtes_V%C3%A9nitiennes"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Watteau treats various materials in a similar way, both taffeta and water, people and statues, foliage and curls, thus succeeding in giving unity to the painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Fêtes Vénitiennes",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%AAtes_V%C3%A9nitiennes",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "is a Watteau of very fine quality, clear and brilliant in colour, and well preserved.",
+        "lead": "Phillips: the Edinburgh picture",
+        "source": {
+          "author": "Claude Phillips",
+          "title": "Antoine Watteau",
+          "publisher": "Seeley and Co., London (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/antoinewatteau00phil",
+          "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It takes its title from a 1732 engraving of the work by Laurent Cars and is derived from the Venetian styles of dress and dancing shown in the work, the former inspired by the commedia dell'arte.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Fêtes Vénitiennes",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%AAtes_V%C3%A9nitiennes",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The dancer in the black hat facing her has been identified as Nicolas Vleughels, Flemish painter, friend to Watteau, who rose to the rank of director of the Academy of Rome (1725–36).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Fêtes Vénitiennes",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%AAtes_V%C3%A9nitiennes",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painter himself represented himself seated, as a musician holding a kind of bagpipe, also called a musette.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Fêtes Vénitiennes",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/F%C3%AAtes_V%C3%A9nitiennes",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

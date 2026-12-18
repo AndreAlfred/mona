@@ -1,0 +1,138 @@
+{
+  "id": "koryusai-kichijuro",
+  "artist": "isoda-koryusai",
+  "title": "The Courtesan Kichijuro of Kage Manjiya with Two Kamuro (from the series Models for Fashions: New Designs as Fresh as Young Leaves)",
+  "date": "late 1770s",
+  "year": 1775,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 37.2 x 25.8 cm (14 5/8 x 10 3/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1940.1009"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1940.1009/1940.1009_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1940.1009/1940.1009_print.jpg",
+    "width": 622,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of James Parmelee"
+  },
+  "archive": {
+    "cma": 118807
+  },
+  "phase": {
+    "label": "Models for Fashion series, 1776–1781",
+    "source": {
+      "label": "Wikipedia: Hinagata wakana no hatsumoyō, 1776–1781, ran for 140 prints",
+      "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Wikipedia (Ukiyo-e): Koryūsai and Shigemasa were “prominent depicters of women”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (color woodblock print)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/118807"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Koryūsai, ukiyo-e print designer and painter",
+        "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is one of the earliest in a long series of portraits of noted Yoshiwara belles, which Koriusai now began to issue month by month",
+        "lead": "Fenollosa, on an early sheet of the series:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In a series of large sheets called \"Designs of Spring Greenery,\" each picture representing an Oiran and her two or more young attendants, some of the prints are disfigured by the heaviness of the faces; but others, from which this exaggeration is absent, are of almost unparalleled splendour in colour",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "If Koryusai's set of fashion-plates, for such they virtually were, was a bid for leadership by Koryusai, it was soon answered.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His series Hinagata wakana no hatsumoyō, published in ōban format by Nishimura Yohachi (Eijudō), included eleven designs contributed by Torii Kiyonaga.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Koryūsai",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kory%C5%ABsai",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Yoshiwara was home to some 1,750 women in the 18th century, with records of some 3,000 women from all over Japan at one time. Many were typically indentured to their brothel; if indentured by their parents, a larger advance payment would often be received.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Yoshiwara",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Yoshiwara",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

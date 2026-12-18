@@ -1,0 +1,114 @@
+{
+  "id": "watteau-savoyard-with-a-marmot",
+  "artist": "jean-antoine-watteau",
+  "title": "Savoyard with a Marmot",
+  "date": "1716",
+  "year": 1716,
+  "medium": "oil paint on canvas",
+  "dimensions": "40.5 × 32.5 cm",
+  "museum": {
+    "name": "Hermitage Museum (ГЭ-1148)",
+    "url": "https://www.wikidata.org/wiki/Q21729764"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Antoine_Watteau%2C_Le_Savoyard_et_la_marmotte_%281716%29.jpg/1280px-Antoine_Watteau%2C_Le_Savoyard_et_la_marmotte_%281716%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Antoine_Watteau%2C_Le_Savoyard_et_la_marmotte_%281716%29.jpg/2560px-Antoine_Watteau%2C_Le_Savoyard_et_la_marmotte_%281716%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1485,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Antoine Watteau, Le Savoyard et la marmotte (1716).jpg)"
+  },
+  "archive": {
+    "wd": "Q21729764"
+  },
+  "phase": {
+    "label": "Street types, 1715–1716",
+    "source": {
+      "label": "Wikipedia: drawn in 1715, “before expanding the depth of the depiction with this work”",
+      "url": "https://en.wikipedia.org/wiki/Savoyard_with_a_Marmot"
+    }
+  },
+  "tags": [
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: “It depicts an itinerant musician/raconteur from Savoy”",
+        "url": "https://en.wikipedia.org/wiki/Savoyard_with_a_Marmot"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Savoyards were known to utilize the animals at traveling shows and local fairs, having trained them to \"tell fortunes\" by pulling carded predictions from a hat.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Savoyard with a Marmot",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Savoyard_with_a_Marmot",
+            "accessed": "2026-12-18",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-canvas painting of 1716”",
+        "url": "https://en.wikipedia.org/wiki/Savoyard_with_a_Marmot"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Earlier, in 1715, Watteau had drawn an older Savoy woman with her boxed marmot in \"Standing Savoyarde with a Marmot Box\", before expanding the depth of the depiction with this work.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Savoyard with a Marmot",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Savoyard_with_a_Marmot",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In Savoyard with a Marmot, for example, a showman with a cheerful smile on his face and carrying a cage with a marmot on top appears against a wintery setting. With his upright oboe, the man is making the marmot dance - a well-known sexual metaphor at that time.",
+        "lead": "The art historian Iris Lauterbach:",
+        "source": {
+          "author": "Iris Lauterbach",
+          "title": "quoted in “Savoyard with a Marmot”",
+          "publisher": "quoted in Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Savoyard_with_a_Marmot",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Hermitage Museum, where the painting is held, alternately states that the painting depicts the Savoyard's disassociation and loneliness; Savoy was a poor region, and emigres were often marginal outcasts within the lands they decamped for.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Savoyard with a Marmot",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Savoyard_with_a_Marmot",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

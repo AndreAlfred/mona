@@ -1,0 +1,120 @@
+{
+  "id": "koryusai-beauty-in-snow",
+  "artist": "isoda-koryusai",
+  "title": "Beauty in Snow",
+  "date": "1765–1784",
+  "year": 1765,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 64.8 x 10.2 cm (25 1/2 x 4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1940.1010"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1940.1010/1940.1010_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1940.1010/1940.1010_print.jpg",
+    "width": 179,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of James Parmelee"
+  },
+  "archive": {
+    "cma": 118809
+  },
+  "phase": {
+    "label": "Pillar prints, 1770s",
+    "source": {
+      "label": "Wikipedia: “He designed at least 350 hashira-e pillar prints”",
+      "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+    }
+  },
+  "tags": [
+    {
+      "id": "hashira-e",
+      "source": {
+        "label": "Wikipedia: hashira-e measure about 13 × 73 cm (this sheet: 64.8 × 10.2 cm, museum record)",
+        "url": "https://en.wikipedia.org/wiki/Hashira-e"
+      }
+    },
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Wikipedia (Ukiyo-e): Koryūsai and Shigemasa were “prominent depicters of women”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (color woodblock print)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/118809"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Koryūsai's hashira-e pillar prints are considered among the finest ever produced in that format: to offset the insistent verticality of the tall, narrow hashira shape, he devised compositions that emphasised the curves of women's lower garments, echoing them with the furisode sleeve and reinforcing the resulting diagonals with a lattice pattern on the outer robe.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Koryūsai",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kory%C5%ABsai",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Pillar-prints are almost invariably works of the first importance--pièces de résistance, deliberate and studied productions, representing the best effort and highest powers of the artist.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "They probably served as cheap alternatives to hanging scrolls (kakemono) which were typically made of silk.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hashira-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hashira-e",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Surviving examples are rare, and often faded, worn, or stained from exposure to soot and smoke.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hashira-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hashira-e",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

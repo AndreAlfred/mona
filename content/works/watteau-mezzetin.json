@@ -1,0 +1,154 @@
+{
+  "id": "watteau-mezzetin",
+  "artist": "jean-antoine-watteau",
+  "title": "Mezzetin",
+  "date": "1717",
+  "year": 1717,
+  "medium": "oil paint on canvas",
+  "dimensions": "55.2 × 45.2 cm",
+  "museum": {
+    "name": "Metropolitan Museum of Art (34.138)",
+    "url": "https://www.metmuseum.org/art/collection/search/437926"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jean-Antoine_Watteau_-_Mezzetin.JPG/1280px-Jean-Antoine_Watteau_-_Mezzetin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1541,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Jean-Antoine Watteau - Mezzetin.JPG)"
+  },
+  "archive": {
+    "wd": "Q17635065"
+  },
+  "phase": {
+    "label": "Commedia dell’arte pictures, 1717–1720",
+    "source": {
+      "label": "Wikipedia: “Dated within 1717–1720”",
+      "url": "https://en.wikipedia.org/wiki/Mezzetino_(Watteau)"
+    }
+  },
+  "tags": [
+    {
+      "id": "commedia-dell-arte",
+      "source": {
+        "label": "Wikipedia: “depicting the eponymous character in commedia dell'arte”",
+        "url": "https://en.wikipedia.org/wiki/Mezzetino_(Watteau)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Mezzetino was a comedy character, based on Harlequin but with his own distinctive costume, who was introduced for the first time by the Théâtre italien de Paris actor Angelo Costantini on October 16, 1683.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Mezzetino (Watteau)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Mezzetino_(Watteau)",
+            "accessed": "2026-12-18",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q17635065"
+      }
+    },
+    {
+      "id": "rococo",
+      "source": {
+        "label": "Wikipedia: “by the French Rococo painter Jean-Antoine Watteau”",
+        "url": "https://en.wikipedia.org/wiki/Mezzetino_(Watteau)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In the picture, Mezzetino is playing his guitar and singing, his eyes lifted as if towards an unseen balcony. The statue of Venus behind him is facing away, suggesting that his feelings are not shared by the lady she represents.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mezzetino (Watteau)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mezzetino_(Watteau)",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The character-figure of Mezzetin is perhaps the most interesting of the Series. It is by way of being an evolution of a “Gilles-Harlequin” combination, — a character combining the timidity and shyness of the one, and the daring and impudence of the other.",
+        "source": {
+          "author": "Edgcumbe Staley",
+          "title": "Watteau and His School",
+          "publisher": "George Bell & Sons, London (Internet Archive scan)",
+          "year": "1902",
+          "url": "https://archive.org/details/watteauhisschool00stal",
+          "readAt": "https://archive.org/stream/watteauhisschool00stal/watteauhisschool00stal_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "the Italian comedians banished by Louis Quatorze under the circumstances already mentioned were recalled by the Regent, and received by Paris with open arms.",
+        "lead": "In June 1716, Phillips records,",
+        "source": {
+          "author": "Claude Phillips",
+          "title": "Antoine Watteau",
+          "publisher": "Seeley and Co., London (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/antoinewatteau00phil",
+          "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Watteau himself! — lonely and detached, — [contemplating] life's gaieties, — and even, absent-mindedly, mixing himself up in the gay intrigues.",
+        "lead": "Staley, asking whom the lone serenader reveals:",
+        "source": {
+          "author": "Edgcumbe Staley",
+          "title": "Watteau and His School",
+          "publisher": "George Bell & Sons, London (Internet Archive scan)",
+          "year": "1902",
+          "url": "https://archive.org/details/watteauhisschool00stal",
+          "readAt": "https://archive.org/stream/watteauhisschool00stal/watteauhisschool00stal_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the fact that Jean de Jullienne, who, while selling a number of Watteau's works through his life, still kept Mezzetino, suggests he may have fulfilled the role.",
+        "lead": "The model is unknown, but",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mezzetino (Watteau)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mezzetino_(Watteau)",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

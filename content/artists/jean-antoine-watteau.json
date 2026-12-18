@@ -1,0 +1,116 @@
+{
+  "id": "jean-antoine-watteau",
+  "name": "Jean-Antoine Watteau",
+  "born": 1684,
+  "died": 1721,
+  "active": "c. 1705–1721",
+  "nationality": "French",
+  "period": "eighteenth-century",
+  "movements": [
+    {
+      "id": "rococo",
+      "source": {
+        "label": "Wikipedia: “He revitalized the waning Baroque style, shifting it to the … Rococo”",
+        "url": "https://en.wikipedia.org/wiki/Antoine_Watteau"
+      }
+    },
+    {
+      "id": "fete-galante",
+      "source": {
+        "label": "Wikipedia: “Watteau is credited with inventing the genre of fêtes galantes”",
+        "url": "https://en.wikipedia.org/wiki/Antoine_Watteau"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "peter-paul-rubens",
+      "name": "Peter Paul Rubens",
+      "source": {
+        "label": "Wikipedia: “The Flemish painter would become one of his major influences”",
+        "url": "https://en.wikipedia.org/wiki/Antoine_Watteau"
+      }
+    },
+    {
+      "id": "nicolas-lancret",
+      "name": "Nicolas Lancret",
+      "source": {
+        "label": "Wikipedia: “his immediate followers, Lancret and Pater”",
+        "url": "https://en.wikipedia.org/wiki/Antoine_Watteau"
+      }
+    },
+    {
+      "id": "francois-boucher",
+      "name": "François Boucher",
+      "source": {
+        "label": "Wikipedia (Rococo): “The successor of Watteau and the Féte Galante in decorative painting was François Boucher”",
+        "url": "https://en.wikipedia.org/wiki/Rococo"
+      }
+    },
+    {
+      "id": "jean-honore-fragonard",
+      "name": "Jean-Honoré Fragonard",
+      "source": {
+        "label": "Phillips (1895): “Only Fragonard — the Watteau of the century in its decline”",
+        "url": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt"
+      }
+    }
+  ],
+  "wikidata": "Q183221",
+  "archive": {
+    "aic": 37236,
+    "cma": [
+      14067
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Watteau is credited with inventing the genre of fêtes galantes, scenes of bucolic and idyllic charm, suffused with a theatrical air. Some of his best known subjects were drawn from the world of Italian comedy and ballet.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Antoine Watteau",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Antoine_Watteau",
+        "accessed": "2026-12-18",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Watteau was of moderate stature, and of a delicate constitution. His character was restless and changeable, impatient and timid, cold and reserved.",
+      "lead": "His friend the art dealer Gersaint:",
+      "source": {
+        "author": "Edme-François Gersaint",
+        "title": "recollection of Watteau, translated in Edgcumbe Staley, Watteau and His School",
+        "publisher": "George Bell & Sons, London (Internet Archive scan)",
+        "year": "1744",
+        "url": "https://archive.org/details/watteauhisschool00stal",
+        "readAt": "https://archive.org/stream/watteauhisschool00stal/watteauhisschool00stal_djvu.txt",
+        "accessed": "2026-12-18",
+        "tier": 3,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "created, unwittingly, the concept of the individualistic artist loyal to himself, and himself alone",
+      "lead": "The art historian Michael Levey on what Watteau left behind:",
+      "source": {
+        "author": "Michael Levey",
+        "title": "Painting and Sculpture in France 1700–1789",
+        "publisher": "quoted in Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Antoine_Watteau",
+        "accessed": "2026-12-18",
+        "tier": 2,
+        "license": "CC BY-SA 4.0",
+        "year": "1993"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

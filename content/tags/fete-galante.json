@@ -1,0 +1,38 @@
+{
+  "id": "fete-galante",
+  "kind": "style",
+  "name": "Fête galante",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "a category of painting specially created by the French Academy in 1717 to describe Antoine Watteau's (1684–1721) variations on the theme of the fête champêtre, which featured figures in ball dress or masquerade costumes disporting themselves amorously in parkland settings.",
+      "lead": "Fête galante, literally ‘courtship party’, is",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Fête galante",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/F%C3%AAte_galante",
+        "accessed": "2026-12-18",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "the Academy, having taken cognisance of this picture, which it styles in its minutes a feste galante, formally receives Watteau and admits him to the privileges of full membership.",
+      "lead": "Phillips, on Watteau’s reception piece of 1717:",
+      "source": {
+        "author": "Claude Phillips",
+        "title": "Antoine Watteau",
+        "publisher": "Seeley and Co., London (Internet Archive scan)",
+        "year": "1895",
+        "url": "https://archive.org/details/antoinewatteau00phil",
+        "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+        "accessed": "2026-12-18",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "archiveTerm": "fete galante"
+}

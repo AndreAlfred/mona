@@ -1,0 +1,126 @@
+{
+  "id": "koryusai-children-begging-hotei",
+  "artist": "isoda-koryusai",
+  "title": "Two Children Begging Hotei for a Jewel",
+  "date": "c. 1770s",
+  "year": 1770,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 69.4 x 12.6 cm (27 5/16 x 4 15/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1916.1127"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1127/1916.1127_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1916.1127/1916.1127_print.jpg",
+    "width": 183,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade"
+  },
+  "archive": {
+    "cma": 95370
+  },
+  "phase": {
+    "label": "Pillar prints of the early An'ei years, 1770s",
+    "source": {
+      "label": "Binyon & Sexton: “To these first four or five years of Anyei belong most of Koryusai's finest pillar-prints”",
+      "url": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "hashira-e",
+      "source": {
+        "label": "Wikipedia: hashira-e measure about 13 × 73 cm (this sheet: 69.4 × 12.6 cm, museum record)",
+        "url": "https://en.wikipedia.org/wiki/Hashira-e"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (color woodblock print)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/95370"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Koryūsai, ukiyo-e print designer and painter",
+        "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "on which he introduced first two, then three, and at length several figures",
+        "lead": "Seidlitz, on Koryūsai’s tall prints:",
+        "source": {
+          "author": "W. von Seidlitz",
+          "title": "A History of Japanese Colour-Prints",
+          "publisher": "William Heinemann, London (Internet Archive scan)",
+          "year": "1910",
+          "url": "https://archive.org/details/historyofjapanes00seiduoft",
+          "readAt": "https://archive.org/stream/historyofjapanes00seiduoft/historyofjapanes00seiduoft_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Others of these hashira-ye might be mentioned, to illustrate Koryusai's singular felicity in inventing motives for this form.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Koriusai's variations on the limited themes whose treatment is possible in this narrow space display daring, originality, and power of concentrated selection.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "As the images demonstrate, Budai is most jubilant when in the presence of others, especially children.",
+        "lead": "Hotei is the Japanese name of the monk Budai:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Budai",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Budai",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "koryusai-shirabyoshi",
+  "artist": "isoda-koryusai",
+  "title": "Courtesan-Dancer (Shirabyōshi) for the New Year",
+  "date": "1776",
+  "year": 1776,
+  "museum": {
+    "name": "Metropolitan Museum of Art (2015.300.137)",
+    "url": "https://www.metmuseum.org/art/collection/search/670932"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Isoda_Kory%C5%ABsai_-_Courtesan-Dancer_%28Shiraby%C5%8Dshi%29_for_the_New_Year_-_2015.300.137_-_Metropolitan_Museum_of_Art.jpg/1280px-Isoda_Kory%C5%ABsai_-_Courtesan-Dancer_%28Shiraby%C5%8Dshi%29_for_the_New_Year_-_2015.300.137_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Isoda_Kory%C5%ABsai_-_Courtesan-Dancer_%28Shiraby%C5%8Dshi%29_for_the_New_Year_-_2015.300.137_-_Metropolitan_Museum_of_Art.jpg/2560px-Isoda_Kory%C5%ABsai_-_Courtesan-Dancer_%28Shiraby%C5%8Dshi%29_for_the_New_Year_-_2015.300.137_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1601,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Isoda Koryūsai - Courtesan-Dancer (Shirabyōshi) for the New Year - 2015.300.137 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78620325"
+  },
+  "phase": {
+    "label": "Paintings alongside prints, 1776",
+    "source": {
+      "label": "Wikidata: painting by Isoda Koryūsai, 1776",
+      "url": "https://www.wikidata.org/wiki/Q78620325"
+    }
+  },
+  "tags": [
+    {
+      "id": "nikuhitsu-ga",
+      "source": {
+        "label": "Wikidata: painting by Isoda Koryūsai",
+        "url": "https://www.wikidata.org/wiki/Q78620325"
+      }
+    },
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Wikipedia (Ukiyo-e): Koryūsai and Shigemasa were “prominent depicters of women”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Koryūsai was perhaps the most prolific ukiyo-e artist of the 18th century, and produced a larger number of paintings and print series than any predecessor.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "I think it more than probable that in his early days, before he became Shigenaga's pupil, Koriusai had some teaching under a Kano master. Kano handling is clearly to be seen in the backgrounds of his original paintings.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. II",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Shirabyōshi (白拍子) were Japanese female entertainers in the Heian and Kamakura periods who sang songs and performed dances. They danced dressed as men.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shirabyōshi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shiraby%C5%8Dshi",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

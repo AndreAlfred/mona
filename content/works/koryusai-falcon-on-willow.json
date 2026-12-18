@@ -1,0 +1,170 @@
+{
+  "id": "koryusai-falcon-on-willow",
+  "artist": "isoda-koryusai",
+  "title": "Falcon on a Willow",
+  "date": "c. 1780",
+  "year": 1780,
+  "medium": "color woodblock print with hand coloring; stonerubbing technique (ishizuri-e)",
+  "dimensions": "Overall: 77.5 x 29.8 cm (30 1/2 x 11 3/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1985.363"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1985.363/1985.363_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1985.363/1985.363_print.jpg",
+    "width": 354,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith"
+  },
+  "archive": {
+    "cma": 152547
+  },
+  "phase": {
+    "label": "Bird prints of the later An'ei years, c. 1780",
+    "source": {
+      "label": "Binyon & Sexton: Koryūsai probably continued bird prints into An'ei, “when he was taking more to painting”",
+      "url": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "ishizuri-e",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Some ishi-zuri may have been printed from engraved stones; but wood was obviously a much more convenient medium; and ishi-zuri generally means a woodcut made in imitation of a rubbing from incised stone.",
+          "source": {
+            "author": "Laurence Binyon and J. J. O'Brien Sexton",
+            "title": "Japanese Colour Prints",
+            "publisher": "Charles Scribner's Sons, via Internet Archive",
+            "year": "1923",
+            "url": "https://archive.org/details/japanesecolourpr01biny",
+            "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+            "accessed": "2026-12-18",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ],
+      "source": {
+        "label": "Cleveland Museum of Art: stonerubbing technique (ishizuri-e)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152547"
+      }
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Wikipedia: Koryūsai designed “numerous kachō-e bird-and-flower prints”",
+        "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (color woodblock print)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152547"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "As a designer of pillar prints and of prints of birds, he was especially successful.",
+        "source": {
+          "author": "Frederick W. Gookin",
+          "title": "Japanese Colour-Prints and Their Designers",
+          "publisher": "Japan Society of New York (Project Gutenberg edition)",
+          "year": "1913",
+          "url": "https://www.gutenberg.org/ebooks/42811",
+          "readAt": "https://www.gutenberg.org/cache/epub/42811/pg42811.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was noted for his representations of animals in general",
+        "source": {
+          "author": "W. von Seidlitz",
+          "title": "A History of Japanese Colour-Prints",
+          "publisher": "William Heinemann, London (Internet Archive scan)",
+          "year": "1910",
+          "url": "https://archive.org/details/historyofjapanes00seiduoft",
+          "readAt": "https://archive.org/stream/historyofjapanes00seiduoft/historyofjapanes00seiduoft_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The technique here is marked by white lines and areas set against a dark background. … The effect is meant to resemble a stone rubbing, a traditional technique in China used to reproduce and preserve images on monuments on paper.",
+        "lead": "Cleveland attributes this print to Koryūsai:",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Falcon on a Willow",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152547",
+          "accessed": "2026-12-18",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "two pillar-prints of falcons attributed to Koryusai in the Hamilton Easter Field collection, sold in 1922 in New York, are in all probability not Japanese at all, but Chinese.",
+        "lead": "Binyon and Sexton, on two other falcon prints once given to him:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Isoda Koryūsai was catering to the tastes of warriors, who used falcons for hunting, when he designed this image of a proud white falcon set against a solid black background.",
+        "lead": "On a related falcon print by Koryūsai in Chicago:",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The White Falcon",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/59200?fields=id,title,description",
+          "accessed": "2026-12-18",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Koryūsai was born in 1735 and worked as a samurai in the service of the Tsuchiya clan.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Koryūsai",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kory%C5%ABsai",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "watteau-italian-comedians",
+  "artist": "jean-antoine-watteau",
+  "title": "The Italian Comedians",
+  "date": "c. 1720",
+  "year": 1720,
+  "medium": "oil paint on canvas",
+  "dimensions": "63.8 × 76.2 cm",
+  "museum": {
+    "name": "National Gallery of Art (1946.7.9)",
+    "url": "https://www.nga.gov/collection/art-object-page.32687.html"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Antoine_Watteau_-_The_Italian_Comedians_-_Google_Art_Project.jpg/1280px-Antoine_Watteau_-_The_Italian_Comedians_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Antoine_Watteau_-_The_Italian_Comedians_-_Google_Art_Project.jpg/2560px-Antoine_Watteau_-_The_Italian_Comedians_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 994,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Antoine Watteau - The Italian Comedians - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q20177791"
+  },
+  "phase": {
+    "label": "Last years: London and Paris, c. 1719–1721",
+    "source": {
+      "label": "Wikipedia: “The Italian Comedians, c. 1719–1721, National Gallery of Art”; “In 1720, he travelled to London”",
+      "url": "https://en.wikipedia.org/wiki/Antoine_Watteau"
+    }
+  },
+  "tags": [
+    {
+      "id": "commedia-dell-arte",
+      "source": {
+        "label": "Phillips (1895): one of the “Comedie italienne pieces in which Watteau has expressed the very essence of his art”",
+        "url": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "It was the Comedie italienne itself that interested him, with its curious generalised types of humanity, with its streak of the ideal running through traditional farce, with its element of remoteness from the everyday world, and yet of actuality.",
+          "source": {
+            "author": "Claude Phillips",
+            "title": "Antoine Watteau",
+            "publisher": "Seeley and Co., London (Internet Archive scan)",
+            "year": "1895",
+            "url": "https://archive.org/details/antoinewatteau00phil",
+            "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+            "accessed": "2026-12-18",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q20177791"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "he possessed a wardrobe of [costumes] both festal and comic, and was in the habit of dressing up in them such persons as were good enough to serve as models",
+        "lead": "Phillips, drawing on Caylus:",
+        "source": {
+          "author": "Claude Phillips",
+          "title": "Antoine Watteau",
+          "publisher": "Seeley and Co., London (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/antoinewatteau00phil",
+          "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Some of his best known subjects were drawn from the world of Italian comedy and ballet.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Antoine Watteau",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Antoine_Watteau",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1720, he travelled to London, England, to consult Dr. Richard Mead, one of the most fashionable physicians of his time and an admirer of Watteau's work.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Antoine Watteau",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Antoine_Watteau",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Watteau's sojourn in England was short, but, short as it was, it proved to be a grave mistake. The gloom and the lack of sunshine greatly depressed his spirits; whilst the cold and unsympathetic character of the people affected him with profound sadness",
+        "source": {
+          "author": "Edgcumbe Staley",
+          "title": "Watteau and His School",
+          "publisher": "George Bell & Sons, London (Internet Archive scan)",
+          "year": "1902",
+          "url": "https://archive.org/details/watteauhisschool00stal",
+          "readAt": "https://archive.org/stream/watteauhisschool00stal/watteauhisschool00stal_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "London's damp and smoky air offset any benefits of Dr. Mead's wholesome food and medicines.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Antoine Watteau",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Antoine_Watteau",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}
