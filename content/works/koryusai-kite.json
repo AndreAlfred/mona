@@ -1,0 +1,143 @@
+{
+  "id": "koryusai-kite",
+  "artist": "isoda-koryusai",
+  "title": "Young Man and Child with a Kite",
+  "date": "early-mid 1770s",
+  "year": 1770,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 70.8 x 12.2 cm (27 7/8 x 4 13/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1916.1126"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1126/1916.1126_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1916.1126/1916.1126_print.jpg",
+    "width": 175,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade"
+  },
+  "archive": {
+    "cma": 95369
+  },
+  "phase": {
+    "label": "Pillar prints of the early An'ei years, 1770s",
+    "source": {
+      "label": "Binyon & Sexton: “To these first four or five years of Anyei belong most of Koryusai's finest pillar-prints”",
+      "url": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "hashira-e",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In this particular it is the finest of art-forms. It exacts the quintessence of selection--one narrow glimpse of some cross-section of life.",
+          "lead": "Ficke, on the pillar-print’s narrow panel:",
+          "source": {
+            "author": "Arthur Davison Ficke",
+            "title": "Chats on Japanese Prints",
+            "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+            "year": "1915",
+            "url": "https://www.gutenberg.org/ebooks/46753",
+            "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+            "accessed": "2026-12-18",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ],
+      "source": {
+        "label": "Wikipedia: hashira-e measure about 13 × 73 cm (this sheet: 70.8 × 12.2 cm, museum record)",
+        "url": "https://en.wikipedia.org/wiki/Hashira-e"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (color woodblock print)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/95369"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Koryūsai, ukiyo-e print designer and painter",
+        "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He is the supreme master of the pillar-print; no one else has produced so many fine ones, and practically all his finest work is in this form.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His designs in this form outnumber those of all other artists put together.",
+        "lead": "Fenollosa, on Koryūsai’s tall “kakemonoye” prints:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Koriusai's chief merit lay in his power of design. Nobody better filled the difficult spaces of those long, narrow hashirakaké colour-prints designed for hanging on posts in houses, and he designed more of these long prints than any other painter of his time.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. II",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Kite-flying is a popular sport in Japan, especially during the New Year's festival. Fanciful kite forms include birds, butterflies, double fans, and portraits of heroes. Traditionally, only boys and men fly kites in Japan.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Young Man and Child with a Kite",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/95369",
+          "accessed": "2026-12-18",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

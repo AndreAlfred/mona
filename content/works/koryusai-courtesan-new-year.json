@@ -1,0 +1,128 @@
+{
+  "id": "koryusai-courtesan-new-year",
+  "artist": "isoda-koryusai",
+  "title": "Courtesan and Two Attendants on New Year's Day",
+  "date": "1784",
+  "year": 1784,
+  "museum": {
+    "name": "Metropolitan Museum of Art (2015.300.136)",
+    "url": "https://www.metmuseum.org/art/collection/search/670933"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Isoda_Kory%C5%ABsai_-_Courtesan_and_Two_Attendants_on_New_Year%27s_Day_-_2015.300.136_-_Metropolitan_Museum_of_Art.jpg/1280px-Isoda_Kory%C5%ABsai_-_Courtesan_and_Two_Attendants_on_New_Year%27s_Day_-_2015.300.136_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Isoda_Kory%C5%ABsai_-_Courtesan_and_Two_Attendants_on_New_Year%27s_Day_-_2015.300.136_-_Metropolitan_Museum_of_Art.jpg/2560px-Isoda_Kory%C5%ABsai_-_Courtesan_and_Two_Attendants_on_New_Year%27s_Day_-_2015.300.136_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1600,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Isoda Koryūsai - Courtesan and Two Attendants on New Year's Day - 2015.300.136 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78620258"
+  },
+  "phase": {
+    "label": "Hokkyō years, after 1782",
+    "source": {
+      "label": "Wikipedia: in 1782 Koryūsai received the honour hokkyō and thereafter used it in his signature",
+      "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+    }
+  },
+  "tags": [
+    {
+      "id": "nikuhitsu-ga",
+      "source": {
+        "label": "Wikidata: painting by Isoda Koryūsai",
+        "url": "https://www.wikidata.org/wiki/Q78620258"
+      }
+    },
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Wikipedia (Ukiyo-e): Koryūsai and Shigemasa were “prominent depicters of women”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Like several other artists of the school he gave up designing prints and devoted himself to painting in his later years, receiving the title of Hokyo.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. II",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1782, Koryūsai applied for and received the Buddhist honour hokkyō (\"Bridge of the Law\") from the imperial court and thereafter used the title as part of his signature.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Koryūsai",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kory%C5%ABsai",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "All, however, were surpassed a few years later by Kiyonaga, the last great artist of the Torii line and the culminating figure in the history of the Popular School.",
+        "source": {
+          "author": "Frederick W. Gookin",
+          "title": "Japanese Colour-Prints and Their Designers",
+          "publisher": "Japan Society of New York (Project Gutenberg edition)",
+          "year": "1913",
+          "url": "https://www.gutenberg.org/ebooks/42811",
+          "readAt": "https://www.gutenberg.org/cache/epub/42811/pg42811.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A book entitled Hokuri uta, one volume, black and white, without date, but about 1784, is signed on the last picture \"Hokkyo Koryusai,\" which honorary title was conferred upon him in appreciation of his paintings.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Interest lay mainly in the details of Koryūsai's life—a samurai who received court honours was unusual in the proletarian world of ukiyo-e.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Koryūsai",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kory%C5%ABsai",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

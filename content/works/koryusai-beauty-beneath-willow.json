@@ -1,0 +1,122 @@
+{
+  "id": "koryusai-beauty-beneath-willow",
+  "artist": "isoda-koryusai",
+  "title": "Beauty Beneath a Willow Tree",
+  "date": "Edo period, c. 1780",
+  "year": 1780,
+  "medium": "Hanging scroll; ink on silk",
+  "dimensions": "100.2 × 32.6 cm (39 7/16 × 12 7/8 in.); Overall with mount and knobs: 184 × 52.4 cm (72 7/16 × 20 5/8 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/8900"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Isoda_Koryusai_-_Beauty_Beneath_a_Willow_Tree_-_1931.483_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2922,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Isoda Koryusai - Beauty Beneath a Willow Tree - 1931.483 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 8900
+  },
+  "phase": {
+    "label": "Turn to painting, c. 1780",
+    "source": {
+      "label": "Fenollosa: as Kiyonaga forced him out of print-designing, “Koriusai more and more took up painting”",
+      "url": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "nikuhitsu-ga",
+      "source": {
+        "label": "Art Institute of Chicago: hanging scroll, ink on silk",
+        "url": "https://www.artic.edu/artworks/8900"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago: hanging scroll, ink on silk",
+        "url": "https://www.artic.edu/artworks/8900"
+      }
+    },
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Wikipedia (Ukiyo-e): Koryūsai and Shigemasa were “prominent depicters of women”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Ninety of his nikuhitsu-ga paintings are known, making him one of the most productive painters of the period.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Koryūsai",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kory%C5%ABsai",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "But in this year Koriusai dropped printing altogether, and took to painting. His work is sometimes of great splendor.",
+        "lead": "Fenollosa, dating the change to about 1781:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Koriusai soon finds there is but little use in trying to beat Kiyonaga on his own ground.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This image focuses on a young woman as she strolls beneath a willow tree, lost in thought. She wears a black kimono over layers of red and an obi sash embroidered with phoenixes—elaborate attire that suggests she is on the way to some engagement.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Beauty Beneath a Willow Tree",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/8900?fields=id,title,description",
+          "accessed": "2026-12-18",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

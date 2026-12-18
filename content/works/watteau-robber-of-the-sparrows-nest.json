@@ -1,0 +1,129 @@
+{
+  "id": "watteau-robber-of-the-sparrows-nest",
+  "artist": "jean-antoine-watteau",
+  "title": "The Robber of the Sparrow's Nest",
+  "date": "c. 1712",
+  "year": 1712,
+  "medium": "oil paint on paper",
+  "dimensions": "22.6 × 18.5 cm",
+  "museum": {
+    "name": "National Galleries Scotland (NG 370)",
+    "url": "https://www.wikidata.org/wiki/Q27968185"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Antoine_Watteau_012.jpg/1280px-Antoine_Watteau_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1491,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Antoine Watteau 012.jpg)"
+  },
+  "archive": {
+    "wd": "Q27968185"
+  },
+  "phase": {
+    "label": "Early Paris years, c. 1709–1716",
+    "source": {
+      "label": "Wikipedia: “Variously dated between 1709 and 1716”",
+      "url": "https://en.wikipedia.org/wiki/The_Robber_of_the_Sparrow%27s_Nest"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata record: oil paint on paper",
+        "url": "https://www.wikidata.org/wiki/Q27968185"
+      }
+    },
+    {
+      "id": "rococo",
+      "source": {
+        "label": "Wikipedia: “an oil painting by the French Rococo artist Antoine Watteau”",
+        "url": "https://en.wikipedia.org/wiki/The_Robber_of_the_Sparrow%27s_Nest"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "the painting is a pastoral scene that is one of a few extant arabesques in Watteau's art; it shows a young couple with a dog, sitting at a sparrow's nest",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Robber of the Sparrow's Nest",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Robber_of_the_Sparrow%27s_Nest",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "it is not easy to resist the fascination of some of the best examples preserved to us in the engraved reproductions, such as, for [instance], the popular Denicheur de Moineaux (engraved by Boucher)",
+        "lead": "Phillips, on Watteau’s early decorative designs:",
+        "source": {
+          "author": "Claude Phillips",
+          "title": "Antoine Watteau",
+          "publisher": "Seeley and Co., London (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/antoinewatteau00phil",
+          "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "After a quarrel with Gillot, Watteau moved to the workshop of Claude Audran III, an interior decorator, under whose influence he began to make drawings admired for their consummate elegance.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Antoine Watteau",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Antoine_Watteau",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "At the palace, Watteau was able to see the series of canvases painted by Peter Paul Rubens for Queen Marie de Medici. The Flemish painter would become one of his major influences",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Antoine Watteau",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Antoine_Watteau",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "These pictures, with Le Denicheur de Moineaux … form links between the simple peasant scenes, and the superb suite of paintings called comprehensively Les Fetes Galantes.",
+        "lead": "Staley, placing it on the road to the fêtes galantes:",
+        "source": {
+          "author": "Edgcumbe Staley",
+          "title": "Watteau and His School",
+          "publisher": "George Bell & Sons, London (Internet Archive scan)",
+          "year": "1902",
+          "url": "https://archive.org/details/watteauhisschool00stal",
+          "readAt": "https://archive.org/stream/watteauhisschool00stal/watteauhisschool00stal_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

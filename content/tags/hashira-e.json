@@ -1,0 +1,36 @@
+{
+  "id": "hashira-e",
+  "kind": "material",
+  "name": "Hashira-e (pillar print)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Hashira-e (柱絵) or pillar prints are Japanese woodblock prints usually measuring about 13cm x 73cm (4.5 in. by 28 in.). They were originally intended to be hung upon, or pasted onto, wooden pillars inside Japanese houses.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Hashira-e",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Hashira-e",
+        "accessed": "2026-12-18",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "This form of composition is one of the most interesting and exacting to be found in the art of any race; the tall sheet, generally about 28 inches high and only 5 inches wide, furnishes a mere ribbon of space that taxes all the resources of a designer.",
+      "source": {
+        "author": "Arthur Davison Ficke",
+        "title": "Chats on Japanese Prints",
+        "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+        "year": "1915",
+        "url": "https://www.gutenberg.org/ebooks/46753",
+        "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+        "accessed": "2026-12-18",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "archiveTerm": "hashira-e"
+}

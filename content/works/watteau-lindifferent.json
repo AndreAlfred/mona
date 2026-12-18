@@ -1,0 +1,138 @@
+{
+  "id": "watteau-lindifferent",
+  "artist": "jean-antoine-watteau",
+  "title": "L'Indifférent",
+  "date": "1717",
+  "year": 1717,
+  "medium": "oil paint on panel",
+  "dimensions": "25.5 × 19 cm",
+  "museum": {
+    "name": "Department of Paintings of the Louvre (MI 1122)",
+    "url": "https://www.wikidata.org/wiki/Q3204146"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/L%27Indiff%C3%A9rent_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1122.jpg/1280px-L%27Indiff%C3%A9rent_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/L%27Indiff%C3%A9rent_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1122.jpg/2560px-L%27Indiff%C3%A9rent_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1642,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (L'Indifférent - Antoine Watteau - Musée du Louvre Peintures MI 1122.jpg)"
+  },
+  "archive": {
+    "wd": "Q3204146"
+  },
+  "phase": {
+    "label": "Mature years, 1717",
+    "source": {
+      "label": "Wikipedia: “a 1717 oil on panel painting by Antoine Watteau”",
+      "url": "https://en.wikipedia.org/wiki/L%27Indiff%C3%A9rent"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “a 1717 oil on panel painting”",
+        "url": "https://en.wikipedia.org/wiki/L%27Indiff%C3%A9rent"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "is all delicate rose-pinks and shades of blue, with rappels of these colours in the sky",
+          "lead": "Phillips: the young man’s costume",
+          "source": {
+            "author": "Claude Phillips",
+            "title": "Antoine Watteau",
+            "publisher": "Seeley and Co., London (Internet Archive scan)",
+            "year": "1895",
+            "url": "https://archive.org/details/antoinewatteau00phil",
+            "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+            "accessed": "2026-12-18",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rococo",
+      "source": {
+        "label": "Wikipedia: Watteau shifted the Baroque style to “the less severe, more naturalistic, less formally classical, Rococo”",
+        "url": "https://en.wikipedia.org/wiki/Antoine_Watteau"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "is the perfect symbol of his genius. It is a gem of painting",
+        "lead": "Mauclair: this little Louvre panel",
+        "source": {
+          "author": "Camille Mauclair",
+          "title": "Antoine Watteau (1684–1721), translated by Dorothy Bussy",
+          "publisher": "Duckworth & Co., London (Internet Archive scan)",
+          "year": "1906",
+          "url": "https://archive.org/details/antoinewatteau1600mauc",
+          "readAt": "https://archive.org/stream/antoinewatteau1600mauc/antoinewatteau1600mauc_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Not to the Italian but probably to the French comedy types belong the popular pair of pictures in the La Caze Collection at the Louvre … Both are in the first place original [experiments] in colour, in the second studies of character.",
+        "lead": "Phillips, on L’Indifférent and its companion, La Finette:",
+        "source": {
+          "author": "Claude Phillips",
+          "title": "Antoine Watteau",
+          "publisher": "Seeley and Co., London (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/antoinewatteau00phil",
+          "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "First he is the dancer pirouetting round and round, uncertain how to urge his passion, as in that splendid picture",
+        "lead": "Staley, on the dancing stage type Watteau returned to again and again:",
+        "source": {
+          "author": "Edgcumbe Staley",
+          "title": "Watteau and His School",
+          "publisher": "George Bell & Sons, London (Internet Archive scan)",
+          "year": "1902",
+          "url": "https://archive.org/details/watteauhisschool00stal",
+          "readAt": "https://archive.org/stream/watteauhisschool00stal/watteauhisschool00stal_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This innocent-faced young man, as he passes along with his absent-minded glance and his rhythmic tread, as he almost dances along, scarce touching the ground with his delicate satin shoes, this young man, whose arm, graceful and wavering, seems to be scattering imaginary flowers, is Watteau's art, is Watteau's very soul",
+        "source": {
+          "author": "Camille Mauclair",
+          "title": "Antoine Watteau (1684–1721), translated by Dorothy Bussy",
+          "publisher": "Duckworth & Co., London (Internet Archive scan)",
+          "year": "1906",
+          "url": "https://archive.org/details/antoinewatteau1600mauc",
+          "readAt": "https://archive.org/stream/antoinewatteau1600mauc/antoinewatteau1600mauc_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

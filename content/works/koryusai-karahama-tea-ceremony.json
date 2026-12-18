@@ -1,0 +1,122 @@
+{
+  "id": "koryusai-karahama-tea-ceremony",
+  "artist": "isoda-koryusai",
+  "title": "The Courtesan Karahama of Yamashiroya Performing the Tea Ceremony (from the series Models for Fashions: New Designs as Fresh as Young Leaves)",
+  "date": "late 1770s",
+  "year": 1775,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 38.2 x 25.4 cm (15 1/16 x 10 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1930.199"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1930.199/1930.199_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1930.199/1930.199_print.jpg",
+    "width": 609,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Edward L. Whittemore"
+  },
+  "archive": {
+    "cma": 111667
+  },
+  "phase": {
+    "label": "Models for Fashion series, 1776–1781",
+    "source": {
+      "label": "Wikipedia: Hinagata wakana no hatsumoyō, 1776–1781, ran for 140 prints",
+      "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Wikipedia (Ukiyo-e): Koryūsai and Shigemasa were “prominent depicters of women”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (color woodblock print)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/111667"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Koryūsai, ukiyo-e print designer and painter",
+        "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The series Models for Fashion: New Designs as Fresh Young Leaves (Hinagata wakana no hatsumoyō, 1776–1781) ran for 140 prints, the longest known ukiyo-e print series of beauties.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Koryūsai",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kory%C5%ABsai",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Koryusai's new series shows a complete change from his Meiwa manner. There is no background. The types are taller and more massive. Each group of three, the beauty with her two little maids, is combined in a system of ample, sweeping curves.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The medium-sized squarish print of Meiwa was superseded, and in its place we have the large upright sheet which from now onwards was to be the regular size for all prints except the actor-prints.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In order to become an oiran, a woman first had to be educated in a range of skills from a relatively young age, including sadō (Japanese tea ceremony), ikebana (flower arranging) and calligraphy.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Oiran",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Oiran",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

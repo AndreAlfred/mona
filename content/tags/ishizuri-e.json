@@ -1,0 +1,36 @@
+{
+  "id": "ishizuri-e",
+  "kind": "technique",
+  "name": "Ishizuri-e (stone-rubbing print)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Some ishi-zuri may have been printed from engraved stones; but wood was obviously a much more convenient medium; and ishi-zuri generally means a woodcut made in imitation of a rubbing from incised stone.",
+      "source": {
+        "author": "Laurence Binyon and J. J. O'Brien Sexton",
+        "title": "Japanese Colour Prints",
+        "publisher": "Charles Scribner's Sons, via Internet Archive",
+        "year": "1923",
+        "url": "https://archive.org/details/japanesecolourpr01biny",
+        "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+        "accessed": "2026-12-18",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Damp paper was placed on a carved wooden block and pressed into the engraved incisions. The paper was then hand colored, the sunken areas remaining white and appearing in reserve against the colored background.",
+      "source": {
+        "author": "Cleveland Museum of Art",
+        "title": "Falcon on a Willow",
+        "publisher": "Cleveland Museum of Art",
+        "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152547",
+        "accessed": "2026-12-18",
+        "tier": 4,
+        "license": "CC0"
+      }
+    }
+  ],
+  "archiveTerm": "ishizuri-e"
+}

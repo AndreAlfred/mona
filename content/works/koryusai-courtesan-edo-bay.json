@@ -1,0 +1,138 @@
+{
+  "id": "koryusai-courtesan-edo-bay",
+  "artist": "isoda-koryusai",
+  "title": "Courtesan in a Room Overlooking Edo Bay",
+  "date": "c. 1770",
+  "year": 1770,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 80.6 x 25.8 cm (31 3/4 x 10 3/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1916.933"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.933/1916.933_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1916.933/1916.933_print.jpg",
+    "width": 189,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mrs. Henry S. Upson"
+  },
+  "archive": {
+    "cma": 97301
+  },
+  "phase": {
+    "label": "Succeeding Harunobu, c. 1770",
+    "source": {
+      "label": "Wikipedia: Harunobu died in 1770, and about that time Koryūsai began making prints in a similar style",
+      "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+    }
+  },
+  "tags": [
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Koryūsai, ukiyo-e print designer and painter",
+        "url": "https://en.wikipedia.org/wiki/Kory%C5%ABsai"
+      }
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (color woodblock print)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/97301"
+      }
+    },
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Wikipedia (Ukiyo-e): Koryūsai and Shigemasa were “prominent depicters of women”",
+        "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In his early work Koriusai so closely followed the manner of Harunobu that it is sometimes necessary to refer to the signatures in order to separate the works of the two men.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. II",
+          "publisher": "T. C. & E. C. Jack (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Harunobu left many pupils; but only one, Haruhiro, better known as Koriusai, capable of taking up the master's banner, and carrying it on to new creative triumphs during the subsequent years.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Sometime-collaborators Koryūsai (1735 – c. 1790) and Kitao Shigemasa (1739–1820) were prominent depicters of women who also moved ukiyo-e away from the dominance of Harunobu's idealism by focusing on contemporary urban fashions and celebrated real-world courtesans and geisha.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He became a masterless rōnin after the death of the head of the clan and moved to Edo (modern Tokyo) where he settled near Ryōgoku Bridge in the Yagenbori area.",
+        "lead": "A samurai turned print designer:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Koryūsai",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Kory%C5%ABsai",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He lived at Yagenbori close to Ryogoku Bridge and Yonezawa-cho, where Harunobu dwelt and with whom he was on intimate terms of friendship.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons, via Internet Archive",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "watteau-study-for-the-romancer",
+  "artist": "jean-antoine-watteau",
+  "title": "Study for \"The Romancer\" (Le Conteur)",
+  "date": "c. 1716",
+  "year": 1716,
+  "medium": "red chalk; red and black chalk (upper left figure)",
+  "dimensions": "Sheet: 35 x 27.5 cm (13 3/4 x 10 13/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1928.661"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1928.661/1928.661_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1928.661/1928.661_print.jpg",
+    "width": 700,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Dudley P. Allen Fund"
+  },
+  "archive": {
+    "cma": 110060
+  },
+  "phase": {
+    "label": "Studies for the theatre pictures, c. 1716",
+    "source": {
+      "label": "Cleveland Museum of Art: “a preparatory study for the painting The Romancer”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/110060"
+    }
+  },
+  "tags": [
+    {
+      "id": "red-chalk",
+      "source": {
+        "label": "Cleveland Museum of Art: medium (red chalk; red and black chalk)",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/110060"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "His incomparable method of drawing, whether in sanguine, in black chalk and sanguine, or aux trois crayons, is to be found in the germ, nay, even in a high state of development in the superb drawings due to the hand of the Antwerp master",
+          "lead": "Phillips, on Watteau’s debt to Rubens as a draughtsman:",
+          "source": {
+            "author": "Claude Phillips",
+            "title": "Antoine Watteau",
+            "publisher": "Seeley and Co., London (Internet Archive scan)",
+            "year": "1895",
+            "url": "https://archive.org/details/antoinewatteau00phil",
+            "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+            "accessed": "2026-12-18",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "drawing",
+      "source": {
+        "label": "Cleveland Museum of Art: a preparatory study sheet",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/110060"
+      }
+    },
+    {
+      "id": "commedia-dell-arte",
+      "source": {
+        "label": "Cleveland Museum of Art: “an actor in the costume of Mezzetin, a stock character of the commedia dell’arte”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/110060"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This sheet was a preparatory study for the painting The Romancer. An actor in the costume of Mezzetin, a stock character of the commedia dell’arte (a type of satirical theatrical entertainment of Italian origin popular in aristocratic circles in 18th-century France), interrupts a guitarist with a bold sexual advance.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Study for \"The Romancer\" (Le Conteur)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/110060",
+          "accessed": "2026-12-18",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A more detailed study of Pierrot’s head occupies the upper left corner of the sheet, demonstrating Jean Antoine Watteau’s experimentation with how to most effectively depict a lecherous gaze.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Study for \"The Romancer\" (Le Conteur)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/110060",
+          "accessed": "2026-12-18",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He never made a sketch or a 'pensee,' ever so slight, for any of his pictures. He used to make all his sketches or studies into a bound volume, so that he always had a large number ready to his hand.",
+        "lead": "His friend the Comte de Caylus, on how Watteau worked:",
+        "source": {
+          "author": "Comte de Caylus",
+          "title": "Life of Watteau (1748), translated in John W. Mollett, Watteau",
+          "publisher": "Sampson Low, London (Internet Archive scan)",
+          "year": "1748",
+          "url": "https://archive.org/details/cu31924031250347",
+          "readAt": "https://archive.org/stream/cu31924031250347/cu31924031250347_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Watteau was a prolific draftsman. His drawings, typically executed in trois crayons technique, were collected and admired even by those, such as count de Caylus or Gersaint, who found fault with his paintings.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Antoine Watteau",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Antoine_Watteau",
+          "accessed": "2026-12-18",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the swift, the unerring, the incomparably suggestive pencil of Watteau expresses a temperament more than normally tender, sensitive, and febrile.",
+        "source": {
+          "author": "Claude Phillips",
+          "title": "Antoine Watteau",
+          "publisher": "Seeley and Co., London (Internet Archive scan)",
+          "year": "1895",
+          "url": "https://archive.org/details/antoinewatteau00phil",
+          "readAt": "https://archive.org/stream/antoinewatteau00phil/antoinewatteau00phil_djvu.txt",
+          "accessed": "2026-12-18",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-18",
+    "by": "claude-routine"
+  }
+}
