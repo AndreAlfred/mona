@@ -1,0 +1,158 @@
+{
+  "id": "xugu-bamboo-squirrel",
+  "artist": "xugu",
+  "title": "Bamboo and Squirrel 松鼠翠竹圖",
+  "date": "Qing dynasty (1644–1911), late 19th century",
+  "year": 1824,
+  "medium": "Hanging scroll; ink and colors on paper",
+  "dimensions": "150.1 × 40.5 cm (59 1/2 × 16 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/46429"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Xugu_-_Joy_of_Life_-_1943.135_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 4225,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xugu - Joy of Life - 1943.135 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 46429
+  },
+  "phase": {
+    "label": "Mature style, mid–late 19th century",
+    "source": {
+      "label": "Art Institute of Chicago record: “late 19th century”",
+      "url": "https://api.artic.edu/api/v1/artworks/46429?fields=id,title,date_display"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Hanging scroll; ink and colors on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/46429?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Art Institute of Chicago: Xugu “excelled at capturing lively impressions of plants and animals, such as bamboo, wisteria, squirrels, and fish”",
+        "url": "https://api.artic.edu/api/v1/artworks/46487?fields=id,title,description"
+      }
+    },
+    {
+      "id": "dry-brush",
+      "source": {
+        "label": "Shan Guolin: “he cleverly adapted the dry vigorous brushwork that Cheng Sui and Hongren used”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Shan Guolin: “Xugu's brushwork carried on the cool, pure, fresh quality of the literati tradition”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Xugu excelled at capturing lively impressions of plants and animals, such as bamboo, wisteria, squirrels, and fish.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Plum, Pine, and Bamboo",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46487",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46487?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Xugu's brushwork carried on the cool, pure, fresh quality of the literati tradition. He especially emulated the styles of Cheng Sui, Hongren, Hua Yan, and Jin Nong, synthesizing them into his own artistic language. For his flower-and-bird paintings he cleverly adapted the dry vigorous brushwork that Cheng Sui and Hongren used in their landscape [paintings].",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Three painters are generally recognized … as meriting positions in the first rank: [Zhao Zhiqian, Xugu,] and Ren Yi …",
+        "lead": "James Cahill, on the nineteenth century in Chinese painting:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Ren Xiong and His Self-Portrait",
+          "publisher": "Ars Orientalis 25 (Internet Archive scan)",
+          "year": "1995",
+          "url": "https://archive.org/details/arsorient252719951997univ",
+          "readAt": "https://archive.org/stream/arsorient252719951997univ/arsorient252719951997univ_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "After becoming a monk, he took the additional name Juanhe (\"Tired Crane\"), perhaps suggesting exhaustion from the warfare and turmoil of the [secular] world and a hope for spiritual freedom as a Buddhist monk.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Gift of Florence Ayscough and Harley Farnsworth MacNair",
+        "lead": "The scroll’s credit line in Chicago:",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Bamboo and Squirrel",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46429",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46429?fields=id,title,credit_line",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "She collected modern Chinese paintings, including work by Xu Gu. Her efforts introduced this Chinese art form to the American public.",
+        "lead": "On Florence Ayscough:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Florence Ayscough",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Florence_Ayscough",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

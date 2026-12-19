@@ -1,0 +1,102 @@
+{
+  "id": "xugu-cat-and-butterfly",
+  "artist": "xugu",
+  "title": "Cat and Butterfly",
+  "date": "1859",
+  "year": 1859,
+  "museum": {
+    "name": "Metropolitan Museum of Art (1986.267.52)",
+    "url": "https://www.metmuseum.org/art/collection/search/49467"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Xugu_%28Zhu_Huairen%29_-_Cat_and_Butterfly_-_1986.267.52_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2319,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xugu (Zhu Huairen) - Cat and Butterfly - 1986.267.52 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78822763"
+  },
+  "phase": {
+    "label": "Wandering monk-painter, after c. 1853",
+    "source": {
+      "label": "Shan Guolin: in about 1853 “he left the army to become a Buddhist monk”",
+      "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+    }
+  },
+  "tags": [
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Shan Guolin: Xugu painted “various small creatures (including squirrels, fish, cats…)”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Shan Guolin: “Xugu's brushwork carried on the cool, pure, fresh quality of the literati tradition”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Xugu's works contain an abundance of images from everyday life, especially vegetables and fruits (such as bamboo shoots, string beans, gourds, cabbage, lichees, loquats, grapes, lotus seeds) and various small creatures (including squirrels, fish, cats, mynah birds, and paradise flycatchers). These images are simple, appealing, and full of vitality.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "After [wandering] the cities to sell his paintings, he settled in Shanghai and became a prominent member of the art world there.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Plum, Pine, and Bamboo",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46487",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46487?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He still loved life, however, and retained an idealistic desire for a peaceful world. Thus, even after becoming a monk, he did not follow orthodox Buddhist practices, such as [vegetarianism] and ritual worship, but instead devoted himself to painting as a means of self-cultivation, seeking the value of life in art.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "Cat (mao) and butterfly (die) together sound like maodie, a phrase for advanced old age, so the pairing was a common painted wish for long life."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

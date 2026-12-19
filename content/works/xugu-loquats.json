@@ -1,0 +1,149 @@
+{
+  "id": "xugu-loquats",
+  "artist": "xugu",
+  "title": "Pipa (Loquats)",
+  "date": "c. 1888–89",
+  "year": 1888,
+  "medium": "Hanging scroll; ink and color on paper",
+  "dimensions": "Painting: 112.6 x 52.2 cm (44 5/16 x 20 9/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1999.6"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1999.6/1999.6_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1999.6/1999.6_print.jpg",
+    "width": 423,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 161286
+  },
+  "phase": {
+    "label": "Shanghai years, c. 1888–89",
+    "source": {
+      "label": "Cleveland Museum of Art: “He spent the later years of his life in Shanghai”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/161286"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: “Hanging scroll; ink and color on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/161286"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Shan Guolin: “One of the better-educated artists of the Shanghai school was Xugu”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Shan Guolin: “Xugu's brushwork carried on the cool, pure, fresh quality of the literati tradition”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The artist may have intentionally extended the branches beyond the paper to emphasize the abundance of fruit.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Pipa (Loquats)",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1999.6",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161286",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Xugu's works contain an abundance of images from everyday life, especially vegetables and fruits (such as bamboo shoots, string beans, gourds, cabbage, lichees, loquats, grapes, lotus seeds) and various small creatures (including squirrels, fish, cats, mynah birds, and paradise flycatchers). These images are simple, appealing, and full of vitality.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He spent the later years of his life in Shanghai and his fame as an artist is associated with that city.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Pipa (Loquats)",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1999.6",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161286",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Shanghai-style marked the first major departure from traditionalist Chinese painting by breaking the elitist tradition of Chinese art, and focusing less on the symbolism emphasized by the Literati style and more on the visual content of the painting itself.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shanghai School (painting)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shanghai_School_(painting)",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The loquat is a plant native to China that produces a juicy, yellow fruit in early summer.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Pipa (Loquats)",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1999.6",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161286",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Xugu’s subjects of flowers, goldfish, and loquats express wishes for abundance and wealth, and must have appealed to his patrons.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Pipa (Loquats)",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1999.6",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161286",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

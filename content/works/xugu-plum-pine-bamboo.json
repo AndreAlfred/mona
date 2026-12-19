@@ -1,0 +1,135 @@
+{
+  "id": "xugu-plum-pine-bamboo",
+  "artist": "xugu",
+  "title": "Plum, Pine, and Bamboo",
+  "date": "Qing dynasty (1644–1911), mid- to late 19th century",
+  "year": 1824,
+  "medium": "Hanging scroll; ink and color on paper",
+  "dimensions": "147.9 × 81.3 cm (58 1/4 × 32 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/46487"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Xugu_-_Prunus%2C_Pine_and_Bamboo_-_1943.155_-_Art_Institute_of_Chicago.jpg/1280px-Xugu_-_Prunus%2C_Pine_and_Bamboo_-_1943.155_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2017,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xugu - Prunus, Pine and Bamboo - 1943.155 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 46487
+  },
+  "phase": {
+    "label": "Mature style, mid–late 19th century",
+    "source": {
+      "label": "Art Institute of Chicago record: “mid- to late 19th century”",
+      "url": "https://api.artic.edu/api/v1/artworks/46487?fields=id,title,date_display"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Hanging scroll; ink and colors on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/46487?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "orchid-and-bamboo",
+      "source": {
+        "label": "Shan Guolin: “Xugu's paintings often feature plum, orchid, bamboo…”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Shan Guolin: “Xugu's brushwork carried on the cool, pure, fresh quality of the literati tradition”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This painting presents the overlapping branches of pine, plum, and bamboo trees—three species traditionally [associated] with integrity because of their enduring nature.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Plum, Pine, and Bamboo",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46487",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46487?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Following the conventions of literati painting, Xugu's paintings often feature plum, orchid, bamboo, chrysanthemum, narcissus, and lotus blossoms.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Xugu's career, education, personality, and self-cultivation imbued his art with the cool, restrained quality of literati painting but never obliterated his [concern] with the realities of daily life and with the natural world.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Together they symbolize steadfastness, perseverance, and resilience. They are highly regarded in Confucianism as representing its scholar-gentleman ideal.",
+        "lead": "On the “Three Friends of Winter”:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Three Friends of Winter",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Three_Friends_of_Winter",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Xugu, originally named Zhu Huairen, was a military officer who gave up his career to become a Chan Buddhist monk during the Taiping Rebellion (1850–64).",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Plum, Pine, and Bamboo",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46487",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46487?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

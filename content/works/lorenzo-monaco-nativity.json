@@ -1,0 +1,148 @@
+{
+  "id": "lorenzo-monaco-nativity",
+  "artist": "lorenzo-monaco",
+  "title": "The Nativity",
+  "date": "1408",
+  "year": 1408,
+  "medium": "tempera on panel",
+  "dimensions": "22.2 × 31.1 cm",
+  "museum": {
+    "name": "Metropolitan Museum of Art (1975.1.66)",
+    "url": "https://www.metmuseum.org/art/collection/search/459007"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lorenzo_Monaco_Geburt_Christi.jpg/1280px-Lorenzo_Monaco_Geburt_Christi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lorenzo_Monaco_Geburt_Christi.jpg/2560px-Lorenzo_Monaco_Geburt_Christi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 801,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lorenzo Monaco Geburt Christi.jpg)"
+  },
+  "archive": {
+    "wd": "Q20184394"
+  },
+  "phase": {
+    "label": "International Gothic maturity, from c. 1404",
+    "source": {
+      "label": "Wikipedia: “Starting from around 1404, his style shows the influence of the International Gothic”",
+      "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+    }
+  },
+  "tags": [
+    {
+      "id": "predella",
+      "source": {
+        "label": "Wikipedia: “Nativity (1409), a panel believed to form part of a predella”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "They are significant in art history, as the artist had more freedom from iconographic conventions than in the main panel as they could only be seen from close up.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Predella",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Predella",
+            "accessed": "2026-12-19",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "As altarpieces reached the art market from the 18th century onwards, the predella scenes (and other smaller sections) were often detached and sold separately, in effect as cabinet paintings, and they are now often spread across several museum collections",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Predella",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Predella",
+            "accessed": "2026-12-19",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Museum record (via Wikidata): “tempera on panel”",
+        "url": "https://www.wikidata.org/wiki/Q20184394"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: from around 1404 “his style shows the influence of the International Gothic”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Nativity (1409), a panel believed to form part of a predella",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lorenzo Monaco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lorenzo_Monaco",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His technical method of working is less Giottesque than his forms. The key of harmony in his altarpiece at Ceretto, as indeed in all those which he produced, is that of a miniaturist of the fifteenth century.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The cause of his clinging so long to the customs of earlier Tuscan painters is his choice of the monkish habit, which probably led to his adoption of monkish tradition, especially in miniatures.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "After this the Virgin kneels to pray to her child, to be joined by Saint Joseph, and this (technically known as the \"Adoration of Christ\" or \"of the Child\") becomes one of the commonest depictions in the 15th century, largely replacing the reclining Virgin in the West.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nativity of Jesus in art",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nativity_of_Jesus_in_art",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

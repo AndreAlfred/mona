@@ -1,0 +1,145 @@
+{
+  "id": "lorenzo-monaco-annunciation-triptych",
+  "artist": "lorenzo-monaco",
+  "title": "Annunciation Triptych (Annunciazione)",
+  "date": "1406",
+  "year": 1406,
+  "medium": "tempera on panel",
+  "dimensions": "130 × 230 cm",
+  "museum": {
+    "name": "Galleria dell'Accademia",
+    "url": "https://www.wikidata.org/wiki/Q3539581"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Lorenzo_monaco%2C_trittico_dell%27annunciazione.jpg/1280px-Lorenzo_monaco%2C_trittico_dell%27annunciazione.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1075,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lorenzo monaco, trittico dell'annunciazione.jpg)"
+  },
+  "archive": {
+    "wd": "Q3539581"
+  },
+  "phase": {
+    "label": "International Gothic maturity, from c. 1404",
+    "source": {
+      "label": "Wikipedia: “Starting from around 1404, his style shows the influence of the International Gothic”",
+      "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+    }
+  },
+  "tags": [
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Wikipedia: compartments “each sharing a golden background”",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_Triptych_(Lorenzo_Monaco)"
+      }
+    },
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Wikipedia: “a tempera on panel painting”",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_Triptych_(Lorenzo_Monaco)"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: arabesques “perhaps influenced by the International Gothic style”",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_Triptych_(Lorenzo_Monaco)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The triptych was commissioned for the church of San Procolo of Florence, where Renaissance art historian Giorgio Vasari saw it, but attributed it to Giotto. It was recognized as a work by Lorenzo Monaco by Giovanni Battista Cavalcaselle in 1864.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annunciation Triptych (Lorenzo Monaco)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annunciation_Triptych_(Lorenzo_Monaco)",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He so completely carried the manner of the Giottesques into the fifteenth century that a picture evidently by him at the Academy of Arts at Florence was assigned by Vasari to Giotto",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "…a Madonna receiving the Annunciation, for the reason that in her he expressed vividly the fear and the terror that the salutation of Gabriel inspired in Mary the Virgin, who appears, all full of the greatest alarm, to be wishing almost to turn to flight.",
+        "lead": "Vasari, praising the panel as an early work by Giotto:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Giotto, in Lives of the Most Eminent Painters, Sculptors and Architects (trans. Gaston du C. de Vere)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/25326/pg25326.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The drapes feature intricate arabesques, perhaps influenced by the International Gothic style introduced by Gherardo Starnina and Lorenzo Ghiberti.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annunciation Triptych (Lorenzo Monaco)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annunciation_Triptych_(Lorenzo_Monaco)",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The picture of the Academy of Arts at Florence is an altarpiece in three parts, representing the Virgin shrinking with terror in her attitude from the visiting angel",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The central painting depicts the Virgin, on a throne barely visible under her dress and a hovering Angel of the Annunciation on the left. Behind her are parts of a house, including a double mullioned window, while next to her head is the Holy Ghost dove.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annunciation Triptych (Lorenzo Monaco)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annunciation_Triptych_(Lorenzo_Monaco)",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

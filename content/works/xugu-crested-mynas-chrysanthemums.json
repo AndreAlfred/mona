@@ -1,0 +1,122 @@
+{
+  "id": "xugu-crested-mynas-chrysanthemums",
+  "artist": "xugu",
+  "title": "Crested Myna Birds and Chrysanthemums",
+  "date": "Qing dynasty (1644–1911), c. 1892",
+  "year": 1892,
+  "medium": "Hanging scroll; ink and colors on paper",
+  "dimensions": "149.8 × 40 cm (59 × 15 3/4 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/46477"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Xugu_-_Crested_Myna_Birds_and_Chrysanthemums_-_1943.152_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 3280,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xugu - Crested Myna Birds and Chrysanthemums - 1943.152 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 46477
+  },
+  "phase": {
+    "label": "Shanghai years, 1880s–1896",
+    "source": {
+      "label": "Cleveland Museum of Art: “He spent the later years of his life in Shanghai”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/161286"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Hanging scroll; ink and colors on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/46477?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Art Institute of Chicago: Xugu was “celebrated for revitalizing bird-and-flower painting”",
+        "url": "https://api.artic.edu/api/v1/artworks/46477?fields=id,title,description"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Shan Guolin: “One of the better-educated artists of the Shanghai school was Xugu”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Executed with brisk, calligraphic brushwork and subtle tonal variations, this scroll exemplifies his ability to balance disciplined structure with bursts of spontaneity. His abbreviated forms and expressive ink handling lend an air of vitality to this reflective moment.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Crested Myna Birds and Chrysanthemums",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46477",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46477?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "After a career as a military officer, Xugu became a Buddhist monk-painter. He was celebrated for revitalizing [bird-and-flower] painting with his highly unorthodox style.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Crested Myna Birds and Chrysanthemums",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46477",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46477?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "…the mature period, from 1860 to 1900, with Hu Yuan, Xugu, Zhu Cheng, Zhao Zhiqian, Pu Hua, Qian Hui'an, Ren Xun, and Ren Yi being its most important artists",
+        "lead": "Shan Guolin, on the phases of the Shanghai school:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This quiet seasonal scene by Xugu pairs lively myna birds—starlings native to Asia—with chrysanthemums. The flowers, which bloom in late autumn, symbolize longevity and resilience. Myna birds, admired for their intelligence and animated presence, convey harmonious social exchange based on integrity and honesty.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Crested Myna Birds and Chrysanthemums",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46477",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46477?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

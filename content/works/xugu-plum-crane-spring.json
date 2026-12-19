@@ -1,0 +1,122 @@
+{
+  "id": "xugu-plum-crane-spring",
+  "artist": "xugu",
+  "title": "Plum Blossoms, Crane, and Spring",
+  "date": "Qing dynasty ( 1644–1912); 1824–1896; c.1892",
+  "year": 1819,
+  "medium": "Hanging scroll; ink and colors on paper",
+  "dimensions": "147.3 × 80.6 cm (31 3/4 × 58 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/47089"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Xugu_-_Plum_Blossoms%2C_Crane%2C_and_Spring_-_1943.505_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2169,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xugu - Plum Blossoms, Crane, and Spring - 1943.505 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 47089
+  },
+  "phase": {
+    "label": "Shanghai years, 1880s–1896",
+    "source": {
+      "label": "Cleveland Museum of Art: “He spent the later years of his life in Shanghai”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/161286"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Hanging scroll; ink and colors on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/47089?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Shan Guolin: “For his flower-and-bird paintings he cleverly adapted the dry vigorous brushwork…”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "three-perfections",
+      "source": {
+        "label": "Shan Guolin: “Poems or inscriptions accompany these subjects”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Most of his cranes are portrayed standing on one leg, with their heads tucked, [reticent] rather than flamboyant. For all Xugu's sympathy with common [aspirations], his art was not showy; on the [contrary], he maintained his aesthetic purity and simplicity.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "…the mature period, from 1860 to 1900, with Hu Yuan, Xugu, Zhu Cheng, Zhao Zhiqian, Pu Hua, Qian Hui'an, Ren Xun, and Ren Yi being its most important artists",
+        "lead": "Shan Guolin, on the phases of the Shanghai school:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "\"With color and sensuality, the [blossoms] are even more alive; a single plum branch can fill the world with spring. From outside the worldly realm, I look at secular life; [but I wonder] how can there be no humans amid the quiet mountain streams?\"",
+        "lead": "Xugu, in a poem Shan Guolin reads as revealing “his contradictory state of mind”:",
+        "source": {
+          "author": "Xugu",
+          "title": "Poem, translated in Shan Guolin, “Painting of China’s New Metropolis: The Shanghai School, 1850–1900”",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 1
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The plum blossom is seen as a symbol of winter and a harbinger of spring.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Prunus mume",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Prunus_mume",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "lorenzo-monaco-coronation-london",
+  "artist": "lorenzo-monaco",
+  "title": "The Coronation of the Virgin",
+  "date": "1407",
+  "year": 1407,
+  "dimensions": "221 × 115 cm",
+  "museum": {
+    "name": "National Gallery (NG1897)",
+    "url": "https://www.wikidata.org/wiki/Q26706648"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lorenzo_Monaco_-_Coronation_of_the_Virgin_-_WGA13592.jpg/1280px-Lorenzo_Monaco_-_Coronation_of_the_Virgin_-_WGA13592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2283,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lorenzo Monaco - Coronation of the Virgin - WGA13592.jpg)"
+  },
+  "archive": {
+    "wd": "Q26706648"
+  },
+  "phase": {
+    "label": "Great Camaldolese altarpieces, 1407–09",
+    "source": {
+      "label": "Wikipedia: the National Gallery Coronation “one of his most famous works dates to 1407-1409”",
+      "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+    }
+  },
+  "tags": [
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Crowe & Cavalcaselle: the panel “evidently once formed the centre of an altarpiece”",
+        "url": "https://archive.org/details/historyofpaintin00crow"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Wikipedia: Lorenzo’s “numerous paintings with a gold background”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: from around 1404 “his style shows the influence of the International Gothic”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The sumptuous Coronation of the Virgin of the National Gallery, in London, one of his most famous works dates to 1407-1409.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lorenzo Monaco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lorenzo_Monaco",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A smaller Coronation of the Virgin, which evidently once formed the centre of an altarpiece, is that which not long since adorned a private church belonging to Signor Landi, near [Certaldo].",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Starting from around 1404, his style shows the influence of the International Gothic, influenced by the first works of Lorenzo Ghiberti and of Gherardo Starnina, who had returned in those years from Spain.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lorenzo Monaco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lorenzo_Monaco",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "On a panel, likewise, which was in the Monastery of S. Benedetto, of the same Order of Camaldoli, which was outside the Porta a Pinti and was destroyed in 1529, in the siege of Florence, Don Lorenzo painted a Coronation of Our Lady",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Don Lorenzo Monaco, in Lives of the Most Eminent Painters, Sculptors and Architects (trans. Gaston du C. de Vere)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/25759/pg25759.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Possibly the picture before its dismemberment and the loss of its pediment and pilasters had been in the Camaldole monastery of San Benedetto, outside the Porta a Pinti in Florence, an edifice ruined during the siege of 1529.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

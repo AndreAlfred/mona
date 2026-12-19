@@ -1,0 +1,123 @@
+{
+  "id": "xugu-landscape-and-figure-liu-songfu",
+  "artist": "xugu",
+  "title": "Landscape and Figure, from an album of Landscapes and Calligraphy for Liu Songfu 山水册页",
+  "date": "Qing dynasty (1644–1911), 1895/96",
+  "year": 1895,
+  "medium": "Album leaves; ink and color on paper",
+  "dimensions": "Each leaf: 30.5 × 36.3 cm (12 × 14 1/4 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/217685"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Xugu_-_Landscape_and_Figure%2C_from_an_album_of_Landscapes_and_Calligraphy_for_Liu_Songfu_-_1943.106.15_-_Art_Institute_of_Chicago.jpg/1280px-Xugu_-_Landscape_and_Figure%2C_from_an_album_of_Landscapes_and_Calligraphy_for_Liu_Songfu_-_1943.106.15_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Xugu_-_Landscape_and_Figure%2C_from_an_album_of_Landscapes_and_Calligraphy_for_Liu_Songfu_-_1943.106.15_-_Art_Institute_of_Chicago.jpg/2560px-Xugu_-_Landscape_and_Figure%2C_from_an_album_of_Landscapes_and_Calligraphy_for_Liu_Songfu_-_1943.106.15_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1016,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xugu - Landscape and Figure, from an album of Landscapes and Calligraphy for Liu Songfu - 1943.106.15 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 217685
+  },
+  "phase": {
+    "label": "Last works, 1895–96",
+    "source": {
+      "label": "Art Institute of Chicago record: “Qing dynasty (1644–1911), 1895/96”",
+      "url": "https://api.artic.edu/api/v1/artworks/217685?fields=id,title,date_display"
+    }
+  },
+  "tags": [
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Art Institute of Chicago record: “Landscape and Figure, from an album of Landscapes and Calligraphy”",
+        "url": "https://api.artic.edu/api/v1/artworks/217685?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "three-perfections",
+      "source": {
+        "label": "Art Institute of Chicago record: an album of “Landscapes and Calligraphy”",
+        "url": "https://api.artic.edu/api/v1/artworks/217685?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Shan Guolin: “One of the better-educated artists of the Shanghai school was Xugu”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "These significant innovations simultaneously exemplified and advanced the modern transformation of painting from an instrument of uplift (as most earlier painting was) to an art of purely sensual enjoyment. In this respect Xugu was a pioneer in moving Chinese painting from the classical literati tradition toward modernity.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Because he was born in Shexian (Anhui Province), and lived in Yangzhou (Jiangsu Province), his painting very naturally followed the manner of the early Qing Shexian painters Hongren and Cheng Sui, as well as that of the mid-Qing Yangzhou eccentrics.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Gift of Florence Ayscough and Harley Farnsworth MacNair",
+        "lead": "The album’s credit line in Chicago:",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Landscape and Figure, from an album of Landscapes and Calligraphy for Liu Songfu",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/217685",
+          "readAt": "https://api.artic.edu/api/v1/artworks/217685?fields=id,title,credit_line",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "She collected modern Chinese paintings, including work by Xu Gu. Her efforts introduced this Chinese art form to the American public.",
+        "lead": "On Florence Ayscough:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Florence Ayscough",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Florence_Ayscough",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}
