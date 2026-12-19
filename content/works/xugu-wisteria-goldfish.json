@@ -1,0 +1,122 @@
+{
+  "id": "xugu-wisteria-goldfish",
+  "artist": "xugu",
+  "title": "Wisteria and Goldfish 紫藤金魚圖",
+  "date": "Qing dynasty (1644–1911), mid/late 19th century",
+  "year": 1824,
+  "medium": "Hanging scroll; ink and colors on paper",
+  "dimensions": "147.3 × 80.7 cm (31 3/4 × 58 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/46472"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Xugu_-_Wisteria_and_Goldfish_-_1943.150_-_Art_Institute_of_Chicago.jpg/1280px-Xugu_-_Wisteria_and_Goldfish_-_1943.150_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1752,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xugu - Wisteria and Goldfish - 1943.150 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 46472
+  },
+  "phase": {
+    "label": "Mature style, mid–late 19th century",
+    "source": {
+      "label": "Art Institute of Chicago record: “mid/late 19th century”",
+      "url": "https://api.artic.edu/api/v1/artworks/46472?fields=id,title,date_display"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Hanging scroll; ink and colors on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/46472?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Art Institute of Chicago: Xugu “excelled at capturing lively impressions of plants and animals, such as bamboo, wisteria, squirrels, and fish”",
+        "url": "https://api.artic.edu/api/v1/artworks/46487?fields=id,title,description"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Shan Guolin: “One of the better-educated artists of the Shanghai school was Xugu”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Xugu, however, lent these themes the qualities of literati painting. For example, his goldfish [swimming] placidly in clear, shallow water have … none of the ostentatiousness often [associated] with this popular subject matter. The simple and slightly awkward [goldfish], outlined with angular strokes, reflect Xugu's strong, direct personality.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Like other Shanghai school painters, Xugu also painted many subjects with auspicious symbolism. The most frequent are goldfish and wisteria (= attainment of high office); crane and pine (= longevity), peaches of immortality (= longevity), peonies (= wealth)",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Xugu’s subjects of flowers, goldfish, and loquats express wishes for abundance and wealth, and must have appealed to his patrons.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Pipa (Loquats)",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1999.6",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161286",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Gift of Florence Ayscough and Harley Farnsworth MacNair",
+        "lead": "The scroll’s credit line in Chicago:",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Wisteria and Goldfish",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/46472",
+          "readAt": "https://api.artic.edu/api/v1/artworks/46472?fields=id,title,credit_line",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

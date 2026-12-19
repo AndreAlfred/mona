@@ -1,0 +1,84 @@
+{
+  "id": "lorenzo-monaco",
+  "name": "Lorenzo Monaco",
+  "born": 1370,
+  "died": 1425,
+  "active": "c. 1390–1424",
+  "nationality": "Italian (Florentine)",
+  "period": "medieval",
+  "movements": [
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: “Starting from around 1404, his style shows the influence of the International Gothic”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      }
+    },
+    {
+      "id": "florentine-school",
+      "source": {
+        "label": "Wikipedia: a painter “active principally in Florence”, “the greatest painter of sacred subjects in Florence”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "giotto",
+      "name": "Giotto di Bondone",
+      "source": {
+        "label": "Crowe & Cavalcaselle: he “so completely carried the manner of the Giottesques into the fifteenth century” that Vasari took one of his pictures for a Giotto",
+        "url": "https://archive.org/details/historyofpaintin00crow"
+      }
+    }
+  ],
+  "wikidata": "Q155376",
+  "archive": {
+    "aic": 47696
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Don Lorenzo, then, a painter of Florence, was a monk of the Order of Camaldoli in the Monastery of the Angeli … and he applied himself in his earliest years to design and to painting with so great zeal, that he was afterwards deservedly numbered among the best of the age in that exercise.",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Life of Don Lorenzo Monaco, in Lives of the Most Eminent Painters, Sculptors and Architects (trans. Gaston du C. de Vere)",
+        "year": "1568",
+        "readAt": "https://www.gutenberg.org/cache/epub/25759/pg25759.txt",
+        "accessed": "2026-12-19",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Lorenzo Monaco was a friar of the Camaldoles, and he entered the convent of the Angeli at Florence in 1390. Having finished his novitiate he professed on the 10th of December, 1391.",
+      "source": {
+        "author": "J. A. Crowe and G. B. Cavalcaselle",
+        "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+        "publisher": "John Murray (Internet Archive scan)",
+        "year": "1903",
+        "url": "https://archive.org/details/historyofpaintin00crow",
+        "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+        "accessed": "2026-12-19",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He has been considered the last important exponent of the Giotto style, before the Renaissance revolution that came with Fra Angelico and Masaccio.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Lorenzo Monaco",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Lorenzo_Monaco",
+        "accessed": "2026-12-19",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

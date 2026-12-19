@@ -1,0 +1,130 @@
+{
+  "id": "lorenzo-monaco-gethsemane-three-marys",
+  "artist": "lorenzo-monaco",
+  "title": "Christ in the Garden of Gethsemane; The Three Marys at the Tomb (Le Christ au jardin des Oliviers ; les Saintes Femmes au tombeau ; à la partie supérieure, un ange)",
+  "date": "1408",
+  "year": 1408,
+  "medium": "tempera, gold on poplar panel",
+  "dimensions": "66 × 12.7 cm",
+  "museum": {
+    "name": "Department of Paintings of the Louvre (RF 965)",
+    "url": "https://www.wikidata.org/wiki/Q18573015"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lorenzo_monaco%2C_orazione_nell%27orto_e_marie_al_sepolcro%2C_1408.JPG/1280px-Lorenzo_monaco%2C_orazione_nell%27orto_e_marie_al_sepolcro%2C_1408.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2732,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lorenzo monaco, orazione nell'orto e marie al sepolcro, 1408.JPG)"
+  },
+  "archive": {
+    "wd": "Q18573015"
+  },
+  "phase": {
+    "label": "International Gothic maturity, from c. 1404",
+    "source": {
+      "label": "Wikipedia: “Starting from around 1404, his style shows the influence of the International Gothic”",
+      "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+    }
+  },
+  "tags": [
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: from around 1404 “his style shows the influence of the International Gothic”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Wikipedia: Lorenzo’s “numerous paintings with a gold background”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Of equal finish, but falsely catalogued under the name of Gentile da Fabriano, is a small gabled diptych in the Cluny … Museum in Paris, in which there are Christ on the Mount and the Women at the Tomb of Christ.",
+        "lead": "Crowe and Cavalcaselle, on the diptych then in the Cluny Museum:",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Cluny. The date on the diptych is anno domini mccccviii.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Notable painters included Master Theoderic … and Gentile da Fabriano, Lorenzo Monaco and Pisanello in Italy, the last taking the style into the Early Renaissance.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "International Gothic",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/International_Gothic",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the numerous paintings with a gold background, he created a style characterized by extremely elongated figures, with the sinuous lines of the crescent-shaped drapery, sharp edges, the bright and rich colors (profusion of gold and lapis lazuli), the hinted gestures, and an almost annulled space.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lorenzo Monaco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lorenzo_Monaco",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "According to these accounts, Jesus, accompanied by three of his apostles, Peter, John and James, enters the garden of Gethsemane on the Mount of Olives where he experiences great anguish and prays to be delivered from his impending suffering, while also accepting God's will.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Agony in the Garden",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Agony_in_the_Garden",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "The diptych pairs the night of Christ’s anguish with the morning the women find his tomb empty: the Passion and the Resurrection read together, top to bottom, on one small devotional object."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

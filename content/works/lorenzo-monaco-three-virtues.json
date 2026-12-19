@@ -1,0 +1,123 @@
+{
+  "id": "lorenzo-monaco-three-virtues",
+  "artist": "lorenzo-monaco",
+  "title": "Three Virtues (Temperance, Hope, and Fortitude or Justice) and Studies of a Seated Man",
+  "date": "1420",
+  "year": 1420,
+  "museum": {
+    "name": "Metropolitan Museum of Art (1975.1.335)",
+    "url": "https://www.metmuseum.org/art/collection/search/459234"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Three_Virtues_%28Temperance%2C_Hope%2C_and_Fortitude_or_Justice%29_and_Studies_of_a_Seated_Man_MET_DP358989.jpg/1280px-Three_Virtues_%28Temperance%2C_Hope%2C_and_Fortitude_or_Justice%29_and_Studies_of_a_Seated_Man_MET_DP358989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Three_Virtues_%28Temperance%2C_Hope%2C_and_Fortitude_or_Justice%29_and_Studies_of_a_Seated_Man_MET_DP358989.jpg/2560px-Three_Virtues_%28Temperance%2C_Hope%2C_and_Fortitude_or_Justice%29_and_Studies_of_a_Seated_Man_MET_DP358989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1594,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Three Virtues (Temperance, Hope, and Fortitude or Justice) and Studies of a Seated Man MET DP358989.jpg)"
+  },
+  "archive": {
+    "wd": "Q29385332"
+  },
+  "phase": {
+    "label": "Last phase, 1420s",
+    "source": {
+      "label": "Wikidata: the sheet is dated c. 1420",
+      "url": "https://www.wikidata.org/wiki/Q29385332"
+    }
+  },
+  "tags": [
+    {
+      "id": "drawing",
+      "source": {
+        "label": "Vasari: he owned drawings “by the hand of Don Lorenzo”",
+        "url": "https://www.gutenberg.org/cache/epub/25759/pg25759.txt"
+      }
+    },
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Museum title: “Three Virtues (Temperance, Hope, and Fortitude or Justice)”",
+        "url": "https://www.wikidata.org/wiki/Q29385332"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In my book of drawings I have, by the hand of Don Lorenzo, the Theological Virtues done in chiaroscuro with good design and beautiful and graceful manner, insomuch that they are peradventure better than the drawings of any other master whatsoever of those times.",
+        "lead": "Vasari, on a sheet of Virtues by Lorenzo in his own collection:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Don Lorenzo Monaco, in Lives of the Most Eminent Painters, Sculptors and Architects (trans. Gaston du C. de Vere)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/25759/pg25759.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His production was also very vast in miniature, where he achieved results of great value both at a creative and at a formal level.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lorenzo Monaco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lorenzo_Monaco",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "…his drawing is careful and minute, his general tone has the gay softness and transparence of a miniature",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The \"cardinal\" virtues are not the same as the three theological virtues: Faith, Hope, and Charity (Love), named in 1 Corinthians 13.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Cardinal virtues",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cardinal_virtues",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Dante Alighieri also attempts to relate the cardinal and theological virtues in his Divine Comedy, most notably in the complex allegorical scheme drawn in Purgatorio XXIX to XXXI.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Cardinal virtues",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cardinal_virtues",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

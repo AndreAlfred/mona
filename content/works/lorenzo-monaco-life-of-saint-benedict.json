@@ -1,0 +1,126 @@
+{
+  "id": "lorenzo-monaco-life-of-saint-benedict",
+  "artist": "lorenzo-monaco",
+  "title": "Incidents in the Life of Saint Benedict",
+  "date": "1408",
+  "year": 1408,
+  "dimensions": "28.4 × 52 cm",
+  "museum": {
+    "name": "National Gallery (NG4062)",
+    "url": "https://www.wikidata.org/wiki/Q26707850"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Lorenzo_Monaco_%28c.1370-1425%29_-_Incidents_in_the_Life_of_Saint_Benedict%2C_Predella_Panel_-_NG4062_-_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 662,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lorenzo Monaco (c.1370-1425) - Incidents in the Life of Saint Benedict, Predella Panel - NG4062 - National Gallery.jpg)"
+  },
+  "archive": {
+    "wd": "Q26707850"
+  },
+  "phase": {
+    "label": "International Gothic maturity, from c. 1404",
+    "source": {
+      "label": "Wikipedia: “Starting from around 1404, his style shows the influence of the International Gothic”",
+      "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+    }
+  },
+  "tags": [
+    {
+      "id": "predella",
+      "source": {
+        "label": "National Gallery title (Wikimedia Commons file): “Incidents in the Life of Saint Benedict, Predella Panel”",
+        "url": "https://commons.wikimedia.org/wiki/File:Lorenzo_Monaco_(c.1370-1425)_-_Incidents_in_the_Life_of_Saint_Benedict,_Predella_Panel_-_NG4062_-_National_Gallery.jpg"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: from around 1404 “his style shows the influence of the International Gothic”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Episodes in the Life of Saint Benedict (c. 1407–1409)",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lorenzo Monaco",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lorenzo_Monaco",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "…in the said Monastery of the Angeli, where in former times the monks ever applied themselves to painting and to design, not only was the said Don Lorenzo excellent among them, but many men excellent in the matters of design also flourished there for a long space of time, both before and after him.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Don Lorenzo Monaco, in Lives of the Most Eminent Painters, Sculptors and Architects (trans. Gaston du C. de Vere)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/25759/pg25759.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "By the 13th century, its scriptorium had become known throughout Europe as a major source of high-quality parchments, then much in demand. In this monastery the artist Lorenzo Monaco tentatively explored a vocation as a monk from 1390 onwards.",
+        "lead": "On Santa Maria degli Angeli in Florence:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Camaldolese",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Camaldolese",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Benedict's main achievement, the Rule of Saint Benedict, contains a set of rules for his monks to follow.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Benedict of Nursia",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Benedict_of_Nursia",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As a result, Benedict's monastic rule became one of the most influential in Western Christendom.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Benedict of Nursia",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Benedict_of_Nursia",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "ai",
+        "text": "Lorenzo’s own order, the Camaldolese, lived under Benedict’s Rule, so these scenes showed the monks their founder’s life as a model for their own."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

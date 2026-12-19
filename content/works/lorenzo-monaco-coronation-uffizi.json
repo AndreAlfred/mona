@@ -1,0 +1,188 @@
+{
+  "id": "lorenzo-monaco-coronation-uffizi",
+  "artist": "lorenzo-monaco",
+  "title": "Coronation of the Virgin (Incoronazione della Vergine)",
+  "date": "1414",
+  "year": 1414,
+  "medium": "tempera on panel",
+  "dimensions": "450 × 350 cm",
+  "museum": {
+    "name": "Uffizi Gallery (00281142)",
+    "url": "https://catalogo.uffizi.it/it/29/ricerca/detailiccd/1185317/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lorenzo_Monaco_-_Incoronazione_della_Vergine_-_Google_Art_Project.jpg/1280px-Lorenzo_Monaco_-_Incoronazione_della_Vergine_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lorenzo_Monaco_-_Incoronazione_della_Vergine_-_Google_Art_Project.jpg/2560px-Lorenzo_Monaco_-_Incoronazione_della_Vergine_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1244,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lorenzo Monaco - Incoronazione della Vergine - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q3797775"
+  },
+  "phase": {
+    "label": "High altar of Santa Maria degli Angeli, 1414",
+    "source": {
+      "label": "Wikipedia: “Once in the Camaldolese monastery of Santa Maria degli Angeli”, dated February 1413 (1414 modern style)",
+      "url": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Lorenzo_Monaco)"
+    }
+  },
+  "tags": [
+    {
+      "id": "ultramarine",
+      "source": {
+        "label": "Wikipedia: the painted part was found to contain “lapis lazuli blue”",
+        "url": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Lorenzo_Monaco)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In 1990 the painted part was found to contain the precious and (for the time) expensive use of lapis lazuli blue.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Coronation of the Virgin (Lorenzo Monaco)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Lorenzo_Monaco)",
+            "accessed": "2026-12-19",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "kind": "quote",
+          "text": "…brilliant colors that reach their peak in the blinding white of the Virgin's dress and in the ultramarine blue of Christ's mantle, seemingly in an authentic irradiation of divine light.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Lorenzo Monaco",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Lorenzo_Monaco",
+            "accessed": "2026-12-19",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Wikipedia: “a 1414 tempera-on-panel polyptych”",
+        "url": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Lorenzo_Monaco)"
+      }
+    },
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Wikipedia: “a 1414 tempera-on-panel polyptych”",
+        "url": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Lorenzo_Monaco)"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Wikipedia: “The gilded background is typical of Lorenzo's style”",
+        "url": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Lorenzo_Monaco)"
+      }
+    },
+    {
+      "id": "international-gothic",
+      "source": {
+        "label": "Wikipedia: from around 1404 “his style shows the influence of the International Gothic”",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "…the only work which bears his name is that of 1413 preserved in the abbey of the Camaldoles of Ceretto, between Florence and Siena. It was ordered for the great convent of the Angeli at Florence … and it is marked by certain peculiarities which enable us to classify others that do not bear a signature.",
+        "lead": "Crowe and Cavalcaselle, on the signed altarpiece of 1413:",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The central painting within the three arcades shows the Coronation of the Virgin set in Paradise (alluded by the blue starred belts), with two rows of saints at the sides and a large number of angels behind the throne of Jesus and the Madonna.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Coronation of the Virgin (Lorenzo Monaco)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Lorenzo_Monaco)",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Lorenzo was not a master of composition. His long and slender figures are remarkable for an affected bend and an [insecure] tread ; but his drawing is careful and minute, his general tone has the gay softness and transparence of a miniature",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The composition is crowded but, like other Giottoesque paintings, lacks perspective.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Coronation of the Virgin (Lorenzo Monaco)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Lorenzo_Monaco)",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The first works of this painter-monk, who held to the manner of Taddeo Gaddi and his disciples, were in his Monastery of the Angeli, where, among many other things, he painted the panel of the high-altar, which is still seen to-day in their church, and which was completely finished, as it may be seen from letters written below on the ornament, in the year 1413, when it was set in place.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Don Lorenzo Monaco, in Lives of the Most Eminent Painters, Sculptors and Architects (trans. Gaston du C. de Vere)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/25759/pg25759.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the late 16th century, it was replaced in the altar it occupied by a large canvas by Alessandro Allori. The Coronation was rediscovered in the 19th century, when it was housed in the Camaldolese abbey of San Pietro a Cerreto, in poor condition.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Coronation of the Virgin (Lorenzo Monaco)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Lorenzo_Monaco)",
+          "accessed": "2026-12-19",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

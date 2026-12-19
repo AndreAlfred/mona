@@ -1,0 +1,128 @@
+{
+  "id": "lorenzo-monaco-processional-cross",
+  "artist": "lorenzo-monaco",
+  "title": "Processional Cross with Saint Mary Magdalene and a Blessed Hermit",
+  "date": "1392–95",
+  "year": 1392,
+  "medium": "Tempera on panel",
+  "dimensions": "Framed: 57.3 × 28 cm (22 9/16 × 11 1/16 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/16231"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Lorenzo_Monaco_-_Processional_Cross_with_Saint_Mary_Magdalene_and_a_Blessed_Hermit_-_1933.1032_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2344,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lorenzo Monaco - Processional Cross with Saint Mary Magdalene and a Blessed Hermit - 1933.1032 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 16231
+  },
+  "phase": {
+    "label": "Early work at Santa Maria degli Angeli, 1390s",
+    "source": {
+      "label": "Art Institute of Chicago: the cross is “Representative of the early work of Lorenzo Monaco”",
+      "url": "https://api.artic.edu/api/v1/artworks/16231?fields=id,title,description"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Art Institute of Chicago record: “Tempera on panel”",
+        "url": "https://api.artic.edu/api/v1/artworks/16231?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "florentine-school",
+      "source": {
+        "label": "Art Institute of Chicago: Lorenzo was a “leading Florentine painter of the end of the fourteenth century”",
+        "url": "https://api.artic.edu/api/v1/artworks/16231?fields=id,title,description"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Representative of the early work of Lorenzo Monaco, a Camaldolese monk and leading Florentine painter of the end of the fourteenth century and the beginning of the fifteenth century, the delicate colors and simplified forms of this Crucifixion are exceptionally well preserved.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Processional Cross with Saint Mary Magdalene and a Blessed Hermit",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/16231",
+          "readAt": "https://api.artic.edu/api/v1/artworks/16231?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Lorenzo Monaco’s pictures are remarkable for extreme delicacy of outline and careful blending of tints, coupled with incorrect drawing of details and affected slenderness of stature. But, not unfrequently, expression is given with the force of Spinello.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Lorenzo Monaco inherited the manner of Agnolo Gaddi and Spinello Aretino, and carried into the fifteenth century remnants of Giottesque and old Sienese tradition.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 2 (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1903",
+          "url": "https://archive.org/details/historyofpaintin00crow",
+          "readAt": "https://archive.org/stream/historyofpaintin00crow/historyofpaintin00crow_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A penitential theme is suggested by the figures kneeling under the Cross: on the right is a haloed Magdalen in a red robe; on the left, a man with the incised rays of a beatus, or blessed one, emanating from his head wears the torn brown cloak of a hermit.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Processional Cross with Saint Mary Magdalene and a Blessed Hermit",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/16231",
+          "readAt": "https://api.artic.edu/api/v1/artworks/16231?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The panel has a hole drilled at the base, allowing it to be mounted on a pole and used as a processional cross, likely in the monastic Camaldolese community of Santa Maria degli Angeli, where Lorenzo lived and worked.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Processional Cross with Saint Mary Magdalene and a Blessed Hermit",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/16231",
+          "readAt": "https://api.artic.edu/api/v1/artworks/16231?fields=id,title,description",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "xugu-black-birds",
+  "artist": "xugu",
+  "title": "Black Birds",
+  "date": "Qing dynasty (1644–1911), 1893",
+  "year": 1824,
+  "medium": "Hanging scroll; ink and colors on paper",
+  "dimensions": "147.3 × 78.1 cm (58 × 30 3/4 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/46401"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Xugu_-_Black_Birds_-_1943.125_-_Art_Institute_of_Chicago.jpg/1280px-Xugu_-_Black_Birds_-_1943.125_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2085,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xugu - Black Birds - 1943.125 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 46401
+  },
+  "phase": {
+    "label": "Shanghai years, 1880s–1896",
+    "source": {
+      "label": "Cleveland Museum of Art: “He spent the later years of his life in Shanghai”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/161286"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago record: “Hanging scroll; ink and colors on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/46401?fields=id,title,medium_display"
+      }
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Shan Guolin: “For his flower-and-bird paintings he cleverly adapted the dry vigorous brushwork…”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "shanghai-school",
+      "source": {
+        "label": "Shan Guolin: “One of the better-educated artists of the Shanghai school was Xugu”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The forms of Xugu's images reveal an avant-garde consciousness. He distorted some images in order to create geometric forms and certain other formalistic [elements].",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Painters such as Ren Xun, Xugu, Hu Yuan, and Ren Yi all sold their works at these fan shops.",
+        "lead": "Shan Guolin, on the Shanghai art market:",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Xugu gave up his career as a military official during the Taiping rebellion (1850–64) and became an itinerant monk who painted for a living. He spent the later years of his life in Shanghai and his fame as an artist is associated with that city.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Pipa (Loquats)",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1999.6",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161286",
+          "accessed": "2026-12-19",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}

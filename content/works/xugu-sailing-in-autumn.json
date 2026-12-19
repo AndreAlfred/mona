@@ -1,0 +1,107 @@
+{
+  "id": "xugu-sailing-in-autumn",
+  "artist": "xugu",
+  "title": "Sailing in Autumn",
+  "date": "1893",
+  "year": 1893,
+  "dimensions": "35.9 × 91.1 cm",
+  "museum": {
+    "name": "Metropolitan Museum of Art (1986.267.53)",
+    "url": "https://www.metmuseum.org/art/collection/search/49468"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Xugu_%28Zhu_Huairen%29_-_Sailing_in_Autumn_-_1986.267.53_-_Metropolitan_Museum_of_Art.jpg/1280px-Xugu_%28Zhu_Huairen%29_-_Sailing_in_Autumn_-_1986.267.53_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 472,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Xugu (Zhu Huairen) - Sailing in Autumn - 1986.267.53 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78822704"
+  },
+  "phase": {
+    "label": "Shanghai years, 1893",
+    "source": {
+      "label": "Cleveland Museum of Art: “He spent the later years of his life in Shanghai”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/161286"
+    }
+  },
+  "tags": [
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Shan Guolin: “Peace and solitude are strongly evoked in his landscapes”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "dry-brush",
+      "source": {
+        "label": "Shan Guolin, on his landscapes: “The brushwork is dry but strong”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Shan Guolin: “Xugu's brushwork carried on the cool, pure, fresh quality of the literati tradition”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Peace and solitude are [strongly] evoked in his landscapes, such as An Endless Day in the Tranquil Mountains … The brushwork is dry but strong",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Because he was born in Shexian (Anhui Province), and lived in Yangzhou (Jiangsu Province), his painting very naturally followed the manner of the early Qing Shexian painters Hongren and Cheng Sui, as well as that of the mid-Qing Yangzhou eccentrics.",
+        "source": {
+          "author": "Shan Guolin",
+          "title": "Painting of China’s New Metropolis: The Shanghai School, 1850–1900",
+          "publisher": "in Julia F. Andrews and Kuiyi Shen (eds.), A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China, Guggenheim Museum (Internet Archive scan)",
+          "year": "1998",
+          "url": "https://archive.org/details/ost-art-centuryincrisism00andr",
+          "readAt": "https://archive.org/stream/ost-art-centuryincrisism00andr/centuryincrisism00andr_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Three painters are generally recognized … as meriting positions in the first rank: [Zhao Zhiqian, Xugu,] and Ren Yi …",
+        "lead": "James Cahill, on the nineteenth century in Chinese painting:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Ren Xiong and His Self-Portrait",
+          "publisher": "Ars Orientalis 25 (Internet Archive scan)",
+          "year": "1995",
+          "url": "https://archive.org/details/arsorient252719951997univ",
+          "readAt": "https://archive.org/stream/arsorient252719951997univ/arsorient252719951997univ_djvu.txt",
+          "accessed": "2026-12-19",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-19",
+    "by": "claude-routine"
+  }
+}
