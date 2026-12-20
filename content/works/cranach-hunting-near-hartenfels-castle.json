@@ -1,0 +1,132 @@
+{
+  "id": "cranach-hunting-near-hartenfels-castle",
+  "artist": "lucas-cranach-the-elder",
+  "title": "Hunting near Hartenfels Castle",
+  "date": "1540",
+  "year": 1540,
+  "medium": "oil, originally on wood, transferred to masonite",
+  "dimensions": "Framed: 133 x 185.5 x 7.3 cm (52 3/8 x 73 1/16 x 2 7/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1958.425"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_print.jpg",
+    "width": 1263,
+    "height": 866,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 135428
+  },
+  "phase": {
+    "label": "Under John Frederick, 1532–47",
+    "source": {
+      "label": "Wikipedia: “he remained a favourite with John Frederick I, under whom he twice (1531 and 1540) filled the office of burgomaster of Wittenberg”",
+      "url": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art record: “oil, originally on wood, transferred to masonite”",
+        "url": "https://clevelandart.org/art/1958.425"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Kugler/Crowe: his “great excellence lies in purely realistic subjects … such as his hunts of wild animals”",
+        "url": "https://archive.org/details/germanflemishdut01crow"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: a hunt “set near their residence seen in the background, Hartenfels Castle”",
+        "url": "https://clevelandart.org/art/1958.425"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Protestant rulers of Saxony commissioned this animated hunt scene, set near their residence seen in the background, Hartenfels Castle (in eastern Germany). John Frederick the Magnanimous, in the bottom left corner, wears dark green hunting attire; he spans his crossbow and waits for his courtiers and dogs to chase a stag across the river.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Hunting near Hartenfels Castle",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135428",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-20"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Early in the days of his official employment he startled his master’s courtiers by the realism with which he painted still life, game and antlers on the walls of the country palaces at Coburg and Locha; his pictures of deer and wild boar were considered striking",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lucas Cranach the Elder",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The prince electors of Saxony were passionate practitioners of hunting with dogs—elaborate, highly rehearsed occasions, coordinated by the use of signals from hunting horns.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Hunting near Hartenfels Castle",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135428",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His wife, the Electress Sibylle, stands at right, poised to take the first ceremonial shot. … Cranach dated this work and his signature is the winged snake at lower right.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Hunting near Hartenfels Castle",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135428",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-20"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1547, John Frederick was taken prisoner at the Battle of Mühlberg, and Wittenberg was besieged.",
+        "lead": "Seven years later:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lucas Cranach the Elder",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-20",
+    "by": "claude-routine"
+  }
+}

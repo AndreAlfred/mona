@@ -1,0 +1,92 @@
+{
+  "id": "wang-hui",
+  "name": "Wang Hui",
+  "born": 1632,
+  "died": 1717,
+  "active": "c. 1651–1717",
+  "nationality": "Chinese",
+  "period": "baroque",
+  "movements": [
+    {
+      "id": "orthodox-school",
+      "source": {
+        "label": "Wikipedia: “The Four Wangs represented the so-called ‘orthodox school’ of painting”",
+        "url": "https://en.wikipedia.org/wiki/Four_Wangs"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "wang-yuanqi",
+      "name": "Wang Yuanqi",
+      "source": {
+        "label": "Wikipedia: the Four Wangs were “Wang Shimin (1592–1680), Wang Jian (1598–1677), Wang Hui (1632–1717) and Wang Yuanqi (1642–1715)”",
+        "url": "https://en.wikipedia.org/wiki/Four_Wangs"
+      }
+    },
+    {
+      "id": "dong-qichang",
+      "name": "Dong Qichang",
+      "source": {
+        "label": "Wikipedia: the orthodox school “was based on the teachings of Dong Qichang (1555–1636)”",
+        "url": "https://en.wikipedia.org/wiki/Four_Wangs"
+      }
+    }
+  ],
+  "wikidata": "Q716222",
+  "archive": {
+    "aic": 12211,
+    "cma": [
+      6326
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I must use the brush and ink of the Yuan to move the peaks and valleys of the Song, and infuse them with the breath-resonance of the Tang. I will then have a work of the Great Synthesis.",
+      "lead": "Wang Hui’s own theory of painting:",
+      "source": {
+        "author": "Wang Hui",
+        "title": "Statement on painting",
+        "publisher": "translated in Chin-Sung Chang, “Wang Hui: The Evolution of a Master Landscapist”, in Maxwell K. Hearn (ed.), Landscapes Clear and Radiant: The Art of Wang Hui (1632–1717), The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "2008",
+        "url": "https://archive.org/details/LandscapesClearandRadiantTheArtofWangHui16321717",
+        "readAt": "https://archive.org/stream/LandscapesClearandRadiantTheArtofWangHui16321717/LandscapesClearandRadiantTheArtofWangHui16321717_djvu.txt",
+        "tier": 1,
+        "accessed": "2026-12-20"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Members of his family had been renowned local professional painters for generations.",
+      "source": {
+        "author": "Chin-Sung Chang",
+        "title": "Wang Hui: The Evolution of a Master Landscapist",
+        "publisher": "in Maxwell K. Hearn (ed.), Landscapes Clear and Radiant: The Art of Wang Hui (1632–1717), The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "2008",
+        "url": "https://archive.org/details/LandscapesClearandRadiantTheArtofWangHui16321717",
+        "readAt": "https://archive.org/stream/LandscapesClearandRadiantTheArtofWangHui16321717/LandscapesClearandRadiantTheArtofWangHui16321717_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-12-20"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The magnificence of the creative imagination that integrated all the known Chinese classical landscape styles earned Hui a reputation as the greatest painter since at least the early Yuan literati polymath Zhao Mengfu (1254–1322).",
+      "source": {
+        "author": "Wen C. Fong",
+        "title": "Wang Hui and Repossessing the Past",
+        "publisher": "in Maxwell K. Hearn (ed.), Landscapes Clear and Radiant: The Art of Wang Hui (1632–1717), The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "2008",
+        "url": "https://archive.org/details/LandscapesClearandRadiantTheArtofWangHui16321717",
+        "readAt": "https://archive.org/stream/LandscapesClearandRadiantTheArtofWangHui16321717/LandscapesClearandRadiantTheArtofWangHui16321717_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-12-20"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-20",
+    "by": "claude-routine"
+  }
+}

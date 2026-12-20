@@ -1,0 +1,111 @@
+{
+  "id": "cranach-melancholia",
+  "artist": "lucas-cranach-the-elder",
+  "title": "Melancholy",
+  "date": "1532",
+  "year": 1532,
+  "medium": "oil paint on panel",
+  "dimensions": "51 × 97 cm",
+  "museum": {
+    "name": "National Gallery of Denmark (KMSsp722)",
+    "url": "https://collection.smk.dk/#/detail/KMSsp722"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Lucas_Cranach_d.%C3%84._-_Melancholie_%28Statens_Museum_for_Kunst%29.jpg/1280px-Lucas_Cranach_d.%C3%84._-_Melancholie_%28Statens_Museum_for_Kunst%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Lucas_Cranach_d.%C3%84._-_Melancholie_%28Statens_Museum_for_Kunst%29.jpg/2560px-Lucas_Cranach_d.%C3%84._-_Melancholie_%28Statens_Museum_for_Kunst%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 629,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lucas Cranach d.Ä. - Melancholie (Statens Museum for Kunst).jpg)"
+  },
+  "archive": {
+    "wd": "Q4289290"
+  },
+  "phase": {
+    "label": "At the zenith of his art, c. 1530",
+    "source": {
+      "label": "Kugler/Crowe: “He may be said to have reached the zenith of his art towards the year 1530”",
+      "url": "https://archive.org/details/germanflemishdut01crow"
+    }
+  },
+  "tags": [
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia: “She is the personification of melancholy”",
+        "url": "https://en.wikipedia.org/wiki/Melancholia_(Lucas_Cranach_the_Elder,_Copenhagen)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-panel painting by the German painter Lucas Cranach the Elder”",
+        "url": "https://en.wikipedia.org/wiki/Melancholia_(Lucas_Cranach_the_Elder,_Copenhagen)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Melancholia depicts three naked babies who, with the help of sticks, try to roll a large ball through the hoop. A winged woman, lost in thought, is slicing a cane, perhaps intending to make another hoop.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Melancholia (Lucas Cranach the Elder, Copenhagen)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Melancholia_(Lucas_Cranach_the_Elder,_Copenhagen)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The composition of the painting is distinctly horizontal. The Unterlinden Museum in Colmar owns a vertical version from the same year which presents a number of similarities.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Melancholia (Lucas Cranach the Elder, Copenhagen)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Melancholia_(Lucas_Cranach_the_Elder,_Copenhagen)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "She is the personification of melancholy, similar to the winged genius from the engraving of the same name by Albrecht Dürer, executed 18 years before the painting of Cranach.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Melancholia (Lucas Cranach the Elder, Copenhagen)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Melancholia_(Lucas_Cranach_the_Elder,_Copenhagen)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "According to the ideals of the Renaissance, the whole world was based on analogies. So, melancholy at that time was associated with Saturn, a dog, carpentry. Many details of the picture are a reference to these analogies: the jump of witches in a black cloud, and an army in which soldiers fall from their horses.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Melancholia (Lucas Cranach the Elder, Copenhagen)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Melancholia_(Lucas_Cranach_the_Elder,_Copenhagen)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-20",
+    "by": "claude-routine"
+  }
+}
