@@ -1,0 +1,123 @@
+{
+  "id": "wang-hui-tall-bamboo-and-distant-mountains",
+  "artist": "wang-hui",
+  "title": "Tall Bamboo and Distant Mountains, after Wang Meng",
+  "date": "1694",
+  "year": 1694,
+  "medium": "Hanging scroll; ink on paper",
+  "dimensions": "Painting: 79.6 x 39.4 cm (31 5/16 x 15 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1953.629"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.629/1953.629_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1953.629/1953.629_print.jpg",
+    "width": 451,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 130940
+  },
+  "phase": {
+    "label": "Streams and mountains without end, 1680–1700",
+    "source": {
+      "label": "Chin-Sung Chang’s chapter “Streams and Mountains without End: 1680–1700”, in Landscapes Clear and Radiant (2008)",
+      "url": "https://archive.org/details/LandscapesClearandRadiantTheArtofWangHui16321717"
+    }
+  },
+  "tags": [
+    {
+      "id": "painting-after-the-ancients",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "His faithful copying also included inscriptions. Wang Meng had written that he was trying to resuscitate the style of an earlier artist, Wen Tong (1018–1079); therefore, Wang Hui sought to revive both Wang Meng and Wen Tong.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Tall Bamboo and Distant Mountains, after Wang Meng",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/130940",
+            "tier": 4,
+            "license": "CC0",
+            "accessed": "2026-12-20"
+          }
+        }
+      ],
+      "source": {
+        "label": "Cleveland Museum of Art: “he made several copies, like this example” of a landscape by Wang Meng",
+        "url": "https://clevelandart.org/art/1953.629"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: “Hanging scroll; ink on paper”",
+        "url": "https://clevelandart.org/art/1953.629"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art record: “Hanging scroll; ink on paper”",
+        "url": "https://clevelandart.org/art/1953.629"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Wang Hui studied paintings by earlier masters and digested their styles with unceasing virtuosity. He had such enduring affection for a landscape by Wang Meng 王蒙 (about 1308–85) that between 1686 and 1712, he made several copies, like this example. One of his compositional transformations here was moving the scholar from the pavilion directly into the landscape by the stream.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Tall Bamboo and Distant Mountains, after Wang Meng",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/130940",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Although they all followed Dong Yuan, they transformed his art so that they were all different. This is the way in which a master could serve as a model for many generations",
+        "lead": "Wang Hui on the four great Yuan masters, Wang Meng among them:",
+        "source": {
+          "author": "Wang Hui",
+          "title": "Inscription on a painting for Zhou Lianggong (c. 1669)",
+          "publisher": "translated in Chin-Sung Chang, “Wang Hui: The Evolution of a Master Landscapist”, in Maxwell K. Hearn (ed.), Landscapes Clear and Radiant: The Art of Wang Hui (1632–1717), The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2008",
+          "url": "https://archive.org/details/LandscapesClearandRadiantTheArtofWangHui16321717",
+          "readAt": "https://archive.org/stream/LandscapesClearandRadiantTheArtofWangHui16321717/LandscapesClearandRadiantTheArtofWangHui16321717_djvu.txt",
+          "tier": 1,
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Wang Hui’s rapid rise to prominence in the late 1660s was largely due to his exceptional skill in reproducing ancient masterpieces.",
+        "source": {
+          "author": "Chin-Sung Chang",
+          "title": "Wang Hui: The Evolution of a Master Landscapist",
+          "publisher": "in Maxwell K. Hearn (ed.), Landscapes Clear and Radiant: The Art of Wang Hui (1632–1717), The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2008",
+          "url": "https://archive.org/details/LandscapesClearandRadiantTheArtofWangHui16321717",
+          "readAt": "https://archive.org/stream/LandscapesClearandRadiantTheArtofWangHui16321717/LandscapesClearandRadiantTheArtofWangHui16321717_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-20"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-20",
+    "by": "claude-routine"
+  }
+}

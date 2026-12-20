@@ -1,0 +1,131 @@
+{
+  "id": "cranach-torgau-altarpiece",
+  "artist": "lucas-cranach-the-elder",
+  "title": "The Altarpiece of the Holy Kinship or Torgau",
+  "date": "1509",
+  "year": 1509,
+  "medium": "mixed technique, lime panel",
+  "dimensions": "121.1 × 100.4 cm",
+  "museum": {
+    "name": "Städel Museum (1398)",
+    "url": "https://sammlung.staedelmuseum.de/en/work/the-holy-kinship-so-called-torgau-altarpiece"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lucas_Cranach_d.%C3%84._-_Torgauer_Altar_%28St%C3%A4delsches_Kunstinstitut%29.jpg/1280px-Lucas_Cranach_d.%C3%84._-_Torgauer_Altar_%28St%C3%A4delsches_Kunstinstitut%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lucas_Cranach_d.%C3%84._-_Torgauer_Altar_%28St%C3%A4delsches_Kunstinstitut%29.jpg/2560px-Lucas_Cranach_d.%C3%84._-_Torgauer_Altar_%28St%C3%A4delsches_Kunstinstitut%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 757,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Lucas Cranach d.Ä. - Torgauer Altar (Städelsches Kunstinstitut).jpg)"
+  },
+  "archive": {
+    "wd": "Q64787019"
+  },
+  "phase": {
+    "label": "Court painter; journey to the Netherlands, 1508–09",
+    "source": {
+      "label": "Wikipedia: “In 1509 Cranach went to the Netherlands, and painted the Emperor Maximilian”",
+      "url": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder"
+    }
+  },
+  "tags": [
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Wikipedia: “a triptych altarpiece painted by Lucas Cranach the Elder in 1509”",
+        "url": "https://en.wikipedia.org/wiki/Torgauer_Altar"
+      }
+    },
+    {
+      "id": "northern-renaissance",
+      "source": {
+        "label": "Wikipedia: Cranach was “a German Renaissance painter”; the altarpiece draws on Quinten Metsys’s St Anne altarpiece",
+        "url": "https://en.wikipedia.org/wiki/Torgauer_Altar"
+      }
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “including portraits of Emperor Maximilian, Elector Frederick the Wise and his brother”",
+        "url": "https://en.wikipedia.org/wiki/Torgauer_Altar"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Unusually, Lucas Cranach signed and dated the painting in Latin: LUCAS CHRONUS/FACIEBAT/ANNO 1509, visible in the notice hanging on one of the central columns.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Torgauer Altar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Torgauer_Altar",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The three men depicted in the gallery have been identified as having the likenesses of Emperor Maximilian (centre), Imperial Councillor Sixtus Oelhafen (right) and the artist (left).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Torgauer Altar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Torgauer_Altar",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In 1509 Cranach went to the Netherlands, and painted the Emperor Maximilian and the boy who afterwards became Emperor Charles V.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lucas Cranach the Elder",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is suggested that the choice and treatment of the subject shows that he knew the St Anne altarpiece by Quinten Metsys while still in the master’s Antwerp studio.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Torgauer Altar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Torgauer_Altar",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Cranach chose an explicitly German theme by means of the forested and mountainous landscape in the background, and including portraits of Emperor Maximilian, Elector Frederick the Wise and his brother, Duke John the Steadfast, among members of the Holy Family.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Torgauer Altar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Torgauer_Altar",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-20",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "cranach-temptation-of-saint-anthony",
+  "artist": "lucas-cranach-the-elder",
+  "title": "The Temptation of St. Anthony",
+  "date": "1506",
+  "year": 1506,
+  "medium": "woodcut",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1945.340"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1945.340/1945.340_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1945.340/1945.340_print.jpg",
+    "width": 600,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Dudley P. Allen Fund"
+  },
+  "archive": {
+    "cma": 124367
+  },
+  "phase": {
+    "label": "Wittenberg woodcuts, 1505–c. 1520",
+    "source": {
+      "label": "Campbell Dodgson: “his chief activity at Wittenberg as a draughtsman on wood … extends from 1505 to about 1520”",
+      "url": "https://archive.org/details/catalogueofearly02brit"
+    }
+  },
+  "tags": [
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium “woodcut”",
+        "url": "https://clevelandart.org/art/1945.340"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “the extensive landscape is a fine example of Cranach’s individual style”",
+        "url": "https://clevelandart.org/art/1945.340"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The group of demonic figures attacking Saint Anthony was inspired by the Martin Schongauer engraving of the same subject from about 1475, though the extensive landscape is a fine example of Cranach’s individual style.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Temptation of St. Anthony",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/124367",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-20"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The period of his chief activity … at Wittenberg as a draughtsman on wood, and occasionally as an engraver on copper, extends from 1505 to about 1520.",
+        "source": {
+          "author": "Campbell Dodgson",
+          "title": "Catalogue of Early German and Flemish Woodcuts in the British Museum, vol. II",
+          "publisher": "Trustees of the British Museum (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/catalogueofearly02brit",
+          "readAt": "https://archive.org/stream/catalogueofearly02brit/catalogueofearly02brit_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Following the huge international success of Dürer’s prints, other German artists, much more than Italian ones, devoted their talents to woodcuts and engravings.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lucas Cranach the Elder",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Temptation of Saint Anthony has possible connections to the Chancellor of Wittenberg University, Goswin von Orsoy (1450-1515), who was also the preceptor of the Antonite monastery at nearby Lichtenburg. The group of buildings in the scene may represent this monastery, which was later destroyed",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Temptation of St. Anthony",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/124367",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-20",
+    "by": "claude-routine"
+  }
+}

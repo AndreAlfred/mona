@@ -1,0 +1,112 @@
+{
+  "id": "lucas-cranach-the-elder",
+  "name": "Lucas Cranach the Elder",
+  "born": 1472,
+  "died": 1553,
+  "active": "c. 1500–1553",
+  "nationality": "German",
+  "period": "renaissance",
+  "movements": [
+    {
+      "id": "northern-renaissance",
+      "source": {
+        "label": "Wikipedia: “a German Renaissance painter and printmaker in woodcut and engraving”",
+        "url": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder"
+      }
+    },
+    {
+      "id": "danube-school",
+      "source": {
+        "label": "Wikipedia: “Lucas Cranach the Elder had a major influence on the Danube school and is occasionally considered a member of the group”",
+        "url": "https://en.wikipedia.org/wiki/Danube_school"
+      }
+    },
+    {
+      "id": "reformation-art",
+      "source": {
+        "label": "Wikipedia: “Both Cranachs painted allegorical scenes setting out Lutheran doctrines”",
+        "url": "https://en.wikipedia.org/wiki/Art_in_the_Protestant_Reformation_and_Counter-Reformation"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "albrecht-durer",
+      "name": "Albrecht Dürer",
+      "source": {
+        "label": "Wikipedia: altarpieces for the Castle Church at Wittenberg “in competition with Albrecht Dürer, Hans Burgkmair and others”",
+        "url": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder"
+      }
+    },
+    {
+      "id": "hans-burgkmair",
+      "name": "Hans Burgkmair",
+      "source": {
+        "label": "Wikipedia: altarpieces for the Castle Church at Wittenberg “in competition with Albrecht Dürer, Hans Burgkmair and others”",
+        "url": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder"
+      }
+    },
+    {
+      "id": "jacopo-de-barbari",
+      "name": "Jacopo de’ Barbari",
+      "source": {
+        "label": "Wikipedia: early nudes show “Italian influences including that of Jacopo de’ Barberi, who was at the court of Saxony”",
+        "url": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder"
+      }
+    }
+  ],
+  "wikidata": "Q191748",
+  "archive": {
+    "aic": 34071,
+    "cma": [
+      2647
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I cannot conceal from your Grace that we have been robbed of our dear prince, who from his youth upwards has been a true prince to us, but God will help him out of prison, for the Kaiser is bold enough to revive the Papacy, which God will certainly not allow.",
+      "lead": "Writing in 1547, after his patron the Elector John Frederick was taken prisoner:",
+      "source": {
+        "author": "Lucas Cranach the Elder",
+        "title": "Letter to Albert, Duke of Prussia (1547)",
+        "publisher": "quoted in Wikipedia, “Lucas Cranach the Elder”",
+        "readAt": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder",
+        "tier": 1,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-20"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He was court painter to the Electors of Saxony for most of his career, and is known for his portraits, both of German princes and leaders of the Protestant Reformation, whose cause he embraced with enthusiasm. He was a close friend of Martin Luther, and eleven portraits of that reformer by him survive.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Lucas Cranach the Elder",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-20"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The painter who was destined in a few years to exert the strongest influence on art in Saxony and all Northern Germany was thus of Franconian birth, and for a time associated with the art of the Danube region.",
+      "source": {
+        "author": "Campbell Dodgson",
+        "title": "Catalogue of Early German and Flemish Woodcuts in the British Museum, vol. II",
+        "publisher": "Trustees of the British Museum (Internet Archive scan)",
+        "year": "1911",
+        "url": "https://archive.org/details/catalogueofearly02brit",
+        "readAt": "https://archive.org/stream/catalogueofearly02brit/catalogueofearly02brit_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-12-20"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-20",
+    "by": "claude-routine"
+  }
+}

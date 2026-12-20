@@ -1,0 +1,34 @@
+{
+  "id": "orthodox-school",
+  "kind": "movement",
+  "name": "Orthodox School",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The Four Wangs represented the so-called “orthodox school” of painting at the time. The school was based on the teachings of Dong Qichang (1555–1636). It was “orthodox” in the Confucian sense that it had continuing traditional modes, as they were in contrast to the “Individualist” painters such as Bada Shanren and Shitao.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Four Wangs",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Four_Wangs",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-20"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The word “orthodox” or “orthodoxy” (zhengzong), stressing the “correctness” of such an approach, has an unfortunate ring to the modern ear, in both the East and the West.",
+      "source": {
+        "author": "Wen C. Fong",
+        "title": "Wang Hui and Repossessing the Past",
+        "publisher": "in Maxwell K. Hearn (ed.), Landscapes Clear and Radiant: The Art of Wang Hui (1632–1717), The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "2008",
+        "url": "https://archive.org/details/LandscapesClearandRadiantTheArtofWangHui16321717",
+        "readAt": "https://archive.org/stream/LandscapesClearandRadiantTheArtofWangHui16321717/LandscapesClearandRadiantTheArtofWangHui16321717_djvu.txt",
+        "tier": 2,
+        "accessed": "2026-12-20"
+      }
+    }
+  ]
+}

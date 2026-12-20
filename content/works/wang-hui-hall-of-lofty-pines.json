@@ -1,0 +1,119 @@
+{
+  "id": "wang-hui-hall-of-lofty-pines",
+  "artist": "wang-hui",
+  "title": "Hall of Lofty Pines",
+  "date": "1703",
+  "year": 1703,
+  "medium": "handscroll; ink and color on paper",
+  "dimensions": "Overall: 40.7 cm (16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1997.106"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1997.106/1997.106_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1997.106/1997.106_print.jpg",
+    "width": 900,
+    "height": 59,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Mrs. A. Dean Perry"
+  },
+  "archive": {
+    "cma": 159731
+  },
+  "phase": {
+    "label": "Late years at home, after 1698",
+    "source": {
+      "label": "Chin-Sung Chang: “Wang Hui returned home in the fall of 1698 after his audience with Kangxi”",
+      "url": "https://archive.org/details/LandscapesClearandRadiantTheArtofWangHui16321717"
+    }
+  },
+  "tags": [
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "Cleveland Museum of Art record: “handscroll; ink and color on paper”",
+        "url": "https://clevelandart.org/art/1997.106"
+      }
+    },
+    {
+      "id": "orthodox-school",
+      "source": {
+        "label": "Cleveland Museum of Art: “Wang Hui, a leading painter in the orthodox school of the early Qing dynasty”",
+        "url": "https://clevelandart.org/art/1997.106"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Wikipedia: Wang Hui was a Chinese landscape painter “known for shan shui”",
+        "url": "https://en.wikipedia.org/wiki/Wang_Hui_(Qing_dynasty)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The landscape begins with peaceful riverbanks and low hills. The pines around the estate in the middle of the handscroll are truly lofty, some stretching even beyond the frame of the painting.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Hall of Lofty Pines",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159731",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Wang Hui 王翬, a leading painter in the orthodox school of the early Qing dynasty (1644–1911), was commissioned to paint this landscape with a country estate for Li Duna 勵杜訥 (1628–1703), vice minister of justice in Emperor Kangxi’s court.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Hall of Lofty Pines",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159731",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He drew a comparison between pines and Li’s upright character, resilience, and longevity. Wang Hui’s painting was supposed to allow Li to imagine living in a beautiful, secluded compound among the hills and pines. Sadly, Li died before seeing the completed painting and before receiving the emperor’s permission to retire.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Hall of Lofty Pines",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/159731",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-20"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Wang Hui returned home in the fall of 1698 after his audience with Kangxi. He built the Clear and Radiant Hall (Qinghui Tang) to commemorate the honorary title granted him by the emperor and had the characters for “landscapes clear and radiant” carved onto a plaque.",
+        "source": {
+          "author": "Chin-Sung Chang",
+          "title": "Wang Hui: The Evolution of a Master Landscapist",
+          "publisher": "in Maxwell K. Hearn (ed.), Landscapes Clear and Radiant: The Art of Wang Hui (1632–1717), The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "2008",
+          "url": "https://archive.org/details/LandscapesClearandRadiantTheArtofWangHui16321717",
+          "readAt": "https://archive.org/stream/LandscapesClearandRadiantTheArtofWangHui16321717/LandscapesClearandRadiantTheArtofWangHui16321717_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-20"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-20",
+    "by": "claude-routine"
+  }
+}

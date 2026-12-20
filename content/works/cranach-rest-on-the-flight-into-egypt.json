@@ -1,0 +1,125 @@
+{
+  "id": "cranach-rest-on-the-flight-into-egypt",
+  "artist": "lucas-cranach-the-elder",
+  "title": "Rest on the Flight to Egypt (Ruhe auf der Flucht nach Ägypten)",
+  "date": "1504",
+  "year": 1504,
+  "medium": "lime panel",
+  "dimensions": "70.9 × 53 cm",
+  "museum": {
+    "name": "Gemäldegalerie (564A)",
+    "url": "https://smb.museum-digital.de/object/227007"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ruhe_auf_der_Flucht_nach_%C3%84gypten_-_Gem%C3%A4ldegalerie_Berlin_-_5013464.jpg/1280px-Ruhe_auf_der_Flucht_nach_%C3%84gypten_-_Gem%C3%A4ldegalerie_Berlin_-_5013464.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1643,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ruhe auf der Flucht nach Ägypten - Gemäldegalerie Berlin - 5013464.jpg)"
+  },
+  "archive": {
+    "wd": "Q5948994"
+  },
+  "phase": {
+    "label": "Before Wittenberg: Vienna and the Danube, to 1504",
+    "source": {
+      "label": "Campbell Dodgson: Cranach was “for a time associated with the art of the Danube region”; the Berlin “Repose on the Flight to Egypt … belongs to the year 1504”",
+      "url": "https://archive.org/details/catalogueofearly02brit"
+    }
+  },
+  "tags": [
+    {
+      "id": "danube-school",
+      "source": {
+        "label": "Wikipedia: Cranach “had a major influence on the Danube school”; Dodgson: early pictures point “to a temporary residence in Austria”",
+        "url": "https://en.wikipedia.org/wiki/Danube_school"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: “the pine forest in the background shows a painter familiar with the mountain scenery of Thuringia”",
+        "url": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The oldest extant picture by Cranach is the Rest of the Virgin during the Flight into Egypt, of 1504. The painting already shows remarkable skill and grace, and the pine forest in the background shows a painter familiar with the mountain scenery of Thuringia.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lucas Cranach the Elder",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A painting of capital importance, the “Repose on the Flight to Egypt” at Berlin, belongs to the year 1504.",
+        "source": {
+          "author": "Campbell Dodgson",
+          "title": "Catalogue of Early German and Flemish Woodcuts in the British Museum, vol. II",
+          "publisher": "Trustees of the British Museum (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/catalogueofearly02brit",
+          "readAt": "https://archive.org/stream/catalogueofearly02brit/catalogueofearly02brit_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The earliest woodcuts of Cranach, produced before he settled at Wittenberg, point, as do certain of his early pictures, to a temporary residence in Austria.",
+        "source": {
+          "author": "Campbell Dodgson",
+          "title": "Catalogue of Early German and Flemish Woodcuts in the British Museum, vol. II",
+          "publisher": "Trustees of the British Museum (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/catalogueofearly02brit",
+          "readAt": "https://archive.org/stream/catalogueofearly02brit/catalogueofearly02brit_djvu.txt",
+          "tier": 2,
+          "accessed": "2026-12-20"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Lucas Cranach the Elder had a major influence on the Danube school and is occasionally considered a member of the group.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Danube school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Danube_school",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His work then drew the attention of Duke Frederick III, Elector of Saxony, known as Frederick the Wise, who attached Cranach to his court in 1504.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lucas Cranach the Elder",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-20"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-20",
+    "by": "claude-routine"
+  }
+}
