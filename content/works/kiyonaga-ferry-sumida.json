@@ -1,0 +1,155 @@
+{
+  "id": "kiyonaga-ferry-sumida",
+  "artist": "torii-kiyonaga",
+  "title": "Passengers in a Ferry Boat on the Sumida River",
+  "date": "1784",
+  "year": 1784,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 38.3 x 26.1 cm (15 1/16 x 10 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1956.750.a"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1956.750.a/1956.750.a_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1956.750.a/1956.750.a_print.jpg",
+    "width": 622,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, The Fanny Tewksbury King Collection"
+  },
+  "archive": {
+    "cma": 134275
+  },
+  "phase": {
+    "label": "Prime of the Tenmei era, 1783–85",
+    "source": {
+      "label": "Binyon & Sexton: “As if he had shed all hampering influences and begun life anew, Kiyonaga now created one masterpiece after another”",
+      "url": "https://archive.org/details/japanesecolourpr00biny_1"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Seidlitz: “Kiyonaga may be regarded as the first real landscapist of Japan”",
+        "url": "https://archive.org/details/historyofjapanes00seid_2"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In contrast with previous attempts, Kiyonaga may be regarded as the first real landscapist of Japan. By the choice of his colouring, and especially by the well-considered admixture of yellow tones, he imparted to his representations of outdoor life the charm of a cheerful sunshiny aspect.",
+          "source": {
+            "author": "W. von Seidlitz",
+            "title": "A History of Japanese Colour-Prints",
+            "publisher": "J. B. Lippincott (Internet Archive scan)",
+            "year": "1920",
+            "url": "https://archive.org/details/historyofjapanes00seid_2",
+            "readAt": "https://archive.org/stream/historyofjapanes00seid_2/historyofjapanes00seid_2_djvu.txt",
+            "accessed": "2026-12-21",
+            "tier": 2,
+            "license": "Public domain",
+            "page": "122"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Museum record: color woodblock print",
+        "url": "https://clevelandart.org/art/1956.750.a"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese ukiyo-e artist of the Torii school”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The earlier artists had hinted at landscape backgrounds; this period was the first to go farther and relate the landscape pictorially and spacially to the figures. The world of these designs is no longer the world of a lovely but private dream; we seem to enter a region as wide and free as life itself",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Due to the large size of his prints many of his works with beautiful women also feature a scenic background illustrated with the Western concept of perspective.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Torii Kiyonaga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Torii_Kiyonaga",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Landscapes had been given limited attention since Moronobu, and they formed an important element in the works of Kiyonaga and Shunchō.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In this sense of out-of-doors atmosphere, and the relation of human figures to their natural surroundings, Kiyonaga is without a rival. But the figures remain always the dominating interest",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "97"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Senju Bridge, dating from 1921, replaced an earlier bridge initially constructed in 1594, which was for a long time the only bridge across the river.",
+        "lead": "Crossing the Sumida:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sumida River",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Sumida_River",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

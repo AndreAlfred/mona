@@ -1,0 +1,141 @@
+{
+  "id": "kiyonaga-balcony-nakasu",
+  "artist": "torii-kiyonaga",
+  "title": "Entertainment on a Balcony by the Water at Nakasu, from the series, A Collection of Beautiful Modern Women of the Pleasure Quarters",
+  "date": "1783",
+  "year": 1783,
+  "medium": "diptych: color woodblock print",
+  "dimensions": "Overall: 38.4 x 25.2 cm (15 1/8 x 9 15/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1930.197"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1930.197/1930.197_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1930.197/1930.197_print.jpg",
+    "width": 900,
+    "height": 683,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Edward L. Whittemore"
+  },
+  "archive": {
+    "cma": 111664
+  },
+  "phase": {
+    "label": "Breakthrough, 1782–83",
+    "source": {
+      "label": "Binyon & Sexton: “It is certain that by 1783 Kiyonaga had matured the special type for which he is famous”",
+      "url": "https://archive.org/details/japanesecolourpr00biny_1"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Museum record: from the series “A Collection of Beautiful Modern Women of the Pleasure Quarters”",
+        "url": "https://clevelandart.org/art/1930.197"
+      }
+    },
+    {
+      "id": "multi-sheet-print",
+      "source": {
+        "label": "Museum record: diptych: color woodblock print",
+        "url": "https://clevelandart.org/art/1930.197"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Museum record: diptych: color woodblock print",
+        "url": "https://clevelandart.org/art/1930.197"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is certain that by 1783 Kiyonaga had matured the special type for which he is famous and which was to be the model for all Temmei. But his finding of this splendid type seems to have been strangely sudden.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "93"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "But the transition from Kiyonaga's Anyei style seems in any case to have been abrupt.",
+        "lead": "On this series, Tōsei yūri bijin awase:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "94"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The reader will perhaps have noted how many artists of the preceding period withdrew toward the close of their careers from the field to which a new conqueror had come. This universal victor was Kiyonaga. No other Ukioye artist ever so dominated his period.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Another nickname for the Yoshiwara was \"ukiyo\", a Buddhist word that meant suffering world, which, when written in new characters, came to mean \"floating world\".",
+        "lead": "On the “floating world” of Edo's pleasure quarters:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Oiran",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Oiran",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Laura W. Allen, the curator of Japanese art at the Asian Art Museum describes the aesthetic intervention as \"ignoring the problems that might have existed in a very strictly regulated society and abandoning yourself, bobbing along on the current of pleasure.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Oiran",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Oiran",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

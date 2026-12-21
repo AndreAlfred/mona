@@ -1,0 +1,127 @@
+{
+  "id": "kiyonaga-courtesan-senzan",
+  "artist": "torii-kiyonaga",
+  "title": "The Courtesan Senzan of Chojiya Strolling with her Kamuro Yasono and Yasoji and Two Shinzo",
+  "date": "1786",
+  "year": 1786,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 38.2 x 25.2 cm (15 1/16 x 9 15/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1955.661"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.661/1955.661_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1955.661/1955.661_print.jpg",
+    "width": 598,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mrs. Myron E. Merry"
+  },
+  "archive": {
+    "cma": 133288
+  },
+  "phase": {
+    "label": "Late Tenmei prints, 1786–89",
+    "source": {
+      "label": "Fenollosa, on 1786: “In this year Kiyonaga reaches, possibly, greater power, but with a slight suspicion of mannerism”",
+      "url": "https://archive.org/details/mastersofukioyec00feno"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Museum record: “The Courtesan Senzan of Chojiya Strolling with her Kamuro … and Two Shinzo”",
+        "url": "https://clevelandart.org/art/1955.661"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Museum record: color woodblock print",
+        "url": "https://clevelandart.org/art/1955.661"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese ukiyo-e artist of the Torii school”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This processional arrangement is typical of Kiyonaga. He gets monumental effects out of it, though it was soon to become monotonous.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "95"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In this year Kiyonaga reaches, possibly, greater power, but with a slight suspicion of mannerism. There is a splendid total sweep in the drapery of the three figures ; and there is here shown a new tendency in the use of solid black, often in combination with green.",
+        "lead": "Fenollosa, on a print of the same year, 1786:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersofukioyec00feno",
+          "readAt": "https://archive.org/stream/mastersofukioyec00feno/mastersofukioyec00feno_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "75"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In examining the work of Kiyonaga and his contemporaries, it will be impossible to ignore the fact that during this and the succeeding period the foremost artists found the chief themes for their designs among the Oiran, or courtesans of the Yoshiwara.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "At the historic height of their profession, oiran were regarded as trendsetting and fashionable women. Many became celebrities both inside and outside of the pleasure quarters, and were commonly depicted in ukiyo-e woodblock prints, paintings, and in kabuki theatre plays. The nature of most while seeming rich and highly favoured was of a harsher reality, many were in debt or were financially and physically exploited by their brothel owners",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Oiran",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Oiran",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

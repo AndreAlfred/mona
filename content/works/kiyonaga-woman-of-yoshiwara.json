@@ -1,0 +1,159 @@
+{
+  "id": "kiyonaga-woman-of-yoshiwara",
+  "artist": "torii-kiyonaga",
+  "title": "Woman of the Yoshiwara and Attendants (from the series Brocades of the East in Fashion)",
+  "date": "1752–1815",
+  "year": 1783,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 38.8 x 25.4 cm (15 1/4 x 10 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1940.1007"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1940.1007/1940.1007_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1940.1007/1940.1007_print.jpg",
+    "width": 606,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of James Parmelee"
+  },
+  "archive": {
+    "cma": 118805
+  },
+  "phase": {
+    "label": "Prime of the Tenmei era, 1783–85",
+    "source": {
+      "label": "Binyon & Sexton: “As if he had shed all hampering influences and begun life anew, Kiyonaga now created one masterpiece after another”",
+      "url": "https://archive.org/details/japanesecolourpr00biny_1"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Museum record: “Woman of the Yoshiwara and Attendants”",
+        "url": "https://clevelandart.org/art/1940.1007"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "These figures of Kiyonaga's mature period are unforgettable creations. Tall and strong, moving with the unconscious and stately grace of superb animals, they carry the suggestion of a spiritual structure even more glorious than the structure of their bodies",
+          "source": {
+            "author": "Arthur Davison Ficke",
+            "title": "Chats on Japanese Prints",
+            "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+            "year": "1915",
+            "url": "https://www.gutenberg.org/ebooks/46753",
+            "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+            "accessed": "2026-12-21",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Museum record: color woodblock print",
+        "url": "https://clevelandart.org/art/1940.1007"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese ukiyo-e artist of the Torii school”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "As if he had shed all hampering influences and begun life anew, Kiyonaga now created one masterpiece after another. Two famous sets of prints stand out above the others ; the set called Fuzoku Azuma no Nishiki, \"Brocade of the East in Fashion,\" and the set of twelve diptychs called Minami Juniko, \"Twelve Months of the South.\"",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "94"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Possibly he touched the supreme height in the great group \"Brocades of the Customs of the East,\" which includes such well-known prints as the two saltwater carriers on the seashore, the three singers at the bath, the two ladies conversing with a flower-vendor",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "…his influence over his contemporaries was so great that, without [exception], the younger men among them copied his style as closely as they could.",
+        "lead": "Gookin, on Kiyonaga at the height of his power:",
+        "source": {
+          "author": "Frederick W. Gookin",
+          "title": "Japanese Colour-Prints and Their Designers",
+          "publisher": "The Japan Society, New York (Internet Archive scan)",
+          "year": "1913",
+          "url": "https://archive.org/details/japanesecolourp00nygoog",
+          "readAt": "https://archive.org/stream/japanesecolourp00nygoog/japanesecolourp00nygoog_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They move with a natural quiet grace and dignity which has caused them to be compared not unjustly with the noble figures of the most highly developed Greek art.",
+        "source": {
+          "author": "W. von Seidlitz",
+          "title": "A History of Japanese Colour-Prints",
+          "publisher": "J. B. Lippincott (Internet Archive scan)",
+          "year": "1920",
+          "url": "https://archive.org/details/historyofjapanes00seid_2",
+          "readAt": "https://archive.org/stream/historyofjapanes00seid_2/historyofjapanes00seid_2_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "121"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In contrast, the highest ranking oiran (courtesans) came to be emblematic of the height of Edo period fashion, wearing colourful and expensive silk kimono alongside elaborate hairstyles and a number of hair accessories; these outfits frequently dictated the contemporary trends of fashion in Japan of the time.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Yoshiwara",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Yoshiwara",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

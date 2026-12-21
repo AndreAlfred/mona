@@ -1,0 +1,125 @@
+{
+  "id": "torii-kiyonaga",
+  "name": "Torii Kiyonaga",
+  "born": 1752,
+  "died": 1815,
+  "active": "c. 1767–1813",
+  "nationality": "Japanese",
+  "period": "romantic",
+  "movements": [
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese ukiyo-e artist of the Torii school”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "torii-kiyomitsu-i",
+      "name": "Torii Kiyomitsu I",
+      "source": {
+        "label": "Wikipedia: “his adoptive father and teacher Torii Kiyomitsu”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    },
+    {
+      "id": "isoda-koryusai",
+      "name": "Isoda Koryūsai",
+      "source": {
+        "label": "Ficke: “Koriusai had a marked effect upon his development”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    },
+    {
+      "id": "kitao-shigemasa",
+      "name": "Kitao Shigemasa",
+      "source": {
+        "label": "Ficke: “Later, Shigemasa's style influenced him”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    },
+    {
+      "id": "suzuki-harunobu",
+      "name": "Suzuki Harunobu",
+      "source": {
+        "label": "Wikipedia: “Kiyonaga can be said to have replaced the earlier Harunobu as the most popular bijinga artist of his time”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    },
+    {
+      "id": "katsukawa-shunsho",
+      "name": "Katsukawa Shunshō",
+      "source": {
+        "label": "Seidlitz: “entering into direct and victorious rivalry with Shunsho”",
+        "url": "https://archive.org/details/historyofjapanes00seid_2"
+      }
+    },
+    {
+      "id": "kitagawa-utamaro",
+      "name": "Kitagawa Utamaro",
+      "source": {
+        "label": "Wikipedia: “Kiyonaga can be said to have been replaced by Utamaro”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    }
+  ],
+  "wikidata": "Q427642",
+  "archive": {
+    "aic": 35265,
+    "cma": [
+      35136
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Kiyonaga is the glory of Temmei. He dominates the period, and all the many fine talents beginning to be active during these years were content to be under his influence.",
+      "source": {
+        "author": "Laurence Binyon and J. J. O'Brien Sexton",
+        "title": "Japanese Colour Prints",
+        "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+        "year": "1923",
+        "url": "https://archive.org/details/japanesecolourpr00biny_1",
+        "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+        "accessed": "2026-12-21",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "90"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Kiyonaga, the last great artist of the Torii line and the culminating figure in the history of the Popular School. He conquered by the rugged strength and marvellous quality of his brush-strokes, by the richness of his colouring and the ripe mastery he displayed over all the resources of his craft",
+      "source": {
+        "author": "Frederick W. Gookin",
+        "title": "Japanese Colour-Prints and Their Designers",
+        "publisher": "The Japan Society, New York (Internet Archive scan)",
+        "year": "1913",
+        "url": "https://archive.org/details/japanesecolourp00nygoog",
+        "readAt": "https://archive.org/stream/japanesecolourp00nygoog/japanesecolourp00nygoog_djvu.txt",
+        "accessed": "2026-12-21",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Originally Sekiguchi Shinsuke, the son of an Edo bookseller, … he took on Torii Kiyonaga as an art name. Although not biologically related to the Torii family, he became head of the group after the death of his adoptive father and teacher Torii Kiyomitsu.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Torii Kiyonaga",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Torii_Kiyonaga",
+        "accessed": "2026-12-21",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

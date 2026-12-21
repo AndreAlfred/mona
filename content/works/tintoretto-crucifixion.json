@@ -1,0 +1,168 @@
+{
+  "id": "tintoretto-crucifixion",
+  "artist": "tintoretto",
+  "title": "Crucifixion",
+  "date": "1565",
+  "year": 1565,
+  "medium": "oil paint on canvas",
+  "dimensions": "518 × 1224 cm",
+  "museum": {
+    "name": "Scuola Grande di San Rocco",
+    "url": "https://www.wikidata.org/wiki/Q490312"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jacopo_Tintoretto_021.jpg/1280px-Jacopo_Tintoretto_021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jacopo_Tintoretto_021.jpg/2560px-Jacopo_Tintoretto_021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 523,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Jacopo Tintoretto 021.jpg)"
+  },
+  "archive": {
+    "wd": "Q490312"
+  },
+  "phase": {
+    "label": "The Scuola Grande di San Rocco: Sala dell'Albergo, 1564–67",
+    "source": {
+      "label": "Wikipedia: “In 1565, the year he was voted in as a member of the Confraternity of San Rocco, Tintoretto finished the Crucifixion”",
+      "url": "https://en.wikipedia.org/wiki/Tintoretto"
+    }
+  },
+  "tags": [
+    {
+      "id": "chiaroscuro",
+      "source": {
+        "label": "Symonds: “It was he who brought to its perfection the poetry of chiaroscuro”",
+        "url": "https://www.gutenberg.org/cache/epub/11559/pg11559.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Among this multitude he allowed the light of heaven to shine upon the wicked as well as upon the good, and the air to refresh them all equally. In other words, this enormous canvas is a great sea of air and light at the bottom of which the scene takes place.",
+          "source": {
+            "author": "Bernard Berenson",
+            "title": "The Venetian Painters of the Renaissance",
+            "publisher": "G. P. Putnam's Sons (Project Gutenberg)",
+            "year": "1894",
+            "readAt": "https://www.gutenberg.org/cache/epub/22125/pg22125.txt",
+            "accessed": "2026-12-21",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Tintoretto “was an Italian Renaissance painter of the Venetian school”",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “a large painting in oil on canvas, installed in the Sala dell'Albergo of the Scuola Grande di San Rocco”",
+        "url": "https://en.wikipedia.org/wiki/Crucifixion_(Tintoretto)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "I must leave this picture to work its will on the spectator; for it is beyond all analysis, and above all praise.",
+        "lead": "John Ruskin, The Stones of Venice, 1853:",
+        "source": {
+          "author": "John Ruskin",
+          "title": "The Stones of Venice, Vol. 3 (Venetian Index)",
+          "publisher": "Project Gutenberg",
+          "year": "1853",
+          "readAt": "https://www.gutenberg.org/cache/epub/30756/pg30756.txt",
+          "accessed": "2026-12-21",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is signed and dated 1565. This painting is one of the most dramatic versions of the Crucifixion in the history of Christian art.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Crucifixion (Tintoretto)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Crucifixion_(Tintoretto)",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The scene is a vast one, and although Christ is on the Cross, life does not stop. To most of the people gathered there, what takes place is no more than a common execution. Many of them are attending to it as to a tedious duty. Others work away at some menial task more or less connected with the Crucifixion, as unconcerned as cobblers humming over their last.",
+        "lead": "Bernard Berenson, 1894:",
+        "source": {
+          "author": "Bernard Berenson",
+          "title": "The Venetian Painters of the Renaissance",
+          "publisher": "G. P. Putnam's Sons (Project Gutenberg)",
+          "year": "1894",
+          "readAt": "https://www.gutenberg.org/cache/epub/22125/pg22125.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Surely no single picture in the world contains more of human life; there is everything in it, including the most exquisite beauty.",
+        "lead": "Henry James:",
+        "source": {
+          "author": "Henry James",
+          "title": "Italian Hours",
+          "publisher": "Project Gutenberg",
+          "year": "1909",
+          "readAt": "https://www.gutenberg.org/cache/epub/6354/pg6354.txt",
+          "accessed": "2026-12-21",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In the shadow behind the cross, a man, riding on an ass colt, looks back to the multitude, while he points with a rod to the Christ crucified. The ass is feeding on the remnants of withered palm-leaves.",
+        "lead": "Ruskin on a detail that recalls Christ's entry into Jerusalem five days before, 1846:",
+        "source": {
+          "author": "John Ruskin",
+          "title": "Modern Painters, Vol. 2",
+          "publisher": "Project Gutenberg",
+          "year": "1846",
+          "readAt": "https://www.gutenberg.org/cache/epub/29906/pg29906.txt",
+          "accessed": "2026-12-21",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1565, the year he was voted in as a member of the Confraternity of San Rocco, Tintoretto finished the Crucifixion, for which he was paid 250 ducats in 1566.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tintoretto",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tintoretto",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}
