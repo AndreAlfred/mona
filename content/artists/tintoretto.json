@@ -1,0 +1,117 @@
+{
+  "id": "tintoretto",
+  "name": "Tintoretto",
+  "born": 1518,
+  "died": 1594,
+  "active": "1540s–1594",
+  "nationality": "Italian",
+  "period": "late-renaissance",
+  "movements": [
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Tintoretto “was an Italian Renaissance painter of the Venetian school”",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “His work is characterised by muscular figures, dramatic gestures and bold use of perspective, in the Mannerist style”",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "titian",
+      "name": "Titian",
+      "source": {
+        "label": "Wikipedia: “he was brought when he was very young to Titian's studio by his father”",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      }
+    },
+    {
+      "id": "el-greco",
+      "name": "El Greco",
+      "source": {
+        "label": "Wikipedia: “There are reflections of Tintoretto to be found in the Greek painter of the Spanish Renaissance El Greco”",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      }
+    },
+    {
+      "id": "battista-franco",
+      "name": "Battista Franco",
+      "source": {
+        "label": "Vasari: Tintoretto is described in the Life of Battista Franco, “In the same city of Venice and about the same time”",
+        "url": "https://www.gutenberg.org/ebooks/31938"
+      }
+    },
+    {
+      "id": "diego-velazquez",
+      "name": "Diego Velázquez",
+      "source": {
+        "label": "Bensusan: “His work was destined to influence Velazquez”",
+        "url": "https://www.gutenberg.org/ebooks/42528"
+      }
+    },
+    {
+      "id": "edouard-manet",
+      "name": "Édouard Manet",
+      "source": {
+        "label": "Wikipedia: “Édouard Manet, who painted a copy of it, considered it \"one of the most beautiful paintings in the world.\"”",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      }
+    }
+  ],
+  "wikidata": "Q9319",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "In the same city of Venice and about the same time there lived, as he still does, a painter called Jacopo Tintoretto, who has delighted in all the arts, and particularly in playing various musical instruments, besides being agreeable in his every action, but in the matter of painting swift, resolute, fantastic, and extravagant, and the most extraordinary brain that the art of painting has ever produced",
+      "lead": "Vasari, writing while Tintoretto was still alive, 1568:",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 8 (Life of Battista Franco)",
+        "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+        "year": "1568",
+        "readAt": "https://www.gutenberg.org/cache/epub/31938/pg31938.txt",
+        "accessed": "2026-12-21",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The speed with which he painted and the unprecedented boldness of his brushwork were both admired and criticised by his contemporaries. For his great energy in painting he was called il Furioso (Italian for 'the Furious'). His work is characterised by muscular figures, dramatic gestures and bold use of perspective, in the Mannerist style.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Tintoretto",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Tintoretto",
+        "accessed": "2026-12-21",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Titian was assuredly a mighty poet, but Tintoret--well, Tintoret was almost a prophet.",
+      "lead": "Henry James, Italian Hours:",
+      "source": {
+        "author": "Henry James",
+        "title": "Italian Hours",
+        "publisher": "Project Gutenberg",
+        "year": "1909",
+        "readAt": "https://www.gutenberg.org/cache/epub/6354/pg6354.txt",
+        "accessed": "2026-12-21",
+        "tier": 3,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "tintoretto-saint-george-and-the-dragon",
+  "artist": "tintoretto",
+  "title": "Saint George and the Dragon",
+  "date": "c. 1555",
+  "year": 1555,
+  "medium": "oil paint on canvas",
+  "dimensions": "158.3 × 100.5 cm",
+  "museum": {
+    "name": "National Gallery (NG16)",
+    "url": "https://www.wikidata.org/wiki/Q1984131"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jacopo_Tintoretto_-_Saint_George_and_the_Dragon_-_Google_Art_Project.jpg/1280px-Jacopo_Tintoretto_-_Saint_George_and_the_Dragon_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1987,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Jacopo Tintoretto - Saint George and the Dragon - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q1984131"
+  },
+  "phase": {
+    "label": "Venice, mid-1550s",
+    "source": {
+      "label": "Wikipedia: “a 1555 or 1558 painting by the Venetian artist Tintoretto”",
+      "url": "https://en.wikipedia.org/wiki/Saint_George_and_the_Dragon_(Tintoretto)"
+    }
+  },
+  "tags": [
+    {
+      "id": "perspective",
+      "source": {
+        "label": "Wikipedia: “St George himself, in the very act of spearing the dragon, is consigned to the background”",
+        "url": "https://en.wikipedia.org/wiki/Saint_George_and_the_Dragon_(Tintoretto)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Tintoretto's composition is unusual in that the viewer's eye is drawn to the foreground figure of the escaping princess with her bright pink cloak or to the bright heavenly light in the sky giving divine blessing for the deed. St George himself, in the very act of spearing the dragon, is consigned to the background.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Saint George and the Dragon (Tintoretto)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Saint_George_and_the_Dragon_(Tintoretto)",
+            "accessed": "2026-12-21",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Tintoretto “was an Italian Renaissance painter of the Venetian school”",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “Even his very large works for walls and ceilings were painted in oils on canvas”",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This remarkable work is one of the finest examples of Tintoretto in England. Composition and colouring are alike masterly and though some of the beauty of paint has passed, the St. George and the Dragon remains a striking work.",
+        "lead": "S. L. Bensusan, 1910:",
+        "source": {
+          "author": "S. L. Bensusan",
+          "title": "Tintoretto (Masterpieces in Colour)",
+          "publisher": "T. C. & E. C. Jack (Project Gutenberg)",
+          "year": "1910",
+          "readAt": "https://www.gutenberg.org/cache/epub/42528/pg42528.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He subverts the usual portrayal of the subject, in which Saint George slays the dragon and rescues the princess; here, the princess sits astride the dragon, holding a whip.",
+        "lead": "He returned to the legend in Saint George, Saint Louis, and the Princess for the Doge's Palace:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tintoretto",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tintoretto",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The slaying of the dragon by Saint George was a popular motif for early painters.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Saint George and the Dragon (Tintoretto)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Saint_George_and_the_Dragon_(Tintoretto)",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "On the occasion portrayed in the picture the King's daughter had been chosen and sent to her death dressed as a bride. By chance Saint George arrived on horseback and killed or wounded the beast with his lance, allowing the princess to escape.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Saint George and the Dragon (Tintoretto)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Saint_George_and_the_Dragon_(Tintoretto)",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "in the middleground lies the dead body of a previous victim, lying as if crucified, possibly a warning that his death would be avenged.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Saint George and the Dragon (Tintoretto)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Saint_George_and_the_Dragon_(Tintoretto)",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It was acquired by the English collector William Holwell Carr, who bequeathed it to the National Gallery, where it now hangs.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Saint George and the Dragon (Tintoretto)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Saint_George_and_the_Dragon_(Tintoretto)",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

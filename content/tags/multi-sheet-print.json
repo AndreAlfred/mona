@@ -1,0 +1,36 @@
+{
+  "id": "multi-sheet-print",
+  "kind": "technique",
+  "name": "Diptychs and triptychs (multi-sheet prints)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Especially in the 1780s, Torii Kiyonaga … depicted traditional ukiyo-e subjects like beauties and urban scenes, which he printed on large sheets of paper, often as multiprint horizontal diptychs or triptychs.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Ukiyo-e",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+        "accessed": "2026-12-21",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "For the triptych we have Kiyonaga to thank. The triptych was not, it is true, literally Kiyonaga's invention; many artists in the First and Second Periods had produced hoso-ye sheets in sets of three that could be joined together to form one picture.",
+      "source": {
+        "author": "Arthur Davison Ficke",
+        "title": "Chats on Japanese Prints",
+        "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+        "year": "1915",
+        "url": "https://www.gutenberg.org/ebooks/46753",
+        "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+        "accessed": "2026-12-21",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "archiveTerm": "triptych"
+}

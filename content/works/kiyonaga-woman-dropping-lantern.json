@@ -1,0 +1,126 @@
+{
+  "id": "kiyonaga-woman-dropping-lantern",
+  "artist": "torii-kiyonaga",
+  "title": "Woman Dropping a Lantern by a Porch",
+  "date": "1788",
+  "year": 1788,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 24.8 x 19.2 cm (9 3/4 x 7 9/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1955.660"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1955.660/1955.660_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1955.660/1955.660_print.jpg",
+    "width": 711,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mrs. Myron E. Merry"
+  },
+  "archive": {
+    "cma": 133287
+  },
+  "phase": {
+    "label": "Late Tenmei prints, 1786–89",
+    "source": {
+      "label": "Fenollosa, on 1786: “In this year Kiyonaga reaches, possibly, greater power, but with a slight suspicion of mannerism”",
+      "url": "https://archive.org/details/mastersofukioyec00feno"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Museum record: “Woman Dropping a Lantern by a Porch”",
+        "url": "https://clevelandart.org/art/1955.660"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Museum record: color woodblock print",
+        "url": "https://clevelandart.org/art/1955.660"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese ukiyo-e artist of the Torii school”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "With the end of the ninth decade there came for Kiyonaga also, in one direction, a decline. The proportions of his figures became long and [inclined] toward an exaggerated elegance, and particularly his faces took that oval form which thenceforth became almost universally prevalent, and is especially frequent in the works of Utamaro",
+        "source": {
+          "author": "W. von Seidlitz",
+          "title": "A History of Japanese Colour-Prints",
+          "publisher": "J. B. Lippincott (Internet Archive scan)",
+          "year": "1920",
+          "url": "https://archive.org/details/historyofjapanes00seid_2",
+          "readAt": "https://archive.org/stream/historyofjapanes00seid_2/historyofjapanes00seid_2_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "124"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "We notice that the faces are becoming longer, and the hair softened and more blunt at the sides, as if the spring within had become disused.",
+        "lead": "Fenollosa, on a print of about 1787:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersofukioyec00feno",
+          "readAt": "https://archive.org/stream/mastersofukioyec00feno/mastersofukioyec00feno_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "75"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Just as Kiyonaga can be said to have replaced the earlier Harunobu as the most popular bijinga artist of his time, so Kiyonaga can be said to have been replaced by Utamaro, whose women are even fuller and more mature than those of the former.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Torii Kiyonaga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Torii_Kiyonaga",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "However, he delayed this for two years, likely devoting time to his bijin-ga and realizing the immense responsibility that would fall on his shoulders once he took over the school. Thus, in 1787, he began organizing the production of kabuki signboards and the like, which the school held a near monopoly on.",
+        "lead": "On succeeding Kiyomitsu as head of the Torii school:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Torii Kiyonaga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Torii_Kiyonaga",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

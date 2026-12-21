@@ -1,0 +1,128 @@
+{
+  "id": "kiyonaga-three-women",
+  "artist": "torii-kiyonaga",
+  "title": "Three Women (from the series A Brief Collection of Japanese Beauties)",
+  "date": "1781",
+  "year": 1781,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 25.2 x 18.4 cm (9 15/16 x 7 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1956.748"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1956.748/1956.748_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1956.748/1956.748_print.jpg",
+    "width": 668,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, The Fanny Tewksbury King Collection"
+  },
+  "archive": {
+    "cma": 134269
+  },
+  "phase": {
+    "label": "Emerging style, c. 1781",
+    "source": {
+      "label": "Binyon & Sexton: in single sheets “he had shown vigour and energy” but “had given as yet, in 1781, no proofs of overwhelming power”",
+      "url": "https://archive.org/details/japanesecolourpr00biny_1"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Museum record: from the series “A Brief Collection of Japanese Beauties”",
+        "url": "https://clevelandart.org/art/1956.748"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Nearly all ukiyo-e artists produced bijin-ga, as it was one of the central themes of the genre. However, a few, including Utamaro, Suzuki Harunobu, Itō Shinsui, Toyohara Chikanobu, and Torii Kiyonaga, have been described as the greatest innovators and masters of the form.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Bijin-ga",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Bijin-ga",
+            "accessed": "2026-12-21",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Museum record: color woodblock print",
+        "url": "https://clevelandart.org/art/1956.748"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese ukiyo-e artist of the Torii school”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Kiyonaga certainly appeared the likeliest to succeed to his place, but much of his activity was given to book-illustration, and in the designing of single-sheets, though he had shown vigour and energy, he had given as yet, in 1781, no proofs of [overwhelming] power.",
+        "lead": "Binyon, on Kiyonaga as Shigemasa's likely successor:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "90"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In the second half of the seventies he had already brought his own peculiar style to full maturity; from the beginning of the eighties he was the autocrat of wood-engraving, and saw the pupils of his predecessors pass under his banner.",
+        "lead": "Seidlitz dated Kiyonaga's rise earlier:",
+        "source": {
+          "author": "W. von Seidlitz",
+          "title": "A History of Japanese Colour-Prints",
+          "publisher": "J. B. Lippincott (Internet Archive scan)",
+          "year": "1920",
+          "url": "https://archive.org/details/historyofjapanes00seid_2",
+          "readAt": "https://archive.org/stream/historyofjapanes00seid_2/historyofjapanes00seid_2_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "120"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Bijin-ga prints often depicted courtesans, offering members of the merchant middle class an image of a beauty they could rarely approach in person. Over time, women from a wider range of urban social backgrounds, including the daughters and wives of merchants and samurai noted for their elegance, also became subjects of the genre.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Bijin-ga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Bijin-ga",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

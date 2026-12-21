@@ -1,0 +1,34 @@
+{
+  "id": "perspective",
+  "kind": "technique",
+  "name": "Perspective",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The most characteristic features of linear perspective are that objects appear smaller as their distance from the observer increases, and that they are subject to foreshortening, meaning that an object's dimensions parallel to the line of sight appear shorter than its dimensions perpendicular to the line of sight.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Perspective (graphical)",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Perspective_(graphical)",
+        "accessed": "2026-12-21",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Italian Renaissance painters and architects including Filippo Brunelleschi, Leon Battista Alberti, Masaccio, Paolo Uccello, Piero della Francesca, Luca Pacioli and Leonardo da Vinci, studied linear perspective, wrote treatises on it, and incorporated it into their artworks.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Perspective (graphical)",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Perspective_(graphical)",
+        "accessed": "2026-12-21",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "perspective"
+}

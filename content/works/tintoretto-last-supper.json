@@ -1,0 +1,182 @@
+{
+  "id": "tintoretto-last-supper",
+  "artist": "tintoretto",
+  "title": "The Last Supper",
+  "date": "1592–94",
+  "year": 1592,
+  "medium": "oil paint on canvas",
+  "dimensions": "365 × 568 cm",
+  "museum": {
+    "name": "Church of San Giorgio Maggiore",
+    "url": "https://www.wikidata.org/wiki/Q2472983"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Jacopo_Tintoretto_-_The_Last_Supper_-_WGA22649.jpg/1280px-Jacopo_Tintoretto_-_The_Last_Supper_-_WGA22649.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 763,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Jacopo Tintoretto - The Last Supper - WGA22649.jpg)"
+  },
+  "archive": {
+    "wd": "Q2472983"
+  },
+  "phase": {
+    "label": "The final years, 1592–94",
+    "source": {
+      "label": "Wikipedia: “Tintoretto's painting of 1592–1594, a work of his final years”",
+      "url": "https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)"
+    }
+  },
+  "tags": [
+    {
+      "id": "chiaroscuro",
+      "source": {
+        "label": "Ruskin: it “still shows miracles of skill in the expression of candle-light mixed with twilight”",
+        "url": "https://www.gutenberg.org/cache/epub/30756/pg30756.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The picture has been grievously injured, but still shows miracles of skill in the expression of candle-light mixed with twilight; variously reflected rays, and half tones of the dimly lighted chamber, mingled with the beams of the lantern and those from the head of Christ, flashing along the metal and glass upon the table, and under it along the floor, and dying away into the recesses of the room.",
+          "lead": "John Ruskin, 1853:",
+          "source": {
+            "author": "John Ruskin",
+            "title": "The Stones of Venice, Vol. 3 (Venetian Index)",
+            "publisher": "Project Gutenberg",
+            "year": "1853",
+            "readAt": "https://www.gutenberg.org/cache/epub/30756/pg30756.txt",
+            "accessed": "2026-12-21",
+            "tier": 3,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "perspective",
+      "source": {
+        "label": "Wikipedia: “The table at which the apostles sit recedes into space on a steep diagonal”",
+        "url": "https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: it “makes use of Mannerist devices in its complex and radically asymmetrical composition”",
+        "url": "https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)"
+      }
+    },
+    {
+      "id": "baroque",
+      "source": {
+        "label": "Wikipedia: “the painting points the way to the Baroque”",
+        "url": "https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “An oil painting on canvas executed in 1592–1594”",
+        "url": "https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His earlier paintings for the Chiesa di San Marcuola (1547) and for the Chiesa di San Felice (1559) depict the scene from a frontal perspective, with the figures seated at a table placed parallel to the picture plane. … Tintoretto's painting of 1592–1594, a work of his final years, departs drastically from this compositional formula.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Last Supper (Tintoretto)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Compare his “Last Supper,” at San Giorgio--its long, diagonally placed table, its dusky spaciousness, its scattered lamp-light and halo-light, its startled, gesticulating figures, its richly realistic foreground--with the customary formal, almost mathematical rendering of the subject, in which impressiveness seems to have been sought in elimination rather than comprehension.",
+        "lead": "Henry James, Italian Hours:",
+        "source": {
+          "author": "Henry James",
+          "title": "Italian Hours",
+          "publisher": "Project Gutenberg",
+          "year": "1909",
+          "readAt": "https://www.gutenberg.org/cache/epub/6354/pg6354.txt",
+          "accessed": "2026-12-21",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Tintoretto's Last Supper makes use of Mannerist devices in its complex and radically asymmetrical composition. In its dynamism and emphasis on the quotidian—the setting is similar to a Venetian inn—the painting points the way to the Baroque.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Last Supper (Tintoretto)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "These two pictures have been painted for their places, the subjects being illustrative of the sacrifice of the mass.",
+        "lead": "Ruskin, on the Last Supper and its pendant, the Gathering of the Manna:",
+        "source": {
+          "author": "John Ruskin",
+          "title": "The Stones of Venice, Vol. 3 (Venetian Index)",
+          "publisher": "Project Gutenberg",
+          "year": "1853",
+          "readAt": "https://www.gutenberg.org/cache/epub/30756/pg30756.txt",
+          "accessed": "2026-12-21",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "And all round them, though they know it not, the supernatural is entering on every side.",
+        "lead": "Evelyn March Phillipps, 1911:",
+        "source": {
+          "author": "Evelyn March Phillipps",
+          "title": "Tintoretto",
+          "publisher": "Methuen, London (Internet Archive scan)",
+          "year": "1911",
+          "url": "https://archive.org/details/tintoretto00philuoft",
+          "readAt": "https://archive.org/stream/tintoretto00philuoft/tintoretto00philuoft_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He died on 31 May 1594. He was buried in the church of the Madonna dell'Orto by the side of his favourite daughter Marietta, who had died in 1590 at the age of thirty.",
+        "lead": "It was among the last things he painted:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tintoretto",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tintoretto",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

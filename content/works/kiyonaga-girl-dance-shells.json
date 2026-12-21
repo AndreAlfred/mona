@@ -1,0 +1,140 @@
+{
+  "id": "kiyonaga-girl-dance-shells",
+  "artist": "torii-kiyonaga",
+  "title": "Women Watching a Girl Dance on Shells (From the series Fashionable Presentations of Three Horses)",
+  "date": "1784",
+  "year": 1784,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 36.3 x 24.8 cm (14 5/16 x 9 3/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1985.330"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1985.330/1985.330_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1985.330/1985.330_print.jpg",
+    "width": 624,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith"
+  },
+  "archive": {
+    "cma": 152510
+  },
+  "phase": {
+    "label": "Prime of the Tenmei era, 1783–85",
+    "source": {
+      "label": "Binyon & Sexton: “As if he had shed all hampering influences and begun life anew, Kiyonaga now created one masterpiece after another”",
+      "url": "https://archive.org/details/japanesecolourpr00biny_1"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Museum record: “Women Watching a Girl Dance on Shells”",
+        "url": "https://clevelandart.org/art/1985.330"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Museum record: color woodblock print",
+        "url": "https://clevelandart.org/art/1985.330"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese ukiyo-e artist of the Torii school”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Here now begins the personal charm in Kiyonaga’s drawing of girls, as marked as Harunobu’s. The simplicity of the coloring shows the … artist’s self-reliance. His faces have now become lovable for their own sweetness.",
+        "lead": "Fenollosa, on Kiyonaga's prints of girls from about 1784:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersofukioyec00feno",
+          "readAt": "https://archive.org/stream/mastersofukioyec00feno/mastersofukioyec00feno_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "73–74"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The only decided change is in the varying proportions of the figures. These are supremely tall and stately in the earlier years, about 1784, but gradually decline to normal proportions.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "94"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It is characteristic of Kiyonaga's style that he did not confine himself to the small square sheets used by Harunobu and the small oblong hoso-ye used by Shunsho. His most important work is in the form of the large full-size sheets which he adopted from Koriusai.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The women in Kiyonaga's prints are often described as exceptionally tall, seeming fuller, and more mature than those of his predecessor Harunobu, whose prints often depict women who seem younger and thinner.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Torii Kiyonaga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Torii_Kiyonaga",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Dancing plays a significant role in festival celebrations and special occasions. The young girl is dancing on a pair of bivalve shells (also used as game pieces in other amusements), accompanied by the music of the samisen (3-stringed guitar).",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Women Watching a Girl Dance on Shells",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152510",
+          "accessed": "2026-12-21",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}

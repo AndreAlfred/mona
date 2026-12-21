@@ -1,0 +1,119 @@
+{
+  "id": "kiyonaga-eighth-month",
+  "artist": "torii-kiyonaga",
+  "title": "The Eighth Month (from the series Fashionable Presentations of the Twelve Months)",
+  "date": "1779",
+  "year": 1779,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 23 x 16 cm (9 1/16 x 6 5/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1921.1279"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1921.1279/1921.1279_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1921.1279/1921.1279_print.jpg",
+    "width": 639,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift from J. H. Wade"
+  },
+  "archive": {
+    "cma": 102613
+  },
+  "phase": {
+    "label": "Early prints, An'ei era (1772–1781)",
+    "source": {
+      "label": "Binyon & Sexton: “Kiyonaga, on the other hand, was active all through Anyei, though he had not yet matured a really distinctive style”",
+      "url": "https://archive.org/details/japanesecolourpr00biny_1"
+    }
+  },
+  "tags": [
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese ukiyo-e artist of the Torii school”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonaga"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Museum record: color woodblock print",
+        "url": "https://clevelandart.org/art/1921.1279"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Kiyonaga, on the other hand, was active all through Anyei, though he had not yet matured a really distinctive style. There is a certain strength in his drawing, verging on the heavy ; but the designs are seldom interesting. Even as late as 1779, which is the date of a set of prints of the Kanda Festival, Kiyonaga's manner seems rather cramped, his types are rather stolid",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "80"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Kiyonaga has lavishly used his new found power of drawing in a rich and difficult composition. One seems to feel the lines fairly fly from his brush, like splinters from a woodman’s stroke.",
+        "lead": "Fenollosa saw more promise, writing of another print of about 1779:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersofukioyec00feno",
+          "readAt": "https://archive.org/stream/mastersofukioyec00feno/mastersofukioyec00feno_djvu.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In certain of his early works Harunobu's influence is evident; and the long-dead Moronobu's manner of line-work sometimes appears. From Masanobu he perhaps inherited the grand carriage of his women. Later, Shigemasa's style influenced him, and Koriusai had a marked effect upon his development.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-21",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Adopted into the Torii family, Kiyonaga's biological father was the owner of a number of tenements near a fish market; though his family may not have been particularly poor, he was certainly not brought up in an environment of high culture.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Torii Kiyonaga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Torii_Kiyonaga",
+          "accessed": "2026-12-21",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-21",
+    "by": "claude-routine"
+  }
+}
