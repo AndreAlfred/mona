@@ -1,0 +1,129 @@
+{
+  "id": "odilon-redon",
+  "name": "Odilon Redon",
+  "born": 1840,
+  "died": 1916,
+  "active": "c. 1864–1916",
+  "nationality": "French",
+  "period": "fin-de-siecle",
+  "movements": [
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: Redon's movement is given as “Post-Impressionism, Symbolism”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    },
+    {
+      "id": "post-impressionism",
+      "source": {
+        "label": "Wikipedia: Redon's movement is given as “Post-Impressionism, Symbolism”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    },
+    {
+      "id": "nabis",
+      "source": {
+        "label": "Wikipedia: “In 1899, he exhibited with the Nabis at Durand-Ruel's”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "rodolphe-bresdin",
+      "name": "Rodolphe Bresdin",
+      "source": {
+        "label": "Wikipedia: “Odilon Redon was his pupil”",
+        "url": "https://en.wikipedia.org/wiki/Rodolphe_Bresdin"
+      }
+    },
+    {
+      "id": "francisco-de-goya",
+      "name": "Francisco de Goya",
+      "source": {
+        "label": "Museum text: Homage to Goya, a tribute to Goya, “whose interest in dreams and the subconscious influenced Redon”",
+        "url": "https://clevelandart.org/art/1927.344.2"
+      }
+    },
+    {
+      "id": "paul-gauguin",
+      "name": "Paul Gauguin",
+      "source": {
+        "label": "Meier-Graefe: “Such drawings inspired Gauguin”",
+        "url": "https://archive.org/details/modernartbeingco02meie"
+      }
+    },
+    {
+      "id": "maurice-denis",
+      "name": "Maurice Denis",
+      "source": {
+        "label": "Meier-Graefe: “a line that has had a fruitful influence on Denis and Maillol”",
+        "url": "https://archive.org/details/modernartbeingco02meie"
+      }
+    },
+    {
+      "id": "eugene-carriere",
+      "name": "Eugène Carrière",
+      "source": {
+        "label": "Meier-Graefe: “Redon's appearance on the horizon coincides more or less with that of Carriere”",
+        "url": "https://archive.org/details/modernartbeingco02meie"
+      }
+    }
+  ],
+  "wikidata": "Q154349",
+  "archive": {
+    "aic": 36336,
+    "cma": [
+      1748
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "My drawings inspire, and are not to be defined. They place us, as does music, in the ambiguous realm of the undetermined.",
+      "source": {
+        "author": "Odilon Redon",
+        "title": "As quoted in Goldwater and Treves, Artists on Art (1945)",
+        "publisher": "Wikipedia (quoting Redon)",
+        "readAt": "https://en.wikipedia.org/wiki/Odilon_Redon",
+        "accessed": "2026-12-22",
+        "tier": 1,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Redon, too, is attracted by the secrets of shadow, and he saw tangible things in it, which make many worthy persons tear their hair.",
+      "source": {
+        "author": "Julius Meier-Graefe",
+        "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+        "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+        "year": "1908",
+        "url": "https://archive.org/details/modernartbeingco02meie",
+        "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+        "accessed": "2026-12-22",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "100–102"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Early in his career, both before and after fighting in the Franco-Prussian War, Redon worked almost exclusively in charcoal and lithography, works known as his noirs. He gained recognition after his drawings were mentioned in the 1884 novel À rebours (Against Nature) by Joris-Karl Huysmans.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Odilon Redon",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Odilon_Redon",
+        "accessed": "2026-12-22",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

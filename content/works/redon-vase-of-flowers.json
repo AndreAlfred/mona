@@ -1,0 +1,147 @@
+{
+  "id": "redon-vase-of-flowers",
+  "artist": "odilon-redon",
+  "title": "Vase of Flowers",
+  "date": "c. 1905",
+  "year": 1900,
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 90.8 x 62.2 x 10.2 cm (35 3/4 x 24 1/2 x 4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1935.233"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1935.233/1935.233_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1935.233/1935.233_print.jpg",
+    "width": 657,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Roberta Holden Bole"
+  },
+  "archive": {
+    "cma": 115067
+  },
+  "phase": {
+    "label": "The colour years, 1900–1916",
+    "source": {
+      "label": "Wikipedia: “In the 1890s, Redon worked in pastel and oil; he did not make noirs after 1900”",
+      "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+    }
+  },
+  "tags": [
+    {
+      "id": "still-life",
+      "source": {
+        "label": "Museum record: Vase of Flowers",
+        "url": "https://clevelandart.org/art/1935.233"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Rapturous flower still lifes like this dominated the last decade and a half of Odilon Redon’s career and provided his greatest commercial success.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Vase of Flowers",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115067",
+            "accessed": "2026-12-22",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil on fabric",
+        "url": "https://clevelandart.org/art/1935.233"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "a shimmer of specks strewn over the canvas like flowers, of strangely material colours, compounded of gold, silver, gems, and the black of rare butterflies ; in splendour comparable to certain early Japanese caskets inlaid with mother-of-pearl.",
+        "lead": "Meier-Graefe on Redon's late colour:",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco02meie",
+          "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "100–102"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "we cannot shut our eyes to the (in some respects) mournful fact, that the real Redon, an indispensable element in the development of contemporary art, ceased to be when this exquisite trifling began",
+        "lead": "Not every critic welcomed the change:",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco02meie",
+          "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "100–102"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "According to Surrealist André Masson, Redon's use of bright colors in his flower pastels, as well as his choice of depicting uncommon or imaginary species renders his works \"released from stylized naturalism\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Odilon Redon",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Odilon_Redon",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His interest in plants and flowers began in his youth; child of wine producers, he grew up northwest of Bordeaux and was sensitive to fluctuations in weather, light, and temperature affecting the grape harvest.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Vase of Flowers",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115067",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "When he was 20, Redon met Armond Clavaud, a botanist and draftsman who illustrated his own compendium of flowers of the Bordeaux region. Clavaud’s meticulously rendered drawings sparked the young Redon’s imagination and helped to instill his desire to paint “nature, as seen in a dream.”",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Vase of Flowers",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115067",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

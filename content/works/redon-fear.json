@@ -1,0 +1,141 @@
+{
+  "id": "redon-fear",
+  "artist": "odilon-redon",
+  "title": "Fear",
+  "date": "1866",
+  "year": 1866,
+  "medium": "etching",
+  "dimensions": "Image: 11 x 20 cm (4 5/16 x 7 7/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1998.69"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1998.69/1998.69_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1998.69/1998.69_print.jpg",
+    "width": 1263,
+    "height": 782,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 160709
+  },
+  "phase": {
+    "label": "Early years in Bordeaux, 1860s",
+    "source": {
+      "label": "Wikipedia: “Back in his native Bordeaux … Rodolphe Bresdin instructed him in etching and lithography”",
+      "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Museum record: etching",
+        "url": "https://clevelandart.org/art/1998.69"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Odilon Redon used parallel lines of varying density throughout this etching to enhance its tonal and emotional darkness.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Fear",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/160709",
+            "accessed": "2026-12-22",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "printmaking",
+      "source": {
+        "label": "Museum record: etching",
+        "url": "https://clevelandart.org/art/1998.69"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Back in his native Bordeaux, he took up sculpting, and Rodolphe Bresdin instructed him in etching and lithography.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Odilon Redon",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Odilon_Redon",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Redon made few etchings during his career. This one was a gift to his friend, French art critic and novelist Joris-Karl Huysmans, and features a personalized dedication at the bottom of the sheet.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Fear",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/160709",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His fantastic works, full of strange details, particularly attracted Charles Baudelaire, Théophile Gautier, Joris-Karl Huysmans, Robert de Montesquiou and André Breton. Odilon Redon was his pupil.",
+        "lead": "On Redon's teacher, the etcher Rodolphe Bresdin:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Rodolphe Bresdin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Rodolphe_Bresdin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The subject was inspired by Johann Wolfgang Goethe's 1782 poem describing a father who discovered his child's death after a cold and windy nighttime journey. The figures and the man's white cape contrast dramatically with the scale and tone of their surroundings.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Fear",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/160709",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It depicts the death of a child assailed by a supernatural being, the Erlking, a king of the fairies.",
+        "lead": "Goethe's ballad “Erlkönig”:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Erlkönig",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Erlk%C3%B6nig",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

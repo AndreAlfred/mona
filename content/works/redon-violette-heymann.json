@@ -1,0 +1,131 @@
+{
+  "id": "redon-violette-heymann",
+  "artist": "odilon-redon",
+  "title": "Violette Heymann",
+  "date": "1910",
+  "year": 1910,
+  "medium": "pastel on gray wove paper",
+  "dimensions": "Unframed: 72 x 92 cm (28 3/8 x 36 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1926.1976"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1926.1976/1926.1976_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1926.1976/1926.1976_print.jpg",
+    "width": 900,
+    "height": 705,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Hinman B. Hurlbut Collection"
+  },
+  "archive": {
+    "cma": 148753
+  },
+  "phase": {
+    "label": "The colour years, 1900–1916",
+    "source": {
+      "label": "Wikipedia: “In the 1890s, Redon worked in pastel and oil; he did not make noirs after 1900”",
+      "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+    }
+  },
+  "tags": [
+    {
+      "id": "pastel",
+      "source": {
+        "label": "Museum record: pastel on gray wove paper",
+        "url": "https://clevelandart.org/art/1926.1976"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Although he was known early in his career for works primarily in black and white, such as charcoal drawings and lithographs, Odilon Redon turned to more colorful media, including pastel, later on.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Violette Heymann",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/148753",
+            "accessed": "2026-12-22",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Museum record: commissioned pastel portraits of women with flowers",
+        "url": "https://clevelandart.org/art/1926.1976"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In particular, he focused on commissioned pastel portraits of women with flowers, such as this one.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Violette Heymann",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/148753",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Domecy also commissioned Redon to paint portraits of his wife and their daughter Jeanne",
+        "lead": "Among those patrons was Baron Robert de Domecy:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Odilon Redon",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Odilon_Redon",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "When Durand-Ruel organised an exhibition of these things in 1900, they were generally acclaimed. The public was won over.",
+        "lead": "On Redon's colour works:",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco02meie",
+          "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "100–102"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Here, the young niece of the Parisian collector Marcel Kapferer appears alongside colorful blossoms as she looks forward, focused as if in the dreamlike state evoked by her surroundings.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Violette Heymann",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/148753",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

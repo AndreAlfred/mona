@@ -1,0 +1,148 @@
+{
+  "id": "redon-orpheus",
+  "artist": "odilon-redon",
+  "title": "Orpheus",
+  "date": "c. 1903–10",
+  "year": 1898,
+  "medium": "pastel on brown paper",
+  "dimensions": "Sheet: 68.8 x 56.8 cm (27 1/16 x 22 3/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1926.25"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_print.jpg",
+    "width": 744,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift from J. H. Wade"
+  },
+  "archive": {
+    "cma": 108544
+  },
+  "phase": {
+    "label": "The colour years, 1900–1916",
+    "source": {
+      "label": "Wikipedia: “In the 1890s, Redon worked in pastel and oil; he did not make noirs after 1900”",
+      "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+    }
+  },
+  "tags": [
+    {
+      "id": "pastel",
+      "source": {
+        "label": "Museum record: pastel on brown paper",
+        "url": "https://clevelandart.org/art/1926.25"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "They were pastels of a magic of colour which could be compared with nothing pictorial, still less with anything in Nature.",
+          "lead": "On the pastels Redon began to show in his fifties:",
+          "source": {
+            "author": "Julius Meier-Graefe",
+            "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+            "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+            "year": "1908",
+            "url": "https://archive.org/details/modernartbeingco02meie",
+            "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+            "accessed": "2026-12-22",
+            "tier": 2,
+            "license": "Public domain",
+            "page": "100–102"
+          }
+        }
+      ]
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: Redon's movement is given as “Post-Impressionism, Symbolism”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The story of the god of music, whose music carried on after his death through his lyre and head, fascinated Redon, who related to Orpheus's dedication to his art.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Orpheus",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/108544",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "he represented Orpheus several times throughout his career, in various media. Here, the god's head floats as if in stasis while Mount Parnassus—the home of Apollo and the Muses—soars from behind.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Orpheus",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/108544",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He was considerably past fifty when he at last discovered his own domain as a painter.",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco02meie",
+          "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "100–102"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Odilon Redon produced a large body of works in pastel.",
+        "lead": "In the 19th-century revival of pastel, after Delacroix, Millet, Manet and Degas:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pastel",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pastel",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "His head, still singing mournful songs, floated along with his lyre down the River Hebrus into the sea, after which the winds and waves carried them to the island of Lesbos",
+        "lead": "After Orpheus was torn apart, the myth goes on:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Orpheus",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Orpheus",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

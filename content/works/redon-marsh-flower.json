@@ -1,0 +1,155 @@
+{
+  "id": "redon-marsh-flower",
+  "artist": "odilon-redon",
+  "title": "The Marsh Flower, a Sad Human Head",
+  "date": "1885",
+  "year": 1885,
+  "medium": "lithograph on China paper laid on wove paper",
+  "dimensions": "Image: 27.5 x 20.5 cm (10 13/16 x 8 1/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1927.344.2"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1927.344.2/1927.344.2_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1927.344.2/1927.344.2_print.jpg",
+    "width": 669,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 109192
+  },
+  "phase": {
+    "label": "The noirs: lithographic albums, 1879–1899",
+    "source": {
+      "label": "Wikipedia: “he published his first album of lithographs, titled Dans le Rêve, in 1879”",
+      "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Museum record: lithograph on China paper laid on wove paper",
+        "url": "https://clevelandart.org/art/1927.344.2"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Nearly two-thirds of his lithographs took the form of portfolios—prints connected conceptually by a theme or narrative and physically by a folder or binding.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "The Marsh Flower, a Sad Human Head",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109192",
+            "accessed": "2026-12-22",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "noirs",
+      "source": {
+        "label": "Wikipedia: Redon “worked almost exclusively in charcoal and lithography, works known as his noirs”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: Redon's movement is given as “Post-Impressionism, Symbolism”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Dating from Redon’s early experimentation with lithography, Homage to Goya was intended as a tribute to 18th-century Spanish master Francisco de Goya, whose interest in dreams and the subconscious influenced Redon.",
+        "lead": "From the album Homage to Goya (1885):",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Marsh Flower, a Sad Human Head",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109192",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "he could not even find a publisher for his first series of lithographs … and was obliged to print them at his own expense.",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco02meie",
+          "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "100–102"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Seized with an indefinable uneasiness in the presence of these sketches, the same sensation caused by certain Proverbs of Goya which they recalled, or by the reading of Edgar Allen Poe's tales, whose mirages of hallucination and effects of fear Odilon Redon seemed to have transposed to a different art",
+        "lead": "Huysmans's hero Des Esseintes before his Redons, in À rebours (1884):",
+        "source": {
+          "author": "Joris-Karl Huysmans",
+          "title": "Against the Grain (À rebours), trans. John Howard",
+          "publisher": "Lieber & Lewis (Project Gutenberg edition)",
+          "year": "1884; trans. 1922",
+          "url": "https://www.gutenberg.org/ebooks/12341",
+          "readAt": "https://www.gutenberg.org/cache/epub/12341/pg12341.txt",
+          "accessed": "2026-12-22",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "And that spirited artist in lithograph, Odilon Redon, has visions of distorted faces, flowers that no mortal eye has seen, and huge white sea-birds screaming as they fly across a black world.",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 3 (revised edition)",
+          "publisher": "J. M. Dent (Project Gutenberg edition)",
+          "year": "1907",
+          "url": "https://www.gutenberg.org/ebooks/44082",
+          "readAt": "https://www.gutenberg.org/cache/epub/44082/pg44082.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The six seemingly unrelated images celebrate Goya’s ambiguity and collectively suggest the introspection and isolation of artistic practice.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Marsh Flower, a Sad Human Head",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109192",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

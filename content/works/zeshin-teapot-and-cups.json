@@ -1,0 +1,114 @@
+{
+  "id": "zeshin-teapot-and-cups",
+  "artist": "shibata-zeshin",
+  "title": "Teapot and Cups from Album of Paintings by the Venerable Zeshin",
+  "date": "1847",
+  "year": 1847,
+  "medium": "leaf in accordion-style album; ink, color, and gold on silk",
+  "dimensions": "Each leaf: 19.7 x 18.4 cm (7 3/4 x 7 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1990.130.d"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1990.130.d/1990.130.d_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1990.130.d/1990.130.d_print.jpg",
+    "width": 754,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 155387
+  },
+  "phase": {
+    "label": "Edo years, before the Meiji Restoration",
+    "source": {
+      "label": "Wikipedia: “very few of his Edo period (pre-1868) pieces survive”",
+      "url": "https://en.wikipedia.org/wiki/Shibata_Zeshin"
+    }
+  },
+  "tags": [
+    {
+      "id": "still-life",
+      "source": {
+        "label": "Museum record: Teapot and Cups, from Album of Paintings by the Venerable Zeshin",
+        "url": "https://clevelandart.org/art/1990.130.d"
+      }
+    },
+    {
+      "id": "maruyama-shijo-school",
+      "source": {
+        "label": "Anderson: Zeshin as one of the Shijō school's “later alumni”",
+        "url": "https://archive.org/details/pictorialartsofj00ande"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "some of his pictures in the British Museum Collection … and a group of monkeys in the possession of M. Bing, are sufficient to give him a high place amongst water-colour painters.",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "91"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In the 1830s and 1840s, Japan suffered an economic crisis, and artists were strictly limited, by law, in their use of silver and gold, both nearly essential for traditional styles of lacquer decoration.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Zeshin learned not only the basics of painting and sketching, but also Japanese tea ceremony, haiku and waka poetry, history, literature and philosophy.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Many of his pieces could be said to embrace the concept of wabi, that is, beauty and elegance in the very simple, as exemplified by the Japanese tea ceremony.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

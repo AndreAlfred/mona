@@ -1,0 +1,109 @@
+{
+  "id": "shibata-zeshin",
+  "name": "Shibata Zeshin",
+  "born": 1807,
+  "died": 1891,
+  "active": "c. 1820s–1891",
+  "nationality": "Japanese",
+  "period": "modern-life",
+  "movements": [
+    {
+      "id": "maruyama-shijo-school",
+      "source": {
+        "label": "Anderson: “The account of the Shijo school cannot be closed without a reference to one of its later alumni … Shibata Zeshin”",
+        "url": "https://archive.org/details/pictorialartsofj00ande"
+      }
+    },
+    {
+      "id": "rinpa",
+      "source": {
+        "label": "Brinkley: Zeshin “followed the style of Kworin”",
+        "url": "https://archive.org/details/JapanVolVII"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "maruyama-okyo",
+      "name": "Maruyama Ōkyo",
+      "source": {
+        "label": "Wikipedia: “He copied a famous painting of a tiger by his teacher Maruyama Okyo, in lacquer”",
+        "url": "https://en.wikipedia.org/wiki/Shibata_Zeshin"
+      }
+    },
+    {
+      "id": "utagawa-kuniyoshi",
+      "name": "Utagawa Kuniyoshi",
+      "source": {
+        "label": "Wikipedia: Kuniyoshi “began a friendship which would last for many years”",
+        "url": "https://en.wikipedia.org/wiki/Shibata_Zeshin"
+      }
+    },
+    {
+      "id": "kawanabe-kyosai",
+      "name": "Kawanabe Kyōsai",
+      "source": {
+        "label": "Huish: “A few, however, did their utmost to keep the light burning … Yosai, Gyosai, and Zeshin”",
+        "url": "https://archive.org/details/japanitsart00huisuoft"
+      }
+    }
+  ],
+  "wikidata": "Q2386947",
+  "archive": {
+    "aic": 37416,
+    "cma": [
+      6172
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Shibata Zeshin, who died in 1891, was, perhaps, as great an artist in lacquer as ever existed, and there are men living to-day who have all the skill of the best eras.",
+      "source": {
+        "author": "Frank Brinkley",
+        "title": "Japan: Its History, Arts and Literature, Vol. VII",
+        "publisher": "J. B. Millet (Internet Archive scan)",
+        "year": "1904",
+        "url": "https://archive.org/details/JapanVolVII",
+        "readAt": "https://archive.org/stream/JapanVolVII/JapanVolVII_djvu.txt",
+        "accessed": "2026-12-22",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Shibata Zeshin, who is still living, is an artist of remarkable capacity and power of invention. He is the most original designer of the present century in lacquer",
+      "source": {
+        "author": "William Anderson",
+        "title": "The Pictorial Arts of Japan",
+        "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+        "year": "1886",
+        "url": "https://archive.org/details/pictorialartsofj00ande",
+        "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+        "accessed": "2026-12-22",
+        "tier": 2,
+        "license": "Public domain",
+        "page": "91"
+      },
+      "lead": "Writing in 1886, while Zeshin was alive:"
+    },
+    {
+      "kind": "quote",
+      "text": "Zeshin was born and raised in Edo (modern-day Tokyo). … At age eleven, Kametaro, as Zeshin was called in his childhood, became apprenticed to a lacquerer named Koma Kansai II.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Shibata Zeshin",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+        "accessed": "2026-12-22",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

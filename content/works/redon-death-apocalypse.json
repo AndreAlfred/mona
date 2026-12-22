@@ -1,0 +1,162 @@
+{
+  "id": "redon-death-apocalypse",
+  "artist": "odilon-redon",
+  "title": "And His Name That Sat on Him Was Death",
+  "date": "1899",
+  "year": 1899,
+  "medium": "lithograph",
+  "dimensions": "Image: 31 x 22.5 cm (12 3/16 x 8 7/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1926.140.3"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1926.140.3/1926.140.3_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1926.140.3/1926.140.3_print.jpg",
+    "width": 637,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Ralph King"
+  },
+  "archive": {
+    "cma": 108397
+  },
+  "phase": {
+    "label": "The last album, 1899",
+    "source": {
+      "label": "Museum text: “The last of Odilon Redon’s 11 lithographic portfolios”",
+      "url": "https://clevelandart.org/art/1926.140.3"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Museum record: lithograph",
+        "url": "https://clevelandart.org/art/1926.140.3"
+      }
+    },
+    {
+      "id": "noirs",
+      "source": {
+        "label": "Wikipedia: “he did not make noirs after 1900”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In the 1890s, Redon worked in pastel and oil; he did not make noirs after 1900.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Odilon Redon",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Odilon_Redon",
+            "accessed": "2026-12-22",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: Redon's movement is given as “Post-Impressionism, Symbolism”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The last of Odilon Redon’s 11 lithographic portfolios, this series relates to the Book of Revelation from the Christian Bible.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "And His Name That Sat on Him Was Death",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/108397",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although Redon often vaguely referenced texts, these prints directly illustrate 12 individual passages",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "And His Name That Sat on Him Was Death",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/108397",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The subject had been explored throughout art history, allowing the artist to align himself with past masters, such as Albrecht Dürer.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "And His Name That Sat on Him Was Death",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/108397",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The project was published by art dealer Ambroise Vollard, who began to sell and promote Redon’s work about a year earlier, building a market for his prints in Paris and abroad.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "And His Name That Sat on Him Was Death",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/108397",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The fourth and final horse is pale, upon it rides Death, accompanied by Hades.",
+        "lead": "In Revelation 6:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Four Horsemen of the Apocalypse",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Four_Horsemen_of_the_Apocalypse",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Forebodings like those we read of in the verse of Poe take shape in his works, ghosts roam in the broad daylight",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 3 (revised edition)",
+          "publisher": "J. M. Dent (Project Gutenberg edition)",
+          "year": "1907",
+          "url": "https://www.gutenberg.org/ebooks/44082",
+          "readAt": "https://www.gutenberg.org/cache/epub/44082/pg44082.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

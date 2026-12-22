@@ -1,0 +1,136 @@
+{
+  "id": "redon-eyeballs-aflame",
+  "artist": "odilon-redon",
+  "title": "Everywhere Eyeballs are Aflame",
+  "date": "1888",
+  "year": 1888,
+  "medium": "lithograph",
+  "dimensions": "Image: 20.4 x 15.8 cm (8 1/16 x 6 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1927.477.10"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1927.477.10/1927.477.10_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1927.477.10/1927.477.10_print.jpg",
+    "width": 705,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 109206
+  },
+  "phase": {
+    "label": "The noirs: lithographic albums, 1879–1899",
+    "source": {
+      "label": "Wikipedia: “he published his first album of lithographs, titled Dans le Rêve, in 1879”",
+      "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Museum record: lithograph",
+        "url": "https://clevelandart.org/art/1927.477.10"
+      }
+    },
+    {
+      "id": "noirs",
+      "source": {
+        "label": "Museum text: Redon “attempted to evoke that medium’s dense blackness in his lithographs”",
+        "url": "https://clevelandart.org/art/1927.477.10"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Captivated by the book’s fantastical account of moralizing tests encountered by a hermit in the desert, Redon executed charcoal drawings and attempted to evoke that medium’s dense blackness in his lithographs.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Everywhere Eyeballs are Aflame",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109206",
+            "accessed": "2026-12-22",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: Redon's movement is given as “Post-Impressionism, Symbolism”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This portfolio is one of three made by Odilon Redon inspired by avant-garde writer Gustave Flaubert’s novel The Temptation of Saint Anthony (1874).",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Everywhere Eyeballs are Aflame",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109206",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "We need only follow the division of black and white in his fantastic plates to penetrate the artistic secret of his invention.",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco02meie",
+          "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "100–102"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Based on the text’s darkly imaginative tone rather than its actual content, the works in this series present invented monsters and figures in otherworldly settings with jarring tonal variations. Although Redon felt that the prints effectively translated the surreal universe of his source material, they were largely misunderstood in his own time.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Everywhere Eyeballs are Aflame",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109206",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Temptation of Saint Anthony (French: La Tentation de Saint Antoine) is a dramatic poem in prose (or a dramatic novel) by the French author Gustave Flaubert published in 1874. Flaubert spent his whole adult life working fitfully on the book.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Temptation of Saint Anthony (novel)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Temptation_of_Saint_Anthony_(novel)",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

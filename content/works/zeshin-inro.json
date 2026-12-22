@@ -1,0 +1,165 @@
+{
+  "id": "zeshin-inro",
+  "artist": "shibata-zeshin",
+  "title": "Inro, Ojime, Netsuke",
+  "date": "later 1800s",
+  "year": 1850,
+  "medium": "lacquer with  sprinkled gold, silver, and mother-of-pearl design, coral, and wood",
+  "dimensions": "Overall: 8 x 5.3 cm (3 1/8 x 2 1/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1916.848"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.848/1916.848_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1916.848/1916.848_print.jpg",
+    "width": 691,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of D. Z. Norton"
+  },
+  "archive": {
+    "cma": 97215
+  },
+  "phase": {
+    "label": "Meiji era, late career (1868–91)",
+    "source": {
+      "label": "Wikipedia: “Beginning in 1869, Zeshin was commissioned to work for the Imperial government”",
+      "url": "https://en.wikipedia.org/wiki/Shibata_Zeshin"
+    }
+  },
+  "tags": [
+    {
+      "id": "lacquerware",
+      "source": {
+        "label": "Museum record: lacquer with sprinkled gold, silver, and mother-of-pearl design",
+        "url": "https://clevelandart.org/art/1916.848"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "as the late Mr. H. L. Joly truly wrote, “he may be said to have got out of lacquer every artistic effect of which this medium is capable.”",
+          "source": {
+            "author": "Edward F. Strange",
+            "title": "Catalogue of Japanese Lacquer, Part II",
+            "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+            "year": "1924",
+            "url": "https://archive.org/details/catalogueofjapan21vict",
+            "readAt": "https://archive.org/stream/catalogueofjapan21vict/catalogueofjapan21vict_djvu.txt",
+            "accessed": "2026-12-22",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "maki-e",
+      "source": {
+        "label": "Museum record: lacquer with sprinkled gold, silver, and mother-of-pearl design",
+        "url": "https://clevelandart.org/art/1916.848"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "[Zeshin,] the last of the great lacquer artists and one who especially, though by no means exclusively, devoted himself to [inro]",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Catalogue of Japanese Lacquer, Part II",
+          "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+          "year": "1924",
+          "url": "https://archive.org/details/catalogueofjapan21vict",
+          "readAt": "https://archive.org/stream/catalogueofjapan21vict/catalogueofjapan21vict_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Yosei's and Zeshin's signatures are always incised.",
+        "source": {
+          "author": "Marcus B. Huish",
+          "title": "Japan and Its Art",
+          "publisher": "B. T. Batsford (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/japanitsart00huisuoft",
+          "readAt": "https://archive.org/stream/japanitsart00huisuoft/japanitsart00huisuoft_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "272"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "this inferior modern ware was discredited, and the idea became, and still is, prevalent, that good modern lacquer was an impossible thing. Men like Zeshin demonstrated the error of that opinion",
+        "source": {
+          "author": "Edward Dillon",
+          "title": "Catalogue of Specimens of Japanese Lacquer and Metal Work (introduction)",
+          "publisher": "Burlington Fine Arts Club (Internet Archive scan)",
+          "year": "1894",
+          "url": "https://archive.org/details/cu31924023483526",
+          "readAt": "https://archive.org/stream/cu31924023483526/cu31924023483526_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The best lacquer technique from the end of the Edo period to the Meiji period, especially the inro technique, was almost lost in the westernization of Japanese lifestyle.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Inrō",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Inr%C5%8D",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "An inro … is a traditional Japanese case for holding small objects, suspended from the obi (sash) worn around the waist when wearing a kimono.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Inrō",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Inr%C5%8D",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The very limit of space and the form in the inro often bring out the artistic knowledge of the designer—very frequently the executant at the same time—in a most remarkable manner.",
+        "source": {
+          "author": "Edward Gilbertson",
+          "title": "quoted in Marcus B. Huish, Japan and Its Art",
+          "publisher": "B. T. Batsford (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/japanitsart00huisuoft",
+          "readAt": "https://archive.org/stream/japanitsart00huisuoft/japanitsart00huisuoft_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 3,
+          "license": "Public domain",
+          "page": "270"
+        },
+        "lead": "A Victorian collector of inrō:"
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}
