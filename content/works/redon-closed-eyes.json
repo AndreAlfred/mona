@@ -1,0 +1,143 @@
+{
+  "id": "redon-closed-eyes",
+  "artist": "odilon-redon",
+  "title": "Closed Eyes",
+  "date": "1890",
+  "year": 1890,
+  "medium": "lithograph on China paper laid on wove paper",
+  "dimensions": "Image: 31.2 x 24.2 cm (12 5/16 x 9 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1927.306"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1927.306/1927.306_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1927.306/1927.306_print.jpg",
+    "width": 693,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 109147
+  },
+  "phase": {
+    "label": "The last noirs, 1890s",
+    "source": {
+      "label": "Wikipedia: “In the 1890s, Redon worked in pastel and oil; he did not make noirs after 1900”",
+      "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Museum record: lithograph on China paper laid on wove paper",
+        "url": "https://clevelandart.org/art/1927.306"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "By drawing lightly on a lithographic stone, Redon made faint lines that subtly modeled and shaded the head and shoulders while contrasting with the more sketchily drawn, inexplicable landscape in the foreground.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Closed Eyes",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109147",
+            "accessed": "2026-12-22",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: Redon's movement is given as “Post-Impressionism, Symbolism”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Odilon Redon explored the image of an androgynous figure with closed eyes in several of his works. He saw the expression as representative of a meditative shift inward and away from the constraints of modern society.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Closed Eyes",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109147",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "this impression is a unique trial proof, printed while the artist was collaborating with master printer Becquet to assess the composition’s progress.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Closed Eyes",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109147",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Odilon Redon he would understand, for he is the transposer of Baudelairianism to terms of design and colour.",
+        "lead": "Imagining Baudelaire at the Paris Salons of the 1900s:",
+        "source": {
+          "author": "James Huneker",
+          "title": "Egoists: A Book of Supermen",
+          "publisher": "Charles Scribner's Sons (Project Gutenberg edition)",
+          "year": "1909",
+          "url": "https://www.gutenberg.org/ebooks/47454",
+          "readAt": "https://www.gutenberg.org/cache/epub/47454/pg47454.txt",
+          "accessed": "2026-12-22",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1886, Redon exhibited his work with the Impressionists in their last exhibition.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Odilon Redon",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Odilon_Redon",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I have often, as an exercise and as a sustenance, painted before an object down to the smallest accidents of its visual appearance; but the day left me sad and with an unsatiated thirst. The next day I let the other source run, that of imagination, through the recollection of the forms and I was then reassured and appeased.",
+        "lead": "Redon, in his journal:",
+        "source": {
+          "author": "Odilon Redon",
+          "title": "À soi-même (To Myself), journal 1867–1915",
+          "publisher": "Wikipedia (quoting Redon)",
+          "readAt": "https://en.wikipedia.org/wiki/Odilon_Redon",
+          "accessed": "2026-12-22",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

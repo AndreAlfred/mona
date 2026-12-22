@@ -1,0 +1,131 @@
+{
+  "id": "zeshin-mouse",
+  "artist": "shibata-zeshin",
+  "title": "Mouse from Album of Paintings by the Venerable Zeshin",
+  "date": "1847",
+  "year": 1847,
+  "medium": "leaf in accordion-style album; ink, color, and gold on silk",
+  "dimensions": "Each leaf: 19.7 x 18.4 cm (7 3/4 x 7 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1990.130.l"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1990.130.l/1990.130.l_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1990.130.l/1990.130.l_print.jpg",
+    "width": 760,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 155395
+  },
+  "phase": {
+    "label": "Edo years, before the Meiji Restoration",
+    "source": {
+      "label": "Wikipedia: “very few of his Edo period (pre-1868) pieces survive”",
+      "url": "https://en.wikipedia.org/wiki/Shibata_Zeshin"
+    }
+  },
+  "tags": [
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Museum record: Mouse, from Album of Paintings by the Venerable Zeshin",
+        "url": "https://clevelandart.org/art/1990.130.l"
+      }
+    },
+    {
+      "id": "maruyama-shijo-school",
+      "source": {
+        "label": "Anderson: Zeshin as one of the Shijō school's “later alumni”",
+        "url": "https://archive.org/details/pictorialartsofj00ande"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "some of his pictures in the British Museum Collection … and a group of monkeys in the possession of M. Bing, are sufficient to give him a high place amongst water-colour painters.",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "91"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Though he would later be known primarily for his work with lacquers, Zeshin excelled at traditional ink painting, and produced many works of traditional subjects such as tigers and waterfalls.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "a light colouring, suggestive of the prevailing tones of the objects depicted, and full of delicate harmonies and gradations.",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "92"
+        },
+        "lead": "On the Shijō school in which Zeshin trained:"
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Zeshin's works are often labeled as iki, and considered to have just the right balance of tradition with the new, being beautiful but not gaudy and simple but not boring and smart but not arrogant.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His style has been compared by some to haiku, in that its beauty and meaning is more powerful in what is not shown than by what is.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

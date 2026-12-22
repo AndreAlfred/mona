@@ -1,0 +1,145 @@
+{
+  "id": "zeshin-birds-in-snow",
+  "artist": "shibata-zeshin",
+  "title": "Birds in Snow from Album of Paintings by the Venerable Zeshin",
+  "date": "1847",
+  "year": 1847,
+  "medium": "leaf in accordion-style album; ink, color, and gold on silk",
+  "dimensions": "Each leaf: 19.7 x 18.4 cm (7 3/4 x 7 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1990.130.k"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1990.130.k/1990.130.k_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1990.130.k/1990.130.k_print.jpg",
+    "width": 758,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 155394
+  },
+  "phase": {
+    "label": "Edo years, before the Meiji Restoration",
+    "source": {
+      "label": "Wikipedia: “very few of his Edo period (pre-1868) pieces survive”",
+      "url": "https://en.wikipedia.org/wiki/Shibata_Zeshin"
+    }
+  },
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Museum record: Birds in Snow, from Album of Paintings by the Venerable Zeshin",
+        "url": "https://clevelandart.org/art/1990.130.k"
+      }
+    },
+    {
+      "id": "maruyama-shijo-school",
+      "source": {
+        "label": "Anderson: Zeshin as one of the Shijō school's “later alumni”",
+        "url": "https://archive.org/details/pictorialartsofj00ande"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In motives, the naturalistic basis of the Shijo school as a rule excluded most of the subjects in favour with the classical academies, but Chinese landscapes, Chinese sages, and mythical animals were profitably replaced by transcripts of the scenery and natural history of Japan.",
+          "source": {
+            "author": "William Anderson",
+            "title": "The Pictorial Arts of Japan",
+            "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+            "year": "1886",
+            "url": "https://archive.org/details/pictorialartsofj00ande",
+            "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+            "accessed": "2026-12-22",
+            "tier": 2,
+            "license": "Public domain",
+            "page": "92"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Koma Kansai decided that his young charge would need to learn to sketch, paint, and create original designs in order to become a great lacquerer. He arranged for young Shibata to study under Suzuki Nanrei, a great painter of the Shijō school.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "some of his pictures in the British Museum Collection … and a group of monkeys in the possession of M. Bing, are sufficient to give him a high place amongst water-colour painters.",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "91"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In the 1830s and 1840s, Japan suffered an economic crisis, and artists were strictly limited, by law, in their use of silver and gold, both nearly essential for traditional styles of lacquer decoration.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In the brand-new medium of lacquer painting, he would paint traditional subjects like birds and flowers, insects, waterfalls and dragons.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The name has a meaning similar to \"this is true\" or \"the Truth\", a reference to an old Chinese tale of a king who held an audience with a great number of painters.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

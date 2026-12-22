@@ -1,0 +1,154 @@
+{
+  "id": "redon-beatrice",
+  "artist": "odilon-redon",
+  "title": "Beatrice",
+  "date": "1897",
+  "year": 1897,
+  "medium": "color lithograph on China paper laid on wove paper",
+  "dimensions": "Image: 33.6 x 29.6 cm (13 1/4 x 11 5/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1931.50"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1931.50/1931.50_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1931.50/1931.50_print.jpg",
+    "width": 793,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 112932
+  },
+  "phase": {
+    "label": "Into colour, 1890s",
+    "source": {
+      "label": "Wikipedia: “During the 1890s, Redon began working in pastel and oil, which quickly became his favorite medium”",
+      "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Museum record: color lithograph on China paper laid on wove paper",
+        "url": "https://clevelandart.org/art/1931.50"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "This print represents Odilon Redon’s fullest experimentation with color lithography. Although he occasionally printed works in a single color, he only made one work in a full range of tones.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Beatrice",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/112932",
+            "accessed": "2026-12-22",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: Redon's movement is given as “Post-Impressionism, Symbolism”",
+        "url": "https://en.wikipedia.org/wiki/Odilon_Redon"
+      }
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Museum record: Beatrice … the woman who inspired Italian poet Dante Alighieri",
+        "url": "https://clevelandart.org/art/1931.50"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The head of Beatrice, belonging to M. Fabre of Paris, one of the most perfect of the drawings, is like a divine marble reflected in a mirror … Here he is purely Greek, with a line that is only animated in gradations, a line that has had a fruitful influence on Denis and Maillol.",
+        "lead": "On Redon's drawing of the same subject:",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco02meie",
+          "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "100–102"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Revisiting the subject of a pastel from about a decade earlier, Beatrice portrays a recurring figure in Redon’s work—the woman who inspired Italian poet Dante Alighieri (1265–1321).",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Beatrice",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/112932",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Working with his frequent collaborators during the 1890s, printer Auguste Clot and publisher Ambroise Vollard, Redon used muted shades to suggest Beatrice’s ethereal presence and her timeless role as an artistic muse.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Beatrice",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/112932",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "There is a tenderness in his female heads — they almost suggest Leonardo — that makes one understand why his art must remain fragmentary.",
+        "source": {
+          "author": "Julius Meier-Graefe",
+          "title": "Modern Art: Being a Contribution to a New System of Aesthetics, vol. 2 (trans. Florence Simmonds and George W. Chrystal)",
+          "publisher": "William Heinemann / G. P. Putnam's Sons (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/modernartbeingco02meie",
+          "readAt": "https://archive.org/stream/modernartbeingco02meie/modernartbeingco02meie_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "100–102"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "was an Italian woman who has been commonly identified as the principal inspiration for Dante Alighieri's Vita Nuova, and is also identified with the Beatrice who acts as his guide in the last book of his narrative poem the Divine Comedy",
+        "lead": "Beatrice Portinari (1265–1290)",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Beatrice Portinari",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Beatrice_Portinari",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}

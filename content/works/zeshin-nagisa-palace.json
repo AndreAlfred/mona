@@ -1,0 +1,156 @@
+{
+  "id": "zeshin-nagisa-palace",
+  "artist": "shibata-zeshin",
+  "title": "Nagisa Palace from the Tales of Ise",
+  "date": "late 1800s",
+  "year": 1850,
+  "medium": "Two-panel folding screen; ink, color, lacquer, and gold on silk",
+  "dimensions": "Image: 175.3 x 190.5 cm (69 x 75 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1981.2"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1981.2/1981.2_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1981.2/1981.2_print.jpg",
+    "width": 900,
+    "height": 820,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund"
+  },
+  "archive": {
+    "cma": 150419
+  },
+  "phase": {
+    "label": "Meiji era, late career (1868–91)",
+    "source": {
+      "label": "Wikipedia: “Beginning in 1869, Zeshin was commissioned to work for the Imperial government”",
+      "url": "https://en.wikipedia.org/wiki/Shibata_Zeshin"
+    }
+  },
+  "tags": [
+    {
+      "id": "urushi-e",
+      "source": {
+        "label": "Museum record: ink, color, lacquer, and gold on silk",
+        "url": "https://clevelandart.org/art/1981.2"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Artist Shibata Zeshin (1807–1891) is known for his innovations in this regard, and is believed by some to be the first to use lacquer not just as a decorative element (in painting boxes, furniture, and pottery) but as a medium for painted scrolls.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Urushi-e",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Urushi-e",
+            "accessed": "2026-12-22",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Museum record: Two-panel folding screen",
+        "url": "https://clevelandart.org/art/1981.2"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Painting in lacquer upon varnished paper and silk was invented by Shibata Zeshin in 1868.",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington (Internet Archive scan)",
+          "year": "1886",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-22",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "137"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Zeshin experimented with the technical aspects of lacquer. He mixed his lacquers with a variety of substances to achieve different colors and textures, and to control the consistency and flexibility.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The work has had decisive impact on later Japanese literature, and it is indeed considered (together with Kokin wakashū and Genji Monogatari) as one of the three fundamental works of the Heian period",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Tales of Ise",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Tales_of_Ise",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        },
+        "lead": "On the Tales of Ise:"
+      },
+      {
+        "kind": "quote",
+        "text": "However, although he used many revolutionary elements in his work, both technically and creatively, Zeshin's works were always, on the whole, very traditional.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shibata Zeshin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Shibata_Zeshin",
+          "accessed": "2026-12-22",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This screen depicts an episode from the Tales of Ise, a 10th-century collection of poems and associated narratives in which the main character composes the following poem while drinking sake and viewing cherry blossoms: If, in this world of ours / All the cherry blossoms / Disappeared / The heart of spring / Might find peace.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Nagisa Palace from the Tales of Ise",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/150419",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Our hero relaxes on a shoulder rest, gazing at the flowers, his sake dish before him on a lacquered stand.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Nagisa Palace from the Tales of Ise",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/150419",
+          "accessed": "2026-12-22",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-22",
+    "by": "claude-routine"
+  }
+}
