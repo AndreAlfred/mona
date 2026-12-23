@@ -1,0 +1,110 @@
+{
+  "id": "pietro-lorenzetti-last-supper",
+  "artist": "pietro-lorenzetti",
+  "title": "Last Supper",
+  "date": "1310",
+  "year": 1310,
+  "medium": "fresco",
+  "museum": {
+    "name": "Lower Basilica of San Francesco",
+    "url": "https://www.wikidata.org/wiki/Q4003123"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pietro_lorenzetti%2C_ultima_cena%2C_assisi_basilica_inferiore%2C_1310-1320.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1035,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pietro lorenzetti, ultima cena, assisi basilica inferiore, 1310-1320.jpg)"
+  },
+  "archive": {
+    "wd": "Q4003123"
+  },
+  "phase": {
+    "label": "Assisi, Lower Church Passion cycle, c. 1316–19",
+    "source": {
+      "label": "Wikipedia: Maginnis argues the Passion Cycle “was completed in one campaign between the years 1316 or 1317 and 1319”; “the highpoint of his early career”",
+      "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Wikipedia: “the Passion fresco cycle in the left transept of the Lower Church of San Francesco in Assisi”",
+        "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Crowe & Cavalcaselle: “the frescoes of the north transept are Sienese in distribution and composition”",
+        "url": "https://archive.org/details/historyofpaintin03crow"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Last Supper has Christ and his disciples seated around an awkwardly angled table within a refulgent rotunda under a night sky festooned with shooting stars and a crescent moon. To the left of the holy diners is a narrow kitchen and in it is a man doing dishes, a woman at his shoulder, a dog licking the last scraps from a plate, and a cat asleep.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The pets and plates cast shadows at angles determined by their relation to the fire.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Lorenzetti brothers and their contemporary competitor from Florence, Giotto (but also his followers Bernardo Daddi and Maso di Banco) seeded the Italian pictorial revolution that extracted figures from the gilded ether of Byzantine iconography into pictorial worlds of towns, land, and air.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "None but Pietro ever painted such a Last Supper as this, where Christ gives the meat to Judas, a common mortal, and outside the cooks clean the dishes near the kitchen fire, the cat steals the scraps, and the servant points with his thumb in the direction of the supper as if commenting upon the conduct of the guests, whilst the moon and stars symbolically suggest an evening meal.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

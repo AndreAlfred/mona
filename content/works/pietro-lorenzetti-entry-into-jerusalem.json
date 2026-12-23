@@ -1,0 +1,110 @@
+{
+  "id": "pietro-lorenzetti-entry-into-jerusalem",
+  "artist": "pietro-lorenzetti",
+  "title": "Entry of Christ into Jerusalem",
+  "date": "1310",
+  "year": 1310,
+  "medium": "fresco",
+  "museum": {
+    "name": "Lower Basilica of San Francesco",
+    "url": "https://www.wikidata.org/wiki/Q3726352"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Pietro_Lorenzetti_-_Entry_of_Christ_into_Jerusalem_-_WGA13502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1035,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pietro Lorenzetti - Entry of Christ into Jerusalem - WGA13502.jpg)"
+  },
+  "archive": {
+    "wd": "Q3726352"
+  },
+  "phase": {
+    "label": "Assisi, Lower Church Passion cycle, c. 1316–19",
+    "source": {
+      "label": "Wikipedia: Maginnis argues the Passion Cycle “was completed in one campaign between the years 1316 or 1317 and 1319”; “the highpoint of his early career”",
+      "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Wikipedia: “the Passion fresco cycle in the left transept of the Lower Church of San Francesco in Assisi”",
+        "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Crowe & Cavalcaselle: “the frescoes of the north transept are Sienese in distribution and composition”",
+        "url": "https://archive.org/details/historyofpaintin03crow"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Lorenzetti's fresco cycle begins with the Entry into Jerusalem, the Last Supper, the Washing of the Feet, the Capture of Christ, the Flagellation and the Way to Calvary. As usual with frescoes, these first scenes were painted beginning at the top of the vaulted roof and working to the bottom so as to avoid dripping from above onto a freshly painted scene.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Entrance into Jerusalem is [conceived and] executed as Duccio conceived and executed it, with the same figures, crowd, and edifices, but bolder and more [vehement] in action, as if the soul of Duccio had entered the frame of Lorenzetti.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "But Pietro sank to such rubbish as his Passion scenes at Assisi, where he carries Duccio's themes to the utmost pitch of frantic feeling.",
+        "lead": "Not everyone admired the cycle. Berenson, in 1897:",
+        "source": {
+          "author": "Bernard Berenson",
+          "title": "The Central Italian Painters of the Renaissance",
+          "year": "1897",
+          "readAt": "https://archive.org/stream/cu31924015697331/cu31924015697331_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The massed figures in these pieces display emotional interactions, unlike many prior depictions which appear to be iconic agglomerations, as if independent figures had been glued onto a surface, with no compelling relationship to one another.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

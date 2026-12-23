@@ -1,0 +1,111 @@
+{
+  "id": "pietro-lorenzetti-madonna-dei-tramonti",
+  "artist": "pietro-lorenzetti",
+  "title": "Madonna dei Tramonti",
+  "date": "1330",
+  "year": 1330,
+  "medium": "fresco",
+  "museum": {
+    "name": "Basilica of San Francesco d'Assisi",
+    "url": "https://www.wikidata.org/wiki/Q3842566"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pietro_Lorenzetti_-_Madonna_with_St_Francis_and_St_John_the_Evangelist_-_WGA13519.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 808,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pietro Lorenzetti - Madonna with St Francis and St John the Evangelist - WGA13519.jpg)"
+  },
+  "archive": {
+    "wd": "Q3842566"
+  },
+  "phase": {
+    "label": "Assisi, Lower Church Passion cycle, c. 1316–19",
+    "source": {
+      "label": "Wikipedia: Maginnis argues the Passion Cycle “was completed in one campaign between the years 1316 or 1317 and 1319”; “the highpoint of his early career”",
+      "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Wikipedia: “Madonna dei Tramonti is a fresco by the Italian artist Pietro Lorenzetti”",
+        "url": "https://en.wikipedia.org/wiki/Madonna_dei_Tramonti"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the brothers Pietro and Ambrogio Lorenzetti are among the Sienese school's most important artists",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "With some slight variety her form is a repetition of that in Pietro's altarpiece at Arezzo.",
+        "lead": "Crowe and Cavalcaselle on the Virgin here:",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "According to Maginnis the \"finest and most complete realization of the ambition to conjoin real and painted space was left to Pietro Lorenzetti, working in the left transept. There, his well-known fictive altar-piece is, in reality, much more.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The fresco is accompanied by a frescoed niche containing the liturgical implements.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Madonna dei Tramonti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Madonna_dei_Tramonti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Madonna dei Tramonti (\"Madonna of the Sunsets\") below the Crucifixion in a painted frame shows the Madonna and Child, Saint John the Evangelist, and Saint Francis. Mary has a unique gesture, holding her thumb up pointing back to Saint Francis, raising his hand to accept his calling.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

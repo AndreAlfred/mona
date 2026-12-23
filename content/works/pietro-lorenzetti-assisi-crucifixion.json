@@ -1,0 +1,125 @@
+{
+  "id": "pietro-lorenzetti-assisi-crucifixion",
+  "artist": "pietro-lorenzetti",
+  "title": "Crucifixion",
+  "date": "c. 1310",
+  "year": 1310,
+  "museum": {
+    "name": "Basilica of San Francesco d'Assisi",
+    "url": "https://www.wikidata.org/wiki/Q3698203"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Crucifixion-Pietro_lorenzetti_fresco_san_frncesco_assisi.jpg/1280px-Crucifixion-Pietro_lorenzetti_fresco_san_frncesco_assisi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1134,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Crucifixion-Pietro lorenzetti fresco san frncesco assisi.jpg)"
+  },
+  "archive": {
+    "wd": "Q3698203"
+  },
+  "phase": {
+    "label": "Assisi, Lower Church Passion cycle, c. 1316–19",
+    "source": {
+      "label": "Wikipedia: Maginnis argues the Passion Cycle “was completed in one campaign between the years 1316 or 1317 and 1319”; “the highpoint of his early career”",
+      "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Wikipedia: “the Passion fresco cycle in the left transept of the Lower Church of San Francesco in Assisi”",
+        "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Crowe & Cavalcaselle: “the frescoes of the north transept are Sienese in distribution and composition”",
+        "url": "https://archive.org/details/historyofpaintin03crow"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Perhaps Lorenzetti's most ambitious work is the Passion fresco cycle in the left transept of the Lower Church of San Francesco in Assisi. These seventeen well-preserved frescoes – the highpoint of his early career – show “the influence of Giotto's monumentality, the impulse of Pisano, thirteenth century Expressionism … and the teachings of Duccio”.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The conditions for the execution of the frescoes must have been difficult as very little natural light would be available and the lower church would be near darkness.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Crucifixion, which with its fourfold size and colossal figure of the Saviour is thus made to face the Miracle of St. Francis and the Stigmata.",
+        "lead": "In the Sienese way, the Crucifixion gets four times the space of the other scenes — the",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In their unrestrained emotionalism, as in their brutal realism, they reveal the direct inspiration of the reliefs of the pulpit which then stood in the Duomo at Pisa.",
+        "lead": "Langton Douglas traces the Passion scenes to Giovanni Pisano's sculpture:",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "A History of Siena",
+          "year": "1902",
+          "url": "https://archive.org/details/ahistorysiena00douggoog",
+          "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Terrible grimace, herculean frames, and vulgar grief mark the circling angels about the cross, which contrast, as all Sienese angels do, with those of Giotto and prove once more how different the ideal of the two schools was.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "pietro-lorenzetti-uffizi-madonna",
+  "artist": "pietro-lorenzetti",
+  "title": "Madonna and Child Enthroned with Eight Angels (Madonna col Bambino e angeli)",
+  "date": "1340",
+  "year": 1340,
+  "medium": "tempera, gold on panel",
+  "dimensions": "145 × 122 cm",
+  "museum": {
+    "name": "Uffizi Gallery (00284550)",
+    "url": "https://www.wikidata.org/wiki/Q3842761"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pietro_Lorenzetti_-_Madonna_col_Bambino_fra_otto_angeli_-_Google_Art_Project.jpg/1280px-Pietro_Lorenzetti_-_Madonna_col_Bambino_fra_otto_angeli_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pietro_Lorenzetti_-_Madonna_col_Bambino_fra_otto_angeli_-_Google_Art_Project.jpg/2560px-Pietro_Lorenzetti_-_Madonna_col_Bambino_fra_otto_angeli_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1483,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pietro Lorenzetti - Madonna col Bambino fra otto angeli - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q3842761"
+  },
+  "phase": {
+    "label": "Pistoia commission, 1340",
+    "source": {
+      "label": "Crowe & Cavalcaselle: “The year 1340 saw him finish for San Francesco of Pistoia a picture supposed to be that now preserved at the Uffizi”",
+      "url": "https://archive.org/details/historyofpaintin03crow"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Museum record (Wikidata): tempera, gold on panel",
+        "url": "https://www.wikidata.org/wiki/Q3842761"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Museum record (Wikidata): tempera, gold on panel",
+        "url": "https://www.wikidata.org/wiki/Q3842761"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The polyptych is Lorenzetti's first dated work (c. 1320–1324) and one of only four with verifiable documentation including the Carmelite Altarpiece, the Uffizi Madonna, and the Birth of the Virgin.",
+        "lead": "This is one of Pietro's few securely documented works:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The injury done to this picture renders it a poor example of Pietro's manner.",
+        "lead": "Crowe and Cavalcaselle, writing when it was in poor condition:",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "From Pisa he went to Pistoia, where he made a Madonna with some angels round her, very well grouped, on a panel in distemper, for the Church of S. Francesco; and in the predella that ran below this panel, in certain scenes, he made certain little figures so lively and so vivid that in those times it was something marvellous",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Pietro Laurati, in Lives of the Most Eminent Painters, Sculptors and Architects, vol. 1 (trans. Gaston du C. de Vere)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/25326/pg25326.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "wherefore, since they satisfied himself no less than others, he thought fit to place thereon his name, with these words: PETRUS LAURATI DE SENIS.",
+        "lead": "Vasari on the signature:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Pietro Laurati, in Lives of the Most Eminent Painters, Sculptors and Architects, vol. 1 (trans. Gaston du C. de Vere)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/25326/pg25326.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "That the men were brothers was unknown to Vasari because he misread Pietro's surname on a painting in Pistoia's church of San Francesco as \"Laurati\". Thus the kinship between the artists was missed.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "pietro-lorenzetti",
+  "name": "Pietro Lorenzetti",
+  "born": 1280,
+  "died": 1348,
+  "active": "c. 1306–1345",
+  "nationality": "Italian (Sienese)",
+  "period": "medieval",
+  "movements": [
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the Sienese school's most important artists include “the brothers Pietro and Ambrogio Lorenzetti”",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    },
+    {
+      "id": "proto-renaissance",
+      "source": {
+        "label": "Wikipedia: “In their artistry and experiments with three-dimensional and spatial arrangements, the brothers foreshadowed the art of the Renaissance”",
+        "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "ambrogio-lorenzetti",
+      "name": "Ambrogio Lorenzetti",
+      "source": {
+        "label": "Wikipedia: he “had a younger brother, Ambrogio, also an artist”",
+        "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+      }
+    },
+    {
+      "id": "duccio",
+      "name": "Duccio di Buoninsegna",
+      "source": {
+        "label": "Wikipedia: “His work suggests the influence of Duccio (in whose studio he may have worked, possibly alongside Simone Martini)”",
+        "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+      }
+    },
+    {
+      "id": "simone-martini",
+      "name": "Simone Martini",
+      "source": {
+        "label": "Wikipedia: he may have worked in Duccio's studio “possibly alongside Simone Martini”",
+        "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+      }
+    },
+    {
+      "id": "giotto",
+      "name": "Giotto di Bondone",
+      "source": {
+        "label": "Wikipedia: “His work suggests the influence of Duccio …, Giotto, and Giovanni Pisano”",
+        "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+      }
+    }
+  ],
+  "wikidata": "Q309635",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Pietro Laurati, an excellent painter of Siena, proved in his life how great is the contentment of the truly able, who feel that their works are prized both at home and abroad, and who see themselves sought after by all men, for the reason that in the course of his life he was sent for and held dear throughout all Tuscany",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Life of Pietro Laurati, in Lives of the Most Eminent Painters, Sculptors and Architects, vol. 1 (trans. Gaston du C. de Vere)",
+        "year": "1568",
+        "readAt": "https://www.gutenberg.org/cache/epub/25326/pg25326.txt",
+        "accessed": "2026-12-23",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Judging from these later productions we find that Pietro was a painter of great power, whose characteristic figures are marked by many most important qualities. He is a draughtsman skilled in the rendering of bold action and strong expression.",
+      "source": {
+        "author": "J. A. Crowe and G. B. Cavalcaselle",
+        "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+        "publisher": "John Murray (Internet Archive scan)",
+        "year": "1908",
+        "url": "https://archive.org/details/historyofpaintin03crow",
+        "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+        "accessed": "2026-12-23",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Little is known of Lorenzetti's life other than that he was (putatively) born in Siena in the late 13th century (c. 1280/90), died there (possibly) in 1348 a victim of the first Black Death pandemic then devastating Europe, and had a younger brother, Ambrogio, also an artist.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Pietro Lorenzetti",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+        "accessed": "2026-12-23",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}
