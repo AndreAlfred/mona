@@ -1,0 +1,122 @@
+{
+  "id": "abul-hasan-spotted-forktail",
+  "artist": "abul-hasan",
+  "title": "Spotted Forktail, folio from the Shah Jahan Album",
+  "date": "ca. 1610–15",
+  "year": 1610,
+  "medium": "ink, gouache paint, gold on silk",
+  "museum": {
+    "name": "Metropolitan Museum of Art (55.121.10.15)",
+    "url": "https://www.metmuseum.org/art/collection/search/454623"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%22Spotted_Forktail%22%2C_Folio_from_the_Shah_Jahan_Album_MET_DP246534.jpg/1280px-%22Spotted_Forktail%22%2C_Folio_from_the_Shah_Jahan_Album_MET_DP246534.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%22Spotted_Forktail%22%2C_Folio_from_the_Shah_Jahan_Album_MET_DP246534.jpg/2560px-%22Spotted_Forktail%22%2C_Folio_from_the_Shah_Jahan_Album_MET_DP246534.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 826,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (\"Spotted Forktail\", Folio from the Shah Jahan Album MET DP246534.jpg)"
+  },
+  "archive": {
+    "wd": "Q112958924"
+  },
+  "phase": {
+    "label": "Jahangir’s nature studies, c. 1610–15",
+    "source": {
+      "label": "Welch: Salim’s “love of nature inspired him to commission sensitively exacting studies of birds, flowers, and animals, which were painted by two favorite artists, Abu'l-Hasan and Mansur”",
+      "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia"
+    }
+  },
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Swietochowski: a portrait of the spotted forktail, “a bird of the Himalayas”, painted for Jahangir",
+        "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia"
+      }
+    },
+    {
+      "id": "muraqqa",
+      "source": {
+        "label": "Museum record: “Folio from the Shah Jahan Album”",
+        "url": "https://www.metmuseum.org/art/collection/search/454623"
+      }
+    },
+    {
+      "id": "mughal-painting",
+      "source": {
+        "label": "Wikipedia: Abu’l-Hasan “was a Mughal painter of miniatures during the reign of Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This is one of Abu'l-Hasan's few natural history [pictures], and the only one with a contemporaneous inscription.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Under the palpable feathers, skeletal \"architecture\" is apparent in the perfectly aligned, arrow-straight legs.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "a unique … beast which the servants hunted in Jangespur and whose likeness they [i.e., His Majesty] ordered [to be drawn] by the servant of the palace Nadir az-zaman",
+        "lead": "The inscription on the rock, as translated in the Metropolitan Museum’s catalogue:",
+        "source": {
+          "author": "Marie L. Swietochowski",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Jahangir must indeed have been moved by the beauty of the bird, whatever the [circumstances] of his seeing it, in that he deemed its portrait worthy of the brush of one of his most esteemed artists.",
+        "source": {
+          "author": "Marie L. Swietochowski",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}
