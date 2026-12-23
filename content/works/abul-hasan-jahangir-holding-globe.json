@@ -1,0 +1,125 @@
+{
+  "id": "abul-hasan-jahangir-holding-globe",
+  "artist": "abul-hasan",
+  "title": "Jahangir as the Queller of Rebellion (Jahangir Holding a Globe)",
+  "date": "ca. 1623",
+  "year": 1623,
+  "museum": {
+    "name": "Freer Gallery of Art (F1948.28)",
+    "url": "https://asia.si.edu/object/F1948.28/"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/14_Abu%27l_Hasan%2C_Jahangir_Suppressing_Prince_Khurram%27s_Rebellion%2C_ca_1623%2C_Freer_Gallery_of_Art%2C_Washington_DC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1820,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (14 Abu'l Hasan, Jahangir Suppressing Prince Khurram's Rebellion, ca 1623, Freer Gallery of Art, Washington DC.jpg)"
+  },
+  "archive": {
+    "wd": "Q111778429"
+  },
+  "phase": {
+    "label": "The allegorical portraits, c. 1616–23",
+    "source": {
+      "label": "Wikipedia: “part of a series of allegorical paintings commissioned by the Mughal emperor Jahangir in 1616–1618”",
+      "url": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty"
+    }
+  },
+  "tags": [
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Welch: “In this pictorial fantasy the emperor is portrayed victoriously”",
+        "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia"
+      }
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Welch: “Here one of Jahangir's most painful disappointments has been transformed into a superb miniature”",
+        "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia"
+      }
+    },
+    {
+      "id": "muraqqa",
+      "source": {
+        "label": "Swietochowski: “This verso painting has the margin number 8; it therefore belongs to Group B” of the Kevorkian Album leaves",
+        "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia"
+      }
+    },
+    {
+      "id": "mughal-painting",
+      "source": {
+        "label": "Wikipedia: Abu’l-Hasan “was a Mughal painter of miniatures during the reign of Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Here one of Jahangir's most painful disappointments has been transformed into a superb miniature by Abu'l-Hasan, a favorite imperial artist.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "About 1615, however, a new element enters these works, for the portraits begin to contain allegorical and symbolic references, such as the globe upon which Jahangir places his feet in a portrait by Abu’l Hasan",
+        "source": {
+          "author": "Milo Cleveland Beach",
+          "title": "The Imperial Image: Paintings for the Mughal Court",
+          "publisher": "Freer Gallery of Art, Smithsonian Institution (Internet Archive scan)",
+          "year": "1981",
+          "url": "https://archive.org/details/the-imperial-image",
+          "readAt": "https://archive.org/stream/the-imperial-image/1621761102_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In keeping with the [meaning] of Jahangir's name (World Seizer), he elevates a globe surmounted by the royal seal, which in turn sports a plumed crown, a symbolic creation of utmost artifice, as though it were weightless.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The painting portrays the emperor after he successfully put an end to a rebellion led by one of his sons, Prince Shah Jahan.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Abu'l-Hasan (artist)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

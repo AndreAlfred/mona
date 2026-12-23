@@ -1,0 +1,132 @@
+{
+  "id": "abul-hasan-jahangir-shooting-malik-ambar",
+  "artist": "abul-hasan",
+  "title": "Jahangir Shooting the Head of Malik Ambar",
+  "date": "c. 1620",
+  "year": 1620,
+  "museum": {
+    "name": "Chester Beatty Library (In 07A.15)",
+    "url": "https://www.wikidata.org/wiki/Q132853402"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Jahangir_Shooting_the_Head_of_Malik_Ambar%2C_Chester_Beatty_Library.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1766,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Jahangir Shooting the Head of Malik Ambar, Chester Beatty Library.png)"
+  },
+  "archive": {
+    "wd": "Q132853402"
+  },
+  "phase": {
+    "label": "The allegorical portraits, c. 1616–23",
+    "source": {
+      "label": "Wikipedia: “part of a series of allegorical paintings commissioned by the Mughal emperor Jahangir in 1616–1618”",
+      "url": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty"
+    }
+  },
+  "tags": [
+    {
+      "id": "allegory",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "These display a wide variety of motifs drawn from Islamic, Hindu, and Christian iconographies, and serve to reflect the inner psyche of their patron.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Jahangir Shooting the Head of Malik Ambar",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Jahangir_Shooting_the_Head_of_Malik_Ambar",
+            "accessed": "2026-12-23",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "source": {
+        "label": "Wikipedia: “part of a series of allegorical paintings commissioned by Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Jahangir_Shooting_the_Head_of_Malik_Ambar"
+      }
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “The principal subject is Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Jahangir_Shooting_the_Head_of_Malik_Ambar"
+      }
+    },
+    {
+      "id": "mughal-painting",
+      "source": {
+        "label": "Wikipedia: Abu’l-Hasan “was a Mughal painter of miniatures during the reign of Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "[Abu'l-Hasan's] original version of this startling miniature (Chester Beatty Library Dublin) … is one of several wish-fulfilling fantasies painted for Jahangir, which show the influence of Northern European High Renaissance and Mannerist engravings.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Malik Ambar was the regent of the Ahmednagar Sultanate. The Mughal emperor Jahangir fought a long campaign to conquer Ahmednagar, but could not achieve this goal due to fierce resistance from Ambar's forces.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jahangir Shooting the Head of Malik Ambar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jahangir_Shooting_the_Head_of_Malik_Ambar",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The owl, in Islamic symbology, is an inauspicious bird and a symbol of death, and Jahangir reportedly asked for its inclusion himself.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jahangir Shooting the Head of Malik Ambar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jahangir_Shooting_the_Head_of_Malik_Ambar",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Through the justice of Shah Nur al-Din Jahangir, the lion has sipped milk from the teat of the goat",
+        "lead": "The inscription below the scale:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Jahangir Shooting the Head of Malik Ambar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Jahangir_Shooting_the_Head_of_Malik_Ambar",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "pietro-lorenzetti-siena-crucifixion",
+  "artist": "pietro-lorenzetti",
+  "title": "Crucifixion of Christ",
+  "date": "c. 1336",
+  "year": 1336,
+  "museum": {
+    "name": "Basilica of San Francesco, Siena",
+    "url": "https://www.wikidata.org/wiki/Q3698221"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pietro_lorenzetti%2C_crocifissione_di_san_francesco_a_siena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 933,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pietro lorenzetti, crocifissione di san francesco a siena.jpg)"
+  },
+  "archive": {
+    "wd": "Q3698221"
+  },
+  "phase": {
+    "label": "After Assisi: San Francesco, Siena",
+    "source": {
+      "label": "Langton Douglas: here “the artist shows a deeper sense of material significance, as well as more accurate knowledge than in his Assisi frescoes”",
+      "url": "https://archive.org/details/ahistorysiena00douggoog"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Edmund G. Gardner: “a frescoed Crucifixion by Pietro Lorenzetti” in San Francesco, Siena",
+        "url": "https://archive.org/details/storyofsienasang00garduoft"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia: the brothers Pietro and Ambrogio Lorenzetti are among the Sienese school's most important artists",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is not long since a part of these paintings was rescued from whitewash and placed in two chapels of the convent church. Amongst them is a Crucifixion unnoticed by Ghiberti or Vasari and composed of figures larger than life.",
+        "lead": "Crowe and Cavalcaselle, on frescoes recovered at San Francesco in Siena:",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "and in his rendering of the nude the artist shows a deeper sense of material significance, as well as more accurate knowledge than in his Assisi frescoes.",
+        "lead": "Langton Douglas finds Pietro surer here than at Assisi:",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "A History of Siena",
+          "year": "1902",
+          "url": "https://archive.org/details/ahistorysiena00douggoog",
+          "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The influence of Giovanni Pisano over the Sienese master is also clearly seen in his fresco of the [Crucifixion] now in the Church of San Francesco at Siena",
+        "source": {
+          "author": "Langton Douglas",
+          "title": "A History of Siena",
+          "year": "1902",
+          "url": "https://archive.org/details/ahistorysiena00douggoog",
+          "readAt": "https://archive.org/stream/ahistorysiena00douggoog/ahistorysiena00douggoog_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "the Virgin, with wrinkled brow and eyes contracted into angles by spasms, has cast her arms wildly over the shoulders of her attendants.",
+        "lead": "At the foot of the cross,",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

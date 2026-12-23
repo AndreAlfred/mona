@@ -1,0 +1,111 @@
+{
+  "id": "pietro-lorenzetti-deposition",
+  "artist": "pietro-lorenzetti",
+  "title": "Deposition of Christ from the Cross",
+  "date": "1310",
+  "year": 1310,
+  "medium": "fresco",
+  "museum": {
+    "name": "Lower Basilica of San Francesco",
+    "url": "https://www.wikidata.org/wiki/Q3705708"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Pietro_Lorenzetti_-_Deposition_of_Christ_from_the_Cross_-_WGA13523.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 856,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pietro Lorenzetti - Deposition of Christ from the Cross - WGA13523.jpg)"
+  },
+  "archive": {
+    "wd": "Q3705708"
+  },
+  "phase": {
+    "label": "Assisi, Lower Church Passion cycle, c. 1316–19",
+    "source": {
+      "label": "Wikipedia: Maginnis argues the Passion Cycle “was completed in one campaign between the years 1316 or 1317 and 1319”; “the highpoint of his early career”",
+      "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Wikipedia: “the Passion fresco cycle in the left transept of the Lower Church of San Francesco in Assisi”",
+        "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti"
+      }
+    },
+    {
+      "id": "sienese-school",
+      "source": {
+        "label": "Wikipedia's Sienese School article illustrates the school with “Pietro Lorenzetti, detail of the Deposition of Christ, Fresco in the Lower Basilica at Assisi”",
+        "url": "https://en.wikipedia.org/wiki/Sienese_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Two scenes on the end wall, the Deposition from the Cross and the Deposition in the Tomb, show the mourners lovingly removing Christ from the cross and placing, with slow measured movements, his lifeless body in the tomb. This demonstrates Lorenzetti's technical ability and maturity, resembling Giotto's use of naturalistic human emotions.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pietro Lorenzetti",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Deposition is a composition of the usual vehemence in action and improved by Pietro's vigour from the original of Duccio.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The brothers Pietro and Ambrogio Lorenzetti were \"responsible for a crucial development in Sienese art, moving from the tradition inherited from Duccio towards a Gothic style, incorporating the innovations in Florence introduced by Giotto and Arnolfo di Cambio\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sienese School",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Sienese_School",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Whilst he represented the body of the Saviour held by two apostles, and still flexible in death, with Nicodemus drawing the nail, and the hands kissed by the Virgin and one of the Marys, he depicted the Magdalen kneeling on the ground to embrace the feet, and another of the Marys holding her cheeks and shrieking.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A History of Painting in Italy, vol. 3: The Sienese School of the Fourteenth Century (ed. Langton Douglas)",
+          "publisher": "John Murray (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/historyofpaintin03crow",
+          "readAt": "https://archive.org/stream/historyofpaintin03crow/historyofpaintin03crow_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

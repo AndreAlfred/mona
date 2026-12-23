@@ -1,0 +1,78 @@
+{
+  "id": "abul-hasan",
+  "name": "Abu’l-Hasan (Nadir al-Zaman)",
+  "born": 1589,
+  "died": 1630,
+  "active": "c. 1600–1628",
+  "nationality": "Indian (Mughal), of Iranian descent",
+  "period": "baroque",
+  "movements": [
+    {
+      "id": "mughal-painting",
+      "source": {
+        "label": "Wikipedia: “a Mughal painter of miniatures during the reign of Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "albrecht-durer",
+      "name": "Albrecht Dürer",
+      "source": {
+        "label": "Stuart Cary Welch: “As a boy of thirteen in 1600, he drew a remarkable Saint John taken from a print by Dürer”",
+        "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia"
+      }
+    }
+  ],
+  "wikidata": "Q335531",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "At the present time he has no rival or equal. If at this day the masters ‘Abdu-l-Hayy and Bihzad were alive, they would have done him justice.",
+      "lead": "Jahangir, in his memoirs for 1618:",
+      "source": {
+        "author": "Jahangir",
+        "title": "Tuzuk-i-Jahangiri, or Memoirs of Jahangir, vol. II (trans. Alexander Rogers, ed. Henry Beveridge)",
+        "publisher": "Royal Asiatic Society (Internet Archive scan)",
+        "year": "1914",
+        "url": "https://archive.org/details/in.ernet.dli.2015.506257",
+        "readAt": "https://archive.org/stream/in.ernet.dli.2015.506257/2015.506257.tuzuk-i_djvu.txt",
+        "accessed": "2026-12-23",
+        "tier": 3
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "His entourage at Allahabad included painters, in particular Aqa Riza, an Iranian émigré, and his young son Abu’l Hasan",
+      "lead": "Milo Cleveland Beach, on Prince Salim (the future Jahangir) in revolt at Allahabad around 1600:",
+      "source": {
+        "author": "Milo Cleveland Beach",
+        "title": "The Imperial Image: Paintings for the Mughal Court",
+        "publisher": "Freer Gallery of Art, Smithsonian Institution (Internet Archive scan)",
+        "year": "1981",
+        "url": "https://archive.org/details/the-imperial-image",
+        "readAt": "https://archive.org/stream/the-imperial-image/1621761102_djvu.txt",
+        "accessed": "2026-12-23",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Abu al-Hasan's main task was the documentation of events at the imperial court, which resulted in many portraits being completed. Portraits were the hallmark of Jahangir's rule.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Abu'l-Hasan (artist)",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)",
+        "accessed": "2026-12-23",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

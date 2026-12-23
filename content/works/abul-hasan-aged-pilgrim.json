@@ -1,0 +1,108 @@
+{
+  "id": "abul-hasan-aged-pilgrim",
+  "artist": "abul-hasan",
+  "title": "An Aged Pilgrim",
+  "date": "1618",
+  "year": 1618,
+  "medium": "gouache paint, gold on paper",
+  "dimensions": "36.7 × 24.5 cm",
+  "museum": {
+    "name": "The Aga Khan Museum (AKM152)",
+    "url": "https://agakhanmuseum.org/collection/artifact/aged-pilgrim-akm152"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/9_Abu%27l_Hasan._An_Aged_Pilgrim%2C_c._1618-20%2C_Aga_Khan_Museum.jpg/1280px-9_Abu%27l_Hasan._An_Aged_Pilgrim%2C_c._1618-20%2C_Aga_Khan_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1784,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (9 Abu'l Hasan. An Aged Pilgrim, c. 1618-20, Aga Khan Museum.jpg)"
+  },
+  "archive": {
+    "wd": "Q114896090"
+  },
+  "phase": {
+    "label": "Nadir al-Zaman, from 1618",
+    "source": {
+      "label": "Beach: “the honorific title Nadir-al-zaman (Zenith of the World), evidently given to the painter Abu’l Hasan in 1618”",
+      "url": "https://archive.org/details/the-imperial-image"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Welch: “his studies of holy men are as serious and provocative as Govardhan's”",
+        "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia"
+      }
+    },
+    {
+      "id": "muraqqa",
+      "source": {
+        "label": "Brown: “The miniature is completed by a floral border”",
+        "url": "https://archive.org/details/in.ernet.dli.2015.54377"
+      }
+    },
+    {
+      "id": "mughal-painting",
+      "source": {
+        "label": "Wikipedia: Abu’l-Hasan “was a Mughal painter of miniatures during the reign of Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is a delicate piece of work, the background is a very dark green, almost black, and the figure of the old pilgrim telling his beads, as he laboriously makes his way with the aid of his staff, fully bears out Jahangir’s eulogy on his favourite painter’s skill.",
+        "lead": "Percy Brown, describing this picture in 1924, when it was in the Rothschild collection:",
+        "source": {
+          "author": "Percy Brown",
+          "title": "Indian Painting under the Mughals, A.D. 1550 to A.D. 1750",
+          "publisher": "Clarendon Press (Internet Archive scan)",
+          "year": "1924",
+          "url": "https://archive.org/details/in.ernet.dli.2015.54377",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.54377/2015.54377.Indian-Painting-Under-The-Mughals-Ad-1550-To-Ad-1750_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The miniature is completed by a floral border, not included in the reproduction, which makes the whole a very attractive work of art.",
+        "source": {
+          "author": "Percy Brown",
+          "title": "Indian Painting under the Mughals, A.D. 1550 to A.D. 1750",
+          "publisher": "Clarendon Press (Internet Archive scan)",
+          "year": "1924",
+          "url": "https://archive.org/details/in.ernet.dli.2015.54377",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.54377/2015.54377.Indian-Painting-Under-The-Mughals-Ad-1550-To-Ad-1750_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Unsurpassed as characterizations, his studies of holy men are as serious and provocative as Govardhan's.",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

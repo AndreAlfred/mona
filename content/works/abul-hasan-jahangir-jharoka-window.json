@@ -1,0 +1,136 @@
+{
+  "id": "abul-hasan-jahangir-jharoka-window",
+  "artist": "abul-hasan",
+  "title": "Emperor Jahangir at the Jharoka Window",
+  "date": "c. 1620",
+  "year": 1620,
+  "medium": "gouache paint, ink, gold on paper",
+  "dimensions": "56 × 32 cm",
+  "museum": {
+    "name": "The Aga Khan Museum (AKM136)",
+    "url": "https://collections.agakhanmuseum.org/collection/artifact/jahangir-jharoka-window-agra-fort-folio-jahangirnameh-memoirs-jahangir-akm136"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/25_Abu%27l_Hasan._Emperor_Jahangir_At_The_Jharoka_Window_Of_The_Agra_Fort%2C_ca._1620%2C_Aga_Khan_Museum.jpg/1280px-25_Abu%27l_Hasan._Emperor_Jahangir_At_The_Jharoka_Window_Of_The_Agra_Fort%2C_ca._1620%2C_Aga_Khan_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1858,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (25 Abu'l Hasan. Emperor Jahangir At The Jharoka Window Of The Agra Fort, ca. 1620, Aga Khan Museum.jpg)"
+  },
+  "archive": {
+    "wd": "Q115263606"
+  },
+  "phase": {
+    "label": "Nadir al-Zaman, from 1618",
+    "source": {
+      "label": "Beach: “the honorific title Nadir-al-zaman (Zenith of the World), evidently given to the painter Abu’l Hasan in 1618”",
+      "url": "https://archive.org/details/the-imperial-image"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: in Jharokha Darshan scenes “the emperor is shown at top on a balcony or at a window, with a crowd of courtiers below, sometimes including many portraits”",
+        "url": "https://en.wikipedia.org/wiki/Mughal_painting"
+      }
+    },
+    {
+      "id": "opaque-watercolour",
+      "source": {
+        "label": "Wikipedia, Mughal painting: “Abul Hasan, Emperor Jahangir at the Jharoka window of the Agra Fort, c. 1620”",
+        "url": "https://en.wikipedia.org/wiki/Mughal_painting"
+      }
+    },
+    {
+      "id": "mughal-painting",
+      "source": {
+        "label": "Wikipedia: Abu’l-Hasan “was a Mughal painter of miniatures during the reign of Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "…in [various] collections are known several pages that must have been made for the imperial Jahangir-nama; they are listed below.",
+        "lead": "Milo Cleveland Beach, on the lost illustrated copy of Jahangir’s memoirs:",
+        "source": {
+          "author": "Milo Cleveland Beach",
+          "title": "The Imperial Image: Paintings for the Mughal Court",
+          "publisher": "Freer Gallery of Art, Smithsonian Institution (Internet Archive scan)",
+          "year": "1981",
+          "url": "https://archive.org/details/the-imperial-image",
+          "readAt": "https://archive.org/stream/the-imperial-image/1621761102_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Jahangir at the Jharoka Window Signed by Abu’l Hasan Private collection",
+        "lead": "Among the pages Beach lists in 1981:",
+        "source": {
+          "author": "Milo Cleveland Beach",
+          "title": "The Imperial Image: Paintings for the Mughal Court",
+          "publisher": "Freer Gallery of Art, Smithsonian Institution (Internet Archive scan)",
+          "year": "1981",
+          "url": "https://archive.org/details/the-imperial-image",
+          "readAt": "https://archive.org/stream/the-imperial-image/1621761102_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Another new type of image showed the Jharokha Darshan (literally \"balcony view/worship\"), or public display of the emperor to the court, or the public, which became a daily ceremonial under Akbar, Jahangir and Shah Jahan, before being stopped as un-Islamic by Aurangzeb.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mughal painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mughal_painting",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "…the painter, who has been honoured with the title of Nadiru-z-zaman, drew the picture of my accession as the frontispiece to the [Jahangir-nama], and brought it to me. As it was worthy of all praise, he received endless favours.",
+        "lead": "Jahangir, in 1618, on another of Abu’l-Hasan’s pages for the same memoirs:",
+        "source": {
+          "author": "Jahangir",
+          "title": "Tuzuk-i-Jahangiri, or Memoirs of Jahangir, vol. II (trans. Alexander Rogers, ed. Henry Beveridge)",
+          "publisher": "Royal Asiatic Society (Internet Archive scan)",
+          "year": "1914",
+          "url": "https://archive.org/details/in.ernet.dli.2015.506257",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.506257/2015.506257.tuzuk-i_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 3
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Like the increasingly large halos these emperors were given in single portraits, the iconography reflects the aspiration of the later Mughals to project an image as the representative of Allah on earth, or even as having a quasi-divine status themselves.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mughal painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mughal_painting",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

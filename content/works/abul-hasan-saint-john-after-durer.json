@@ -1,0 +1,114 @@
+{
+  "id": "abul-hasan-saint-john-after-durer",
+  "artist": "abul-hasan",
+  "title": "Saint John the Evangelist (after Dürer)",
+  "date": "1600–01",
+  "year": 1600,
+  "medium": "paper",
+  "museum": {
+    "name": "Ashmolean Museum (EA1978.2597)",
+    "url": "http://jameelcentre.ashmolean.org/object/EA1978.2597"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/2_Abu%27l_Hasan._Study_of_St._John_Evangelist_adapted_from_Durer%27s_Crusifixion_engraving_of_1511._Dated_1600-1601%2C_The_Ashmolean_Museum%2C_Oxford..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2151,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (2 Abu'l Hasan. Study of St. John Evangelist adapted from Durer's Crusifixion engraving of 1511. Dated 1600-1601, The Ashmolean Museum, Oxford..jpg)"
+  },
+  "archive": {
+    "wd": "Q50811855"
+  },
+  "phase": {
+    "label": "Apprentice years at Prince Salim’s court, Allahabad, c. 1600",
+    "source": {
+      "label": "Beach: Salim’s “entourage at Allahabad included painters, in particular Aqa Riza, an Iranian émigré, and his young son Abu’l Hasan”",
+      "url": "https://archive.org/details/the-imperial-image"
+    }
+  },
+  "tags": [
+    {
+      "id": "drawing",
+      "source": {
+        "label": "Wikipedia: “Brush drawn ink on paper”",
+        "url": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)"
+      }
+    },
+    {
+      "id": "mughal-painting",
+      "source": {
+        "label": "Wikipedia: Abu’l-Hasan “was a Mughal painter of miniatures during the reign of Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "As a boy of thirteen in 1600, he drew a remarkable Saint John taken from a print by [Dürer].",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Completed by the artist at the age of 13, this is considered an accurate study of Albrecht Durer's (a German artist) original.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Abu'l-Hasan (artist)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Works of art in effect \"sired\" works of art when his artists provided a visual catalogue of everything that [interested] him, scrupulously painting studies of blanc de chine statuettes, Renaissance jewels, German bronzes, European tapestries, and engravings by Durer, Pencz, and the Flemish Mannerists.",
+        "lead": "Welch, on Jahangir as a collector:",
+        "source": {
+          "author": "Stuart Cary Welch",
+          "title": "The Emperor’s Album: Images of Mughal India",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1987",
+          "url": "https://archive.org/details/TheEmperorsAlbumImagesofMughalIndia",
+          "readAt": "https://archive.org/stream/TheEmperorsAlbumImagesofMughalIndia/TheEmperorsAlbumImagesofMughalIndia_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "From his earliest years up to the present time I have always looked after him, till his art has arrived at this rank.",
+        "lead": "Jahangir, who had raised the painter at his court, in his memoirs:",
+        "source": {
+          "author": "Jahangir",
+          "title": "Tuzuk-i-Jahangiri, or Memoirs of Jahangir, vol. II (trans. Alexander Rogers, ed. Henry Beveridge)",
+          "publisher": "Royal Asiatic Society (Internet Archive scan)",
+          "year": "1914",
+          "url": "https://archive.org/details/in.ernet.dli.2015.506257",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.506257/2015.506257.tuzuk-i_djvu.txt",
+          "accessed": "2026-12-23",
+          "tier": 3
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "abul-hasan-jahangir-triumphing-over-poverty",
+  "artist": "abul-hasan",
+  "title": "Emperor Jahangir Triumphing Over Poverty",
+  "date": "c. 1620",
+  "year": 1620,
+  "medium": "gouache paint, ink, gold on paper",
+  "dimensions": "36.83 × 24.61 cm",
+  "museum": {
+    "name": "Los Angeles County Museum of Art (M.75.4.28)",
+    "url": "https://www.wikidata.org/wiki/Q114903614"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/11_Abu%27l_Hasan._Jahangir_Standing_on_a_Globe_Shooting_Poverty._ca._1625%2C_Los_Angeles_County_Museum_of_Art..jpg/1280px-11_Abu%27l_Hasan._Jahangir_Standing_on_a_Globe_Shooting_Poverty._ca._1625%2C_Los_Angeles_County_Museum_of_Art..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/11_Abu%27l_Hasan._Jahangir_Standing_on_a_Globe_Shooting_Poverty._ca._1625%2C_Los_Angeles_County_Museum_of_Art..jpg/2560px-11_Abu%27l_Hasan._Jahangir_Standing_on_a_Globe_Shooting_Poverty._ca._1625%2C_Los_Angeles_County_Museum_of_Art..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1802,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (11 Abu'l Hasan. Jahangir Standing on a Globe Shooting Poverty. ca. 1625, Los Angeles County Museum of Art..jpg)"
+  },
+  "archive": {
+    "wd": "Q114903614"
+  },
+  "phase": {
+    "label": "The allegorical portraits, c. 1616–23",
+    "source": {
+      "label": "Wikipedia: “part of a series of allegorical paintings commissioned by the Mughal emperor Jahangir in 1616–1618”",
+      "url": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty"
+    }
+  },
+  "tags": [
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia: “part of a series of allegorical paintings commissioned by the Mughal emperor Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty"
+      }
+    },
+    {
+      "id": "opaque-watercolour",
+      "source": {
+        "label": "Wikipedia: “Opaque watercolor, gold, and ink on paper”",
+        "url": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty"
+      }
+    },
+    {
+      "id": "mughal-painting",
+      "source": {
+        "label": "Wikipedia: Abu’l-Hasan “was a Mughal painter of miniatures during the reign of Jahangir”",
+        "url": "https://en.wikipedia.org/wiki/Abu%27l-Hasan_(artist)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Although it does not have a signature or any other attribution, most scholars consider it to be a work of Abu'l-Hasan, the emperor's favorite artist. It is probable that this painting draws from Jahangir Shooting the Head of Malik Ambar, painted by the same artist.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Emperor Jahangir Triumphing over Poverty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Various Islamic, Hindu, and Christian iconographical references are present on the painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Emperor Jahangir Triumphing over Poverty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The act of shooting at a personification of poverty is reminiscent of a Hindu practice, wherein people get rid of the signs of poverty from their homes before the festival of Diwali.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Emperor Jahangir Triumphing over Poverty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A famine, which swept across Mughal India prior to Jahangir's accession might explain the subject matter.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Emperor Jahangir Triumphing over Poverty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "An inscription identifies this figure as daliddar, the personification of poverty. He is depicted as an emaciated old man, with dark skin and white hair.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Emperor Jahangir Triumphing over Poverty",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Emperor_Jahangir_Triumphing_over_Poverty",
+          "accessed": "2026-12-23",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-23",
+    "by": "claude-routine"
+  }
+}
