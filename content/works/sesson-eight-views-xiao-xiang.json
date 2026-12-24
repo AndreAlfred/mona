@@ -1,0 +1,166 @@
+{
+  "id": "sesson-eight-views-xiao-xiang",
+  "artist": "sesson-shukei",
+  "title": "Eight Views of Xiao-Xiang",
+  "date": "1500s",
+  "year": 1500,
+  "medium": "handscroll; ink on paper",
+  "dimensions": "Overall: 15.7 x 289.5 cm (6 3/16 x 114 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1979.77"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1979.77/1979.77_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1979.77/1979.77_print.jpg",
+    "width": 900,
+    "height": 43,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Sherman E. Lee in memory of John D. Rockefeller, 3rd"
+  },
+  "archive": {
+    "cma": 149763
+  },
+  "phase": {
+    "label": "Undated miniature handscroll, 16th century",
+    "source": {
+      "label": "Cleveland Museum of Art: dated “1500s”; “this miniature painting (shukuzu) of the Muromachi period”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/149763"
+    }
+  },
+  "tags": [
+    {
+      "id": "handscroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “handscroll; ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/149763"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Mention must be made, however, of a makimono by Sesson. It consists of eight views in monochrome roughly dashed off. … It is a veritable tour de force of caligraphic impressionism.",
+          "lead": "Stewart Dick on a Sesson handscroll of the eight views in the British Museum:",
+          "source": {
+            "author": "Stewart Dick",
+            "title": "Arts and Crafts of Old Japan",
+            "publisher": "T. N. Foulis, Edinburgh and London (Internet Archive scan)",
+            "year": "1906",
+            "url": "https://archive.org/details/cu31924075056246",
+            "readAt": "https://archive.org/stream/cu31924075056246/cu31924075056246_djvu.txt",
+            "accessed": "2026-12-24",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “handscroll; ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/149763"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Cleveland Museum of Art: “they were trying to portray in ink and wash the lyrical qualities of dim light and a misty atmosphere”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/149763"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this miniature painting (shukuzu) of the Muromachi period, Japanese Zen monk and painter Shukei Sesson depicted all eight views featured in Chinese prototypes",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Eight Views of Xiao-Xiang (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149763",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Sesson indeed is almost the rival of Sesshiu. The British Museum is fortunate in possessing a precious roll of eight sketches by Sesson, landscapes which show … to perfection the special qualities of the Sesshiu style, its power of suggesting space, atmosphere, aerial distance, by swift and forcible strokes.",
+        "lead": "Laurence Binyon, 1908:",
+        "source": {
+          "author": "Laurence Binyon",
+          "title": "Painting in the Far East",
+          "publisher": "Edward Arnold, London (Internet Archive scan)",
+          "year": "1908",
+          "page": "pp. 169–70",
+          "url": "https://archive.org/details/histpicteastin00binyuoft",
+          "readAt": "https://archive.org/stream/histpicteastin00binyuoft/histpicteastin00binyuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Eight Views of the Xiao and Xiang Rivers can be traced to 11th-century Chinese poems and paintings, the depiction of which had also become popular among Korean and Japanese painters.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Eight Views of Xiao-Xiang (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149763",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Few painters of the Eight Views had in fact seen the scenery; rather, they were trying to portray in ink and wash the lyrical qualities of dim light and a misty atmosphere typical of that region.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Eight Views of Xiao-Xiang (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/149763",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Generally, it is a theme that as artistically rendered in painting and poetry tends towards the expression of an underlying deep symbolism, such as exile and enlightenment.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Eight Views of Xiaoxiang",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Eight_Views_of_Xiaoxiang",
+          "accessed": "2026-12-24",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Eight Views of Xiaoxiang became a favorite theme of Buddhist monks.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Eight Views of Xiaoxiang",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Eight_Views_of_Xiaoxiang",
+          "accessed": "2026-12-24",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

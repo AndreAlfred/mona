@@ -1,0 +1,136 @@
+{
+  "id": "sesson-bamboo-and-plum",
+  "artist": "sesson-shukei",
+  "title": "Bamboo and Plum",
+  "date": "1500s",
+  "year": 1504,
+  "medium": "hanging scroll; ink on paper",
+  "dimensions": "Mounted: 198.1 x 60.4 cm (78 x 23 3/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2015.503"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2015.503/2015.503_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2015.503/2015.503_print.jpg",
+    "width": 423,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift from the Collection of George Gund III"
+  },
+  "archive": {
+    "cma": 79931
+  },
+  "phase": {
+    "label": "Years of wandering in the Kantō",
+    "source": {
+      "label": "Cleveland Museum of Art: “A Zen monk, he spent much of his career in the Kanto region”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/79931"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “hanging scroll; ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/79931"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “hanging scroll; ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/79931"
+      }
+    },
+    {
+      "id": "orchid-and-bamboo",
+      "source": {
+        "label": "Cleveland Museum of Art: “This painting of a white plum (or prunus) and bamboo”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/79931"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "to them there is neither high nor low, neither noble nor refined. A picture of the goddess Kwannon, or of Sakya, will be no more important a subject than a painting of a single flower or a spray of bamboo.",
+          "lead": "Okakura Kakuzō on Sesshū and Sesson:",
+          "source": {
+            "author": "Kakuzo Okakura",
+            "title": "The Ideals of the East, with Special Reference to the Art of Japan",
+            "publisher": "E. P. Dutton, New York (Internet Archive scan)",
+            "year": "1903 (1920 edition)",
+            "url": "https://archive.org/details/idealsofeastwith1920okak",
+            "readAt": "https://archive.org/stream/idealsofeastwith1920okak/idealsofeastwith1920okak_djvu.txt",
+            "accessed": "2026-12-24",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This painting of a white plum (or prunus) and bamboo was once part of a triptych. A central image of the demon-queller Zhong Kui was flanked by this painting and one of a red plum and bamboo.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Bamboo and Plum (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/79931",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Sesson hailed from what is now Ibaraki prefecture in northern Honshu. A Zen monk, he spent much of his career in the Kanto region, and developed a distinctive style uninhibited by formal training in the Kano atelier.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Bamboo and Plum (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/79931",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The paintings would have been suitable to hang after the turn of the new year, when Zhong Kui would drive out evil demons, and the year’s first flowers were in bloom.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Bamboo and Plum (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/79931",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Pictures of Zhong Kui used to be frequently hung up in households to scare away ghosts. His character was and still is especially popular in New Year pictures.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Zhong Kui",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Zhong_Kui",
+          "accessed": "2026-12-24",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "andrea-mantegna",
+  "name": "Andrea Mantegna",
+  "born": 1431,
+  "died": 1506,
+  "active": "c. 1448–1506",
+  "nationality": "Italian (Paduan)",
+  "period": "renaissance",
+  "movements": [
+    {
+      "id": "paduan-school",
+      "source": {
+        "label": "Kristeller: “It is the spirit of Andrea Mantegna that animates the world of forms of the Paduan school”",
+        "url": "https://archive.org/details/andreamantegnaen00krisuoft"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "albrecht-durer",
+      "name": "Albrecht Dürer",
+      "source": {
+        "label": "Wikipedia: “Albrecht Dürer was influenced by his style during his two trips in Italy, reproducing several of his engravings”",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna"
+      }
+    },
+    {
+      "id": "perugino",
+      "name": "Perugino",
+      "source": {
+        "label": "Wikipedia: “The other painters commissioned by Isabella for her studiolo were Perugino and Correggio”",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna"
+      }
+    },
+    {
+      "id": "leonardo-da-vinci",
+      "name": "Leonardo da Vinci",
+      "source": {
+        "label": "Wikipedia: “Leonardo da Vinci took from Mantegna the use of decorations with festoons and fruit”",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna"
+      }
+    }
+  ],
+  "wikidata": "Q5681",
+  "archive": {
+    "cma": [
+      8173
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I hope your Excellency will pardon me if I have allowed myself too great familiarity.",
+      "lead": "Closing one of his chatty letters from Rome to his patron, the Marquis of Mantua:",
+      "source": {
+        "author": "Andrea Mantegna",
+        "title": "Letter from Rome to Marquis Francesco Gonzaga",
+        "publisher": "translated in Paul Kristeller, Andrea Mantegna (English ed. S. Arthur Strong, 1901; Internet Archive scan)",
+        "year": "1488–90",
+        "url": "https://archive.org/details/andreamantegnaen00krisuoft",
+        "readAt": "https://archive.org/stream/andreamantegnaen00krisuoft/andreamantegnaen00krisuoft_djvu.txt",
+        "accessed": "2026-12-24",
+        "tier": 1
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "This man was born from very humble stock in the district of Mantua; and, although as a boy he was occupied in grazing herds, he was so greatly exalted by destiny and by his merit that he attained to the honourable rank of Chevalier",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Life of Andrea Mantegna, in Lives of the Most Eminent Painters, Sculptors and Architects, vol. 3 (trans. Gaston du C. de Vere, 1912)",
+        "publisher": "Project Gutenberg",
+        "year": "1568",
+        "readAt": "https://www.gutenberg.org/cache/epub/26860/pg26860.txt",
+        "accessed": "2026-12-24",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Throughout his whole life Imperial Rome was to Mantegna what the New Jerusalem was to the Puritan or the old Jerusalem to the Jew.",
+      "source": {
+        "author": "Bernhard Berenson",
+        "title": "North Italian Painters of the Renaissance",
+        "publisher": "G. P. Putnam's Sons (Internet Archive scan)",
+        "year": "1907",
+        "url": "https://archive.org/details/northitalianpain00bereuoft",
+        "readAt": "https://archive.org/stream/northitalianpain00bereuoft/northitalianpain00bereuoft_djvu.txt",
+        "accessed": "2026-12-24",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

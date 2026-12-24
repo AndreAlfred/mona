@@ -1,0 +1,134 @@
+{
+  "id": "mantegna-death-of-the-virgin",
+  "artist": "andrea-mantegna",
+  "title": "Death of the Virgin",
+  "date": "c. 1462",
+  "year": 1462,
+  "medium": "tempera on panel",
+  "dimensions": "54.5 × 42 cm",
+  "museum": {
+    "name": "Museo del Prado (P000248)",
+    "url": "https://www.museodelprado.es/coleccion/obra-de-arte/el-transito-de-la-virgen/6ebfe544-41dd-44ac-a217-d7ba24fc0d48?searchid=f8e451dc-abcd-66fa-15bc-ab838a59728f"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Andrea_Mantegna_047.jpg/1280px-Andrea_Mantegna_047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1567,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Andrea Mantegna 047.jpg)"
+  },
+  "archive": {
+    "wd": "Q959537"
+  },
+  "phase": {
+    "label": "First years at the Mantuan court, early 1460s",
+    "source": {
+      "label": "Cruttwell: “Another work may also be placed in these first years … The Death of the Virgin, now in Madrid, with its view of the Mantuan lake”",
+      "url": "https://archive.org/details/andreamantegna00crutuoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Museum record (Museo del Prado, via Wikidata): tempera on panel",
+        "url": "https://www.wikidata.org/wiki/Q959537"
+      }
+    },
+    {
+      "id": "perspective",
+      "source": {
+        "label": "Cruttwell: “Mantegna's success in the rendering of depth of space is one of his greatest achievements”",
+        "url": "https://archive.org/details/andreamantegna00crutuoft"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Kristeller: “In the landscape seen through the window can be seen the bridge of S. Giorgio”",
+        "url": "https://archive.org/details/andreamantegnaen00krisuoft"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Again, as in the Verona altar-piece, and here with even greater success, the significance of the theme is enhanced by the solemn row of saints on either side, which leads the eye directly in, where stretched out on the bier lies the aged Virgin.",
+        "source": {
+          "author": "Maud Cruttwell",
+          "title": "Andrea Mantegna (Great Masters in Painting and Sculpture)",
+          "publisher": "George Bell & Sons (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegna00crutuoft",
+          "readAt": "https://archive.org/stream/andreamantegna00crutuoft/andreamantegna00crutuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The first pictures painted at Mantua were the beautiful triptych of the \"Adoration of the Kings,\" \"Circumcision,\" and \"Ascension,\" now in the Uffizi, Florence; the \"Death of the Virgin,\" in the Prado Gallery",
+        "source": {
+          "author": "N. D'Anvers",
+          "title": "Mantegna (Masterpieces in Colour)",
+          "publisher": "Project Gutenberg",
+          "year": "1911",
+          "readAt": "https://www.gutenberg.org/cache/epub/42185/pg42185.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The drapery is treated with more breadth and softness; the picture has been much restored, but the parts remaining intact show a fine, very vigorous and intense colouring",
+        "source": {
+          "author": "Paul Kristeller",
+          "title": "Andrea Mantegna (English edition by S. Arthur Strong)",
+          "publisher": "Longmans, Green & Co. (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegnaen00krisuoft",
+          "readAt": "https://archive.org/stream/andreamantegnaen00krisuoft/andreamantegnaen00krisuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Mantegna's success in the rendering of depth of space is one of his greatest achievements, and he shares this power of transporting the spectator actually within his scenes with Raffaelle and Giorgione.",
+        "source": {
+          "author": "Maud Cruttwell",
+          "title": "Andrea Mantegna (Great Masters in Painting and Sculpture)",
+          "publisher": "George Bell & Sons (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegna00crutuoft",
+          "readAt": "https://archive.org/stream/andreamantegna00crutuoft/andreamantegna00crutuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In the landscape seen through the window can be seen the bridge of S. Giorgio, which passes over the lake from the Castello di Corte to the Castello di S. Giorgio. … The view is taken from the castle, where Mantegna was working at the time.",
+        "source": {
+          "author": "Paul Kristeller",
+          "title": "Andrea Mantegna (English edition by S. Arthur Strong)",
+          "publisher": "Longmans, Green & Co. (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegnaen00krisuoft",
+          "readAt": "https://archive.org/stream/andreamantegnaen00krisuoft/andreamantegnaen00krisuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}
