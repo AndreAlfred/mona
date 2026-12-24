@@ -1,0 +1,118 @@
+{
+  "id": "sesson-shukei",
+  "name": "Sesson Shūkei",
+  "born": 1504,
+  "died": 1589,
+  "active": "1540s–c. 1589",
+  "nationality": "Japanese",
+  "period": "renaissance",
+  "movements": [
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia (Sesson Shūkei): movement “Suiboku”; “the master of ink painting that Ibaraki Prefecture has ever produced”",
+        "url": "https://en.wikipedia.org/wiki/Sesson_Shukei"
+      }
+    },
+    {
+      "id": "kanto-school",
+      "source": {
+        "label": "Miyeko Murase, Bridge of Dreams: artists of eastern Japan “are grouped under the rubric of the Kanto (eastern Japan) school. Among the most prominent artists of this school is Sesson”",
+        "url": "https://archive.org/details/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt"
+      }
+    },
+    {
+      "id": "chan-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “Sesson Shukei was a Zen Buddhist monk and painter”",
+        "url": "https://api.artic.edu/api/v1/artworks/7633?fields=id,title,description"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "sesshu-toyo",
+      "name": "Sesshū Tōyō",
+      "source": {
+        "label": "Miyeko Murase: in his 1542 treatise Sesson “proclaims his admiration for Sesshu and records that he has studied the paintings of the great master he never had the chance to meet”",
+        "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection"
+      }
+    },
+    {
+      "id": "ma-yuan",
+      "name": "Ma Yuan",
+      "source": {
+        "label": "Miyeko Murase, on Sesson’s Landscape with Pavilion: “reflecting perhaps his emulation of painters of the Southern Song Academy, particularly Ma Yuan”",
+        "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608"
+      }
+    },
+    {
+      "id": "muqi",
+      "name": "Muqi",
+      "source": {
+        "label": "Fenollosa: Sesson screens “of monkeys and black bamboo, in the touch of Mokkei [Muqi]”",
+        "url": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt"
+      }
+    }
+  ],
+  "wikidata": "Q3480606",
+  "archive": {
+    "aic": 23566,
+    "cma": [
+      5952
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Sesson Shukei (ca. 1504—ca. 1589) was a Zen monk-painter who lived most of his life in northeastern Japan. Although he was never associated with the erudite Zen circles of Kyoto, he was an ink painter of note who, already in the Honcho gashi (1678) by Kano Einö (1631-1697), was admired as an “eccentric artist whose works evoke a strange emotional response.”",
+      "source": {
+        "author": "Miyeko Murase",
+        "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art",
+        "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+        "year": "2000",
+        "page": "cat. no. 67",
+        "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608",
+        "readAt": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt",
+        "accessed": "2026-12-24",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In this document, written in the form of admonitions to his pupils, Sesson discusses several artistic problems, such as studying from nature, copying the paintings of old masters, and the expression of individuality. He also proclaims his admiration for Sesshu and records that he has studied the paintings of the great master he never had the chance to meet.",
+      "lead": "Miyeko Murase on Sesson’s 1542 treatise on painting, the Setsumon teishi:",
+      "source": {
+        "author": "Miyeko Murase",
+        "title": "Japanese Art: Selections from the Mary and Jackson Burke Collection",
+        "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+        "year": "1975",
+        "page": "no. 40",
+        "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection",
+        "readAt": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt",
+        "accessed": "2026-12-24",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "To Sesson, on the other hand, belong the freedom, ease, and playfulness which constituted another essential trait of the Zen ideal. It is as if to him the whole of experience were but a pastime, and his strong soul could take delight in all the exuberance of virile nature.",
+      "lead": "Okakura Kakuzō, comparing him with Sesshū, 1903:",
+      "source": {
+        "author": "Kakuzo Okakura",
+        "title": "The Ideals of the East, with Special Reference to the Art of Japan",
+        "publisher": "E. P. Dutton, New York (Internet Archive scan)",
+        "year": "1903 (1920 edition)",
+        "url": "https://archive.org/details/idealsofeastwith1920okak",
+        "readAt": "https://archive.org/stream/idealsofeastwith1920okak/idealsofeastwith1920okak_djvu.txt",
+        "accessed": "2026-12-24",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

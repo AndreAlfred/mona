@@ -1,0 +1,129 @@
+{
+  "id": "mantegna-cult-of-cybele",
+  "artist": "andrea-mantegna",
+  "title": "The Introduction of the Cult of Cybele at Rome",
+  "date": "1505–06",
+  "year": 1505,
+  "dimensions": "73.5 × 268 cm",
+  "museum": {
+    "name": "National Gallery (NG902)",
+    "url": "https://www.wikidata.org/wiki/Q3204269"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Mantegna%2C_introduzione_del_culto_di_cibele_a_roma.jpg/1280px-Mantegna%2C_introduzione_del_culto_di_cibele_a_roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Mantegna%2C_introduzione_del_culto_di_cibele_a_roma.jpg/2560px-Mantegna%2C_introduzione_del_culto_di_cibele_a_roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 335,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Mantegna, introduzione del culto di cibele a roma.jpg)"
+  },
+  "archive": {
+    "wd": "Q3204269"
+  },
+  "phase": {
+    "label": "Last works, 1505–06",
+    "source": {
+      "label": "Cruttwell: “The last existing painting on which he was engaged seems to have been the Scipio of our National Gallery”",
+      "url": "https://archive.org/details/andreamantegna00crutuoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "grisaille",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The painting is on canvas, and, with the exception of the reddish marble background, is in chiaroscuro",
+          "source": {
+            "author": "Maud Cruttwell",
+            "title": "Andrea Mantegna (Great Masters in Painting and Sculpture)",
+            "publisher": "George Bell & Sons (Internet Archive scan)",
+            "year": "1901",
+            "url": "https://archive.org/details/andreamantegna00crutuoft",
+            "readAt": "https://archive.org/stream/andreamantegna00crutuoft/andreamantegna00crutuoft_djvu.txt",
+            "accessed": "2026-12-24",
+            "tier": 2
+          }
+        }
+      ],
+      "source": {
+        "label": "Cruttwell: “with the exception of the reddish marble background, [it] is in chiaroscuro”",
+        "url": "https://archive.org/details/andreamantegna00crutuoft"
+      }
+    },
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "D'Anvers: “commemorating two important episodes of the second Punic War”",
+        "url": "https://www.gutenberg.org/cache/epub/42185/pg42185.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The last existing painting on which he was engaged seems to have been the Scipio of our National Gallery. … Begun in 1504, for Francesco Cornaro, a Venetian claiming descent from the family of Cornelius Scipio, it was laid aside, owing to disputes about the price",
+        "source": {
+          "author": "Maud Cruttwell",
+          "title": "Andrea Mantegna (Great Masters in Painting and Sculpture)",
+          "publisher": "George Bell & Sons (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegna00crutuoft",
+          "readAt": "https://archive.org/stream/andreamantegna00crutuoft/andreamantegna00crutuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "[Mantegna's] monochrome paintings had an essentially decorative purpose, and were intended to imitate real reliefs in marble or [bronze], it is yet unquestionably not only the external grounds of usefulness that led him to the choice of this technique, [but] just that linear-plastic tendency of his art, which always presented so many difficulties in the way of his development as a colourist, and which had taken him into the province of engraving.",
+        "source": {
+          "author": "Paul Kristeller",
+          "title": "Andrea Mantegna (English edition by S. Arthur Strong)",
+          "publisher": "Longmans, Green & Co. (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegnaen00krisuoft",
+          "readAt": "https://archive.org/stream/andreamantegnaen00krisuoft/andreamantegnaen00krisuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Concerning this fine work, in which the artist tells the well-known classic story with dramatic directness, a very interesting correspondence has been preserved, between Isabella d'Este and the famous Venetian scholar, Pietro Bembo, who complained to the Marchioness that Mantegna had long ago pledged himself to paint certain pictures for his friend, Francesco Cornaro, who had paid twenty-five ducats on account.",
+        "source": {
+          "author": "N. D'Anvers",
+          "title": "Mantegna (Masterpieces in Colour)",
+          "publisher": "Project Gutenberg",
+          "year": "1911",
+          "readAt": "https://www.gutenberg.org/cache/epub/42185/pg42185.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Vainly did Andrea's second son protest against this, begging the Marquis Francesco to let him have it back, \"for he wished to keep it as a memorial of his father and for purposes of study,\" a plea delightfully suggestive of happy relations having existed between the writer and the great master.",
+        "lead": "Found in the studio at his death, it was claimed by Cardinal Sigismondo Gonzaga.",
+        "source": {
+          "author": "N. D'Anvers",
+          "title": "Mantegna (Masterpieces in Colour)",
+          "publisher": "Project Gutenberg",
+          "year": "1911",
+          "readAt": "https://www.gutenberg.org/cache/epub/42185/pg42185.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

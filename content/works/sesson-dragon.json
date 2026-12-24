@@ -1,0 +1,147 @@
+{
+  "id": "sesson-dragon",
+  "artist": "sesson-shukei",
+  "title": "Dragon and Tiger (the dragon screen)",
+  "date": "c. 1546–56",
+  "year": 1546,
+  "medium": "One of a pair of six-panel folding screens; ink on paper",
+  "dimensions": "Painting: 157.3 x 339 cm (61 15/16 x 133 7/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1959.136.1"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1959.136.1/1959.136.1_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1959.136.1/1959.136.1_print.jpg",
+    "width": 900,
+    "height": 458,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund"
+  },
+  "archive": {
+    "cma": 135593
+  },
+  "phase": {
+    "label": "Odawara and Kamakura years, c. 1546–56",
+    "source": {
+      "label": "Cleveland Museum of Art: dated c. 1546–56; the pair “may have been created for the lord of Odawara in eastern Japan”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/135592"
+    }
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Cleveland Museum of Art: “One of a pair of six-panel folding screens; ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135593"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135593"
+      }
+    },
+    {
+      "id": "kanto-school",
+      "source": {
+        "label": "Miyeko Murase, Bridge of Dreams: Sesson “most likely went to Odawara to study the Chinese paintings” of the Go-Hōjō",
+        "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The Go-Hōjōs were also aggressive collectors of both Japanese and Chinese art, and this no doubt attracted painters such as Sesson, who most likely went to Odawara to study the Chinese [paintings] in their collection",
+          "source": {
+            "author": "Miyeko Murase",
+            "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art",
+            "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+            "year": "2000",
+            "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608",
+            "readAt": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt",
+            "accessed": "2026-12-24",
+            "tier": 2
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This pair of screens is considered the masterpiece of Sesson's body of work, and may have been created for the lord of Odawara in eastern Japan.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, pair of screens (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135592",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The dragon disappearing into and reemerging from clouds in this painting seems to generate rough waves in the water below, pulling it toward the sky.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, dragon screen (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135593",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The shape of the foreground wave is indirectly sampled from a painting by 13th-century Chinese painter Yujian, a handscroll once owned by the Ashikaga military rulers of Japan. Sesson must have known the famous painting though copies, and made a copy of his own.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, dragon screen (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135593",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Sesson's dragon, winding in and out of clouds, may have taken inspiration from Chinese Ming-dynasty works in the style of 13th-century Chinese painter Chen Rong.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, dragon screen (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135593",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Tiger and dragon are Chinese cosmological symbols of the balancing forces in the world, yin (the feminine aspect) and yang (the masculine aspect). The tiger's roar is also said to generate wind, and the dragon clouds.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, pair of screens (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135592",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

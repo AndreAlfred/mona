@@ -1,0 +1,162 @@
+{
+  "id": "sesson-landscape-four-seasons",
+  "artist": "sesson-shukei",
+  "title": "Landscape of the Four Seasons",
+  "date": "About 1560",
+  "year": 1560,
+  "medium": "Pair of six-panel screens; ink and light color on paper",
+  "dimensions": "Each: 174.2 × 357.2 cm (68 5/8 × 140 11/16 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/7634"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sesson_Shukei_-_Landscape_of_the_Four_Seasons_-_1958.167-168_-_Art_Institute_of_Chicago.jpg/1280px-Sesson_Shukei_-_Landscape_of_the_Four_Seasons_-_1958.167-168_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sesson_Shukei_-_Landscape_of_the_Four_Seasons_-_1958.167-168_-_Art_Institute_of_Chicago.jpg/2560px-Sesson_Shukei_-_Landscape_of_the_Four_Seasons_-_1958.167-168_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 395,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Sesson Shukei - Landscape of the Four Seasons - 1958.167-168 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 7634
+  },
+  "phase": {
+    "label": "Mature work, about 1560",
+    "source": {
+      "label": "Art Institute of Chicago: dated “About 1560”",
+      "url": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description,medium_display"
+    }
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Art Institute of Chicago: “Pair of six-panel screens; ink and light color on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description,medium_display"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “ink and light color on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description,medium_display"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Art Institute of Chicago: “Sesson’s dreamlike Chinese landscape”",
+        "url": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description,medium_display"
+      }
+    },
+    {
+      "id": "chan-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “a Zen Buddhist monk-painter”",
+        "url": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description,medium_display"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "For adherents of Zen Buddhism, a sect with origins in China, idealized landscapes described a world akin to paradise, in which intellectual and religious activities could be pursued unhindered and the cycle of the seasons spoke of the harmony and rebirth inherent in the natural world.",
+          "source": {
+            "author": "Art Institute of Chicago",
+            "title": "Sesson Shukei, Landscape of the Four Seasons (collection description)",
+            "publisher": "Art Institute of Chicago",
+            "readAt": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description",
+            "accessed": "2026-12-24",
+            "tier": 4,
+            "license": "CC BY 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kanto-school",
+      "source": {
+        "label": "Art Institute of Chicago: Sesson “achieved his idiosyncratic painterly style during an itinerant career in eastern Japan”",
+        "url": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description,medium_display"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Sesson’s dreamlike Chinese landscape expands before our eyes in understandable spatial depth, an effect that is enhanced by the folds of the screen.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Sesson Shukei, Landscape of the Four Seasons (collection description)",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "People bustle about in activity, geologically impossible rock formations twist and turn, and water splashes out from the bottom of a waterfall like reaching fingers.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Sesson Shukei, Landscape of the Four Seasons (collection description)",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The artist Sesson Shukei was a Zen Buddhist monk-painter who achieved his idiosyncratic painterly style during an itinerant career in eastern Japan, seemingly without traveling to Kyoto, Japan’s cultural and political capital at the time.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Sesson Shukei, Landscape of the Four Seasons (collection description)",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The bleak, wind-whipped landscapes are characteristic of the frenetic quality found in Sesson's paintings. Although Sesson thought of himself as a follower of the great master Sesshu, he lived out his entire life in the provinces, far from the art centers in the capital.",
+        "lead": "The Freer Gallery of Art’s catalogue, on its own Sesson screen of the four seasons:",
+        "source": {
+          "author": "Freer Gallery of Art",
+          "title": "The Freer Gallery of Art, II: Japan — no. 77, Sesson Shūkei, Autumn and Winter Landscape",
+          "publisher": "Freer Gallery of Art, Washington; produced by Kodansha, Tokyo (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/FreerGalleryArtV2Free",
+          "readAt": "https://archive.org/stream/FreerGalleryArtV2Free/FreerGalleryArtV2Free_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 4
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "We read the composition like the Japanese language, from right to left, and follow the flow of the seasons from the first red plum blossoms of the year, all the way across to the snow-covered mountains on the far left.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Sesson Shukei, Landscape of the Four Seasons (collection description)",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/7634?fields=id,title,description",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grisaille",
+  "kind": "technique",
+  "name": "Grisaille",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "[Grisaille] is a painting executed entirely in shades of black and grey or of another neutral greyish colour. It is particularly used in large decorative schemes in imitation of sculpture.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Grisaille",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Grisaille",
+        "accessed": "2026-12-24",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Renaissance artists such as Mantegna and Polidoro da Caravaggio often used grisaille to imitate the effect of a classical sculptured relief or Roman painting.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Grisaille",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Grisaille",
+        "accessed": "2026-12-24",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "grisaille"
+}

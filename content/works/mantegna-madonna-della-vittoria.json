@@ -1,0 +1,164 @@
+{
+  "id": "mantegna-madonna-della-vittoria",
+  "artist": "andrea-mantegna",
+  "title": "Madonna della Vittoria",
+  "date": "1495–96",
+  "year": 1495,
+  "medium": "tempera, oil paint on canvas",
+  "dimensions": "285 × 168 cm",
+  "museum": {
+    "name": "Department of Paintings of the Louvre (INV 369)",
+    "url": "https://www.wikidata.org/wiki/Q965822"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/La_Vierge_de_la_Victoire_-_Andrea_Mantegna_-_Mus%C3%A9e_du_Louvre_Peintures_INV_369_%3B_MR_337.jpg/1280px-La_Vierge_de_la_Victoire_-_Andrea_Mantegna_-_Mus%C3%A9e_du_Louvre_Peintures_INV_369_%3B_MR_337.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/La_Vierge_de_la_Victoire_-_Andrea_Mantegna_-_Mus%C3%A9e_du_Louvre_Peintures_INV_369_%3B_MR_337.jpg/2560px-La_Vierge_de_la_Victoire_-_Andrea_Mantegna_-_Mus%C3%A9e_du_Louvre_Peintures_INV_369_%3B_MR_337.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2049,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (La Vierge de la Victoire - Andrea Mantegna - Musée du Louvre Peintures INV 369 ; MR 337.jpg)"
+  },
+  "archive": {
+    "wd": "Q965822"
+  },
+  "phase": {
+    "label": "Court of Francesco Gonzaga, after Fornovo, 1495–96",
+    "source": {
+      "label": "Vasari: “One of the last works that he executed was a panel-picture for S. Maria della Vittoria”",
+      "url": "https://www.gutenberg.org/cache/epub/26860/pg26860.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Vasari: the panel “was wrought in distemper and placed on the high-altar”",
+        "url": "https://www.gutenberg.org/cache/epub/26860/pg26860.txt"
+      }
+    },
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Wikipedia: “It was painted in tempera about 1495”",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna"
+      }
+    },
+    {
+      "id": "portraiture",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "It is a wonderful portrait, for we know from the bust … and medals of Melioli and Sperandio how easily this strange face could be interpreted into a mere ferocious mask.",
+          "source": {
+            "author": "Maud Cruttwell",
+            "title": "Andrea Mantegna (Great Masters in Painting and Sculpture)",
+            "publisher": "George Bell & Sons (Internet Archive scan)",
+            "year": "1901",
+            "url": "https://archive.org/details/andreamantegna00crutuoft",
+            "readAt": "https://archive.org/stream/andreamantegna00crutuoft/andreamantegna00crutuoft_djvu.txt",
+            "accessed": "2026-12-24",
+            "tier": 2
+          }
+        }
+      ],
+      "source": {
+        "label": "Vasari: the Marquis “is portrayed from life so well that he appears alive”",
+        "url": "https://www.gutenberg.org/cache/epub/26860/pg26860.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Here he has touched the height of all he had striven to attain in composition, in form, in portraiture, and in technical excellence. What painter has ever more magnificently celebrated his patron or conceived for him a grander apotheosis?",
+        "source": {
+          "author": "Maud Cruttwell",
+          "title": "Andrea Mantegna (Great Masters in Painting and Sculpture)",
+          "publisher": "George Bell & Sons (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegna00crutuoft",
+          "readAt": "https://archive.org/stream/andreamantegna00crutuoft/andreamantegna00crutuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The artist had thus completed this great work, which excited universally the highest admiration, in less than ten months",
+        "source": {
+          "author": "Paul Kristeller",
+          "title": "Andrea Mantegna (English edition by S. Arthur Strong)",
+          "publisher": "Longmans, Green & Co. (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegnaen00krisuoft",
+          "readAt": "https://archive.org/stream/andreamantegnaen00krisuoft/andreamantegnaen00krisuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It was painted in tempera about 1495, in commemoration of the Battle of Fornovo, whose questionable outcome Francesco Gonzaga was eager to show as an Italian League victory; the church that originally housed the painting was built from Mantegna's own design.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Andrea Mantegna",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+          "accessed": "2026-12-24",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In this panel, which was wrought in distemper and placed on the high-altar, there is painted the Madonna with the Child seated on a pedestal; and below are S. Michelagnolo, S. Anna, and Joachim, who are presenting the Marquis--who is portrayed from life so well that he appears alive--to the Madonna, who is offering him her hand.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Andrea Mantegna, in Lives of the Most Eminent Painters, Sculptors and Architects, vol. 3 (trans. Gaston du C. de Vere, 1912)",
+          "publisher": "Project Gutenberg",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/26860/pg26860.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Although Norsa's conduct had been unimpeachable, the removal of the Madonna was used as a charge against him and a fine in money imposed.",
+        "lead": "The church was paid for by Daniele Norsa, a Jew who, with the bishop's permission, had removed a Madonna painted on the house he bought in Mantua:",
+        "source": {
+          "author": "Paul Kristeller",
+          "title": "Andrea Mantegna (English edition by S. Arthur Strong)",
+          "publisher": "Longmans, Green & Co. (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegnaen00krisuoft",
+          "readAt": "https://archive.org/stream/andreamantegnaen00krisuoft/andreamantegnaen00krisuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Which picture, even as it gave and still continues to give universal pleasure, also satisfied the Marquis so well that he rewarded most liberally the talent and labour of Andrea",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Andrea Mantegna, in Lives of the Most Eminent Painters, Sculptors and Architects, vol. 3 (trans. Gaston du C. de Vere, 1912)",
+          "publisher": "Project Gutenberg",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/26860/pg26860.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

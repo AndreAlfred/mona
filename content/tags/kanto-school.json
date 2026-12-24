@@ -1,0 +1,35 @@
+{
+  "id": "kanto-school",
+  "kind": "movement",
+  "name": "Kantō school (eastern Japanese ink painting)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "In Sesshu's time, the art of ink painting spread to the provinces of the north and south, in some instances leading to the establishment of schools with a distinctly local style. Artists from eastern Japan, … are now being accorded long-deserved recognition, and are grouped under the rubric of the Kanto (eastern Japan) school.",
+      "source": {
+        "author": "Miyeko Murase",
+        "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art",
+        "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+        "year": "2000",
+        "url": "https://archive.org/details/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt",
+        "readAt": "https://archive.org/stream/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt/BridgeofDreamsTheMaryGriggsBurkeCollectionofJapaneseArt_djvu.txt",
+        "accessed": "2026-12-24",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In Sesson's day, the cities of Kamakura and Odawara formed a cultural center in eastern Japan … scholars have recently begun to recognize a regional style of ink painting distinctive to the medieval eastern capital.",
+      "source": {
+        "author": "Miyeko Murase",
+        "title": "Japanese Art: Selections from the Mary and Jackson Burke Collection",
+        "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+        "year": "1975",
+        "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection",
+        "readAt": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt",
+        "accessed": "2026-12-24",
+        "tier": 2
+      }
+    }
+  ]
+}

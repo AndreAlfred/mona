@@ -1,0 +1,155 @@
+{
+  "id": "sesson-tiger",
+  "artist": "sesson-shukei",
+  "title": "Dragon and Tiger (the tiger screen)",
+  "date": "c. 1546–56",
+  "year": 1546,
+  "medium": "One of a pair of six-panel folding screens; ink on paper",
+  "dimensions": "Painting: 157.3 x 339 cm (61 15/16 x 133 7/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1959.136.2"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1959.136.2/1959.136.2_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1959.136.2/1959.136.2_print.jpg",
+    "width": 1263,
+    "height": 632,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund"
+  },
+  "archive": {
+    "cma": 135594
+  },
+  "phase": {
+    "label": "Odawara and Kamakura years, c. 1546–56",
+    "source": {
+      "label": "Cleveland Museum of Art: dated c. 1546–56; the pair “may have been created for the lord of Odawara in eastern Japan”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/135592"
+    }
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Cleveland Museum of Art: “One of a pair of six-panel folding screens; ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135594"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135594"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “A tiger sits in a bamboo grove whipped with fierce wind”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135592"
+      }
+    },
+    {
+      "id": "kanto-school",
+      "source": {
+        "label": "Miyeko Murase, Bridge of Dreams: Sesson spent “at least twelve years” in Kamakura and Odawara",
+        "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Sesson spent at least twelve years there, and through personal contacts must have gained access to the collections of Chinese and Japanese paintings belonging to the Go-Hōjō family and to local Zen temples.",
+          "lead": "Miyeko Murase on Kamakura and Odawara:",
+          "source": {
+            "author": "Miyeko Murase",
+            "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art",
+            "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+            "year": "2000",
+            "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608",
+            "readAt": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt",
+            "accessed": "2026-12-24",
+            "tier": 2
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This pair of screens is considered the masterpiece of Sesson's body of work, and may have been created for the lord of Odawara in eastern Japan.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, pair of screens (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135592",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Chinese presentations of the theme, often in hanging scroll format, provided the basic composition for the pair of screens to which this one belongs.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, tiger screen (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135594",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Although the theme of this painting derives from Chinese philosophy and pictorial culture, Sesson's tiger is likely modeled after Korean prototypes of the Joseon period circulating in Japan.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, tiger screen (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135594",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In Chinese cosmology, the tiger's roar is said to produce wind. In Chinese paintings, the tiger is often shown with a dragon, who creates rain clouds. Together, they represent the balancing forces of the universe.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, tiger screen (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135594",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The screens may have originally been meant to express the fluctuating nature of the world as envisioned in the practice of military divination, or forecasting, based on the Yijing (Book of Changes).",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Dragon and Tiger, pair of screens (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135592",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

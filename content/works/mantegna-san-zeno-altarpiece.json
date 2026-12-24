@@ -1,0 +1,184 @@
+{
+  "id": "mantegna-san-zeno-altarpiece",
+  "artist": "andrea-mantegna",
+  "title": "San Zeno Altarpiece",
+  "date": "1457–59",
+  "year": 1457,
+  "medium": "tempera on panel",
+  "dimensions": "480 × 450 cm",
+  "museum": {
+    "name": "Basilica of San Zeno, Verona",
+    "url": "https://www.wikidata.org/wiki/Q2066739"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Verone_-_San_Zeno_-_Retable_de_Mantegna..jpg/1280px-Verone_-_San_Zeno_-_Retable_de_Mantegna..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Verone_-_San_Zeno_-_Retable_de_Mantegna..jpg/2560px-Verone_-_San_Zeno_-_Retable_de_Mantegna..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 799,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Verone - San Zeno - Retable de Mantegna..jpg)"
+  },
+  "archive": {
+    "wd": "Q2066739"
+  },
+  "phase": {
+    "label": "Padua and Verona, 1457–59",
+    "source": {
+      "label": "Wikipedia: “In Verona between 1457 and 1459, he painted a grand altarpiece for the church of San Zeno Maggiore”",
+      "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna"
+    }
+  },
+  "tags": [
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Wikipedia: “he painted a grand altarpiece for the church of San Zeno Maggiore, depicting a Madonna and angels, with four saints on each side”",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna"
+      }
+    },
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Museum record (Wikidata): tempera on panel",
+        "url": "https://www.wikidata.org/wiki/Q2066739"
+      }
+    },
+    {
+      "id": "perspective",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Although much less dramatic in its perspective than the St. James painting, the San Zeno altarpiece was executed around 1455 not long after the St. James cycle was finished, and uses many of the same techniques, including an architectural structure based on Classical antiquity.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Andrea Mantegna",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+            "accessed": "2026-12-24",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ],
+      "source": {
+        "label": "Wikipedia: the altarpiece “uses many of the same techniques” as the St James frescoes",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna"
+      }
+    },
+    {
+      "id": "predella",
+      "source": {
+        "label": "Cruttwell: “The predella pictures are a marvel of delicate painting. They represent The Crucifixion, The Agony in the Garden, and The Resurrection”",
+        "url": "https://archive.org/details/andreamantegna00crutuoft"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "We no longer have a stiff ceremonial arrangement of saints placed side by side, and in superimposed rows, with an unapproachable image of the Divinity, but we look upon a living group of forms — the Madonna herself enthroned among saints, as she might appear before the excited imagination of the believer.",
+        "source": {
+          "author": "Paul Kristeller",
+          "title": "Andrea Mantegna (English edition by S. Arthur Strong)",
+          "publisher": "Longmans, Green & Co. (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegnaen00krisuoft",
+          "readAt": "https://archive.org/stream/andreamantegnaen00krisuoft/andreamantegnaen00krisuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The grandeur of the scene is chiefly derived from the solemn aisle of figures which flank the throne on either side, and which are brought into especial prominence by the colour values, the foremost seeming to stand almost outside the surface of the panel",
+        "source": {
+          "author": "Maud Cruttwell",
+          "title": "Andrea Mantegna (Great Masters in Painting and Sculpture)",
+          "publisher": "George Bell & Sons (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegna00crutuoft",
+          "readAt": "https://archive.org/stream/andreamantegna00crutuoft/andreamantegna00crutuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The altar-piece of S. Zeno, the chief composition of which belongs to the class known as \"sacro conversazione,\" in which saints of different periods are grouped about the Virgin and Child, marks a very considerable advance in the delineation of character.",
+        "source": {
+          "author": "N. D'Anvers",
+          "title": "Mantegna (Masterpieces in Colour)",
+          "publisher": "Project Gutenberg",
+          "year": "1911",
+          "readAt": "https://www.gutenberg.org/cache/epub/42185/pg42185.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This style of composition is a favourite one with Jacopo Bellini. In many of his sketches we find this placing of the principal figure or group well back in the middle plane, led up to by rows of stately saints.",
+        "lead": "Cruttwell sees the hand of Mantegna's father-in-law:",
+        "source": {
+          "author": "Maud Cruttwell",
+          "title": "Andrea Mantegna (Great Masters in Painting and Sculpture)",
+          "publisher": "George Bell & Sons (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegna00crutuoft",
+          "readAt": "https://archive.org/stream/andreamantegna00crutuoft/andreamantegna00crutuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It was probably the first good example of Renaissance art in Verona, and inspired a similar painting by the Veronese artist Girolamo dai Libri.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Andrea Mantegna",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+          "accessed": "2026-12-24",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The correspondence between Mantegna and the Marquis Lodovico of Mantua affords us an insight into the work, and shows the care which the artist — painting much too slowly for the impatience of the Marquis, who was expecting him in Mantua — lavished upon the picture.",
+        "source": {
+          "author": "Paul Kristeller",
+          "title": "Andrea Mantegna (English edition by S. Arthur Strong)",
+          "publisher": "Longmans, Green & Co. (Internet Archive scan)",
+          "year": "1901",
+          "url": "https://archive.org/details/andreamantegnaen00krisuoft",
+          "readAt": "https://archive.org/stream/andreamantegnaen00krisuoft/andreamantegnaen00krisuoft_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is much to be regretted that the complete work can no longer be seen as it was when first placed in position, for it was carried off by the French in 1797",
+        "source": {
+          "author": "N. D'Anvers",
+          "title": "Mantegna (Masterpieces in Colour)",
+          "publisher": "Project Gutenberg",
+          "year": "1911",
+          "readAt": "https://www.gutenberg.org/cache/epub/42185/pg42185.txt",
+          "accessed": "2026-12-24",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}

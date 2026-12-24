@@ -1,0 +1,124 @@
+{
+  "id": "sesson-mandarin-duck",
+  "artist": "sesson-shukei",
+  "title": "Mandarin Duck",
+  "date": "1500s",
+  "year": 1520,
+  "medium": "hanging scroll; ink on paper",
+  "dimensions": "Painting only: 30 x 41.4 cm (11 13/16 x 16 5/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1985.246"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1985.246/1985.246_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1985.246/1985.246_print.jpg",
+    "width": 900,
+    "height": 656,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith"
+  },
+  "archive": {
+    "cma": 152408
+  },
+  "phase": {
+    "label": "Undated, 16th century",
+    "source": {
+      "label": "Cleveland Museum of Art: dated “1500s”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/152408"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “hanging scroll; ink on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152408"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “a subtle arrangement of dry and wet, light and dark ink tones”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152408"
+      }
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “a solitary duck floating by reeds”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152408"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this painting, the artist depicted a scene of a solitary duck floating by reeds in a subtle arrangement of dry and wet, light and dark ink tones which conveys the tranquility of the moment.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sesson Shūkei, Mandarin Duck (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152408",
+          "accessed": "2026-12-24",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Each stroke has its moment of life and death; all together assist to interpret an idea, which is life within life.",
+        "lead": "Okakura Kakuzō on Sesshū and Sesson:",
+        "source": {
+          "author": "Kakuzo Okakura",
+          "title": "The Ideals of the East, with Special Reference to the Art of Japan",
+          "publisher": "E. P. Dutton, New York (Internet Archive scan)",
+          "year": "1903 (1920 edition)",
+          "url": "https://archive.org/details/idealsofeastwith1920okak",
+          "readAt": "https://archive.org/stream/idealsofeastwith1920okak/idealsofeastwith1920okak_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Ink-painting, an innovation begun at the close of the Kamakura period, now supersedes colour in importance.",
+        "lead": "Okakura on the Ashikaga (Muromachi) age:",
+        "source": {
+          "author": "Kakuzo Okakura",
+          "title": "The Ideals of the East, with Special Reference to the Art of Japan",
+          "publisher": "E. P. Dutton, New York (Internet Archive scan)",
+          "year": "1903 (1920 edition)",
+          "url": "https://archive.org/details/idealsofeastwith1920okak",
+          "readAt": "https://archive.org/stream/idealsofeastwith1920okak/idealsofeastwith1920okak_djvu.txt",
+          "accessed": "2026-12-24",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In traditional Chinese culture, mandarin ducks are believed to be lifelong couples, unlike other species of ducks. Hence they are regarded as a symbol of conjugal affection and fidelity, and are frequently featured in Chinese art.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mandarin duck",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mandarin_duck",
+          "accessed": "2026-12-24",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-24",
+    "by": "claude-routine"
+  }
+}
