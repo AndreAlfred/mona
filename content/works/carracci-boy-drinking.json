@@ -1,0 +1,115 @@
+{
+  "id": "carracci-boy-drinking",
+  "artist": "annibale-carracci",
+  "title": "Boy Drinking",
+  "date": "1582–83",
+  "year": 1578,
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 79 x 67 x 5.5 cm (31 1/8 x 26 3/8 x 2 3/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1994.4"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1994.4/1994.4_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1994.4/1994.4_print.jpg",
+    "width": 696,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Leonard C. Hanna Jr. Fund"
+  },
+  "archive": {
+    "cma": 157501
+  },
+  "phase": {
+    "label": "Early Bologna, 1580s",
+    "source": {
+      "label": "Cleveland Museum of Art: “In this remarkable early work”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/157501"
+    }
+  },
+  "tags": [
+    {
+      "id": "naturalism",
+      "source": {
+        "label": "Cleveland Museum of Art: “all speak to his naturalistic approach”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/157501"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “oil on canvas”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/157501"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this remarkable early work, the coarse surface of the canvas, the inelegant subject matter, and the striking distortion of forms from light passing through glass all speak to his naturalistic approach.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Annibale Carracci, Boy Drinking (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/157501",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Together with his brother Agostino and cousin Lodovico, Annibale Carracci introduced artistic reforms in Italy based on close observation of the natural world. Annibale’s innovative and highly influential style steered a path between the smooth artificiality of Mannerism––in which style and technique took precedence over fidelity to nature––and the heightened drama of paintings by Caravaggio.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Annibale Carracci, Boy Drinking (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/157501",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The study of Nature, and a combination of the excellences of the great masters, were the fundamental principles of this school.",
+        "lead": "Franz Kugler on the Carracci academy:",
+        "source": {
+          "author": "Franz Kugler",
+          "title": "Handbook of Painting: The Italian Schools, vol. 2 (revised by Sir Charles Eastlake and A. H. Layard)",
+          "publisher": "John Murray, London (Internet Archive scan)",
+          "year": "1887",
+          "page": "ch. XXV",
+          "url": "https://archive.org/details/handbookofpainti02east",
+          "readAt": "https://archive.org/stream/handbookofpainti02east/handbookofpainti02east_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In 1582, the Annibale, Agostino, and Ludovico opened a painters' studio, initially called by some the Academy of the Desiderosi (desirous of fame and learning) and subsequently the Incamminati (progressives; literally \"of those opening a new way\").",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annibale Carracci",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

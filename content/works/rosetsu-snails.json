@@ -1,0 +1,115 @@
+{
+  "id": "rosetsu-snails",
+  "artist": "nagasawa-rosetsu",
+  "title": "Snails",
+  "date": "c. 1788–89",
+  "year": 1783,
+  "medium": "Hanging scroll; ink, color, and metallic pigments on paper",
+  "dimensions": "Image: 114.3 x 40.6 cm (45 x 16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1998.5"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1998.5/1998.5_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1998.5/1998.5_print.jpg",
+    "width": 315,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 160688
+  },
+  "phase": {
+    "label": "Mature years, after Nanki",
+    "source": {
+      "label": "Miyeko Murase: the Kii paintings of 1786–87 “represent Rosetsu's art at its mature stage”",
+      "url": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “Hanging scroll; ink, color, and metallic pigments on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/160688"
+      }
+    },
+    {
+      "id": "maruyama-shijo-school",
+      "source": {
+        "label": "Arthur Morrison: “the pupils of Okyo … of whom the most important were Nagasawa Rosetsu and the priest Gessen”",
+        "url": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this work, Nagasawa Rosetsu carefully described two snails in a manner known as “earth painting” (doro-e), building up colors mixed with crushed white shells in emulation of the thick brushstrokes of oil paint seen in European painting.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Nagasawa Rosetsu, Snails (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/160688",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "On occasion Rosetsu would work strictly in his master’s manner, with beautiful colour and a clear boldness of touch all his own.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "page": "p. 99",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The school's style focuses on a Western-influenced objective realism, but achieved with traditional Japanese painting techniques.",
+        "lead": "On the naturalistic schools that grew from Maruyama Ōkyo’s studio:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shijō school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Maruyama-Shij%C5%8D_school",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A silvery metallic pigment indicates the snails’ trails, glistening along an earthen wall. Notably, one trail has no snail, leaving the viewer to guess why.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Nagasawa Rosetsu, Snails (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/160688",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

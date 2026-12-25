@@ -1,0 +1,126 @@
+{
+  "id": "rosetsu-dragon",
+  "artist": "nagasawa-rosetsu",
+  "title": "Dragon Fusuma (龍図襖)",
+  "date": "1786",
+  "year": 1786,
+  "museum": {
+    "name": "Kushimoto Ōkyo Rosetsu Art Museum",
+    "url": "https://muryoji.jp/museum/room03/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Muryoji_dragon_2000px.jpg/1280px-Muryoji_dragon_2000px.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 500,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Muryoji dragon 2000px.jpg)"
+  },
+  "archive": {
+    "wd": "Q123413928"
+  },
+  "phase": {
+    "label": "Nanki journey, 1786–87",
+    "source": {
+      "label": "Miyeko Murase: “The first such journey occurred in the winter of 1786. Rosetsu went to Nanki”",
+      "url": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "fusuma",
+      "source": {
+        "label": "Wikipedia (Dragon Fusuma): “an Edo period sliding door ink painting created in 1786”",
+        "url": "https://en.wikipedia.org/wiki/Dragon_Fusuma"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia (Dragon Fusuma): “depicted in black ink”",
+        "url": "https://en.wikipedia.org/wiki/Dragon_Fusuma"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The front half of the dragon's body dominates the canvas, with only the front claw and its head peeping out of the mist, staring back, depicted in black ink, as to convey the size and scale of the dragon.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Dragon Fusuma",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Dragon_Fusuma",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Prior to his stay in Muryō-ji, Rosetsu completed another Dragon Fusuma panel at Saiko-ji, in Matsue, Shimane Prefecture, though in Wakayama, he was able scale up and produce his own independent style that diverges from his school's work along with his previous styles.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Dragon Fusuma",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Dragon_Fusuma",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In some of these paintings, he completely ignored the linear quality of Chinese brush work in favor of soft, wet ink washes over broad areas, somewhat similar to Western water colors, but executed with impatience and explosive energy.",
+        "lead": "Miyeko Murase on Rosetsu’s dynamic ink paintings:",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Japanese Art: Selections from the Mary and Jackson Burke Collection",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "1975",
+          "page": "no. 62",
+          "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection",
+          "readAt": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In 1786, Rosetsu left his residence of Kyoto at the behest of Ōkyo and conducted commissions for Muryō-ji, Sodo-ji, and Joju-ji. Local legend has it that he completed the Tiger Fusuma and the Dragon Fusuma in one night.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Dragon Fusuma",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Dragon_Fusuma",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Evidence suggests that as late as 1790, Okyo sent Rosetsu as his substitute to complete assignments …",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Japanese Art: Selections from the Mary and Jackson Burke Collection",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "1975",
+          "page": "no. 62",
+          "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection",
+          "readAt": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

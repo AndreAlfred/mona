@@ -1,0 +1,124 @@
+{
+  "id": "rosetsu-puppies-sparrows-chrysanthemums",
+  "artist": "nagasawa-rosetsu",
+  "title": "Puppies, Sparrows, and Chrysanthemums",
+  "date": "c. 1792–94",
+  "year": 1788,
+  "medium": "Fusuma panels remounted as hanging scrolls; ink and slight color on paper",
+  "dimensions": "Each panel: 211.4 x 94 cm (83 1/4 x 37 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1970.71"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1970.71/1970.71_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1970.71/1970.71_print.jpg",
+    "width": 900,
+    "height": 409,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 145420
+  },
+  "phase": {
+    "label": "Last years, 1790s",
+    "source": {
+      "label": "Miyeko Murase: “The paintings assigned to the last several years of his life often show softened brushstrokes”",
+      "url": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "fusuma",
+      "source": {
+        "label": "Cleveland Museum of Art: “originally mounted as sliding doors (fusuma)”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/145420"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "These paintings were originally mounted as sliding doors (fusuma) used inside a building. The circular areas on the paintings’ paper surfaces are traces of the former positions of the door pulls (hikite).",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Nagasawa Rosetsu, Puppies, Sparrows, and Chrysanthemums (collection description)",
+            "publisher": "Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/145420",
+            "accessed": "2026-12-25",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “a litter of puppies, some cavorting, others napping”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/145420"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “ink and slight color on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/145420"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The tender story created by the curious puppy peering up and tilting its head to listen to the bird’s insistent call in the leftmost part of the composition is characteristic of Nagasawa Rosetsu’s paintings, which often use animals to illustrate the human condition.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Nagasawa Rosetsu, Puppies, Sparrows, and Chrysanthemums (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/145420",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "… in whose hands his teaching was productive of some of the most graceful works of Japanese pictorial art. The names of Rosetsu, Genki, Gekkei, Sosen, Keibun, Tessan, Ippo, Shiuho, Hoyen, Zaisho, and Yosai are those of the most distinguished representatives of the school from the time of its foundation.",
+        "lead": "William Anderson on the pupils of Maruyama Ōkyo:",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington, London (Internet Archive scan)",
+          "year": "1886",
+          "page": "p. 89",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A flock of sparrows gathers on a trellis supporting flowering chrysanthemum. Below is a litter of puppies, some cavorting, others napping.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Nagasawa Rosetsu, Puppies, Sparrows, and Chrysanthemums (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/145420",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

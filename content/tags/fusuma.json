@@ -1,0 +1,34 @@
+{
+  "id": "fusuma",
+  "kind": "material",
+  "name": "Fusuma (sliding-door painting)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "In Japanese architecture, fusuma (襖) are vertical rectangular panels which can slide from side to side to redefine spaces within a room, or act as doors.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Fusuma",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Fusuma",
+        "accessed": "2026-12-25",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Historically, fusuma were painted, often with scenes from nature such as mountains, forests or animals.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Fusuma",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Fusuma",
+        "accessed": "2026-12-25",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "fusuma"
+}

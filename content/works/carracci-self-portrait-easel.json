@@ -1,0 +1,127 @@
+{
+  "id": "carracci-self-portrait-easel",
+  "artist": "annibale-carracci",
+  "title": "Self-portrait at the Easel",
+  "date": "1604",
+  "year": 1604,
+  "medium": "oil paint on panel",
+  "dimensions": "42.5 × 30 cm",
+  "museum": {
+    "name": "Hermitage Museum (ГЭ-148)",
+    "url": "https://www.wikidata.org/wiki/Q21727777"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Annibale_Carracci_-_Self-Portrait_-_WGA4448.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1711,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Annibale Carracci - Self-Portrait - WGA4448.jpg)"
+  },
+  "archive": {
+    "wd": "Q21727777"
+  },
+  "phase": {
+    "label": "Late Roman years, 1600–1609",
+    "source": {
+      "label": "Wikipedia (Self-Portrait on an Easel): experts arrived “at a conclusive date of 1603–1604”",
+      "url": "https://en.wikipedia.org/wiki/Self-Portrait_on_an_Easel"
+    }
+  },
+  "tags": [
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Wikipedia (Self-Portrait on an Easel): “a self-portrait of the artist resting on an easel”",
+        "url": "https://en.wikipedia.org/wiki/Self-Portrait_on_an_Easel"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: oil paint on panel",
+        "url": "https://www.wikidata.org/wiki/Q21727777"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It shows a self-portrait of the artist resting on an easel, with a palette hanging from the easel, a dog and a cat behind the easel's legs and a woman's silhouette in front of a window at the top left hand corner.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Self-Portrait on an Easel",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Self-Portrait_on_an_Easel",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Carracci was remarkably eclectic in thematic, painting landscapes, genre scenes, and portraits, including a series of autoportraits across the ages.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annibale Carracci",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "They are her [Italy’s] last sovereign masters, unless we are willing to admit a few of their select pupils, who extended that period during the space of some years.",
+        "lead": "Luigi Lanzi on the three Carracci:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, vol. 3 (trans. Thomas Roscoe)",
+          "publisher": "Henry G. Bohn, London (Internet Archive scan)",
+          "year": "1852",
+          "page": "Bolognese School, Epoch III",
+          "url": "https://archive.org/details/historyofpaintin03lanz_0",
+          "readAt": "https://archive.org/stream/historyofpaintin03lanz_0/historyofpaintin03lanz_0_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He has been described by biographers as inattentive to dress, obsessed with work: his self-portraits (such as that in Parma) vary in his depiction.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annibale Carracci",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1609, Annibale died and was buried, according to his wish, near Raphael in the Pantheon of Rome.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annibale Carracci",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

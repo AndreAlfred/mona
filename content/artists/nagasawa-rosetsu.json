@@ -1,0 +1,116 @@
+{
+  "id": "nagasawa-rosetsu",
+  "name": "Nagasawa Rosetsu",
+  "born": 1754,
+  "died": 1799,
+  "active": "1780s–1799",
+  "nationality": "Japanese",
+  "period": "romantic",
+  "movements": [
+    {
+      "id": "maruyama-shijo-school",
+      "source": {
+        "label": "Arthur Morrison: “the pupils of Okyo … of whom the most important were Nagasawa Rosetsu and the priest Gessen”",
+        "url": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt"
+      }
+    },
+    {
+      "id": "lineage-of-eccentrics",
+      "source": {
+        "label": "Miyeko Murase: “The so-called Three Eccentrics of the Edo period, Rosetsu, Jakuchü … and Shöhaku”",
+        "url": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Miyeko Murase: “In his dynamic ink paintings … Rosetsu viewed nature from a totally unexpected angle”",
+        "url": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "maruyama-okyo",
+      "name": "Maruyama Ōkyo",
+      "source": {
+        "label": "Miyeko Murase: “he had entered the studio of Maruyama Okyo … the premier realist painter of the era”",
+        "url": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt"
+      }
+    },
+    {
+      "id": "ito-jakuchu",
+      "name": "Itō Jakuchū",
+      "source": {
+        "label": "Miyeko Murase: “The reputations of Rosetsu and two other eccentric artists— Itō Jakuchu … and Soga Shohaku”",
+        "url": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt"
+      }
+    },
+    {
+      "id": "soga-shohaku",
+      "name": "Soga Shōhaku",
+      "source": {
+        "label": "Arthur Morrison: “I cannot find that he was acquainted with his elder contemporary Soga Shohaku, but the two should have agreed well”",
+        "url": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt"
+      }
+    }
+  ],
+  "wikidata": "Q1632536",
+  "archive": {
+    "aic": 56986,
+    "cma": [
+      381102,
+      20337
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Rosetsu, a native of Yodo, was in many ways Okyo’s most remarkable follower, and struck out a line of his own with great originality and independence. He wielded the boldest and most powerful brush in the school, and there is always something lawless and imprévu in his most characteristic designs, some of which may strike the unaccustomed eye as wild scrawls",
+      "source": {
+        "author": "Arthur Morrison",
+        "title": "The Painters of Japan, vol. 2",
+        "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+        "year": "1911",
+        "page": "p. 99",
+        "url": "https://archive.org/details/paintersjapan2morr",
+        "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+        "accessed": "2026-12-25",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The fame of Nagasawa Rosetsu (1754—1799) seems to derive more from his painting, which is filled with humor and with the unexpected, than from his undeniably lively personality.",
+      "source": {
+        "author": "Miyeko Murase",
+        "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art",
+        "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+        "year": "2000",
+        "page": "cat. no. 118",
+        "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608",
+        "readAt": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt",
+        "accessed": "2026-12-25",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Upon establishing himself as an artist, he changed his name from Uesugi to Nagasawa. He moved to Kyoto in 1781, where he became a student of Maruyama Ōkyo.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Nagasawa Rosetsu",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Nagasawa_Rosetsu",
+        "accessed": "2026-12-25",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

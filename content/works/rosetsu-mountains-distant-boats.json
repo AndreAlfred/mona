@@ -1,0 +1,107 @@
+{
+  "id": "rosetsu-mountains-distant-boats",
+  "artist": "nagasawa-rosetsu",
+  "title": "Mountains and Distant Boats",
+  "date": "late 1700s",
+  "year": 1775,
+  "medium": "hanging scroll; ink and slight color on paper",
+  "dimensions": "Painting only: 119.3 x 28 cm (46 15/16 x 11 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1982.261"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1982.261/1982.261_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1982.261/1982.261_print.jpg",
+    "width": 220,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Anne and Robert Levine in honor of Dr. Sherman E. Lee"
+  },
+  "archive": {
+    "cma": 150862
+  },
+  "phase": {
+    "label": "Ink landscapes, 1780s–90s",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “hanging scroll; ink and slight color on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/150862"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “Mountains and Distant Boats”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/150862"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “ink and slight color on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/150862"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Rosetsu's paintings fall into two very clearly defined categories, with no halfway stage in between. On the one hand, there are those of studied finish, and on the other, those--the great majority--that were clearly the work of a very few minutes of intense activity, whatever the preliminary thought and calculation.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nagasawa Rosetsu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nagasawa_Rosetsu",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Nagasawa Rosetsu, a native of Kioto, was an artist of great power and greater eccentricity, and as a painter of landscape achieved effects more striking than those of Okio himself.",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington, London (Internet Archive scan)",
+          "year": "1886",
+          "page": "p. 89",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Recent scholarship seems to endorse a suggestion once made by the late Aimi Kou that Rosetsu's individualism may have been encouraged by his association and friendship with some Zen monks at Myoshinji and Tofukuji in Kyoto.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Japanese Art: Selections from the Mary and Jackson Burke Collection",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "1975",
+          "page": "no. 62",
+          "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection",
+          "readAt": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

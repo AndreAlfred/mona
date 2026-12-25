@@ -1,0 +1,104 @@
+{
+  "id": "rosetsu-daikoku",
+  "artist": "nagasawa-rosetsu",
+  "title": "Image of Daikoku and the Artist's Seals",
+  "date": "1754–1799",
+  "year": 1755,
+  "medium": "Hanging scroll, ink and color on paper",
+  "dimensions": "185.3 × 45.8 cm (73 × 18 1/16 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/124662"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Nagasawa_Rosetsu_-_Image_of_Daikoku_and_the_Artist%27s_Seals_-_1993.308_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 3028,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Nagasawa Rosetsu - Image of Daikoku and the Artist's Seals - 1993.308 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 124662
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Art Institute of Chicago: “Hanging scroll, ink and color on paper”",
+        "url": "https://api.artic.edu/api/v1/artworks/124662"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Through the study of Rosetsu's seals and signatures, scholars have been able to trace to some extent the evolution of his turbulent style, one that differs so radically from Okyo's academic and decorous mode.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "2000",
+          "page": "cat. no. 118",
+          "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608",
+          "readAt": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Two seals of Rosetsu beneath the [signature] on the left screen of the Burke pair are rare examples; both of them are handwritten rather than impressed with a seal.",
+        "lead": "Miyeko Murase on another work signed with Rosetsu’s seals:",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Japanese Art: Selections from the Mary and Jackson Burke Collection",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "1975",
+          "page": "no. 62",
+          "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection",
+          "readAt": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It would seem that Rosetsu, eccentric and ill to govern, played an irreverent joke on his master. Resenting some criticism, he took an opportunity to submit to Okyo a forgotten piece of the master’s own work, humbly asking for criticism and corrections",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "page": "p. 99",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Daikokuten … is a syncretic Japanese deity of fortune, luck and wealth. … He is a patron of farmers, cooks and jobs related to money such as bankers.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Daikokuten",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Daikokuten",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

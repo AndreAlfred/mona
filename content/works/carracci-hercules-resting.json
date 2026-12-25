@@ -1,0 +1,111 @@
+{
+  "id": "carracci-hercules-resting",
+  "artist": "annibale-carracci",
+  "title": "Hercules Resting (recto)",
+  "date": "1595–97",
+  "year": 1595,
+  "medium": "black chalk heightened with white, squared in black chalk on right, incised (edges of figure)",
+  "dimensions": "Sheet: 35.5 x 52.4 cm (14 x 20 5/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1997.52.a"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1997.52.a/1997.52.a_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1997.52.a/1997.52.a_print.jpg",
+    "width": 900,
+    "height": 638,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Leonard C. Hanna Jr. Fund"
+  },
+  "archive": {
+    "cma": 160082
+  },
+  "phase": {
+    "label": "Rome: the Camerino Farnese, 1595–97",
+    "source": {
+      "label": "Cleveland Museum of Art: “final study for a fresco … commissioned by Cardinal Odoardo Farnese for the ceiling of his study”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/160082"
+    }
+  },
+  "tags": [
+    {
+      "id": "chalk-drawing",
+      "source": {
+        "label": "Cleveland Museum of Art: “black chalk heightened with white”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/160082"
+      }
+    },
+    {
+      "id": "drawing",
+      "source": {
+        "label": "Cleveland Museum of Art: “this final study for a fresco”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/160082"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this final study for a fresco of this subject commissioned by Cardinal Odoardo Farnese for the ceiling of his study in his family’s Roman palace, Hercules rests, surrounded by evidence of his toil: the head of the Erymanthian boar he captured, the three golden apples of the Hesperides, and the hide of the Nemean lion on which he sits.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Annibale Carracci, Hercules Resting (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/160082",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The hero’s pose and exaggerated musculature are a result of the artist’s intense study of ancient models, and emulate specific antique sculptures depicting river gods in the Farnese collection. Carracci also worked with full knowledge of Michelangelo’s frescoes on the Sistine Chapel ceiling (1508-10), and the pose of Hercules may have been inspired by the reclining figure of Adam in Michelangelo's Creation of Adam scene.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Annibale Carracci, Hercules Resting (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/160082",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In November–December 1595, Annibale and Agostino traveled to Rome to begin decorating the Camerino with stories of Hercules, appropriate since the room housed the famous Greco-Roman antique sculpture of the hypermuscular Farnese Hercules.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annibale Carracci",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "To atone for the crime of killing his family, the Greek hero Hercules was required to perform twelve labors.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Annibale Carracci, Hercules Resting (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/160082",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

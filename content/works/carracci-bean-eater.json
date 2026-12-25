@@ -1,0 +1,128 @@
+{
+  "id": "carracci-bean-eater",
+  "artist": "annibale-carracci",
+  "title": "The Bean Eater (II mangiafagioli)",
+  "date": "1580",
+  "year": 1580,
+  "medium": "oil paint on canvas",
+  "dimensions": "57 × 68 cm",
+  "museum": {
+    "name": "Palazzo Colonna",
+    "url": "https://www.wikidata.org/wiki/Q1232131"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Carracci_-_Der_Bohnenesser.jpeg/1280px-Carracci_-_Der_Bohnenesser.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Carracci_-_Der_Bohnenesser.jpeg/2560px-Carracci_-_Der_Bohnenesser.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1001,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Carracci - Der Bohnenesser.jpeg)"
+  },
+  "archive": {
+    "wd": "Q1232131"
+  },
+  "phase": {
+    "label": "Early Bologna, 1580s",
+    "source": {
+      "label": "Wikipedia (The Beaneater): “Dating from 1580 to 1590 (probably 1583–1584)”",
+      "url": "https://en.wikipedia.org/wiki/The_Beaneater"
+    }
+  },
+  "tags": [
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia (The Beaneater): “it shares the same depiction of everyday people”",
+        "url": "https://en.wikipedia.org/wiki/The_Beaneater"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Genre pictures by Annibale also exist. … proofs of the humorous vigour of which this painter was capable.",
+          "lead": "Franz Kugler, naming the “Greedy Eater” in the Colonna Palace:",
+          "source": {
+            "author": "Franz Kugler",
+            "title": "Handbook of Painting: The Italian Schools, vol. 2 (revised by Sir Charles Eastlake and A. H. Layard)",
+            "publisher": "John Murray, London (Internet Archive scan)",
+            "year": "1887",
+            "page": "ch. XXV",
+            "url": "https://archive.org/details/handbookofpainti02east",
+            "readAt": "https://archive.org/stream/handbookofpainti02east/handbookofpainti02east_djvu.txt",
+            "accessed": "2026-12-25",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "still-life",
+      "source": {
+        "label": "Wikipedia (The Beaneater): “a synthesis of a still life and portrait combined”",
+        "url": "https://en.wikipedia.org/wiki/The_Beaneater"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q1232131"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "A peasant or laborer eats at a table with a wooden spoon. He eats white beans from a bowl. On the table is a spread of food: onions, bread, a vegetable pie, a half-empty glass of wine, and an earthenware jug decorated with bright stripes.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Beaneater",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Beaneater",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Painted in Bologna, it is a broadly and realistically painted still life, which owes much to Flanders and Holland. Carracci was also influenced in the depiction of everyday life subjects by Vincenzo Campi and Bartolomeo Passarotti.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Beaneater",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Beaneater",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Annibal … was an expeditious workman, intolerant of doubts and delays, eagerly seeking every remedy for the intricacies of the art, trying the most easy methods, and to perform much in little time.",
+        "lead": "Luigi Lanzi on the young Annibale’s temperament:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, vol. 3 (trans. Thomas Roscoe)",
+          "publisher": "Henry G. Bohn, London (Internet Archive scan)",
+          "year": "1852",
+          "page": "Bolognese School, Epoch III",
+          "url": "https://archive.org/details/historyofpaintin03lanz_0",
+          "readAt": "https://archive.org/stream/historyofpaintin03lanz_0/historyofpaintin03lanz_0_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "rosetsu-monkeys-by-a-stream",
+  "artist": "nagasawa-rosetsu",
+  "title": "Monkeys by a Stream",
+  "date": "c. 1796",
+  "year": 1791,
+  "medium": "hanging scroll; ink and color on paper",
+  "dimensions": "Overall: 164.4 x 95.4 cm (64 3/4 x 37 9/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1985.192"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1985.192/1985.192_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1985.192/1985.192_print.jpg",
+    "width": 539,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Leonard C. Hanna Jr. Fund"
+  },
+  "archive": {
+    "cma": 152333
+  },
+  "phase": {
+    "label": "Last years, 1790s",
+    "source": {
+      "label": "Miyeko Murase: “The paintings assigned to the last several years of his life often show softened brushstrokes”",
+      "url": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “hanging scroll; ink and color on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152333"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “The two monkeys in this painting are Japanese macaques”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152333"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “sweeping brushstrokes over ink washes”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152333"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The artist used just a few highly contrasting warm and cool colors, sweeping brushstrokes over ink washes, and loose lines to create a scene that powerfully evokes the mentally engaged state of the two animals.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Nagasawa Rosetsu, Monkeys by a Stream (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152333",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The paintings assigned to the last several years of his life often show softened brushstrokes … Some of them are lyrical and romantic, executed in soft, \"boneless\" brushstrokes of light, watery ink.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Japanese Art: Selections from the Mary and Jackson Burke Collection",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "1975",
+          "page": "no. 62",
+          "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection",
+          "readAt": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "the collectors who own specimens of the fowls or carp of Okio, of the landscapes of Rosetsu, of the monkey or other animals of Sosen, of the wild geese or cranes of Ippo, of the birds and flowers of Keibun or Hoyen, and of the heroic figures of Yosai, may claim a good experience of the most generally attractive phase of Japanese pictorial art.",
+        "lead": "William Anderson on the painters of Ōkyo’s school:",
+        "source": {
+          "author": "William Anderson",
+          "title": "The Pictorial Arts of Japan",
+          "publisher": "Sampson Low, Marston, Searle & Rivington, London (Internet Archive scan)",
+          "year": "1886",
+          "page": "p. 89",
+          "url": "https://archive.org/details/pictorialartsofj00ande",
+          "readAt": "https://archive.org/stream/pictorialartsofj00ande/pictorialartsofj00ande_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The two monkeys in this painting are Japanese macaques. The one in front dangles its left leg over a sharply angled rock, surveying the land beyond a fast-moving mountain stream. A smaller monkey sits behind it, looking directly ahead as if it realizes it is being watched.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Nagasawa Rosetsu, Monkeys by a Stream (collection description)",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152333",
+          "accessed": "2026-12-25",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

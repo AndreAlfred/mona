@@ -1,0 +1,135 @@
+{
+  "id": "rosetsu-tiger",
+  "artist": "nagasawa-rosetsu",
+  "title": "Tiger Fusuma (虎図襖)",
+  "date": "1786",
+  "year": 1786,
+  "museum": {
+    "name": "Kushimoto Ōkyo Rosetsu Art Museum",
+    "url": "https://muryoji.jp/museum/room03/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tiger%2C_by_Nagasawa_Rosetsu.jpg/1280px-Tiger%2C_by_Nagasawa_Rosetsu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tiger%2C_by_Nagasawa_Rosetsu.jpg/2560px-Tiger%2C_by_Nagasawa_Rosetsu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 346,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Tiger, by Nagasawa Rosetsu.jpg)"
+  },
+  "archive": {
+    "wd": "Q111939240"
+  },
+  "phase": {
+    "label": "Nanki journey, 1786–87",
+    "source": {
+      "label": "Miyeko Murase: “The first such journey occurred in the winter of 1786. Rosetsu went to Nanki”",
+      "url": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "fusuma",
+      "source": {
+        "label": "Wikipedia (Tiger Fusuma): “an Edo Period sliding door ink painting created in 1786”",
+        "url": "https://en.wikipedia.org/wiki/Tiger_Fusuma"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Historically, fusuma were painted, often with scenes from nature such as mountains, forests or animals.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Fusuma",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Fusuma",
+            "accessed": "2026-12-25",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Wikipedia (Tiger Fusuma): “sliding door ink painting”",
+        "url": "https://en.wikipedia.org/wiki/Tiger_Fusuma"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Wikipedia (Tiger Fusuma): “The centerpiece is the tiger”",
+        "url": "https://en.wikipedia.org/wiki/Tiger_Fusuma"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The painting is considered to be a masterpiece of Edo Period art, and also a divergence from his teacher's style.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tiger Fusuma",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tiger_Fusuma",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Several years prior to this change in calligraphy, his painting style underwent a profound transformation, most eloquently expressed in … the paintings in the Kii area … These paintings represent Rosetsu's art at its mature stage, powerful and free in expression.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Japanese Art: Selections from the Mary and Jackson Burke Collection",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "1975",
+          "page": "no. 62",
+          "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection",
+          "readAt": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The principles and techniques of Western realism were absorbed by the artists of the Maruyama and Shijō schools … and despite the repressive climate of the feudal regime, several independent-minded artists unexpectedly emerged. Perhaps the most radical were Nagasawa Rosetsu, Itō Jakuchū, and Soga Shōhaku, who are often grouped together as the Three Eccentrics",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "2000",
+          "page": "Edo period introduction",
+          "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608",
+          "readAt": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Depicted as fierce, the tiger is also anthropomorphized and also softened with more kitten-like features. It is likely that Rosetsu modelled his tiger on those on display at a private zoo, as tigers were known to be Chinese imports during the Edo period.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tiger Fusuma",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tiger_Fusuma",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

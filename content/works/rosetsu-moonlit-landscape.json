@@ -1,0 +1,98 @@
+{
+  "id": "rosetsu-moonlit-landscape",
+  "artist": "nagasawa-rosetsu",
+  "title": "Moonlit Landscape",
+  "date": "1794",
+  "year": 1794,
+  "museum": {
+    "name": "Metropolitan Museum of Art (2020.392)",
+    "url": "https://www.metmuseum.org/art/collection/search/845805"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Moonlit_Landscape_MET_LC-TR_168_1ab_2020_sr1-006.jpg/1280px-Moonlit_Landscape_MET_LC-TR_168_1ab_2020_sr1-006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2552,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Moonlit Landscape MET LC-TR 168 1ab 2020 sr1-006.jpg)"
+  },
+  "archive": {
+    "wd": "Q126119224"
+  },
+  "phase": {
+    "label": "Last years, 1790s",
+    "source": {
+      "label": "Miyeko Murase: “The paintings assigned to the last several years of his life often show softened brushstrokes”",
+      "url": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikidata): “Moonlit Landscape”, 1794",
+        "url": "https://www.wikidata.org/wiki/Q126119224"
+      }
+    },
+    {
+      "id": "nocturne",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikidata): “Moonlit Landscape”",
+        "url": "https://www.wikidata.org/wiki/Q126119224"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In his work, which is reminiscent of earlier Zen painting, while the moon is left white, the night sky, mountains, and pine trees are depicted with gradations of India ink.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nagasawa Rosetsu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nagasawa_Rosetsu",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Rosetsu's early period works are in the style of Maruyama Ōkyo, although critics agree that the pupil's skill quickly surpassed his master's. Finally, they had a falling out and Rosetsu left the school. After the break, he worked under the patronage of the feudal lord of Yodo and accepted commissions at several temples.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nagasawa Rosetsu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nagasawa_Rosetsu",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He died in 1799 in his forty-fifth year, murdered, it is said, by poison. … For he had been ‘lent’ by his patron to the daimyo of Aki for certain decorative work, causing intense jealousy among that nobleman’s regular staff of artists.",
+        "source": {
+          "author": "Arthur Morrison",
+          "title": "The Painters of Japan, vol. 2",
+          "publisher": "T. C. & E. C. Jack, London (Internet Archive scan)",
+          "year": "1911",
+          "page": "p. 99",
+          "url": "https://archive.org/details/paintersjapan2morr",
+          "readAt": "https://archive.org/stream/paintersjapan2morr/paintersjapan2morr_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}
