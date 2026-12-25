@@ -1,0 +1,96 @@
+{
+  "id": "rosetsu-puppies-in-the-snow",
+  "artist": "nagasawa-rosetsu",
+  "title": "Puppies in the Snow",
+  "date": "1795",
+  "year": 1795,
+  "museum": {
+    "name": "Metropolitan Museum of Art (2015.300.203.1, .2)",
+    "url": "https://www.metmuseum.org/art/collection/search/671026"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%E9%9B%AA%E7%8B%97%E5%AD%90%E5%9B%B3%E8%A5%96-Puppies_in_the_Snow_MET_DP-13581-004.jpg/1280px-%E9%9B%AA%E7%8B%97%E5%AD%90%E5%9B%B3%E8%A5%96-Puppies_in_the_Snow_MET_DP-13581-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%E9%9B%AA%E7%8B%97%E5%AD%90%E5%9B%B3%E8%A5%96-Puppies_in_the_Snow_MET_DP-13581-004.jpg/2560px-%E9%9B%AA%E7%8B%97%E5%AD%90%E5%9B%B3%E8%A5%96-Puppies_in_the_Snow_MET_DP-13581-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1079,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (雪狗子図襖-Puppies in the Snow MET DP-13581-004.jpg)"
+  },
+  "archive": {
+    "wd": "Q126120497"
+  },
+  "phase": {
+    "label": "Last years, 1790s",
+    "source": {
+      "label": "Miyeko Murase: “The paintings assigned to the last several years of his life often show softened brushstrokes”",
+      "url": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Metropolitan Museum of Art record (via Wikidata): “Puppies in the Snow”",
+        "url": "https://www.wikidata.org/wiki/Q126120497"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Rosetsu has always some humorous antic phase, even in the expression of his puppies",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "What seems at first most novel in Okio's work is his animal painting. Here are the furry bodies of monkeys, dogs, cats, and foxes and deer, conceived as new pictorial substances. He was specially fond of painting little fat roly-poly puppies.",
+        "lead": "Ernest Fenollosa on Rosetsu’s teacher, Maruyama Ōkyo:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "Epochs of Chinese and Japanese Art, Vol. II",
+          "publisher": "William Heinemann (Internet Archive scan)",
+          "year": "1912",
+          "url": "https://archive.org/details/ost-art-epochsofchinesej02fenouoft",
+          "readAt": "https://archive.org/stream/ost-art-epochsofchinesej02fenouoft/epochsofchinesej02fenouoft_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Rosetsu's premature death at the age of forty-five is sometimes attributed to suicide, sometimes to poisoning at the hands of a jealous rival.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Japanese Art: Selections from the Mary and Jackson Burke Collection",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "1975",
+          "page": "no. 62",
+          "url": "https://archive.org/details/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection",
+          "readAt": "https://archive.org/stream/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection/JapaneseArtSelectionsfromtheMaryandJacksonBurkeCollection_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

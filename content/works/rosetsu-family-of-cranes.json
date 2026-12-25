@@ -1,0 +1,108 @@
+{
+  "id": "rosetsu-family-of-cranes",
+  "artist": "nagasawa-rosetsu",
+  "title": "Family of Cranes [right of a pair]",
+  "date": "c. 1787",
+  "year": 1787,
+  "museum": {
+    "name": "Minneapolis Institute of Art (2015.79.161.2)",
+    "url": "https://www.wikidata.org/wiki/Q112199946"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Nagasawa_Rosetsu_-_Family_of_Cranes_%28right_of_a_pair%29_-_2015.79.161.2_-_Minneapolis_Institute_of_Art.jpg/1280px-Nagasawa_Rosetsu_-_Family_of_Cranes_%28right_of_a_pair%29_-_2015.79.161.2_-_Minneapolis_Institute_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Nagasawa_Rosetsu_-_Family_of_Cranes_%28right_of_a_pair%29_-_2015.79.161.2_-_Minneapolis_Institute_of_Art.jpg/2560px-Nagasawa_Rosetsu_-_Family_of_Cranes_%28right_of_a_pair%29_-_2015.79.161.2_-_Minneapolis_Institute_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1085,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Nagasawa Rosetsu - Family of Cranes (right of a pair) - 2015.79.161.2 - Minneapolis Institute of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q112199946"
+  },
+  "phase": {
+    "label": "Nanki period, c. 1787",
+    "source": {
+      "label": "Miyeko Murase: “Stylistic evidence points to a date around the year 1787 for the Burke screens, which may have been painted for a patron in Nanki”",
+      "url": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "folding-screen",
+      "source": {
+        "label": "Miyeko Murase: “Pair of two-panel folding screens, ink and light color on paper”",
+        "url": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt"
+      }
+    },
+    {
+      "id": "animal-painting",
+      "source": {
+        "label": "Miyeko Murase: “the parent cranes watch protectively over their offspring”",
+        "url": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Miyeko Murase: “ink and light color on paper”",
+        "url": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Rosetsu turned to the subject of cranes several times during his career, painting them on folding and sliding screens …",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "2000",
+          "page": "cat. no. 118",
+          "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608",
+          "readAt": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Popular motifs include tranquil landscapes, kachō (bird and flower), animals, and traditional subjects from Chinese poetic and Confucian lore",
+        "lead": "On the naturalistic schools that grew from Maruyama Ōkyo’s studio:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Shijō school",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Maruyama-Shij%C5%8D_school",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "At the right, the parent cranes watch protectively over their offspring, while on the left they preen over the ability of their older chick to contort its body and twist its neck.",
+        "source": {
+          "author": "Miyeko Murase",
+          "title": "Bridge of Dreams: The Mary Griggs Burke Collection of Japanese Art",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "2000",
+          "page": "cat. no. 118",
+          "url": "https://archive.org/details/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608",
+          "readAt": "https://archive.org/stream/bridge-of-dreams-the-mary-griggs-burke-collection-of-japanese-art_202608/Bridge_of_Dreams_The_Mary_Griggs_Burke_Collection_of_Japanese_Art_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

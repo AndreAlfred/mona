@@ -1,0 +1,111 @@
+{
+  "id": "carracci-domine-quo-vadis",
+  "artist": "annibale-carracci",
+  "title": "Domine quo vadis?",
+  "date": "1601",
+  "year": 1601,
+  "medium": "oil paint on panel",
+  "dimensions": "77.4 × 56.3 cm",
+  "museum": {
+    "name": "National Gallery (NG9)",
+    "url": "https://www.wikidata.org/wiki/Q1227679"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Domine%2C_quo_vadis.jpg/1280px-Domine%2C_quo_vadis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Domine%2C_quo_vadis.jpg/2560px-Domine%2C_quo_vadis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1661,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Domine, quo vadis.jpg)"
+  },
+  "archive": {
+    "wd": "Q1227679"
+  },
+  "phase": {
+    "label": "Late Roman years, 1600–1609",
+    "source": {
+      "label": "Wikipedia (Annibale Carracci): “Other significant late works painted by Carracci in Rome include Domine quo vadis? (c. 1602)”",
+      "url": "https://en.wikipedia.org/wiki/Annibale_Carracci"
+    }
+  },
+  "tags": [
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia (Domine, quo vadis?): “depicting a scene from the apocryphal Acts of Peter”",
+        "url": "https://en.wikipedia.org/wiki/Domine,_quo_vadis%3F"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: oil paint on panel",
+        "url": "https://www.wikidata.org/wiki/Q1227679"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Other significant late works painted by Carracci in Rome include Domine quo vadis? (c. 1602), which reveals a striking economy in figure composition and a force and precision of gesture that influenced on Poussin and through him, the language of gesture in painting.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annibale Carracci",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Peter originally had a straighter posture, but Annibale changed this in order to illustrate the emotional shock of Peter coming across Jesus.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Domine, quo vadis?",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Domine,_quo_vadis%3F",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The colours were influenced by the Venetian School's rich colours, while the figures were monumental. This new style attempts to bring back the spirit of the classicism found in Michelangelo and Raphael's works, into Annibale's style; it came at a time Annibale entered an important new phase of creativity.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Domine, quo vadis?",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Domine,_quo_vadis%3F",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Peter is depicted fleeing Rome to avoid crucifixion and has a vision of meeting Christ bearing his Cross. Peter asks Jesus \"Quo vadis?\" to which he replies, \"Romam vado iterum crucifigi\" (\"I am going to Rome to be crucified again\"). Peter returns to Rome after this vision.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Domine, quo vadis?",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Domine,_quo_vadis%3F",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "carracci-madonna-with-the-bowl",
+  "artist": "annibale-carracci",
+  "title": "Madonna with the Bowl",
+  "date": "1606",
+  "year": 1606,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1925.52"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1925.52/1925.52_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1925.52/1925.52_print.jpg",
+    "width": 1168,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Ralph King"
+  },
+  "archive": {
+    "cma": 107894
+  },
+  "phase": {
+    "label": "Late Roman years, 1600–1609",
+    "source": {
+      "label": "Wikipedia (Annibale Carracci): “In 1606, Annibale signed a Madonna of the bowl”",
+      "url": "https://en.wikipedia.org/wiki/Annibale_Carracci"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “Etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/107894"
+      }
+    },
+    {
+      "id": "printmaking",
+      "source": {
+        "label": "Cleveland Museum of Art: “Madonna with the Bowl, 1606 … Etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/107894"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is not clear how much work Annibale completed after finishing the major gallery in the Palazzo Farnese. In 1606, Annibale signed a Madonna of the bowl.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annibale Carracci",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Annibale is most happy in small compositions, such as Madonnas and Holy Families.",
+        "source": {
+          "author": "Franz Kugler",
+          "title": "Handbook of Painting: The Italian Schools, vol. 2 (revised by Sir Charles Eastlake and A. H. Layard)",
+          "publisher": "John Murray, London (Internet Archive scan)",
+          "year": "1887",
+          "page": "ch. XXV",
+          "url": "https://archive.org/details/handbookofpainti02east",
+          "readAt": "https://archive.org/stream/handbookofpainti02east/handbookofpainti02east_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "They took their heads from life, and improved upon them by general ideas of the beautiful. Hence Annibal's Madonnas, many of them of a small size on copper, exhibit a peculiar and original beauty derived from his studies",
+        "lead": "Luigi Lanzi on the Carracci’s Madonnas:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, vol. 3 (trans. Thomas Roscoe)",
+          "publisher": "Henry G. Bohn, London (Internet Archive scan)",
+          "year": "1852",
+          "page": "Bolognese School, Epoch III",
+          "url": "https://archive.org/details/historyofpaintin03lanz_0",
+          "readAt": "https://archive.org/stream/historyofpaintin03lanz_0/historyofpaintin03lanz_0_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "However, in a letter from April 1606, Cardinal Odoardo Farnese bemoaned that a \"heavy melancholic humor\" prevented Annibale from painting for him.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Annibale Carracci",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

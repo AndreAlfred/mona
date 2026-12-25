@@ -1,0 +1,113 @@
+{
+  "id": "carracci-butchers-shop",
+  "artist": "annibale-carracci",
+  "title": "Butcher's Shop",
+  "date": "1580",
+  "year": 1580,
+  "medium": "oil paint on canvas",
+  "museum": {
+    "name": "Christ Church Picture Gallery, Oxford",
+    "url": "https://www.chch.ox.ac.uk/visit/picture-gallery/our-collections"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Annibale_Carracci_-_Butcher%27s_Shop_-_WGA04409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 818,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Annibale Carracci - Butcher's Shop - WGA04409.jpg)"
+  },
+  "archive": {
+    "wd": "Q1221070"
+  },
+  "phase": {
+    "label": "Early Bologna, 1580s",
+    "source": {
+      "label": "Wikipedia (The Butcher's Shop): “both dating from the early 1580s”",
+      "url": "https://en.wikipedia.org/wiki/The_Butcher%27s_Shop"
+    }
+  },
+  "tags": [
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia (The Butcher's Shop): “very early examples of Italian genre painting”",
+        "url": "https://en.wikipedia.org/wiki/The_Butcher%27s_Shop"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q1221070"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Carracci's ability to adapt his style is demonstrated, making it \"lower\" when concerning \"lower\", quasi-satirical subjects like the Mangiafagioli and the Butcher's Shop, while in his more academic works (such as the roughly contemporary Assumption of the Virgin) he was able to use a more finished manner with the same ease.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Butcher's Shop",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Butcher%27s_Shop",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The paintings are connected to the contemporary Beaneater (Galleria Colonna), as they are very early examples of Italian genre painting. The large size of the Christ Church painting is exceptional for such a subject at this date, and it has been suggested they were commissioned by a butcher's guild, or for use as a sign.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Butcher's Shop",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Butcher%27s_Shop",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "They were sons of a tailor; Agostino having been intended for a goldsmith, Annibale for his father's trade.",
+        "lead": "Franz Kugler on Annibale and his brother Agostino:",
+        "source": {
+          "author": "Franz Kugler",
+          "title": "Handbook of Painting: The Italian Schools, vol. 2 (revised by Sir Charles Eastlake and A. H. Layard)",
+          "publisher": "John Murray, London (Internet Archive scan)",
+          "year": "1887",
+          "page": "ch. XXV",
+          "url": "https://archive.org/details/handbookofpainti02east",
+          "readAt": "https://archive.org/stream/handbookofpainti02east/handbookofpainti02east_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Christ Church painting was in the collections of the Gonzaga Dukes of Mantua and Charles I of England; after reaching Christ Church it was hung for a long time in the college kitchen, before being recognised for what it was in the 20th century.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Butcher's Shop",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Butcher%27s_Shop",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "carracci-choice-of-hercules",
+  "artist": "annibale-carracci",
+  "title": "The Choice of Hercules",
+  "date": "1596",
+  "year": 1596,
+  "medium": "oil paint on canvas",
+  "dimensions": "166 × 239 cm",
+  "museum": {
+    "name": "Museo di Capodimonte (Q 365)",
+    "url": "https://www.wikidata.org/wiki/Q283665"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/CarracciHercules.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 802,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (CarracciHercules.jpg)"
+  },
+  "archive": {
+    "wd": "Q283665"
+  },
+  "phase": {
+    "label": "Rome: the Camerino Farnese, 1595–97",
+    "source": {
+      "label": "Wikipedia (The Choice of Hercules): “commissioned … by Cardinal Odoardo Farnese for the ceiling of his camerino”",
+      "url": "https://en.wikipedia.org/wiki/The_Choice_of_Hercules_(Carracci)"
+    }
+  },
+  "tags": [
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia (The Choice of Hercules): the subject is the mythological Choice of Hercules",
+        "url": "https://en.wikipedia.org/wiki/The_Choice_of_Hercules_(Carracci)"
+      }
+    },
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia (The Choice of Hercules): two women “who represent the opposite destinies which life could reserve him”",
+        "url": "https://en.wikipedia.org/wiki/The_Choice_of_Hercules_(Carracci)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q283665"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The work is considered one of Carracci's masterworks for its balanced rendering of a poetical ideal, graphically influenced by the artist's contact with Michelangelo's Sistine Chapel frescoes and Rome's classical remains, such as the Farnese Hercules or the Laocoön group.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Choice of Hercules (Carracci)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Choice_of_Hercules_(Carracci)",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In a small chamber he gave representations of the Virtues, such as his Choice of Hercules…",
+        "lead": "Luigi Lanzi on the Camerino in the Farnese Palace:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, vol. 3 (trans. Thomas Roscoe)",
+          "publisher": "Henry G. Bohn, London (Internet Archive scan)",
+          "year": "1852",
+          "page": "Bolognese School, Epoch III",
+          "url": "https://archive.org/details/historyofpaintin03lanz_0",
+          "readAt": "https://archive.org/stream/historyofpaintin03lanz_0/historyofpaintin03lanz_0_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "…he entered on another career ; “he checked his fire,” observes Mengs, “he improved the extravagance of his forms, imitated Raffaello and the ancients, retaining at the same time a portion of the style of Correggio to support dignity”",
+        "lead": "Luigi Lanzi, quoting the painter Anton Raphael Mengs, on Annibale’s move to Rome:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, vol. 3 (trans. Thomas Roscoe)",
+          "publisher": "Henry G. Bohn, London (Internet Archive scan)",
+          "year": "1852",
+          "page": "Bolognese School, Epoch III",
+          "url": "https://archive.org/details/historyofpaintin03lanz_0",
+          "readAt": "https://archive.org/stream/historyofpaintin03lanz_0/historyofpaintin03lanz_0_djvu.txt",
+          "accessed": "2026-12-25",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A vigorous and plastic Hercules is depicted with two women flanking him, who represent the opposite destinies which life could reserve him: to his right Virtue is calling him to the hardest path leading to glory through hardship, while on his left, a woman with worldly pleasures, the easier path, is enticing him to vice.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Choice of Hercules (Carracci)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Choice_of_Hercules_(Carracci)",
+          "accessed": "2026-12-25",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-25",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bolognese-school",
+  "kind": "movement",
+  "name": "Bolognese school",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The Bolognese school of painting, also known as the school of Bologna, flourished between the 16th and 17th centuries in Bologna, which rivalled Florence and Rome as the centre of painting in Italy.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Bolognese School",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Bolognese_School",
+        "accessed": "2026-12-25",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The study of Nature, and a combination of the excellences of the great masters, were the fundamental principles of this school.",
+      "lead": "Franz Kugler on the Carracci academy:",
+      "source": {
+        "author": "Franz Kugler",
+        "title": "Handbook of Painting: The Italian Schools, vol. 2 (revised by Sir Charles Eastlake and A. H. Layard)",
+        "publisher": "John Murray, London (Internet Archive scan)",
+        "year": "1887",
+        "page": "ch. XXV",
+        "url": "https://archive.org/details/handbookofpainti02east",
+        "readAt": "https://archive.org/stream/handbookofpainti02east/handbookofpainti02east_djvu.txt",
+        "accessed": "2026-12-25",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "archiveTerm": "Bolognese"
+}
