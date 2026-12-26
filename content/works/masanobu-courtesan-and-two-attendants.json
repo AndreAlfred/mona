@@ -1,0 +1,152 @@
+{
+  "id": "masanobu-courtesan-and-two-attendants",
+  "artist": "okumura-masanobu",
+  "title": "Courtesan and Two Attendants",
+  "date": "c. 1735",
+  "year": 1735,
+  "medium": "Hanging scroll (nikuhitsu), ink, color, and gofun on paper",
+  "dimensions": "12 5/8 x 21 1/4 in. (32 x 54 cm) (image)",
+  "museum": {
+    "name": "Minneapolis Institute of Art",
+    "url": "https://collections.artsmia.org/art/10354",
+    "accession": "74.1.46"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Okumura_Masanobu_-_Prostitute_and_Two_Attendants_-_74.1.46_-_Minneapolis_Institute_of_Art.jpg/1280px-Okumura_Masanobu_-_Prostitute_and_Two_Attendants_-_74.1.46_-_Minneapolis_Institute_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Okumura_Masanobu_-_Prostitute_and_Two_Attendants_-_74.1.46_-_Minneapolis_Institute_of_Art.jpg/2560px-Okumura_Masanobu_-_Prostitute_and_Two_Attendants_-_74.1.46_-_Minneapolis_Institute_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 800,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Okumura Masanobu - Prostitute and Two Attendants - 74.1.46 - Minneapolis Institute of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q112199661"
+  },
+  "phase": {
+    "label": "The painter’s middle years, 1720s–30s",
+    "source": {
+      "label": "Fenollosa: “Masanobu devoted himself almost exclusively to painting, as a rival of Choshun”",
+      "url": "https://archive.org/details/mastersukioyeac00ketcgoog"
+    }
+  },
+  "tags": [
+    {
+      "id": "nikuhitsu-ga",
+      "source": {
+        "label": "Minneapolis Institute of Art: “Hanging scroll (nikuhitsu), ink, color, and gofun on paper”",
+        "url": "https://raw.githubusercontent.com/artsmia/collection/main/objects/10/10354.json"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Minneapolis Institute of Art: “Hanging scroll (nikuhitsu)”",
+        "url": "https://raw.githubusercontent.com/artsmia/collection/main/objects/10/10354.json"
+      }
+    },
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Minneapolis Institute of Art: “Courtesan and Two Attendants”",
+        "url": "https://raw.githubusercontent.com/artsmia/collection/main/objects/10/10354.json"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He has cast himself free from … early reminiscences, as from the coarsening influence of the Torii, and has determined to devote himself to purity and sweetness of feeling in dealing with Japanese subjects.",
+        "lead": "Fenollosa, on a small Masanobu painting of about 1735:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "These are perhaps the most classically perfect figures which occur until we arrive at the genius of Kiyonaga.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The financial restraints of the Kyōhō Reforms begun in 1717 brought an end to the luxury of these large prints, replaced by smaller hosoban-sized prints",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Okumura Masanobu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Okumura_Masanobu",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "According to Fenollosa, Masanobu, during most of Kyoho period, devoted himself to painting and produced very few prints. In any case it is certain that, so far as prints are concerned, this last stage of his career is at once the most fertile and the most splendid.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "If chosen to receive the correct training at a young age, a girl indentured to a brothel could become an apprentice to a high-ranking courtesan; when the girl was old enough and had completed her training, she would become a courtesan herself and work her way up the ranks.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Yoshiwara",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Yoshiwara",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Despite the reputation of Yoshiwara and its highest-ranking courtesans, most prostitutes working in the area came from poor families, would be commonly exploited",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Yoshiwara",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Yoshiwara",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

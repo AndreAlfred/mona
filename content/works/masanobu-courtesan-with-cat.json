@@ -1,0 +1,168 @@
+{
+  "id": "masanobu-courtesan-with-cat",
+  "artist": "okumura-masanobu",
+  "title": "Standing Courtesan Playing with Cat and Kitten",
+  "date": "c. 1715",
+  "year": 1715,
+  "medium": "Hanging scroll (nikuhitsu); ink, color, gold, and shell white on paper",
+  "dimensions": "25 3/16 x 11 5/8 in. (64 x 29.5 cm) (image)",
+  "museum": {
+    "name": "Minneapolis Institute of Art",
+    "url": "https://collections.artsmia.org/art/8585",
+    "accession": "74.1.51"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Okumura_Masanobu_-_Standing_Prostitute_Playing_with_Cat_and_Kitten_-_74.1.51_-_Minneapolis_Institute_of_Art.jpg/1280px-Okumura_Masanobu_-_Standing_Prostitute_Playing_with_Cat_and_Kitten_-_74.1.51_-_Minneapolis_Institute_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Okumura_Masanobu_-_Standing_Prostitute_Playing_with_Cat_and_Kitten_-_74.1.51_-_Minneapolis_Institute_of_Art.jpg/2560px-Okumura_Masanobu_-_Standing_Prostitute_Playing_with_Cat_and_Kitten_-_74.1.51_-_Minneapolis_Institute_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1800,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Okumura Masanobu - Standing Prostitute Playing with Cat and Kitten - 74.1.51 - Minneapolis Institute of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q112200411"
+  },
+  "phase": {
+    "label": "Early maturity, 1710s",
+    "source": {
+      "label": "Wikipedia: after 1711 “this period also saw Masanobu produce large kakemono-sized portraits of courtesans”",
+      "url": "https://en.wikipedia.org/wiki/Okumura_Masanobu"
+    }
+  },
+  "tags": [
+    {
+      "id": "nikuhitsu-ga",
+      "source": {
+        "label": "Minneapolis Institute of Art: “Hanging scroll (nikuhitsu)”",
+        "url": "https://raw.githubusercontent.com/artsmia/collection/main/objects/8/8585.json"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "most ukiyo-e artists were painters as well as printmakers, with much the same style and subjects.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Nikuhitsu-ga",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Nikuhitsu-ga",
+            "accessed": "2026-12-26",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Minneapolis Institute of Art: “Hanging scroll (nikuhitsu); ink, color, gold, and shell white on paper”",
+        "url": "https://raw.githubusercontent.com/artsmia/collection/main/objects/8/8585.json"
+      }
+    },
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Minneapolis Institute of Art: “Female figure wearing colorful robes”",
+        "url": "https://raw.githubusercontent.com/artsmia/collection/main/objects/8/8585.json"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Masanobu, whose work we now first reach, was probably the oldest of the three, and the most graceful and refined in his personal style.",
+        "lead": "Fenollosa, introducing Masanobu beside Kiyonobu and Kiyomasu:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This period also saw Masanobu produce large kakemono-sized portraits of courtesans, whose designs had a warmth and humanity largely absent from the earlier Torii and Kaigetsudō beauties.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Okumura Masanobu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Okumura_Masanobu",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "But a far more fertile genius than Kwaigetsudo had already appeared in the field.",
+        "lead": "Binyon and Sexton, on the years of the Kaigetsudō beauties:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Some turned to painting at the end of a career in prints, while some, like Miyagawa Chōshun and a number of the artists of the Kaigetsudō school, never made prints and only worked in paintings.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nikuhitsu-ga",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nikuhitsu-ga",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Female figure wearing colorful robes with a design of bamboo blinds and cherry blossoms, holding a cat toy in her left hand and playing with a white adult cat and tiger-like kitten. The cats sit on a box that bears the name of a sweets store in Asakusa.",
+        "source": {
+          "author": "Minneapolis Institute of Art",
+          "title": "Standing Courtesan Playing with Cat and Kitten",
+          "publisher": "Minneapolis Institute of Art",
+          "url": "https://collections.artsmia.org/art/8585",
+          "readAt": "https://raw.githubusercontent.com/artsmia/collection/main/objects/8/8585.json",
+          "accessed": "2026-12-26",
+          "tier": 4
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A certain large geniality, a wide, sunlighted warmth of conception, runs through his work.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

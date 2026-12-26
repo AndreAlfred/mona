@@ -1,0 +1,116 @@
+{
+  "id": "klinger-glove-action",
+  "artist": "max-klinger",
+  "title": "The Action",
+  "date": "1880",
+  "year": 1880,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1971.50.2"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1971.50.2/1971.50.2_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1971.50.2/1971.50.2_print.jpg",
+    "width": 692,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. Richard H. Zinser for the fiftieth anniversary of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 146155
+  },
+  "phase": {
+    "label": "Early print cycles, 1879–83",
+    "source": {
+      "label": "Elisabeth Luther Cary: “turning out between 1879 and 1883 … nine of the elaborate “cycles””",
+      "url": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/146155"
+      }
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: “The etchings are a part of the symbolism movement”",
+        "url": "https://en.wikipedia.org/wiki/Paraphrase_on_the_Finding_of_a_Glove"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In these cycles he delights in following a development not unlike that of a musical theme, beginning with a prelude and carrying the idea through manifold variations to its final expression.",
+        "source": {
+          "author": "Elisabeth Luther Cary",
+          "title": "Artists Past and Present: Random Studies",
+          "publisher": "Moffat, Yard & Company, New York (Project Gutenberg)",
+          "year": "1909",
+          "page": "ch. III, “Max Klinger”",
+          "url": "https://www.gutenberg.org/ebooks/31940",
+          "readAt": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt",
+          "accessed": "2026-12-26",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The cycle of etchings begins at a skating rink in Berlin where Klinger himself is in the etching and admires a young woman. As the story goes on, people are skating and the young woman happens to drop her glove. Klinger swoops in to pick it up, losing his hat in the process.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paraphrase on the Finding of a Glove",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paraphrase_on_the_Finding_of_a_Glove",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He was achieving some notoriety with his pen and ink drawings and prints when in 1881 he published two sets of etchings, including Paraphrase on the Finding of a Glove, which was an immediate success and established his reputation.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Klinger began his career as an etcher with an \"experience,\" a love-affair, which had lacerated his spirit. Being a man of excitable, sensitive temperament, he emancipated himself from a passion, like Goethe, by giving it artistic form.",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 3",
+          "publisher": "Henry and Co., London (Internet Archive scan)",
+          "year": "1896",
+          "page": "pp. 795–802",
+          "url": "https://archive.org/details/1896historyofmod03muthuoft",
+          "readAt": "https://archive.org/stream/1896historyofmod03muthuoft/1896historyofmod03muthuoft_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

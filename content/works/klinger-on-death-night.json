@@ -1,0 +1,129 @@
+{
+  "id": "klinger-on-death-night",
+  "artist": "max-klinger",
+  "title": "Night, from On Death, Part I, Opus XI (Nacht, Vom Tode, Erster Teil, Opus XI)",
+  "date": "1889",
+  "year": 1884,
+  "medium": "etching and aquatint",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1933.126.1"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.126.1/1933.126.1_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1933.126.1/1933.126.1_print.jpg",
+    "width": 894,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 113835
+  },
+  "phase": {
+    "label": "Rome years, 1889–93",
+    "source": {
+      "label": "Wikipedia: “He moved to Rome in 1889, staying until 1893”",
+      "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/113835"
+      }
+    },
+    {
+      "id": "aquatint",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/113835"
+      }
+    },
+    {
+      "id": "memento-mori",
+      "source": {
+        "label": "Cleveland Museum of Art: “envisioned the ephemeral nature of life and the suddenness of death”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/113835"
+      }
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Cleveland Museum of Art: “the Symbolist Klinger”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/113835"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "…he conceived there the powerful series of etchings on the subject of death, and there he made his first attempts in colored sculpture.",
+        "lead": "Elisabeth Luther Cary on Klinger’s years in Rome:",
+        "source": {
+          "author": "Elisabeth Luther Cary",
+          "title": "Artists Past and Present: Random Studies",
+          "publisher": "Moffat, Yard & Company, New York (Project Gutenberg)",
+          "year": "1909",
+          "page": "ch. III, “Max Klinger”",
+          "url": "https://www.gutenberg.org/ebooks/31940",
+          "readAt": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt",
+          "accessed": "2026-12-26",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He moved to Rome in 1889, staying until 1893, studying the Italian masters, where the 15th century artists and works from antiquity are said to have been something of a revelation to him.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In 1889 Les XX (The Twenty) invited Klinger to exhibit his work in their annual winter exhibition that year in Brussels.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In Night, the first in the series, a man sits on a bench in an enclosed garden. A moonbeam breaks through the clouds over the sea, and on the path to the right is a lily with a fluttering butterfly. The landscape seems an extension of the figure’s melancholy thoughts, a landscape of the mind.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Collection record",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1933.126.1",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/113835",
+          "accessed": "2026-12-26",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

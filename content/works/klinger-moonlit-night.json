@@ -1,0 +1,163 @@
+{
+  "id": "klinger-moonlit-night",
+  "artist": "max-klinger",
+  "title": "Intermezzo: Moonlit Night (Opus IV, 5)",
+  "date": "1881",
+  "year": 1881,
+  "medium": "etching and aquatint on chine collé",
+  "dimensions": "Platemark: 36.2 x 26 cm (14 1/4 x 10 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2014.344"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2014.344/2014.344_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2014.344/2014.344_print.jpg",
+    "width": 652,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of John Bonebrake"
+  },
+  "archive": {
+    "cma": 171556
+  },
+  "phase": {
+    "label": "Early print cycles, 1879–83",
+    "source": {
+      "label": "Elisabeth Luther Cary: “turning out between 1879 and 1883 … nine of the elaborate “cycles””",
+      "url": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint on chine collé”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/171556"
+      }
+    },
+    {
+      "id": "aquatint",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint on chine collé”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/171556"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "…by a mixture of the manner of aquatint and pure work of the needle he brought the capacity for expression in etching to such an astonishing height that certain exemplars of his work are to be ranked even in technique with the best that the history of art has to show.",
+          "source": {
+            "author": "Richard Muther",
+            "title": "The History of Modern Painting, vol. 4 (revised edition)",
+            "publisher": "J. M. Dent & Co., London (Internet Archive scan)",
+            "year": "1907",
+            "page": "pp. 346–348",
+            "url": "https://archive.org/details/historymodernpa09muthgoog",
+            "readAt": "https://archive.org/stream/historymodernpa09muthgoog/historymodernpa09muthgoog_djvu.txt",
+            "accessed": "2026-12-26",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chine-colle",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint on chine collé”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/171556"
+      }
+    },
+    {
+      "id": "nocturne",
+      "source": {
+        "label": "Elisabeth Luther Cary: “The moonlight scene … has all the subtle exquisite feeling for harmony and tone to be gained from a Whistler nocturne”",
+        "url": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The moonlight scene which he calls Mondnacht, has all the subtle exquisite feeling for harmony and tone to be gained from a Whistler nocturne.",
+        "lead": "Elisabeth Luther Cary on Klinger’s landscape etchings of 1881:",
+        "source": {
+          "author": "Elisabeth Luther Cary",
+          "title": "Artists Past and Present: Random Studies",
+          "publisher": "Moffat, Yard & Company, New York (Project Gutenberg)",
+          "year": "1909",
+          "page": "ch. III, “Max Klinger”",
+          "url": "https://www.gutenberg.org/ebooks/31940",
+          "readAt": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt",
+          "accessed": "2026-12-26",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The dim light on the buildings, the soft sweep of the clouds across the dark sky, the impalpable rendering, the grave and deep beauty of the scene combine to express the essence of night and its mystery.",
+        "source": {
+          "author": "Elisabeth Luther Cary",
+          "title": "Artists Past and Present: Random Studies",
+          "publisher": "Moffat, Yard & Company, New York (Project Gutenberg)",
+          "year": "1909",
+          "page": "ch. III, “Max Klinger”",
+          "url": "https://www.gutenberg.org/ebooks/31940",
+          "readAt": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt",
+          "accessed": "2026-12-26",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Klinger would adeptly integrate several intaglio media like aquatint, drypoint, and etching in a single plate, producing remarkable formal and tonal qualities.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His print cycles were given opus numbers, typically associated with musical publications.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Klinger had a lifelong passion for music and musical elements are often reflected and expressed in his art.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

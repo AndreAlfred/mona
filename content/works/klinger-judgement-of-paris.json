@@ -1,0 +1,136 @@
+{
+  "id": "klinger-judgement-of-paris",
+  "artist": "max-klinger",
+  "title": "The Judgement of Paris (Das Urteil des Paris)",
+  "date": "1886",
+  "year": 1886,
+  "medium": "oil paint, plaster on canvas, wood",
+  "dimensions": "370 × 752 cm",
+  "museum": {
+    "name": "Belvedere (433i)",
+    "url": "https://www.wikidata.org/wiki/Q28006355"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Max_Klinger_-_Das_Urteil_des_Paris_-_433i_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1280px-Max_Klinger_-_Das_Urteil_des_Paris_-_433i_-_%C3%96sterreichische_Galerie_Belvedere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Max_Klinger_-_Das_Urteil_des_Paris_-_433i_-_%C3%96sterreichische_Galerie_Belvedere.jpg/2560px-Max_Klinger_-_Das_Urteil_des_Paris_-_433i_-_%C3%96sterreichische_Galerie_Belvedere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 723,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Max Klinger - Das Urteil des Paris - 433i - Österreichische Galerie Belvedere.jpg)"
+  },
+  "archive": {
+    "wd": "Q28006355"
+  },
+  "phase": {
+    "label": "Paris, 1883–86",
+    "source": {
+      "label": "Elisabeth Luther Cary: “It was in Paris … between 1883 and 1885, that Klinger received his strongest and most definite impulse toward painting”",
+      "url": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: “oil paint, plaster on canvas, wood”",
+        "url": "https://www.wikidata.org/wiki/Q28006355"
+      }
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Richard Muther: “the body of the foremost goddess was the colour of leather”",
+        "url": "https://archive.org/stream/1896historyofmod03muthuoft/1896historyofmod03muthuoft_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It was in Paris, however, where he studied between 1883 and 1885, that Klinger received his strongest and most definite impulse toward painting.",
+        "source": {
+          "author": "Elisabeth Luther Cary",
+          "title": "Artists Past and Present: Random Studies",
+          "publisher": "Moffat, Yard & Company, New York (Project Gutenberg)",
+          "year": "1909",
+          "page": "ch. III, “Max Klinger”",
+          "url": "https://www.gutenberg.org/ebooks/31940",
+          "readAt": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt",
+          "accessed": "2026-12-26",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In his first great painting, his \"Judgment of Paris,\" he extolled the creed of the Hellenic age, that knew nothing loftier than the cult of beauty.",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 4 (revised edition)",
+          "publisher": "J. M. Dent & Co., London (Internet Archive scan)",
+          "year": "1907",
+          "page": "pp. 346–348",
+          "url": "https://archive.org/details/historymodernpa09muthgoog",
+          "readAt": "https://archive.org/stream/historymodernpa09muthgoog/historymodernpa09muthgoog_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His \"Judgment of Paris\" was the enfant terrible of the exhibition of 1886. It was said that the body of the foremost goddess was the colour of leather, and that the second looked like a figure in terra-cotta. Juno had no peacock, and Paris not even an apple, as he sat there composedly with a red cloth spread over his lap.",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 3",
+          "publisher": "Henry and Co., London (Internet Archive scan)",
+          "year": "1896",
+          "page": "pp. 795–802",
+          "url": "https://archive.org/details/1896historyofmod03muthuoft",
+          "readAt": "https://archive.org/stream/1896historyofmod03muthuoft/1896historyofmod03muthuoft_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In choosing a legend of antiquity for the subject of his picture, he may have felt a psychological obligation to obey the greater influences of the antique tradition. At all events he rather suddenly developed a style of great maturity and firmness.",
+        "source": {
+          "author": "Elisabeth Luther Cary",
+          "title": "Artists Past and Present: Random Studies",
+          "publisher": "Moffat, Yard & Company, New York (Project Gutenberg)",
+          "year": "1909",
+          "page": "ch. III, “Max Klinger”",
+          "url": "https://www.gutenberg.org/ebooks/31940",
+          "readAt": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt",
+          "accessed": "2026-12-26",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Judgement of Paris is a story from Greek mythology, which was one of the events that led up to the Trojan War, and in later versions to the foundation of Rome.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Judgement of Paris",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Judgement_of_Paris",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

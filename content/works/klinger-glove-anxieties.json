@@ -1,0 +1,130 @@
+{
+  "id": "klinger-glove-anxieties",
+  "artist": "max-klinger",
+  "title": "Anxieties",
+  "date": "1880",
+  "year": 1880,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1971.50.7"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1971.50.7/1971.50.7_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1971.50.7/1971.50.7_print.jpg",
+    "width": 900,
+    "height": 438,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. Richard H. Zinser for the fiftieth anniversary of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 146160
+  },
+  "phase": {
+    "label": "Early print cycles, 1879–83",
+    "source": {
+      "label": "Elisabeth Luther Cary: “turning out between 1879 and 1883 … nine of the elaborate “cycles””",
+      "url": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/146160"
+      }
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: “The etchings are a part of the symbolism movement”",
+        "url": "https://en.wikipedia.org/wiki/Paraphrase_on_the_Finding_of_a_Glove"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It also gives Klinger nightmares in the etching Anxieties, in the style of Goya.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paraphrase on the Finding of a Glove",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paraphrase_on_the_Finding_of_a_Glove",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Then there is once more tempest and dismay. The waves beat … against the very bed of the sleeper",
+        "lead": "Muther describes the dream:",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 3",
+          "publisher": "Henry and Co., London (Internet Archive scan)",
+          "year": "1896",
+          "page": "pp. 795–802",
+          "url": "https://archive.org/details/1896historyofmod03muthuoft",
+          "readAt": "https://archive.org/stream/1896historyofmod03muthuoft/1896historyofmod03muthuoft_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He was drawn to and studied the etchings and prints of many masters that were more aligned with his sensibilities including Dürer, Rembrandt, Goya, Runge, Menzel, and Rops.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Naturalism of the school of Zola and Socialistic tendencies of thought are united with Goya's demoniacal fantasy.",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 3",
+          "publisher": "Henry and Co., London (Internet Archive scan)",
+          "year": "1896",
+          "page": "pp. 795–802",
+          "url": "https://archive.org/details/1896historyofmod03muthuoft",
+          "readAt": "https://archive.org/stream/1896historyofmod03muthuoft/1896historyofmod03muthuoft_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The plates suggest various psychological states or existential crises faced by the artist protagonist (who bears a striking resemblance to the young Klinger).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

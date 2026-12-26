@@ -1,0 +1,122 @@
+{
+  "id": "klinger-on-death-child",
+  "artist": "max-klinger",
+  "title": "Child, from On Death, Part I, Opus XI (Kind, Vom Tode, Erster Teil, Opus XI)",
+  "date": "1889",
+  "year": 1884,
+  "medium": "etching and aquatint",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1933.126.5"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1933.126.5/1933.126.5_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1933.126.5/1933.126.5_print.jpg",
+    "width": 828,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 113840
+  },
+  "phase": {
+    "label": "Rome years, 1889–93",
+    "source": {
+      "label": "Wikipedia: “He moved to Rome in 1889, staying until 1893”",
+      "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/113840"
+      }
+    },
+    {
+      "id": "aquatint",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/113840"
+      }
+    },
+    {
+      "id": "memento-mori",
+      "source": {
+        "label": "Cleveland Museum of Art: “death occurs in a seemingly peaceful landscape”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/113840"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In this, the fifth in Klinger’s series On Death, Part One, death occurs in a seemingly peaceful landscape. In a large meadow bordered by woods, a nanny has fallen asleep upon a bench. Beside her is a baby carriage, beneath which lies fallen bedding. On a path in the distance, toward the darkness of the forest, Death leads the child away, dead as a result of its fall.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Collection record",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1933.126.5",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/113840",
+          "accessed": "2026-12-26",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In On Death, Part One, a series of ten etchings, the Symbolist Max Klinger envisioned the ephemeral nature of life and the suddenness of death, themes that prompted one contemporary critic to call the portfolio a modern \"Dance of Death.\"",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Collection record",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1933.126",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/113834",
+          "accessed": "2026-12-26",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Danse macabre consists of the dead, or a personification of death, summoning representatives from all walks of life to dance along to the grave, typically with a pope, emperor, king, child, and labourer.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Danse macabre",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Danse_Macabre",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "From his earliest years, the image of death had often solicited him, and some of his interpretations are filled with dignity and pathos.",
+        "source": {
+          "author": "Elisabeth Luther Cary",
+          "title": "Artists Past and Present: Random Studies",
+          "publisher": "Moffat, Yard & Company, New York (Project Gutenberg)",
+          "year": "1909",
+          "page": "ch. III, “Max Klinger”",
+          "url": "https://www.gutenberg.org/ebooks/31940",
+          "readAt": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt",
+          "accessed": "2026-12-26",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

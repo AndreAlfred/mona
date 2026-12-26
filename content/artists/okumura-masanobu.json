@@ -1,0 +1,130 @@
+{
+  "id": "okumura-masanobu",
+  "name": "Okumura Masanobu",
+  "born": 1686,
+  "died": 1764,
+  "active": "1700s–1750s",
+  "nationality": "Japanese",
+  "period": "eighteenth-century",
+  "movements": [
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a figure in the formative era of ukiyo-e”",
+        "url": "https://en.wikipedia.org/wiki/Okumura_Masanobu"
+      }
+    },
+    {
+      "id": "urushi-e",
+      "source": {
+        "label": "Ficke: “the urushi-ye, or lacquer-prints … a medium which he is said to have invented”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    },
+    {
+      "id": "uki-e",
+      "source": {
+        "label": "Gookin: “the inventor of the perspective prints which he called ukiyé”",
+        "url": "https://www.gutenberg.org/ebooks/42811"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "hishikawa-moronobu",
+      "name": "Hishikawa Moronobu",
+      "source": {
+        "label": "Ficke: “he was early and strongly influenced by the work of Moronobu”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    },
+    {
+      "id": "torii-kiyonobu-i",
+      "name": "Torii Kiyonobu I",
+      "source": {
+        "label": "Binyon and Sexton: “His youthful productions follow pretty closely the style of Kiyonobu and Kiyomasu”",
+        "url": "https://archive.org/details/japanesecolourpr01biny"
+      }
+    },
+    {
+      "id": "nishimura-shigenaga",
+      "name": "Nishimura Shigenaga",
+      "source": {
+        "label": "Ficke: “It was from the style of Masanobu that Shigenaga drew his most lasting stimulus”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    },
+    {
+      "id": "ishikawa-toyonobu",
+      "name": "Ishikawa Toyonobu",
+      "source": {
+        "label": "Gookin: after Masanobu’s first beni and green prints “similar prints were put forth by Nishimura Shigenaga, Ishikawa Toyonobu”",
+        "url": "https://www.gutenberg.org/ebooks/42811"
+      }
+    },
+    {
+      "id": "suzuki-harunobu",
+      "name": "Suzuki Harunobu",
+      "source": {
+        "label": "Binyon and Sexton: “Now it is Masanobu, later it will be Harunobu, or Kiyonaga”",
+        "url": "https://archive.org/details/japanesecolourpr01biny"
+      }
+    }
+  ],
+  "wikidata": "Q3350120",
+  "archive": {
+    "aic": 61758,
+    "cma": [
+      32771
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Okumura Masanobu may be termed the central figure of this period: not only does he tower among the greatest men of the time, but around him revolve the changes in technique, full of far-reaching consequences, which came into being with his invention of two-colour printing.",
+      "source": {
+        "author": "Arthur Davison Ficke",
+        "title": "Chats on Japanese Prints",
+        "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+        "year": "1915",
+        "url": "https://www.gutenberg.org/ebooks/46753",
+        "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+        "accessed": "2026-12-26",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Masanobu was one of the most influential innovators of the ukiyo-e form, introducing the comic album, the pillar, two-colour, and lacquer prints, and popularizing Western-style perspective drawing.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Okumura Masanobu",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Okumura_Masanobu",
+        "accessed": "2026-12-26",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "To Okumura Masanobu Ukiyo-ye owed enormously. The period of which we are now treating witnessed the gradual ripening of his genius, which, unlike that of many of the other great masters of the colour-print, gave no signs of flagging and exhaustion even at the end of his career.",
+      "source": {
+        "author": "Laurence Binyon and J. J. O'Brien Sexton",
+        "title": "Japanese Colour Prints",
+        "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+        "year": "1923",
+        "url": "https://archive.org/details/japanesecolourpr01biny",
+        "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+        "accessed": "2026-12-26",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}
