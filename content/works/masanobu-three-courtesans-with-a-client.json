@@ -1,0 +1,165 @@
+{
+  "id": "masanobu-three-courtesans-with-a-client",
+  "artist": "okumura-masanobu",
+  "title": "Three Courtesans with a Client",
+  "date": "early 1700s",
+  "year": 1700,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 26.5 x 37.7 cm (10 7/16 x 14 13/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1985.337"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1985.337/1985.337_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1985.337/1985.337_print.jpg",
+    "width": 900,
+    "height": 639,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith"
+  },
+  "archive": {
+    "cma": 152517
+  },
+  "phase": {
+    "label": "Early book illustration, 1700s",
+    "source": {
+      "label": "Ficke: “Masanobu's earliest works were book-illustrations and albums”",
+      "url": "https://www.gutenberg.org/ebooks/46753"
+    }
+  },
+  "tags": [
+    {
+      "id": "ehon",
+      "source": {
+        "label": "Cleveland Museum of Art: “This double-page book illustration”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152517"
+      }
+    },
+    {
+      "id": "sumizuri-e",
+      "source": {
+        "label": "Cleveland Museum of Art: “called a sumizuri (meaning to print with sumi ink on paper)”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152517"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "This double-page book illustration is called a sumizuri (meaning to print with sumi ink on paper).",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Three Courtesans with a Client",
+            "publisher": "Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152517",
+            "accessed": "2026-12-26",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Cleveland Museum of Art: after “Keisei ehon, or Illustrated Book of Courtesans”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152517"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Masanobu's earliest works were book-illustrations and albums, which closely follow the manner of Moronobu.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It may be an adaptation of a picture book by Kiyonobu I titled Keisei ehon, or Illustrated Book of Courtesans, portraying the most glamorous people in the ukiyo-e world.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Three Courtesans with a Client",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152517",
+          "accessed": "2026-12-26",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "These three were Torii Kiyonobu, Torii Kiyomasu, and Okumura Masanobu. All had been trained in the more classic style of Moronobu.",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the Boston Museum is a book of Yoshiwara beauties, published in 1711, in which Masanobu repeats, almost line for line, some of the figures in Kiyonobu's Keisei Yehon of 1700 and similar albums.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Masanobu had the greatest influence on the development of the ukiyo-e style during the first half of the 1700s.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Three Courtesans with a Client",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/152517",
+          "accessed": "2026-12-26",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the highest ranking oiran (courtesans) came to be emblematic of the height of Edo period fashion, wearing colourful and expensive silk kimono alongside elaborate hairstyles and a number of hair accessories",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Yoshiwara",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Yoshiwara",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

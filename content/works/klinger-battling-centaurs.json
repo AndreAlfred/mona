@@ -1,0 +1,138 @@
+{
+  "id": "klinger-battling-centaurs",
+  "artist": "max-klinger",
+  "title": "Intermezzo: Battling Centaurs (Opus IV, 4)",
+  "date": "1881",
+  "year": 1881,
+  "medium": "etching and aquatint on chine collé",
+  "dimensions": "Sheet: 61.5 x 45 cm (24 3/16 x 17 11/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2014.343"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2014.343/2014.343_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2014.343/2014.343_print.jpg",
+    "width": 586,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of John Bonebrake"
+  },
+  "archive": {
+    "cma": 171555
+  },
+  "phase": {
+    "label": "Early print cycles, 1879–83",
+    "source": {
+      "label": "Elisabeth Luther Cary: “turning out between 1879 and 1883 … nine of the elaborate “cycles””",
+      "url": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint on chine collé”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/171555"
+      }
+    },
+    {
+      "id": "aquatint",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint on chine collé”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/171555"
+      }
+    },
+    {
+      "id": "chine-colle",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and aquatint on chine collé”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/171555"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "And at times, intoxicated with beauty and filled with the joy of life, he summons into existence an Hellenic world as bright as crystal, peopling marvellous Grecian landscapes with glorious nude figures which seem to have taken their rise directly from the enchanting forms delineated upon Grecian vases.",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 3",
+          "publisher": "Henry and Co., London (Internet Archive scan)",
+          "year": "1896",
+          "page": "pp. 795–802",
+          "url": "https://archive.org/details/1896historyofmod03muthuoft",
+          "readAt": "https://archive.org/stream/1896historyofmod03muthuoft/1896historyofmod03muthuoft_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "At that time realism was the prevailing style in Germany and Arnold Böcklin was one of the few artist active there that Klinger felt a close affinity to.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1882, after about a year of study in Munich, he painted the important frescoes for the Steglitz Villa, in which the influence of Boecklin played freely.",
+        "source": {
+          "author": "Elisabeth Luther Cary",
+          "title": "Artists Past and Present: Random Studies",
+          "publisher": "Moffat, Yard & Company, New York (Project Gutenberg)",
+          "year": "1909",
+          "page": "ch. III, “Max Klinger”",
+          "url": "https://www.gutenberg.org/ebooks/31940",
+          "readAt": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt",
+          "accessed": "2026-12-26",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "is a creature from Greek mythology with the upper body of a human and the lower body and legs of a horse that was said to live in the mountains of Thessaly.",
+        "lead": "A centaur",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Centaur",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Centaur",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Centaurs are thought of in many Greek myths as being as wild as untamed horses",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Centaur",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Centaur",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

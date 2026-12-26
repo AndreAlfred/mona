@@ -1,0 +1,157 @@
+{
+  "id": "masanobu-immortal-riding-a-crane",
+  "artist": "okumura-masanobu",
+  "title": "The Taoist Immortal Kung Ho (?) Riding a Crane",
+  "date": "c. mid 1720s",
+  "year": 1723,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 31.8 x 16 cm (12 1/2 x 6 5/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1916.1170"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1170/1916.1170_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1916.1170/1916.1170_print.jpg",
+    "width": 466,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade"
+  },
+  "archive": {
+    "cma": 95420
+  },
+  "phase": {
+    "label": "Publisher at the sign of the gourd, 1720s",
+    "source": {
+      "label": "Wikipedia: “About 1721 Masanobu … opened his own wholesaler, Okumura-ya”",
+      "url": "https://en.wikipedia.org/wiki/Okumura_Masanobu"
+    }
+  },
+  "tags": [
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art: “color woodblock print … Publisher: Okumura Masanobu”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/95420"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Being a publisher as well as an artist, he was no doubt alive to the economic advantage of a cheaper process and to the attraction of novelty.",
+          "source": {
+            "author": "Frederick W. Gookin",
+            "title": "Japanese Colour-Prints and Their Designers",
+            "publisher": "Japan Society of New York (Project Gutenberg edition)",
+            "year": "1913",
+            "url": "https://www.gutenberg.org/ebooks/42811",
+            "readAt": "https://www.gutenberg.org/cache/epub/42811/pg42811.txt",
+            "accessed": "2026-12-26",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hosoban",
+      "source": {
+        "label": "Wikipedia: “Hosoban-sized prints measured about 30 × 15.5 centimetres”; this sheet is 31.8 x 16 cm",
+        "url": "https://en.wikipedia.org/wiki/Okumura_Masanobu"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Cleveland Museum of Art: “Japan, Edo period (1615–1868)”, Okumura Masanobu",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/95420"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Signature: Nihon gako Okumura Masanobu shohitsu",
+        "lead": "The print’s signature, as the museum records it:",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "The Taoist Immortal Kung Ho (?) Riding a Crane",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/95420",
+          "accessed": "2026-12-26",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He had reason to complain that prints were being forged with his signature and that his own prints were being copied and sold without his sanction. At length he found it necessary to stamp his gourd seal as a guarantee, and to warn the public that only prints so sealed, and signed by him with the prefix Shomei, or the affix sho hitsu … were his own work.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "About 1721 Masanobu abandoned the publishers of his earlier works and opened his own wholesaler, Okumura-ya, in Tōri Shio-chō in Edo. His trade mark was a gourd-shaped sign, a mark he thereafter stamped on the works he printed.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Okumura Masanobu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Okumura_Masanobu",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This must have afforded him great opportunities for experiments in technique, and may have been no small factor in making possible the remarkable advances for which he was responsible.",
+        "lead": "Ficke, on Masanobu’s publishing business:",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Genuine brush of the Japanese artist Okumura Shinmyo Masanobu, originator of a particular style of Ukiyo-ye ; Okumura-ya at the sign of the red gourd, wholesaler of illustrated books, in Tori-shio street",
+        "lead": "An inscription on another of his prints, of 1727, as translated by Binyon and Sexton:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

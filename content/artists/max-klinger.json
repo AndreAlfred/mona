@@ -1,0 +1,131 @@
+{
+  "id": "max-klinger",
+  "name": "Max Klinger",
+  "born": 1857,
+  "died": 1920,
+  "active": "1878–1920",
+  "nationality": "German",
+  "period": "fin-de-siecle",
+  "movements": [
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: “He is associated with symbolism, the Vienna Secession, and Jugendstil”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    },
+    {
+      "id": "vienna-secession",
+      "source": {
+        "label": "Wikipedia: “his monumental sculptural installation in homage to Beethoven at the Vienna Secession in 1902”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    },
+    {
+      "id": "art-nouveau",
+      "source": {
+        "label": "Wikipedia: “Jugendstil (Youth Style), the German manifestation of Art Nouveau”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "kathe-kollwitz",
+      "name": "Käthe Kollwitz",
+      "source": {
+        "label": "Wikipedia: “the influence of Klinger's prints on artist such as Franz von Stuck, Käthe Kollwitz, Edvard Munch”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    },
+    {
+      "id": "edvard-munch",
+      "name": "Edvard Munch",
+      "source": {
+        "label": "Wikipedia: “the influence of Klinger's prints on artist such as Franz von Stuck, Käthe Kollwitz, Edvard Munch”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    },
+    {
+      "id": "gustav-klimt",
+      "name": "Gustav Klimt",
+      "source": {
+        "label": "Wikipedia: “Klinger's Beethoven was installed in the central hall … Gustav Klimt's seminal Beethoven Frieze was visible in an adjoining room”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    },
+    {
+      "id": "francisco-de-goya",
+      "name": "Francisco de Goya",
+      "source": {
+        "label": "Wikipedia: “studied the etchings and prints of many masters … including Dürer, Rembrandt, Goya”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    },
+    {
+      "id": "lovis-corinth",
+      "name": "Lovis Corinth",
+      "source": {
+        "label": "Wikipedia: “Käthe Kollwitz, Edvard Munch, Lovis Corinth”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    }
+  ],
+  "wikidata": "Q44252",
+  "archive": {
+    "cma": [
+      23790
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Max Klinger (18 February 1857 – 5 July 1920) was a German artist who produced significant work in painting, sculpture, prints and graphics, as well as writing a treatise articulating his ideas on art and the role of graphic arts and printmaking in relation to painting.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Max Klinger",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+        "accessed": "2026-12-26",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In Klinger the thinker and the poet are combined. All that limitless range extending from what is lovely to what is terrible, and from the realistic element to the imaginative, is spanned by Klinger's art as it was by that of the old German [masters].",
+      "source": {
+        "author": "Richard Muther",
+        "title": "The History of Modern Painting, vol. 3",
+        "publisher": "Henry and Co., London (Internet Archive scan)",
+        "year": "1896",
+        "page": "pp. 795–802",
+        "url": "https://archive.org/details/1896historyofmod03muthuoft",
+        "readAt": "https://archive.org/stream/1896historyofmod03muthuoft/1896historyofmod03muthuoft_djvu.txt",
+        "accessed": "2026-12-26",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "We may say of him that his drawing is sometimes poor, that his imagination may be clumsy and infelicitous, that his treatment of a subject is frequently coarse and even crude, but we cannot deny that out of his etchings and paintings, and out of his great strange sculptured figures looks the spirit of life, more often defiant than noble, more often capricious than beautiful",
+      "source": {
+        "author": "Elisabeth Luther Cary",
+        "title": "Artists Past and Present: Random Studies",
+        "publisher": "Moffat, Yard & Company, New York (Project Gutenberg)",
+        "year": "1909",
+        "page": "ch. III, “Max Klinger”",
+        "url": "https://www.gutenberg.org/ebooks/31940",
+        "readAt": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt",
+        "accessed": "2026-12-26",
+        "tier": 3,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

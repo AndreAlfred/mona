@@ -1,0 +1,125 @@
+{
+  "id": "klinger-blue-hour",
+  "artist": "max-klinger",
+  "title": "The Blue Hour (Die blaue Stunde)",
+  "date": "1890",
+  "year": 1890,
+  "medium": "oil paint on canvas",
+  "museum": {
+    "name": "Museum der bildenden Künste (Inv. Nr. 833)",
+    "url": "https://www.wikidata.org/wiki/Q131758666"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Max_Klinger_%281857-1920%29_l%27_Heure_bleue%2C1890%2Chuile_sur_toile_191%2C5_x_176_cm%2C_Mus%C3%A9e_des_Beaux-Arts_de_Leipzig.jpg/1280px-Max_Klinger_%281857-1920%29_l%27_Heure_bleue%2C1890%2Chuile_sur_toile_191%2C5_x_176_cm%2C_Mus%C3%A9e_des_Beaux-Arts_de_Leipzig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Max_Klinger_%281857-1920%29_l%27_Heure_bleue%2C1890%2Chuile_sur_toile_191%2C5_x_176_cm%2C_Mus%C3%A9e_des_Beaux-Arts_de_Leipzig.jpg/2560px-Max_Klinger_%281857-1920%29_l%27_Heure_bleue%2C1890%2Chuile_sur_toile_191%2C5_x_176_cm%2C_Mus%C3%A9e_des_Beaux-Arts_de_Leipzig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1295,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Max Klinger (1857-1920) l' Heure bleue,1890,huile sur toile 191,5 x 176 cm, Musée des Beaux-Arts de Leipzig.jpg)"
+  },
+  "archive": {
+    "wd": "Q131758666"
+  },
+  "phase": {
+    "label": "Rome years, 1889–93",
+    "source": {
+      "label": "Wikipedia: “He moved to Rome in 1889, staying until 1893”",
+      "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata: “oil paint on canvas”",
+        "url": "https://www.wikidata.org/wiki/Q131758666"
+      }
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Wikipedia: “He also intensified his studies of anatomy, the nude”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: “He is associated with symbolism”",
+        "url": "https://en.wikipedia.org/wiki/Max_Klinger"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "And in the picture of those nixies dreamily resting upon a lonely cliff of the sea, and placed beneath a magical light coming from some mysterious … source, he won his spurs, after long experiments, as an artist in colouring.",
+        "lead": "Richard Muther, in 1896, on Klinger’s painting of nixies on a sea cliff:",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 3",
+          "publisher": "Henry and Co., London (Internet Archive scan)",
+          "year": "1896",
+          "page": "pp. 795–802",
+          "url": "https://archive.org/details/1896historyofmod03muthuoft",
+          "readAt": "https://archive.org/stream/1896historyofmod03muthuoft/1896historyofmod03muthuoft_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He also intensified his studies of anatomy, the nude, and the representation of mass and volume during this period of his life.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Klinger, gifted as he is with a creative imagination, was not endowed by nature with any real painter-like talent. He is nevertheless worthy of a place in the history of painting, for he sowed broadcast germs of developments that are far-reaching in their effects.",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 4 (revised edition)",
+          "publisher": "J. M. Dent & Co., London (Internet Archive scan)",
+          "year": "1907",
+          "page": "pp. 346–348",
+          "url": "https://archive.org/details/historymodernpa09muthgoog",
+          "readAt": "https://archive.org/stream/historymodernpa09muthgoog/historymodernpa09muthgoog_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "is the period of twilight (in the dawn or dusk, around the nautical stage) when the Sun is several degrees below the horizon. During this time, the remaining sunlight takes on a mostly blue shade.",
+        "lead": "The blue hour (l’heure bleue), the painting’s title,",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Blue hour",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Blue_hour",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "klinger-glove-abduction",
+  "artist": "max-klinger",
+  "title": "The Abduction",
+  "date": "1880",
+  "year": 1880,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1971.50.9"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1971.50.9/1971.50.9_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1971.50.9/1971.50.9_print.jpg",
+    "width": 900,
+    "height": 395,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mr. and Mrs. Richard H. Zinser for the fiftieth anniversary of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 146162
+  },
+  "phase": {
+    "label": "Early print cycles, 1879–83",
+    "source": {
+      "label": "Elisabeth Luther Cary: “turning out between 1879 and 1883 … nine of the elaborate “cycles””",
+      "url": "https://www.gutenberg.org/cache/epub/31940/pg31940.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/146162"
+      }
+    },
+    {
+      "id": "symbolism",
+      "source": {
+        "label": "Wikipedia: “The etchings are a part of the symbolism movement”",
+        "url": "https://en.wikipedia.org/wiki/Paraphrase_on_the_Finding_of_a_Glove"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The glove eventually gets stolen from him in the night by a dreamlike creature in Abduction.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paraphrase on the Finding of a Glove",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paraphrase_on_the_Finding_of_a_Glove",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The glove is in his possession, and makes him happy. They pass the night together, but in the morning it goes from him as though forced to flee. Klinger stretches out his arms imploringly to hold it, as it is being borne from him by an angry monster.",
+        "source": {
+          "author": "Richard Muther",
+          "title": "The History of Modern Painting, vol. 3",
+          "publisher": "Henry and Co., London (Internet Archive scan)",
+          "year": "1896",
+          "page": "pp. 795–802",
+          "url": "https://archive.org/details/1896historyofmod03muthuoft",
+          "readAt": "https://archive.org/stream/1896historyofmod03muthuoft/1896historyofmod03muthuoft_djvu.txt",
+          "accessed": "2026-12-26",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Klinger was cited by many artists (notably Giorgio de Chirico) as being a major link between the symbolist movement of the 19th century and the start of the metaphysical movement. His work was also admired and a formative influence on later artist such as Max Ernst and other surrealist artist.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "the glove becomes a symbol for the artist's romantic yearnings, finding itself, in each plate, in different dramatic situations, and performing the role that we might expect the figure of the beloved herself to fulfill.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Max Klinger",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Max_Klinger",
+          "accessed": "2026-12-26",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-26",
+    "by": "claude-routine"
+  }
+}
