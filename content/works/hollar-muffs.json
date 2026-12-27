@@ -1,0 +1,131 @@
+{
+  "id": "hollar-muffs",
+  "artist": "wenceslaus-hollar",
+  "title": "Muffs, Gloves, Collars and Other Articles of Toilet",
+  "date": "1647",
+  "year": 1647,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1926.460"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1926.460/1926.460_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1926.460/1926.460_print.jpg",
+    "width": 1263,
+    "height": 686,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Dudley P. Allen Fund"
+  },
+  "archive": {
+    "cma": 108779
+  },
+  "phase": {
+    "label": "Exile in Antwerp, 1644–52",
+    "source": {
+      "label": "Wikipedia: “During this period of the unrest of the Civil Wars, he worked in Antwerp … In 1652 he returned to London”",
+      "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/108779"
+      }
+    },
+    {
+      "id": "still-life",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "His best work was in the faithful rendering of nature in her impersonal manifestations, whether in landscape, topography, costume, or in the still life, such as the shells and muffs to which allusion has already been made.",
+          "source": {
+            "author": "Arthur M. Hind",
+            "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+            "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+            "year": "1922",
+            "url": "https://archive.org/details/cu31924032649984",
+            "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+            "tier": 2,
+            "license": "Public domain (US)",
+            "accessed": "2026-12-27"
+          }
+        }
+      ],
+      "source": {
+        "label": "A. M. Hind: “or in the still life, such as the shells and muffs”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "During this period of the unrest of the Civil Wars, he worked in Antwerp, where he produced many of his most renowned works, including Dutch cityscapes, seascapes, depictions of nature, his \"muffs\" and \"shells\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "No less remarkable than the shells for the virtuosity of their etching are the Butterflies … and [Muffs] (dated between 1642 and 1647)",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It was introduced to women's fashion in the 16th century and was popular with both men and women in the 17th and 18th centuries.",
+        "lead": "The muff",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Muff (handwarmer)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Muff_(handwarmer)",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "he had a defect in one of his eyes, which was the left, so that he always held his hand before it when he wrought ; he never used spectacles",
+        "lead": "Hollar's friend, the etcher Francis Place, recalled that",
+        "source": {
+          "author": "Francis Place",
+          "title": "Letter of 1716 on Hollar, transcribed in the Vertue manuscripts (quoted in A. M. Hind, Wenceslaus Hollar, 1922)",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

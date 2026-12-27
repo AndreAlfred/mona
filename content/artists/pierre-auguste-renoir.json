@@ -1,0 +1,133 @@
+{
+  "id": "pierre-auguste-renoir",
+  "name": "Pierre-Auguste Renoir",
+  "born": 1841,
+  "died": 1919,
+  "active": "1862–1919",
+  "nationality": "French",
+  "period": "modern-life",
+  "movements": [
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Wikipedia: “was a leading French Impressionist artist”",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "claude-monet",
+      "name": "Claude Monet",
+      "source": {
+        "label": "Wikipedia: “he and his friend Claude Monet discovered that the color of shadows is not brown or black”",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+      }
+    },
+    {
+      "id": "alfred-sisley",
+      "name": "Alfred Sisley",
+      "source": {
+        "label": "Wikipedia: “In 1862, he began studying art under Charles Gleyre in Paris. There he met Alfred Sisley, Frédéric Bazille, and Claude Monet”",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+      }
+    },
+    {
+      "id": "camille-pissarro",
+      "name": "Camille Pissarro",
+      "source": {
+        "label": "Wikipedia: “he joined forces with Monet, Sisley, Pissarro, and several other artists to mount the First Impressionist Exhibition”",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+      }
+    },
+    {
+      "id": "edouard-manet",
+      "name": "Édouard Manet",
+      "source": {
+        "label": "Wikipedia: “Renoir was inspired by the style and subject matter of the previous modern painters Camille Pissarro and Édouard Manet”",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+      }
+    },
+    {
+      "id": "paul-cezanne",
+      "name": "Paul Cézanne",
+      "source": {
+        "label": "Renoir to Vollard: “They were Cézanne and Pissarro. I came to know them both intimately later on”",
+        "url": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt"
+      }
+    },
+    {
+      "id": "berthe-morisot",
+      "name": "Berthe Morisot",
+      "source": {
+        "label": "Wikipedia: “the Impressionist artists Berthe Morisot and Claude Monet greatly admired the painting”",
+        "url": "https://en.wikipedia.org/wiki/Les_Grandes_Baigneuses_(Renoir)"
+      }
+    },
+    {
+      "id": "eugene-delacroix",
+      "name": "Eugène Delacroix",
+      "source": {
+        "label": "Wikipedia: “His initial paintings show the influence of the colorism of Eugène Delacroix”",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+      }
+    }
+  ],
+  "wikidata": "Q39931",
+  "archive": {
+    "aic": 36351,
+    "cma": [
+      1765
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Pierre-Auguste Renoir … was a leading French Impressionist artist. In his depiction of feminine beauty, Renoir has been described as \"the final representative of a tradition which runs directly from Rubens to Watteau.\"",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Pierre-Auguste Renoir",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+        "accessed": "2026-12-27",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Fortunately there is no stupidity in the world that can make a painter stop painting.",
+      "source": {
+        "author": "Pierre-Auguste Renoir",
+        "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+        "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+        "year": "1925",
+        "page": "ch. 12",
+        "url": "https://archive.org/details/renoirintimatere00voll",
+        "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+        "tier": 1,
+        "license": "Public domain (US)",
+        "accessed": "2026-12-27"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Renoir is the most lyrical, the most musical, the most subtle of the masters of this art.",
+      "source": {
+        "author": "Camille Mauclair",
+        "title": "The French Impressionists (1860–1900), trans. P. G. Konody: “Auguste Renoir and his Work”",
+        "publisher": "Duckworth & Co., London (Project Gutenberg)",
+        "year": "1903",
+        "url": "https://www.gutenberg.org/ebooks/14056",
+        "readAt": "https://www.gutenberg.org/cache/epub/14056/pg14056.txt",
+        "tier": 3,
+        "license": "Public domain",
+        "accessed": "2026-12-27"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "costume-book",
+  "kind": "subject",
+  "name": "Costume book",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "A costume book is a collection of images or figures of dress worn by different people of different ranks and places.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Costume book",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Costume_book",
+        "accessed": "2026-12-27",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Early costume books are seen as ethnographic studies for understanding foreign cultures, especially before photography was invented.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Costume book",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Costume_book",
+        "accessed": "2026-12-27",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "costume"
+}

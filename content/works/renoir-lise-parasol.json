@@ -1,0 +1,147 @@
+{
+  "id": "renoir-lise-parasol",
+  "artist": "pierre-auguste-renoir",
+  "title": "Lise with a Parasol",
+  "date": "1867",
+  "year": 1867,
+  "medium": "oil paint on canvas",
+  "dimensions": "184 × 115.5 cm",
+  "museum": {
+    "name": "Museum Folkwang (G 144)",
+    "url": "https://sammlung-online.museum-folkwang.de:443/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=3180&viewType=detailView"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Pierre-Auguste_Renoir_-_Lise_with_a_Parasol.jpg/1280px-Pierre-Auguste_Renoir_-_Lise_with_a_Parasol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1924,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pierre-Auguste Renoir - Lise with a Parasol.jpg)"
+  },
+  "archive": {
+    "wd": "Q2783729"
+  },
+  "phase": {
+    "label": "Early Salon years, 1860s",
+    "source": {
+      "label": "Wikipedia: “created in 1867 during his early Salon period”",
+      "url": "https://en.wikipedia.org/wiki/Lise_with_a_Parasol"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “is an oil on canvas painting”",
+        "url": "https://en.wikipedia.org/wiki/Lise_with_a_Parasol"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: “In the late 1860s, Renoir's technique was still influenced by Gustave Courbet”",
+        "url": "https://en.wikipedia.org/wiki/Lise_with_a_Parasol"
+      }
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “The almost life-size portrait and unusual contrast in Lise with a Parasol”",
+        "url": "https://en.wikipedia.org/wiki/Lise_with_a_Parasol"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "After having several paintings rejected by the Salon, Renoir's Lise with a Parasol was finally accepted and exhibited in May 1868. The painting was one of Renoir's first critically successful works during his early Salon period, an accomplishment which would only be surpassed more than a decade later with Madame Georges Charpentier and Her Children (1878) at the Salon of 1879.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lise with a Parasol",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lise_with_a_Parasol",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In the late 1860s, Renoir's technique was still influenced by Gustave Courbet, but he continued to develop his unique style painting filtered light which he would return to in The Swing (1876) and Dance at Le Moulin de la Galette (1876).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lise with a Parasol",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lise_with_a_Parasol",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was the most astounding man you can possibly imagine.",
+        "lead": "Asked by Vollard whether he had known Courbet:",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1925",
+          "page": "ch. 4",
+          "url": "https://archive.org/details/renoirintimatere00voll",
+          "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+          "tier": 1,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Renoir had his first success at the Salon of 1868 with his painting Lise with a Parasol (1867), which depicted Lise Tréhot, his lover at the time.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pierre-Auguste Renoir",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "At times, during the 1860s, he did not have enough money to buy paint.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pierre-Auguste Renoir",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Théodore Duret, a passionate supporter of the nascent Impressionists, bought the painting from Renoir, who was unable to sell it.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lise with a Parasol",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lise_with_a_Parasol",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

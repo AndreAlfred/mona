@@ -1,0 +1,163 @@
+{
+  "id": "renoir-large-bathers",
+  "artist": "pierre-auguste-renoir",
+  "title": "Les Grandes Baigneuses",
+  "date": "1885",
+  "year": 1885,
+  "medium": "oil paint on canvas",
+  "dimensions": "1178.81 × 1709.42 mm",
+  "museum": {
+    "name": "Philadelphia Museum of Art (1963-116-13)",
+    "url": "https://www.wikidata.org/wiki/Q2501284"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Pierre-Auguste_Renoir%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg/1280px-Pierre-Auguste_Renoir%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Pierre-Auguste_Renoir%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg/2560px-Pierre-Auguste_Renoir%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 822,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pierre-Auguste Renoir, French - The Large Bathers - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q2501284"
+  },
+  "phase": {
+    "label": "The “Ingres period”, 1884–87",
+    "source": {
+      "label": "Wikipedia: “The Large Bathers (1884–1887; Philadelphia Museum of Art) during what is sometimes referred to as his ‘Ingres period’”",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata (museum record): “oil paint on canvas”",
+        "url": "https://www.wikidata.org/wiki/Q2501284"
+      }
+    },
+    {
+      "id": "nude",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "What Renoir sees in the nude is less the line, than the brilliancy of the epidermis, the luminous, nacreous substance of the flesh",
+          "source": {
+            "author": "Camille Mauclair",
+            "title": "The French Impressionists (1860–1900), trans. P. G. Konody: “Auguste Renoir and his Work”",
+            "publisher": "Duckworth & Co., London (Project Gutenberg)",
+            "year": "1903",
+            "url": "https://www.gutenberg.org/ebooks/14056",
+            "readAt": "https://www.gutenberg.org/cache/epub/14056/pg14056.txt",
+            "tier": 3,
+            "license": "Public domain",
+            "accessed": "2026-12-27"
+          }
+        }
+      ],
+      "source": {
+        "label": "Wikipedia: “The painting depicts a scene of nude women bathing”",
+        "url": "https://en.wikipedia.org/wiki/Les_Grandes_Baigneuses_(Renoir)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "… a sort of break that came in my work about 1883. I had wrung Impressionism dry, and I finally came to the conclusion that I knew neither how to paint nor draw. … Impressionism was a blind alley, as far as I was concerned.",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1925",
+          "page": "ch. 13, “Renoir's Dry Manner”",
+          "url": "https://archive.org/details/renoirintimatere00voll",
+          "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+          "tier": 1,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "After three years of experimentation, the Bathers, which I considered as my master work, was finished. I sent it to an exhibition at the Georges Petit Galleries (1886). I got roundly trounced for it, I can tell you.",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1925",
+          "page": "ch. 13, “Renoir's Dry Manner”",
+          "url": "https://archive.org/details/renoirintimatere00voll",
+          "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+          "tier": 1,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It also reflects the influence of the works of Ingres, and particularly the frescoes of Raphael, whose style he had absorbed during his trip to Italy in 1881-82.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Les Grandes Baigneuses (Renoir)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Les_Grandes_Baigneuses_(Renoir)",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the midst of the endless variety of masterpieces both at Florence and Rome, I must confess that my greatest joy was Raphael.",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1925",
+          "page": "ch. 11, “Early Travels”",
+          "url": "https://archive.org/details/renoirintimatere00voll",
+          "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+          "tier": 1,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The models for the three bathers included two of his favorites: Aline Charigot, the seated blonde woman, whom Renoir married in 1890, and Suzanne Valadon, herself a painter and the mother of Maurice Utrillo.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Les Grandes Baigneuses (Renoir)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Les_Grandes_Baigneuses_(Renoir)",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Monet stated, \"Renoir made a superb painting of his bathers. Not understood by all, but by many.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Les Grandes Baigneuses (Renoir)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Les_Grandes_Baigneuses_(Renoir)",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

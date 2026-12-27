@@ -1,0 +1,140 @@
+{
+  "id": "hollar-antwerp-cathedral",
+  "artist": "wenceslaus-hollar",
+  "title": "Antwerp Cathedral",
+  "date": "1649",
+  "year": 1649,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1965.67"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1965.67/1965.67_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1965.67/1965.67_print.jpg",
+    "width": 619,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Mr. and Mrs. Charles G. Prasse Collection"
+  },
+  "archive": {
+    "cma": 142186
+  },
+  "phase": {
+    "label": "Exile in Antwerp, 1644–52",
+    "source": {
+      "label": "Wikipedia: “During this period of the unrest of the Civil Wars, he worked in Antwerp … In 1652 he returned to London”",
+      "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/142186"
+      }
+    },
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Wikipedia: “He often created cityscapes and landscapes, including vedutas”",
+        "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "One of Hollar's most famous etchings is a picture of the Cathedral of Our Lady of Antwerp, dated 1649. The work's lively figural decoration, typical of Hollar's style, includes a procession towards the entrance of the cathedral, a horse-drawn coach, and passers-by and dogs in a square in front of the church.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His architectural drawings, such as those of Antwerp and Strasbourg cathedrals, and his views of towns, are to scale, but are intended as pictures as well.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The cathedral is the largest Gothic church in Belgium, with its tower rising 123 meters (404 ft) over the city.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Cathedral of Our Lady (Antwerp)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It contains a number of significant works by the Baroque painter Peter Paul Rubens, as well as paintings by artists such as Otto van Veen, Jacob de Backer and Marten de Vos.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Cathedral of Our Lady (Antwerp)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Misfortune again met him, in the death of the Earl of Arundel, who had been ordered south for his health, and died at Padua in 1646. Thrown entirely on his own resources Hollar produced an enormous amount of work during the next six years at Antwerp",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Hollar probably never really became an etcher who could command his market : he seems always to have worked as the drudge of publishers and printers.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}
