@@ -1,0 +1,143 @@
+{
+  "id": "hollar-windsor-castle",
+  "artist": "wenceslaus-hollar",
+  "title": "Windsor Castle from the Southeast",
+  "date": "1644",
+  "year": 1644,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1950.199"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1950.199/1950.199_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1950.199/1950.199_print.jpg",
+    "width": 1263,
+    "height": 777,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland in memory of Mrs. Ralph King"
+  },
+  "archive": {
+    "cma": 127519
+  },
+  "phase": {
+    "label": "First London years, 1637–44",
+    "source": {
+      "label": "A. M. Hind: “in 1637 Hollar etched his first plates in England … In 1644 plates are dated both in London, and at Antwerp”",
+      "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/127519"
+      }
+    },
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Wikipedia: “He often created cityscapes and landscapes, including vedutas”",
+        "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Finally we come to Hollar's topography; by far the most important part of his work.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He hath donne the most in that way that ever any one did",
+        "source": {
+          "author": "John Aubrey",
+          "title": "‘Brief Lives,’ chiefly of Contemporaries, vol. 1 (ed. Andrew Clark): Wenceslaus Hollar",
+          "publisher": "Clarendon Press, Oxford (Internet Archive scan)",
+          "year": "1898",
+          "page": "pp. 407–408",
+          "url": "https://archive.org/details/briefliveschiefl01aubruoft",
+          "readAt": "https://archive.org/stream/briefliveschiefl01aubruoft/briefliveschiefl01aubruoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Over the winter of 1642–1643, Windsor Castle was converted into the headquarters for the Earl of Essex, a senior Parliamentary general.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Windsor Castle",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Windsor_Castle",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Windsor Castle survived the tumultuous period of the English Civil War, when it was used as a military headquarters by Parliamentary forces and a prison for Charles I.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Windsor Castle",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Windsor_Castle",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "With other royalist artists, notably Inigo Jones and William Faithorne the engraver, he stood the long and eventful siege of Basing House, and as there were some hundred plates from his hand dated during the years 1643 and 1644 he must have turned his enforced leisure to good purpose.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Hollar was taken prisoner in 1644 before the fall of Basing House, but managed to make his escape to Antwerp, where he joined his patron.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

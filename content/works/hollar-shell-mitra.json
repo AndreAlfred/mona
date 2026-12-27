@@ -1,0 +1,140 @@
+{
+  "id": "hollar-shell-mitra",
+  "artist": "wenceslaus-hollar",
+  "title": "Shells:  Mitra papalis L",
+  "date": "c. 1640s",
+  "year": 1640,
+  "medium": "etching and engraving",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1991.219"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1991.219/1991.219_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1991.219/1991.219_print.jpg",
+    "width": 1224,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Estate of Anne Levine and Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 155929
+  },
+  "phase": {
+    "label": "Exile in Antwerp, 1644–52",
+    "source": {
+      "label": "Wikipedia: “During this period of the unrest of the Civil Wars, he worked in Antwerp … In 1652 he returned to London”",
+      "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and engraving”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/155929"
+      }
+    },
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching and engraving”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/155929"
+      }
+    },
+    {
+      "id": "still-life",
+      "source": {
+        "label": "A. M. Hind: “or in the still life, such as the shells and muffs”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The ‘Shells’ are a marvel of colour, and of handling",
+        "source": {
+          "author": "Francis Seymour Haden",
+          "title": "About Etching (quoted in A. M. Hind, Wenceslaus Hollar, 1922)",
+          "publisher": "Fine Art Society, London",
+          "year": "1879",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "None of Hollar's shells shows a background, and there is no aim at picturesqueness. In fact, they might have been intended for some conchological work, though they were never so used.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Rembrandt's Shell must, I think, have been inspired by the sight of Hollar's work. Only Rembrandt, while preserving a wonderfully faithful and detailed imitation, shows himself the painter in the background of dark shadow in which the shell is set.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Mitra papalis, common name the Papal/Pontifical Mitre, is a species of sea snail, a marine gastropod mollusk in the family Mitridae, the miters.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mitra papalis",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mitra_papalis",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was very short-sighted … [and did worke] so curiously that the curiosity of his worke is not to be judged without a magnifying-glasse.",
+        "lead": "John Aubrey:",
+        "source": {
+          "author": "John Aubrey",
+          "title": "‘Brief Lives,’ chiefly of Contemporaries, vol. 1 (ed. Andrew Clark): Wenceslaus Hollar",
+          "publisher": "Clarendon Press, Oxford (Internet Archive scan)",
+          "year": "1898",
+          "page": "pp. 407–408",
+          "url": "https://archive.org/details/briefliveschiefl01aubruoft",
+          "readAt": "https://archive.org/stream/briefliveschiefl01aubruoft/briefliveschiefl01aubruoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

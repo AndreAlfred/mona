@@ -1,0 +1,117 @@
+{
+  "id": "wenceslaus-hollar",
+  "name": "Wenceslaus Hollar",
+  "born": 1607,
+  "died": 1677,
+  "active": "1625–1677",
+  "nationality": "Bohemian",
+  "period": "baroque",
+  "movements": [
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Wikipedia: “He often created cityscapes and landscapes, including vedutas”",
+        "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "albrecht-durer",
+      "name": "Albrecht Dürer",
+      "source": {
+        "label": "Wikipedia: “a copy of a ‘Virgin and Child’ by Dürer, whose influence upon Hollar's work was always great”",
+        "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+      }
+    },
+    {
+      "id": "rembrandt-van-rijn",
+      "name": "Rembrandt van Rijn",
+      "source": {
+        "label": "A. M. Hind: “Rembrandt's Shell must, I think, have been inspired by the sight of Hollar's work”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    },
+    {
+      "id": "jacques-callot",
+      "name": "Jacques Callot",
+      "source": {
+        "label": "A. M. Hind: “without the brilliant and piquant qualities of his French contemporary Jacques Callot”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    },
+    {
+      "id": "anthony-van-dyck",
+      "name": "Anthony van Dyck",
+      "source": {
+        "label": "A. M. Hind: “The oval portrait of Charles I, after Van Dyck … is not only one of the most excellent”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    },
+    {
+      "id": "francis-seymour-haden",
+      "name": "Francis Seymour Haden",
+      "source": {
+        "label": "A. M. Hind: “These words of Sir Francis Seymour Haden carry great weight as of one who was at once a most excellent etcher”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    }
+  ],
+  "wikidata": "Q448555",
+  "archive": {
+    "cma": [
+      24509
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Wenceslaus Hollar … was a Czech engraver, etcher and painter. He spent much of his life in England. He often created cityscapes and landscapes, including vedutas.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Wenceslaus Hollar",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+        "accessed": "2026-12-27",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He told me that when he was a schoole-boy he tooke a delight in draweing of mapps ; which draughts he kept, and they were pretty.",
+      "lead": "John Aubrey, who knew him:",
+      "source": {
+        "author": "John Aubrey",
+        "title": "‘Brief Lives,’ chiefly of Contemporaries, vol. 1 (ed. Andrew Clark): Wenceslaus Hollar",
+        "publisher": "Clarendon Press, Oxford (Internet Archive scan)",
+        "year": "1898",
+        "page": "pp. 407–408",
+        "url": "https://archive.org/details/briefliveschiefl01aubruoft",
+        "readAt": "https://archive.org/stream/briefliveschiefl01aubruoft/briefliveschiefl01aubruoft_djvu.txt",
+        "tier": 2,
+        "license": "Public domain",
+        "accessed": "2026-12-27"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Hollar, with his wonderful command over his material, might very truly be called the etcher's etcher",
+      "source": {
+        "author": "Arthur M. Hind",
+        "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+        "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+        "year": "1922",
+        "url": "https://archive.org/details/cu31924032649984",
+        "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+        "tier": 2,
+        "license": "Public domain (US)",
+        "accessed": "2026-12-27"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

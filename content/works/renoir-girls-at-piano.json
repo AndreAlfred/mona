@@ -1,0 +1,139 @@
+{
+  "id": "renoir-girls-at-piano",
+  "artist": "pierre-auguste-renoir",
+  "title": "Girls at the Piano (Young Girls at the Piano)",
+  "date": "1892",
+  "year": 1892,
+  "medium": "oil paint on canvas",
+  "dimensions": "1160 × 900 mm",
+  "museum": {
+    "name": "Musée d'Orsay (RF 755)",
+    "url": "https://www.musee-orsay.fr/fr/oeuvres/1164"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg/1280px-Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg/2560px-Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1586,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Auguste Renoir - Young Girls at the Piano - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q3808227"
+  },
+  "phase": {
+    "label": "Late work, 1892–1919",
+    "source": {
+      "label": "Wikipedia: “The painting represents his late work period (1892–1919)”",
+      "url": "https://en.wikipedia.org/wiki/Girls_at_the_Piano"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “is an oil-on-canvas painting by French artist Pierre-Auguste Renoir”",
+        "url": "https://en.wikipedia.org/wiki/Girls_at_the_Piano"
+      }
+    },
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Wikipedia: “Renoir depicts two young girls at a piano in a bourgeois home”",
+        "url": "https://en.wikipedia.org/wiki/Girls_at_the_Piano"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It was completed in 1892 as an informal commission for the Musée du Luxembourg. Renoir painted three other variations of this composition in oil and two sketches, one in oil and one in pastel. Known by the artist as repetitions, they were executed to fulfill commissions from dealers and collectors.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Girls at the Piano",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Girls_at_the_Piano",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "After 1890 he changed direction again. To dissolve outlines, as in his earlier work, he returned to thinly brushed color.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pierre-Auguste Renoir",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Pissarro and Monet routinely painted series of variations on a single theme, but their works were intended to be shown together to chronicle the effects of light and atmosphere, while Renoir's repetitions were independent essays in composition.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Girls at the Piano",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Girls_at_the_Piano",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His third manner has surprised and deceived certain admirers of his. It seems to mix his two first techniques, combining the painting with the palette knife and the painting in touches of divided tones.",
+        "source": {
+          "author": "Camille Mauclair",
+          "title": "The French Impressionists (1860–1900), trans. P. G. Konody: “Auguste Renoir and his Work”",
+          "publisher": "Duckworth & Co., London (Project Gutenberg)",
+          "year": "1903",
+          "url": "https://www.gutenberg.org/ebooks/14056",
+          "readAt": "https://www.gutenberg.org/cache/epub/14056/pg14056.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "From this period onward he concentrated on monumental nudes and domestic scenes, fine examples of which are Girls at the Piano, 1892, and Grandes Baigneuses, 1887.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pierre-Auguste Renoir",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Around 1892, Renoir developed rheumatoid arthritis.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pierre-Auguste Renoir",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

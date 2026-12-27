@@ -1,0 +1,146 @@
+{
+  "id": "hollar-english-women",
+  "artist": "wenceslaus-hollar",
+  "title": "The Several Habits of English Women, from the Nobility to the Country Women as they are in these times:  The Woman with a Mannish Hat",
+  "date": "1640",
+  "year": 1640,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1939.605"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1939.605/1939.605_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1939.605/1939.605_print.jpg",
+    "width": 485,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Robert Hays Gries"
+  },
+  "archive": {
+    "cma": 118577
+  },
+  "phase": {
+    "label": "First London years, 1637–44",
+    "source": {
+      "label": "A. M. Hind: “in 1637 Hollar etched his first plates in England … In 1644 plates are dated both in London, and at Antwerp”",
+      "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/118577"
+      }
+    },
+    {
+      "id": "costume-book",
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "His etchings of costume are among the most exquisite of their kind.",
+          "source": {
+            "author": "Arthur M. Hind",
+            "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+            "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+            "year": "1922",
+            "url": "https://archive.org/details/cu31924032649984",
+            "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+            "tier": 2,
+            "license": "Public domain (US)",
+            "accessed": "2026-12-27"
+          }
+        }
+      ],
+      "source": {
+        "label": "A. M. Hind: “His etchings of costume are among the most exquisite of their kind. There is the set of twenty-seven plates … 1640”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "There is the set of twenty-seven plates including the etched title Ornatus Muliebris Anglicanus",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "A costume book is a collection of images or figures of dress worn by different people of different ranks and places.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Costume book",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Costume_book",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Early costume books are seen as ethnographic studies for understanding foreign cultures, especially before photography was invented.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Costume book",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Costume_book",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "At Arundel-house he maried with my ladie's wayting woman … Tracy, by whom he haz a daughter, that was one of the greatest beauties I have seen",
+        "lead": "John Aubrey on Hollar's household:",
+        "source": {
+          "author": "John Aubrey",
+          "title": "‘Brief Lives,’ chiefly of Contemporaries, vol. 1 (ed. Andrew Clark): Wenceslaus Hollar",
+          "publisher": "Clarendon Press, Oxford (Internet Archive scan)",
+          "year": "1898",
+          "page": "pp. 407–408",
+          "url": "https://archive.org/details/briefliveschiefl01aubruoft",
+          "readAt": "https://archive.org/stream/briefliveschiefl01aubruoft/briefliveschiefl01aubruoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1637 he went with Arundel to England, where he remained in the earl's household for many years.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

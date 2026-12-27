@@ -1,0 +1,154 @@
+{
+  "id": "renoir-la-loge",
+  "artist": "pierre-auguste-renoir",
+  "title": "La loge",
+  "date": "1874",
+  "year": 1874,
+  "medium": "oil paint on canvas",
+  "dimensions": "80 × 63.5 cm",
+  "museum": {
+    "name": "Courtauld Institute of Art (P.1948.SC.338)",
+    "url": "https://courtauld.ac.uk/highlights/la-loge-the-theatre-box/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/La_Loge_de_P.-A._Renoir_%28Fondation_Vuitton%2C_Paris%29_%2846499625955%29.jpg/1280px-La_Loge_de_P.-A._Renoir_%28Fondation_Vuitton%2C_Paris%29_%2846499625955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1520,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (La Loge de P.-A. Renoir (Fondation Vuitton, Paris) (46499625955).jpg)"
+  },
+  "archive": {
+    "wd": "Q74339"
+  },
+  "phase": {
+    "label": "Impressionist years, 1874–77",
+    "source": {
+      "label": "Wikipedia: “to mount the First Impressionist Exhibition in April 1874 … they included Dance at Le Moulin de la Galette and The Swing”",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata (museum record): “oil paint on canvas”",
+        "url": "https://www.wikidata.org/wiki/Q74339"
+      }
+    },
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Wikipedia: “making it one of the earliest Impressionist paintings to be shown in England”",
+        "url": "https://en.wikipedia.org/wiki/La_Loge"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Wikipedia: “These modern-life paintings blurred the lines between portraiture and genre painting”",
+        "url": "https://en.wikipedia.org/wiki/La_Loge"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Why, black is the queen of colours!",
+        "lead": "Renoir, when Vollard suggested Impressionism had banished black:",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1925",
+          "page": "ch. 12",
+          "url": "https://archive.org/details/renoirintimatere00voll",
+          "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+          "tier": 1,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the Box, a perfect marvel of elegance and knowledge, condenses the whole worldliness of 1875.",
+        "source": {
+          "author": "Camille Mauclair",
+          "title": "The French Impressionists (1860–1900), trans. P. G. Konody: “Auguste Renoir and his Work”",
+          "publisher": "Duckworth & Co., London (Project Gutenberg)",
+          "year": "1903",
+          "url": "https://www.gutenberg.org/ebooks/14056",
+          "readAt": "https://www.gutenberg.org/cache/epub/14056/pg14056.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Box, conceived in a low harmony, in a golden twilight, is a work worthy of Reynolds.",
+        "source": {
+          "author": "Camille Mauclair",
+          "title": "The French Impressionists (1860–1900), trans. P. G. Konody: “Auguste Renoir and his Work”",
+          "publisher": "Duckworth & Co., London (Project Gutenberg)",
+          "year": "1903",
+          "url": "https://www.gutenberg.org/ebooks/14056",
+          "readAt": "https://www.gutenberg.org/cache/epub/14056/pg14056.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Going to the theatre in nineteenth-century France was as much about being seen as watching the performance. While the woman is making her presence obvious, her companion is scanning the audience through his opera-glasses.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "La Loge",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/La_Loge",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The man in the painting was his brother Edmond, a journalist and art critic.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "La Loge",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/La_Loge",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In the case of La Loge, in fact, I had gone everywhere trying in vain to get five hundred francs for it, when I … stumbled on Pere Martin, an old dealer who had at last been won over to Impressionism. I could only squeeze four hundred and twenty-five francs out of him, but I was only too glad to get that!",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1925",
+          "page": "ch. 7",
+          "url": "https://archive.org/details/renoirintimatere00voll",
+          "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+          "tier": 1,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

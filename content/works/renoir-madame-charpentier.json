@@ -1,0 +1,154 @@
+{
+  "id": "renoir-madame-charpentier",
+  "artist": "pierre-auguste-renoir",
+  "title": "Madame Georges Charpentier and her Children (Mme Charpentier and her Children, Georgette-Berthe and Paul-Émile-Charles)",
+  "date": "1878",
+  "year": 1878,
+  "medium": "oil paint on canvas",
+  "dimensions": "153.7 × 190.2 cm",
+  "museum": {
+    "name": "Metropolitan Museum of Art (07.122)",
+    "url": "https://www.metmuseum.org/art/collection/search/438815"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pierre-Auguste_Renoir_094.jpg/1280px-Pierre-Auguste_Renoir_094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 968,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pierre-Auguste Renoir 094.jpg)"
+  },
+  "archive": {
+    "wd": "Q686105"
+  },
+  "phase": {
+    "label": "Fashionable success, 1878–81",
+    "source": {
+      "label": "Wikipedia: “By the end of the 1870s, particularly after the success of his painting Mme Charpentier and her Children (1878) at the Salon of 1879, Renoir was a successful and fashionable painter”",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikidata (museum record): “oil paint on canvas”",
+        "url": "https://www.wikidata.org/wiki/Q686105"
+      }
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “Madame Charpentier commissioned a portrait of her daughter … from Renoir in 1876”",
+        "url": "https://en.wikipedia.org/wiki/Madame_Georges_Charpentier_and_Her_Children"
+      }
+    },
+    {
+      "id": "japonisme",
+      "source": {
+        "label": "Wikipedia: “the background decorated in multicolored Japanese art and bamboo”",
+        "url": "https://en.wikipedia.org/wiki/Madame_Georges_Charpentier_and_Her_Children"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It was because of the personality of the sitter that they decided to admit this “revolutionary” work to the Salon of 1879.",
+        "lead": "Renoir to Vollard:",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1925",
+          "page": "ch. 10",
+          "url": "https://archive.org/details/renoirintimatere00voll",
+          "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+          "tier": 1,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By the end of the 1870s, particularly after the success of his painting Mme Charpentier and her Children (1878) at the Salon of 1879, Renoir was a successful and fashionable painter.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pierre-Auguste Renoir",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The salon of Madame Charpentier … was the rendezvous of all the celebrities that Paris had in the world of politics, letters, and art.",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1925",
+          "page": "ch. 10",
+          "url": "https://archive.org/details/renoirintimatere00voll",
+          "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+          "tier": 1,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "French publisher Georges Charpentier (1846-1905), a wealthy patron of the naturalist genre of writers, particularly French author Émile Zola, was an early advocate and collector of Impressionist works.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Madame Georges Charpentier and Her Children",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Madame_Georges_Charpentier_and_Her_Children",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "At this time, Renoir, Claude Monet (1840–1926), and Alfred Sisley (1839–1899) were sending letters of correspondence to the Charpentier family appealing for financial help. From 1876 to 1879, the Charpentiers became Renoir's primary patrons.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Madame Georges Charpentier and Her Children",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Madame_Georges_Charpentier_and_Her_Children",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I believe it was about a thousand francs. … That was an exceptional price at the time.",
+        "lead": "Asked what he was paid for the portrait:",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Remarks to Ambroise Vollard, in Renoir: An Intimate Record (trans. Harold L. Van Doren and Randolph T. Weaver)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1925",
+          "page": "ch. 10",
+          "url": "https://archive.org/details/renoirintimatere00voll",
+          "readAt": "https://archive.org/stream/renoirintimatere00voll/renoirintimatere00voll_djvu.txt",
+          "tier": 1,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "hollar-winter",
+  "artist": "wenceslaus-hollar",
+  "title": "Winter",
+  "date": "1643–44",
+  "year": 1643,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1959.317.4"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1959.317.4/1959.317.4_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1959.317.4/1959.317.4_print.jpg",
+    "width": 625,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Mr. and Mrs. Lewis B. Williams Collection"
+  },
+  "archive": {
+    "cma": 135794
+  },
+  "phase": {
+    "label": "First London years, 1637–44",
+    "source": {
+      "label": "A. M. Hind: “in 1637 Hollar etched his first plates in England … In 1644 plates are dated both in London, and at Antwerp”",
+      "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135794"
+      }
+    },
+    {
+      "id": "costume-book",
+      "source": {
+        "label": "A. M. Hind: “As costume again one must regard the two sets of the Seasons, illustrated in female figures”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    },
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Cleveland Museum of Art: “with recognizable landmarks in and around London in the backgrounds”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135794"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Increments of time, such as the seasons, were one of the most popular subjects for printed sets. Wenceslaus Hollar alone made six different versions.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Winter (1959.317.4), collection description",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1959.317.4",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135794",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Seasons in full-length figures are extremely rare in fine impressions, and one of them, the Winter … is of particular interest to my subject in giving a view of Cornhill and the old Exchange in the background",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Here, each season is personified by elegantly clad ladies, appropriately dressed for their particular climate, with recognizable landmarks in and around London in the backgrounds. The inscriptions, in an older version of English, are slightly suggestive, in keeping with the lighthearted character of the imagery.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Winter (1959.317.4), collection description",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1959.317.4",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135794",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The small building in Cornhill in front of the Exchange is the famous “Tun” (so-called from its shape), built in 1283 and used as a prison for night-walkers and other suspicious persons.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The cold, not cruelty makes her wear / In Winter, furs and Wild beasts hair / For a smoother skin at night, / Embrace her with more delight.",
+        "lead": "The verse etched beneath her:",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Winter (1959.317.4), collection description",
+          "publisher": "Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1959.317.4",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/135794",
+          "tier": 4,
+          "license": "CC0",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Hollar continued to produce works prolifically throughout the English Civil War, but it adversely affected his income.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

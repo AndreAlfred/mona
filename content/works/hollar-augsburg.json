@@ -1,0 +1,128 @@
+{
+  "id": "hollar-augsburg",
+  "artist": "wenceslaus-hollar",
+  "title": "Amoenissimae aliquot locorvm . . . : Plate 5, Augsburg",
+  "date": "1635",
+  "year": 1635,
+  "medium": "etching",
+  "dimensions": "Sheet: 5.8 x 9.3 cm (2 5/16 x 3 11/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2003.280"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2003.280/2003.280_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2003.280/2003.280_print.jpg",
+    "width": 1263,
+    "height": 796,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Nicholas J. Velloney"
+  },
+  "archive": {
+    "cma": 162740
+  },
+  "phase": {
+    "label": "Rhineland and Cologne, 1627–36",
+    "source": {
+      "label": "Wikipedia: “In 1627 he was in Frankfurt … In 1633 he moved to Cologne”",
+      "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/162740"
+      }
+    },
+    {
+      "id": "veduta",
+      "source": {
+        "label": "A. M. Hind: “the series of twenty-four small views published by Hollar in 1635, with the title Amoenissimae aliquot Locorum Effigies”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Some of the most exquisite of these small plates are in the series published at Cologne in 1635, with the title Amoenissimae aliquot Locorum Effigies",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "But Hollar developed to a much more remarkable extent the most delicate gradations in the strength of line to express wonderful effects of distance in plates of the smallest compass.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In 1627 he was in Frankfurt where he was apprenticed to the renowned engraver Matthäus Merian. In 1630 he lived in Strasbourg, Mainz and Koblenz, where he portrayed the towns, castles, and landscapes of the Middle Rhine Valley.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "After his family was financially ruined by the Sack of Prague in the Thirty Years' War, the young Hollar, who had been destined for the legal profession, decided to become an artist.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It was in 1636 that he attracted the notice of the famous nobleman and art collector Thomas Howard, 21st Earl of Arundel, then on a diplomatic mission to the imperial court of Emperor Ferdinand II.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "renoir-acrobats-cirque-fernando",
+  "artist": "pierre-auguste-renoir",
+  "title": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg)",
+  "date": "1879",
+  "year": 1879,
+  "medium": "Oil on canvas",
+  "dimensions": "131.2 × 99.2 cm (51 1/2 × 39 1/16 in.); Framed: 160.1 × 129 × 10.2 cm (63 × 50 3/4 × 4 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/81558"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pierre-Auguste_Renoir_-_Acrobats_at_the_Cirque_Fernando_%28Francisca_and_Angelina_Wartenberg%29_-_Google_Art_Project.jpg/1280px-Pierre-Auguste_Renoir_-_Acrobats_at_the_Cirque_Fernando_%28Francisca_and_Angelina_Wartenberg%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pierre-Auguste_Renoir_-_Acrobats_at_the_Cirque_Fernando_%28Francisca_and_Angelina_Wartenberg%29_-_Google_Art_Project.jpg/2560px-Pierre-Auguste_Renoir_-_Acrobats_at_the_Cirque_Fernando_%28Francisca_and_Angelina_Wartenberg%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1589,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pierre-Auguste Renoir - Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg) - Google Art Project.jpg)"
+  },
+  "archive": {
+    "aic": 81558
+  },
+  "phase": {
+    "label": "Fashionable success, 1878–81",
+    "source": {
+      "label": "Wikipedia: “By the end of the 1870s, particularly after the success of his painting Mme Charpentier and her Children (1878) at the Salon of 1879, Renoir was a successful and fashionable painter”",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “Oil on canvas”",
+        "url": "https://api.artic.edu/api/v1/artworks/81558"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “This painting depicts a favorite Parisian pastime in the late nineteenth century: attending the circus”",
+        "url": "https://api.artic.edu/api/v1/artworks/81558?fields=id,title,description"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "For me a picture … should be something likeable, joyous, and pretty … There are enough ugly things in life for us not to add to them.",
+        "source": {
+          "author": "Pierre-Auguste Renoir",
+          "title": "Quoted in the Art Institute of Chicago's description of Acrobats at the Cirque Fernando",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/81558",
+          "readAt": "https://api.artic.edu/api/v1/artworks/81558?fields=id,title,description",
+          "tier": 1,
+          "license": "CC BY 4.0",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Acrobats at the Cirque Fernando reflects this worldview as well as the artist’s enchantment with the innocence of childhood.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg), collection description",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/81558",
+          "readAt": "https://api.artic.edu/api/v1/artworks/81558?fields=id,title,description",
+          "tier": 4,
+          "license": "CC BY 4.0",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "This painting depicts a favorite Parisian pastime in the late nineteenth century: attending the circus. Among the enthusiastic crowds at these events were men on the prowl in a world of young female entertainers. But Pierre-Auguste Renoir barely alluded to the unwholesome aspects of this environment, relegating a group of dark-suited men, seated in the front row, to the very top of the composition.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg), collection description",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/81558",
+          "readAt": "https://api.artic.edu/api/v1/artworks/81558?fields=id,title,description",
+          "tier": 4,
+          "license": "CC BY 4.0",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The two circus girls in this painting, Francisca and Angelina Wartenberg, were actually seventeen and fourteen years old, respectively, when Renoir made this painting, although they appear much younger here.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg), collection description",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/81558",
+          "readAt": "https://api.artic.edu/api/v1/artworks/81558?fields=id,title,description",
+          "tier": 4,
+          "license": "CC BY 4.0",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "One sister turns to the crowd, acknowledging its approval, while the other faces the viewer with an armful of oranges, a rare treat that audiences tossed in tribute.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg), collection description",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/81558",
+          "readAt": "https://api.artic.edu/api/v1/artworks/81558?fields=id,title,description",
+          "tier": 4,
+          "license": "CC BY 4.0",
+          "accessed": "2026-12-27"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "renoir-two-sisters",
+  "artist": "pierre-auguste-renoir",
+  "title": "Two Sisters (On the Terrace)",
+  "date": "1881",
+  "year": 1881,
+  "medium": "Oil on canvas",
+  "dimensions": "100.4 × 80.9 cm (39 1/2 × 31 7/8 in.); Framed: 119.1 × 100.1 × 9.6 cm (46 7/8 × 39 3/8 × 3 3/4 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/14655"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Pierre-Auguste_Renoir_-_Two_Sisters_%28On_the_Terrace%29_-_1933.455_-_Art_Institute_of_Chicago.jpg/1280px-Pierre-Auguste_Renoir_-_Two_Sisters_%28On_the_Terrace%29_-_1933.455_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1489,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Pierre-Auguste Renoir - Two Sisters (On the Terrace) - 1933.455 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 14655
+  },
+  "phase": {
+    "label": "Fashionable success, 1878–81",
+    "source": {
+      "label": "Wikipedia: “By the end of the 1870s, particularly after the success of his painting Mme Charpentier and her Children (1878) at the Salon of 1879, Renoir was a successful and fashionable painter”",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Art Institute of Chicago: “Oil on canvas”",
+        "url": "https://api.artic.edu/api/v1/artworks/14655"
+      }
+    },
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Art Institute of Chicago: “which he exhibited at the Impressionist exhibition of 1882”",
+        "url": "https://api.artic.edu/api/v1/artworks/14655?fields=id,title,description"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Pierre-Auguste Renoir considered the Restaurant Fournaise in Chatou (a village along the Seine River) the perfect spot to enjoy nature and good company away from the urban distractions of Paris. His painting Two Sisters (On the Terrace), which he exhibited at the Impressionist exhibition of 1882, is among the last of his paintings set there.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Two Sisters (On the Terrace), collection description",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/14655",
+          "readAt": "https://api.artic.edu/api/v1/artworks/14655?fields=id,title,description",
+          "tier": 4,
+          "license": "CC BY 4.0",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Sleeping Woman, the First Step, the Terrace, and the decorative Dance panels reveal Renoir as an intimiste and as an admirable painter of children.",
+        "source": {
+          "author": "Camille Mauclair",
+          "title": "The French Impressionists (1860–1900), trans. P. G. Konody: “Auguste Renoir and his Work”",
+          "publisher": "Duckworth & Co., London (Project Gutenberg)",
+          "year": "1903",
+          "url": "https://www.gutenberg.org/ebooks/14056",
+          "readAt": "https://www.gutenberg.org/cache/epub/14056/pg14056.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "As was typical for the artist, Renoir painted the faces of his models with controlled and precise brushwork creating a porcelain-like surface that contrasts brilliantly with the diaphanous, impressionist backdrop of river, boats, and blossoming trees just beyond the railing of the terrace.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Two Sisters (On the Terrace), collection description",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/14655",
+          "readAt": "https://api.artic.edu/api/v1/artworks/14655?fields=id,title,description",
+          "tier": 4,
+          "license": "CC BY 4.0",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Renoir began work on the painting in April 1881 and on July 7, 1881, it was bought by the art dealer, Paul Durand-Ruel, for 1,500 francs.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Two Sisters (On the Terrace)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Two_Sisters_(On_the_Terrace)",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "For Two Sisters, however, despite the title of the painting, he paid unrelated models to create this intimate and perfectly balanced pairing of youth and nature.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Two Sisters (On the Terrace), collection description",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/14655",
+          "readAt": "https://api.artic.edu/api/v1/artworks/14655?fields=id,title,description",
+          "tier": 4,
+          "license": "CC BY 4.0",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Jeanne Darlot (1863—1914), a future actress who was 18 years old at the time, was posing as \"the elder sister.\"",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Two Sisters (On the Terrace)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Two_Sisters_(On_the_Terrace)",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

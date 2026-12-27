@@ -1,0 +1,132 @@
+{
+  "id": "hollar-waterhouse",
+  "artist": "wenceslaus-hollar",
+  "title": "The Waterhouse",
+  "date": "1665",
+  "year": 1665,
+  "medium": "etching",
+  "dimensions": "Sheet: 10.1 x 14.1 cm (4 x 5 9/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2003.279"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2003.279/2003.279_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2003.279/2003.279_print.jpg",
+    "width": 1229,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Nicholas J. Velloney"
+  },
+  "archive": {
+    "cma": 162738
+  },
+  "phase": {
+    "label": "Restoration London, 1652–77",
+    "source": {
+      "label": "Wikipedia: “In 1652 he returned to London … After the Great Fire of London he produced some of his famous ‘Views of London’”",
+      "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/162738"
+      }
+    },
+    {
+      "id": "veduta",
+      "source": {
+        "label": "Wikipedia: “He often created cityscapes and landscapes, including vedutas”",
+        "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Several of the smaller London views show an equal quality in the [wonderfully] delicate line, notably three of the six Islington views with the city in the distance",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Waterhouse is the New River Head. The New River, constructed with the object of bringing a supply of water to London from springs near Ware (Herts.), was completed and the Waterhouse built in 1613.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "However, his work for the booksellers was poorly paid, and Hollar's commissions declined as the Court no longer purchased his works after the Restoration.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "his son by her dyed in the plague, an ingeniose youth, drew delicately.",
+        "lead": "John Aubrey:",
+        "source": {
+          "author": "John Aubrey",
+          "title": "‘Brief Lives,’ chiefly of Contemporaries, vol. 1 (ed. Andrew Clark): Wenceslaus Hollar",
+          "publisher": "Clarendon Press, Oxford (Internet Archive scan)",
+          "year": "1898",
+          "page": "pp. 407–408",
+          "url": "https://archive.org/details/briefliveschiefl01aubruoft",
+          "readAt": "https://archive.org/stream/briefliveschiefl01aubruoft/briefliveschiefl01aubruoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "During this time he also lost his young son, who was reputed to have artistic ability, to the plague.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Wenceslaus Hollar",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}

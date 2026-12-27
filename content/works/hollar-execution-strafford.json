@@ -1,0 +1,131 @@
+{
+  "id": "hollar-execution-strafford",
+  "artist": "wenceslaus-hollar",
+  "title": "Execution of the Earl of Strafford",
+  "date": "1641",
+  "year": 1641,
+  "medium": "etching",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1924.871"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1924.871/1924.871_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1924.871/1924.871_print.jpg",
+    "width": 1263,
+    "height": 877,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Dudley P. Allen Fund"
+  },
+  "archive": {
+    "cma": 106854
+  },
+  "phase": {
+    "label": "First London years, 1637–44",
+    "source": {
+      "label": "A. M. Hind: “in 1637 Hollar etched his first plates in England … In 1644 plates are dated both in London, and at Antwerp”",
+      "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "etching",
+      "source": {
+        "label": "Cleveland Museum of Art: “etching”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/106854"
+      }
+    },
+    {
+      "id": "printmaking",
+      "source": {
+        "label": "A. M. Hind: “little illustrations of the exciting events of the Civil Wars were in great demand. Among the best are the Trial and Execution of Strafford”",
+        "url": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "A considerable number of Hollar's historical prints were done early in his life, when little illustrations of the exciting events of the Civil Wars were in great demand. Among the best are the Trial and Execution of Strafford",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "These early historical prints are etched for the most part in a lighter and more open manner than his topographical prints or figure subjects.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "Wenceslaus Hollar and his Views of London and Windsor in the Seventeenth Century",
+          "publisher": "John Lane, The Bodley Head, London (Internet Archive scan)",
+          "year": "1922",
+          "url": "https://archive.org/details/cu31924032649984",
+          "readAt": "https://archive.org/stream/cu31924032649984/cu31924032649984_djvu.txt",
+          "tier": 2,
+          "license": "Public domain (US)",
+          "accessed": "2026-12-27"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He was executed before a crowd estimated, probably with some exaggeration, at 300,000 on 12 May 1641 (as this number was roughly the population of London at the time, the crowd is likely to have been a good deal smaller).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Thomas Wentworth, 1st Earl of Strafford",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Thomas_Wentworth,_1st_Earl_of_Strafford",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I remember he told me that when he first came into England, (which was a serene time of peace) that the people, both poore and rich, did looke cheerfully, but at his returne, … the Countenances of the people all changed, melancholy, spightfull, as if bewitched",
+        "lead": "John Aubrey, recalling Hollar's own words:",
+        "source": {
+          "author": "John Aubrey",
+          "title": "‘Brief Lives,’ chiefly of Contemporaries, vol. 1 (ed. Andrew Clark): Wenceslaus Hollar",
+          "publisher": "Clarendon Press, Oxford (Internet Archive scan)",
+          "year": "1898",
+          "page": "pp. 407–408",
+          "url": "https://archive.org/details/briefliveschiefl01aubruoft",
+          "readAt": "https://archive.org/stream/briefliveschiefl01aubruoft/briefliveschiefl01aubruoft_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-27"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "When Charles I himself was executed eight years later, among his last words were that God had permitted his execution as punishment for his consenting to Strafford's death",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Thomas Wentworth, 1st Earl of Strafford",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Thomas_Wentworth,_1st_Earl_of_Strafford",
+          "accessed": "2026-12-27",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-27",
+    "by": "claude-routine"
+  }
+}
