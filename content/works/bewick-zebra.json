@@ -1,0 +1,146 @@
+{
+  "id": "bewick-zebra",
+  "artist": "thomas-bewick",
+  "title": "Zebra",
+  "date": "1799",
+  "year": 1799,
+  "medium": "engraving, wove paper on wood",
+  "dimensions": "24.6 × 37.2 cm",
+  "museum": {
+    "name": "Yale Center for British Art (B1977.16)",
+    "url": "https://www.wikidata.org/wiki/Q110242320"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Thomas_Bewick_-_Zebra_-_B1977.16_-_Yale_Center_for_British_Art.jpg/1280px-Thomas_Bewick_-_Zebra_-_B1977.16_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 862,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Bewick - Zebra - B1977.16 - Yale Center for British Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q110242320"
+  },
+  "phase": {
+    "label": "Between Land Birds and Water Birds, 1797–1804",
+    "source": {
+      "label": "Austin Dobson: “In 1799 Bewick executed four large coarse cuts for Pidcock, a lion, an elephant, a tiger, and a zebra”",
+      "url": "https://archive.org/details/thomasbewickhisp00dobs"
+    }
+  },
+  "tags": [
+    {
+      "id": "wood-engraving",
+      "source": {
+        "label": "Wikidata/YCBA record: wood engraving print",
+        "url": "https://www.wikidata.org/wiki/Q110242320"
+      }
+    },
+    {
+      "id": "natural-history-illustration",
+      "source": {
+        "label": "Bewick’s Memoir: animals drawn from those “exhibited in itinerant collections”",
+        "url": "https://www.gutenberg.org/ebooks/60075"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In 1799 Bewick executed four large coarse cuts for Pidcock, a lion, an elephant, a tiger, and a zebra.",
+        "lead": "Austin Dobson, on a commission of that year:",
+        "source": {
+          "author": "Austin Dobson",
+          "title": "Thomas Bewick and his Pupils",
+          "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+          "year": "1884",
+          "url": "https://archive.org/details/thomasbewickhisp00dobs",
+          "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "others which I did not know were copied from “Dr. Smellie’s Abridgement of Buffon,” and other naturalists, and also from the animals which were from time to time exhibited in itinerant collections. Of these last, I made sketches first from memory, and then corrected and finished the drawings upon the wood from a second examination of the different animals.",
+        "lead": "Bewick on drawing animals he could not see at home:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The menagerie was established by Thomas Clark and was purchased in 1793 by Gilbert Pidcock. It subsequently passed into the ownership of Stephani Polito. Both Pidcock and Polito were operators of travelling circuses, who used the Exeter Exchange as winter quarters for their animals.",
+        "lead": "London’s Exeter ’Change menagerie:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Exeter Exchange",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Exeter_Exchange",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The menagerie at the Exeter Exchange at various times included lions, tigers, monkeys, and other exotic species, all confined in iron cages in small rooms.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Exeter Exchange",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Exeter_Exchange",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "[Bewick] is rejoicing in the advent of “a large collection of animals … now on its way to the Town.”",
+        "lead": "Dobson, on a letter Bewick wrote while working on the Quadrupeds:",
+        "source": {
+          "author": "Austin Dobson",
+          "title": "Thomas Bewick and his Pupils",
+          "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+          "year": "1884",
+          "url": "https://archive.org/details/thomasbewickhisp00dobs",
+          "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Bewick was also noted as having a strong moral sense and was an early campaigner for fair treatment of animals. He objected to the docking of horses' tails, the mistreatment of performing animals such as bears, and cruelty to dogs.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Thomas Bewick",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Thomas_Bewick",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "ma-lin",
+  "name": "Ma Lin",
+  "born": 1180,
+  "active": "c. 1210s–after 1256",
+  "nationality": "Chinese",
+  "period": "medieval",
+  "movements": [
+    {
+      "id": "southern-song-academy",
+      "source": {
+        "label": "Wen Fong: Ma Lin “led the Academy under Emperor Li-tsung through the middle of the thirteenth century”",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    },
+    {
+      "id": "ma-xia-school",
+      "source": {
+        "label": "James Cahill, on the Ma-Xia school: “The master of the school who has been most unjustly treated is Ma Lin”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "ma-yuan",
+      "name": "Ma Yuan",
+      "source": {
+        "label": "Wikipedia: Ma Yuan’s “son, Ma Lin, who rose to the rank of painter-in-waiting, was the last painter in the family”",
+        "url": "https://en.wikipedia.org/wiki/Ma_Yuan_(painter)"
+      }
+    },
+    {
+      "id": "emperor-huizong",
+      "name": "Emperor Huizong",
+      "source": {
+        "label": "Wen Fong: the outline technique of Ma Lin’s Orchids “derives from Hui-tsung’s academic style”",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    },
+    {
+      "id": "qian-xuan",
+      "name": "Qian Xuan",
+      "source": {
+        "label": "Wen Fong compares Ma Lin’s plum blossom and orchids with Qian Xuan’s Pear Blossoms",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    }
+  ],
+  "wikidata": "Q637407",
+  "archive": {
+    "cma": [
+      6218
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Southern Sung Academy realism reached its zenith with [Ma Yüan’s] son Ma Lin (ca. 1180-after 1256). … Ma Lin, like his father, was a favorite with imperial patrons, first Emperor Ning-tsung and Empress Yang Mei-tzu, then Emperor Li-tsung.",
+      "source": {
+        "author": "Wen C. Fong",
+        "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+        "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "1992",
+        "page": "296–97",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+        "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+        "accessed": "2026-12-28",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The master of the school who has been most unjustly treated is Ma Lin, son of [Ma Yüan]. He began his career overshadowed by four generations of famous ancestors; his father, the story goes, was so anxious for Ma Lin to attain an eminent position in the Academy that he sometimes signed “Ma Lin” to his own works, hoping to enhance the son’s reputation.",
+      "lead": "James Cahill:",
+      "source": {
+        "author": "James Cahill",
+        "title": "Chinese Painting (Treasures of Asia)",
+        "publisher": "Skira (Internet Archive scan)",
+        "year": "1960",
+        "page": "85",
+        "url": "https://archive.org/details/dli.ministry.27328",
+        "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+        "accessed": "2026-12-28",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Ma Lin's art brings to an end the realistic representation of the Sung Painting Academy … Though he served the imperial taste and worked within the tradition of the Ma family, Ma Lin also developed his own idiom.",
+      "source": {
+        "author": "Wen C. Fong",
+        "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+        "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "1992",
+        "page": "298",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+        "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+        "accessed": "2026-12-28",
+        "tier": 2
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

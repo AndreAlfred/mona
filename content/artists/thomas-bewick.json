@@ -1,0 +1,114 @@
+{
+  "id": "thomas-bewick",
+  "name": "Thomas Bewick",
+  "born": 1753,
+  "died": 1828,
+  "active": "1767–1828",
+  "nationality": "English",
+  "period": "romantic",
+  "movements": [
+    {
+      "id": "wood-engraving",
+      "source": {
+        "label": "Wikipedia: Bewick is “usually considered the founder of wood-engraving”",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Bewick"
+      }
+    },
+    {
+      "id": "natural-history-illustration",
+      "source": {
+        "label": "Wikipedia: British Birds “is the forerunner of all modern field guides”",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Bewick"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "william-hogarth",
+      "name": "William Hogarth",
+      "source": {
+        "label": "Wikipedia: themes in Bewick’s engravings “echo Hogarth's attention to moral themes”",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Bewick"
+      }
+    },
+    {
+      "id": "hans-holbein-the-younger",
+      "name": "Hans Holbein the Younger",
+      "source": {
+        "label": "John Ruskin, Ariadne Florentina: “in this frame are set together a drawing by Hans Holbein, and one by Thomas Bewick”",
+        "url": "https://www.gutenberg.org/ebooks/27268"
+      }
+    },
+    {
+      "id": "albrecht-durer",
+      "name": "Albrecht Dürer",
+      "source": {
+        "label": "Bewick’s Memoir: studying “wood cuts by Albert Durer” and their cross-hatching",
+        "url": "https://www.gutenberg.org/ebooks/60075"
+      }
+    },
+    {
+      "id": "joseph-mallord-william-turner",
+      "name": "J. M. W. Turner",
+      "source": {
+        "label": "John Ruskin: “I know no drawing so subtle as Bewick's, since the fifteenth century, except Holbein's and Turner's”",
+        "url": "https://www.gutenberg.org/ebooks/27268"
+      }
+    }
+  ],
+  "wikidata": "Q437594",
+  "archive": {
+    "aic": 33631
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "As soon as I filled all the blank spaces in my books, I had recourse, at all spare times, to the gravestones and the floor of the church porch, with a bit of chalk, to give vent to this propensity of mind of figuring whatever I had seen.",
+      "lead": "Bewick on his boyhood near Ovingham, on the Tyne:",
+      "source": {
+        "author": "Thomas Bewick",
+        "title": "A Memoir of Thomas Bewick, written by himself",
+        "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+        "year": "1862",
+        "url": "https://www.gutenberg.org/ebooks/60075",
+        "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+        "tier": 1,
+        "license": "Public domain",
+        "accessed": "2026-12-28"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Thomas Bewick (c. 11 August 1753 – 8 November 1828) was an English wood-engraver and natural history author. … He is \"usually considered the founder of wood-engraving\" as \"the first to realize its full potentialities\", using metal-engraving tools to cut hard boxwood across the grain",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Thomas Bewick",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Thomas_Bewick",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-28"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "I know no drawing so subtle as Bewick's, since the fifteenth century, except Holbein's and Turner's.",
+      "lead": "John Ruskin:",
+      "source": {
+        "author": "John Ruskin",
+        "title": "Ariadne Florentina: Six Lectures on Wood and Metal Engraving",
+        "publisher": "Project Gutenberg",
+        "year": "1873–76",
+        "url": "https://www.gutenberg.org/ebooks/27268",
+        "readAt": "https://www.gutenberg.org/cache/epub/27268/pg27268.txt",
+        "tier": 3,
+        "license": "Public domain",
+        "accessed": "2026-12-28"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

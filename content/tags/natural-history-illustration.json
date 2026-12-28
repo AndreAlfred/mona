@@ -1,0 +1,34 @@
+{
+  "id": "natural-history-illustration",
+  "kind": "subject",
+  "name": "Natural history illustration",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Biological illustration is the use of technical illustration to visually communicate the structure and specific details of biological subjects of study. This can be used to demonstrate anatomy, explain biological functions or interactions, direct surgical procedures, distinguish species, and other applications.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Biological illustration",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Biological_illustration",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-28"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The book was effectively the first \"field guide\" for non-specialists. Bewick provides an accurate illustration of each species, from life if possible, or from skins.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "A History of British Birds",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/A_History_of_British_Birds",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-28"
+      }
+    }
+  ],
+  "archiveTerm": "natural history"
+}

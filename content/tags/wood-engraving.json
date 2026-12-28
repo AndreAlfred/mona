@@ -1,0 +1,36 @@
+{
+  "id": "wood-engraving",
+  "kind": "technique",
+  "name": "Wood engraving",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "The wood engraving, on the other hand, started with a section of dense wood of a uniform texture, usually box or maple, and with the end-grain rather than the plank as surface. … In the finished print the unworked surface printed black while each of the engraved lines showed as white. It was the \"white line\" that gave wood engraving its special quality.",
+      "source": {
+        "author": "Jacob Kainen",
+        "title": "Why Bewick Succeeded: A Note in the History of Wood Engraving",
+        "publisher": "Smithsonian Institution, Contributions from the Museum of History and Technology, Paper 11 (Project Gutenberg)",
+        "year": "1959",
+        "url": "https://www.gutenberg.org/ebooks/29928",
+        "readAt": "https://www.gutenberg.org/cache/epub/29928/pg29928.txt",
+        "tier": 2,
+        "license": "Public domain (US government work)",
+        "accessed": "2026-12-28"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Thomas Bewick developed the wood engraving technique in Great Britain at the end of the 18th century. His work differed from earlier woodcuts in two key ways. First, rather than using woodcarving tools such as knives, Bewick used an engraver's burin (graver).",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Wood engraving",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Wood_engraving",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-28"
+      }
+    }
+  ],
+  "archiveTerm": "wood engraving"
+}

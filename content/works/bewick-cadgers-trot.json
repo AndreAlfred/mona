@@ -1,0 +1,148 @@
+{
+  "id": "bewick-cadgers-trot",
+  "artist": "thomas-bewick",
+  "title": "The Cadger's Trot",
+  "date": "1823",
+  "year": 1823,
+  "medium": "lithograph print, laid paper",
+  "dimensions": "20.7 × 26 cm",
+  "museum": {
+    "name": "Yale Center for British Art (B1977.14.10768)",
+    "url": "https://www.wikidata.org/wiki/Q110165870"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Thomas_Bewick_-_The_Cadger%5Es_Trot_-_B1977.14.10768_-_Yale_Center_for_British_Art.jpg/1280px-Thomas_Bewick_-_The_Cadger%5Es_Trot_-_B1977.14.10768_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 919,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Bewick - The Cadger^s Trot - B1977.14.10768 - Yale Center for British Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q110165870"
+  },
+  "phase": {
+    "label": "Late years: a visit to Edinburgh, August 1823",
+    "source": {
+      "label": "Bewick’s Memoir: the sketch on stone made for Ballantyne and Robertson; “I left Edinburgh on the 23rd August, 1823”",
+      "url": "https://www.gutenberg.org/ebooks/60075"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Wikidata/YCBA record: lithograph print on laid paper",
+        "url": "https://www.wikidata.org/wiki/Q110165870"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "It was invented in 1796 by the German author and actor Alois Senefelder and was initially used mostly for musical scores and maps.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Lithography",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Lithography",
+            "tier": 5,
+            "license": "CC BY-SA 4.0",
+            "accessed": "2026-12-28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "drawing",
+      "source": {
+        "label": "Bewick’s Memoir: he was pressed “to make a sketch on the stone”",
+        "url": "https://www.gutenberg.org/ebooks/60075"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Whilst I was in their office, the latter pressed me to make a sketch on the stone for him. I was then preparing to leave Edinburgh, and the only time left me was so short that I was obliged to draw this sketch before breakfast the next morning, and the proofs were taken from it on the same day.",
+        "lead": "Bewick at the Edinburgh lithographic printers Ballantyne and Robertson:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "If we except the account of a brief visit paid to Edinburgh in 1823, when he made for Messrs. Ballantyne and Robertson the only sketch upon the stone (the “Cadger's Trot”) which is known to have come from his hand",
+        "source": {
+          "author": "Austin Dobson",
+          "title": "Thomas Bewick and his Pupils",
+          "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+          "year": "1884",
+          "url": "https://archive.org/details/thomasbewickhisp00dobs",
+          "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In doing this, though very slight, I could see what that manner of making prints was capable of.",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Godefroy Engelmann, who moved his press from Mulhouse to Paris in 1816, largely succeeded in resolving the technical problems, and during the 1820s lithography was adopted by artists such as Delacroix and Géricault.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Lithography",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Lithography",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I left Edinburgh on the 23rd August, 1823, and I think I shall see Scotland no more.",
+        "lead": "Closing his account of the visit:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

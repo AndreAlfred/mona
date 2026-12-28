@@ -1,0 +1,117 @@
+{
+  "id": "ma-lin-fu-xi",
+  "artist": "ma-lin",
+  "title": "Seated Portrait of Fu Xi",
+  "date": "1230",
+  "year": 1230,
+  "medium": "Hanging scroll; ink and color on silk",
+  "dimensions": "249.8 × 112 cm",
+  "museum": {
+    "name": "National Palace Museum (中畫000255)",
+    "url": "https://nchdb.boch.gov.tw/assets/overview/antiquity/20190403000004"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ma-Lin-Fuxi-and-turtle.jpg/1280px-Ma-Lin-Fuxi-and-turtle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ma-Lin-Fuxi-and-turtle.jpg/2560px-Ma-Lin-Fuxi-and-turtle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2597,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ma-Lin-Fuxi-and-turtle.jpg)"
+  },
+  "archive": {
+    "wd": "Q115772789"
+  },
+  "phase": {
+    "label": "Painter to Emperor Lizong, 1230",
+    "source": {
+      "label": "Wen Fong: “Li-tsung in 1230 commissioned Ma Lin to execute Portraits of Sages and Worthies”",
+      "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wen Fong: Portraits of Sages and Worthies, “a set of thirteen paintings”, of which Fu-hsi is the first",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Wen Fong, fig. 133: “Portrait of Fu-hsi. Hanging scroll, ink and color on silk”",
+        "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Though technically flawless, the [portraits], done on a scale too large for Ma Lin's customary intimate brush style, show a certain stiffness typical of official imperial portraits.",
+        "lead": "Wen Fong, on the thirteen Portraits of Sages and Worthies that Emperor Lizong commissioned from Ma Lin in 1230, of which Fu Xi is the first:",
+        "source": {
+          "author": "Wen C. Fong",
+          "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1992",
+          "page": "297",
+          "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+          "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The entire set of portraits was enshrined in the imperial temple as evidence of the orthodox lineage of the Confucian state, of which the [Southern Sung] saw itself as the legitimate heir.",
+        "source": {
+          "author": "Wen C. Fong",
+          "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1992",
+          "page": "297",
+          "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+          "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Fuxi or Fu Hsi is a culture hero in Chinese mythology, credited along with his sister and wife Nüwa with creating humanity and the invention of music, hunting, fishing, domestication, and cooking, as well as the Cangjie system of writing Chinese characters around 2900 BC or 2000 BC. He is also said to be the originator of bagua (the eight trigrams)",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Fuxi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Fuxi",
+          "accessed": "2026-12-28",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "According to this tradition, Fuxi had the arrangement of the trigrams of the I Ching revealed to him in the markings on the back of a mythical dragon horse (sometimes said to be a tortoise) that emerged from the Luo River.",
+        "lead": "Hence the tortoise at his feet:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Fuxi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Fuxi",
+          "accessed": "2026-12-28",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

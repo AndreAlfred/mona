@@ -1,0 +1,149 @@
+{
+  "id": "bewick-mute-swan",
+  "artist": "thomas-bewick",
+  "title": "\"The Mute Swan\" or \"Tame Swan\"",
+  "date": "undated",
+  "year": 1804,
+  "medium": "engraving, wove paper on wood",
+  "dimensions": "12.8 × 13.2 cm",
+  "museum": {
+    "name": "Yale Center for British Art (B1994.4.673)",
+    "url": "https://www.wikidata.org/wiki/Q110242479"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Thomas_Bewick_-_%22The_Mute_Swan%22_or_%22Tame_Swan%22_-_B1994.4.673_-_Yale_Center_for_British_Art.jpg/1280px-Thomas_Bewick_-_%22The_Mute_Swan%22_or_%22Tame_Swan%22_-_B1994.4.673_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1166,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Bewick - \"The Mute Swan\" or \"Tame Swan\" - B1994.4.673 - Yale Center for British Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q110242479"
+  },
+  "phase": {
+    "label": "British Birds: Water Birds, 1797–1804",
+    "source": {
+      "label": "Wikipedia: “Bewick brought out the second volume, Water Birds, in 1804, as the sole author”",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Bewick"
+    }
+  },
+  "tags": [
+    {
+      "id": "wood-engraving",
+      "source": {
+        "label": "Wikidata/YCBA record: wood engraving print",
+        "url": "https://www.wikidata.org/wiki/Q110242479"
+      }
+    },
+    {
+      "id": "natural-history-illustration",
+      "source": {
+        "label": "Wikipedia: British Birds “was effectively the first ‘field guide’ for non-specialists”",
+        "url": "https://en.wikipedia.org/wiki/A_History_of_British_Birds"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "As soon as Mr. Beilby left me, I was obliged, from necessity, not choice, to commence author. As soon as each bird was finished on the wood, I set about describing it from my specimen",
+        "lead": "After his partnership with Ralph Beilby ended:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Between his original study and the public he was his own interpreter.",
+        "source": {
+          "author": "Austin Dobson",
+          "title": "Thomas Bewick and his Pupils",
+          "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+          "year": "1884",
+          "url": "https://archive.org/details/thomasbewickhisp00dobs",
+          "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The book is admired mainly for the beauty and clarity of Bewick's wood-engravings, which are widely considered his finest work, and among the finest in that medium.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "A History of British Birds",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/A_History_of_British_Birds",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I returned to my book—Bewick’s History of British Birds: the letterpress thereof I cared little for, generally speaking; and yet there were certain introductory pages that, child as I was, I could not pass quite as a blank. They were those which treat of the haunts of sea-fowl",
+        "lead": "Charlotte Brontë’s Jane Eyre (1847) opens with the child Jane hidden in a window-seat with Bewick:",
+        "source": {
+          "author": "Charlotte Brontë",
+          "title": "Jane Eyre, chapter 1",
+          "publisher": "Project Gutenberg",
+          "year": "1847",
+          "url": "https://www.gutenberg.org/ebooks/1260",
+          "readAt": "https://www.gutenberg.org/cache/epub/1260/pg1260.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "What in nature can be more beautiful than the grassy margined lake, hung round with the varied foliage of the grove, when contrasted with the pure resplendent whiteness of the majestic Swan, wafted along with erected plumes by the gentle breeze",
+        "lead": "Bewick’s own text on the Mute Swan:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A History of British Birds, vol. 2: Water Birds — “The Mute Swan”",
+          "publisher": "Memorial Edition of Thomas Bewick’s Works, vol. 2, Bernard Quaritch, London (Internet Archive scan)",
+          "year": "1804; ed. 1885",
+          "url": "https://archive.org/details/memorialeditiono02bewirich",
+          "readAt": "https://archive.org/stream/memorialeditiono02bewirich/memorialeditiono02bewirich_djvu.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "With Bewick on my knee, I was then happy: happy at least in my way.",
+        "source": {
+          "author": "Charlotte Brontë",
+          "title": "Jane Eyre, chapter 1",
+          "publisher": "Project Gutenberg",
+          "year": "1847",
+          "url": "https://www.gutenberg.org/ebooks/1260",
+          "readAt": "https://www.gutenberg.org/cache/epub/1260/pg1260.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

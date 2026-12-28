@@ -1,0 +1,103 @@
+{
+  "id": "ma-lin-waiting-for-guests",
+  "artist": "ma-lin",
+  "title": "Waiting for Guests by Lamplight",
+  "date": "c. 1250",
+  "year": 1250,
+  "medium": "Album leaf; ink and colors on silk",
+  "dimensions": "24.8 × 25.2 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫001257)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=14534&Dept=P"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ma_Lin_Guests.jpg/1280px-Ma_Lin_Guests.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1170,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Ma Lin Guests.jpg)"
+  },
+  "archive": {
+    "wd": "Q121362721"
+  },
+  "phase": {
+    "label": "The late Southern Song court, mid-13th century",
+    "source": {
+      "label": "James Cahill: “Ma Lin (fl. mid-thirteenth century): Waiting for Guests by Lamplight. Album leaf.”",
+      "url": "https://archive.org/details/dli.ministry.27328"
+    }
+  },
+  "tags": [
+    {
+      "id": "album-leaf",
+      "source": {
+        "label": "James Cahill: “Waiting for Guests by Lamplight. Album leaf. Ink and colors on silk”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "jiehua",
+      "source": {
+        "label": "Osvald Sirén: “Like his father Ma Lin was also skilled in boundary-painting, done with ruler and foot-measure”",
+        "url": "https://archive.org/details/in.ernet.dli.2015.103952"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "One of them, Waiting for Guests by Lamplight, belongs among the most exquisite of all Southern Sung creations in the idyllic mode. As twilight falls in a palace courtyard, a nobleman sits at the entrance to a pavilion, preparing to welcome guests to a night banquet. Servants outside stand ready to light candles along the path between flowering trees.",
+        "lead": "James Cahill, on Ma Lin’s small signed paintings:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "85",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Chinese title of the picture refers to verses by the T’ang poet Li Po, on a theme which must have suited the spirit of the Hang-chou court in these last, declining decades of the dynasty: since life is so brief, it suggests, we must light candles and make the most of the hours of darkness.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "85",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "One of his best known paintings is Night Outing with Candles, which depicts a gentleman sitting in the doorway of a pavilion, facing four pairs of tall candles amongst flowering crab apple trees. It illustrates a poem by the famous (dissident poet and artist) Su Shi: \"My fear is that in the depths of night, the flowers will fall asleep and depart, so I light the tall candles to illuminate their red beauty.\"",
+        "lead": "Wikipedia, using a literal translation of the Chinese title:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ma Lin (painter)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ma_Lin_(painter)",
+          "accessed": "2026-12-28",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}
