@@ -1,0 +1,115 @@
+{
+  "id": "ma-lin-soughing-pines",
+  "artist": "ma-lin",
+  "title": "Listening Quietly to Soughing Pines",
+  "date": "1246",
+  "year": 1246,
+  "medium": "Hanging scroll; ink and color on silk",
+  "dimensions": "226.6 × 110.3 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫000119N000000000)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=37&Dept=P"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%E5%AE%8B%E9%A6%AC%E9%BA%9F%E9%9D%9C%E8%81%BD%E6%9D%BE%E9%A2%A8%E5%9C%96.tif/lossy-page1-1280px-%E5%AE%8B%E9%A6%AC%E9%BA%9F%E9%9D%9C%E8%81%BD%E6%9D%BE%E9%A2%A8%E5%9C%96.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 2464,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (宋馬麟靜聽松風圖.tif)"
+  },
+  "archive": {
+    "wd": "Q110276140"
+  },
+  "phase": {
+    "label": "Leading the Academy under Emperor Lizong, 1240s",
+    "source": {
+      "label": "Wen Fong: Ma Lin “led the Academy under Emperor Li-tsung through the middle of the thirteenth century”",
+      "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+    }
+  },
+  "tags": [
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "James Cahill: “Hanging scroll (cropped at top and bottom). Ink and colors on silk”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "ma-xia-school",
+      "source": {
+        "label": "James Cahill: the painter pushes “beyond acceptable limits some features of Ma-Hsia landscape”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "southern-song-academy",
+      "source": {
+        "label": "James Cahill: “something hostile to the complacency of Academy landscape”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The degree of tension and unrest, for example, in his Listening to the Wind in the Pines, is something hostile to the complacency of Academy landscape, and the preciosity of the figure seems suspiciously deliberate. It is as if the painter had tried in this work to push beyond acceptable limits some features of Ma-Hsia landscape—the refinement of line and wash, the idealization of natural forms, the assertion of man’s emotional responsiveness to nature…",
+        "lead": "James Cahill:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In painting of the twelfth and thirteenth centuries, especially in the court Academy works of that period, a new attitude toward nature becomes apparent, one closer to Occidental romanticism. … One of the finest surviving specimens of it is by his son Ma Lin, a large signed painting titled Listening to the Wind in the Pines.",
+        "lead": "Cahill, on the type of scholar-in-nature scene created by Ma Yuan:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Finally, [Ma Yüan’s] son Ma Lin (ca. 1180 -after 1256) led the Academy under Emperor Li-tsung through the middle of the thirteenth century.",
+        "lead": "Wen Fong:",
+        "source": {
+          "author": "Wen C. Fong",
+          "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1992",
+          "page": "266",
+          "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+          "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "ai",
+        "text": "The sound of wind in pines was an old emblem of the recluse’s life in China, prized as a kind of natural music. Here a scholar seated beneath twisting pines, a boy attendant beside him, strikes a listening pose on a scroll more than two metres tall."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "ma-lin-spring-fragrance",
+  "artist": "ma-lin",
+  "title": "Spring Fragrance, Clearing After Rain",
+  "date": "1195–1224",
+  "year": 1209,
+  "medium": "Album leaf; ink and light colors on silk",
+  "dimensions": "27.5 × 41.6 cm",
+  "museum": {
+    "name": "National Palace Museum (故畫001289N000000014)",
+    "url": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=14634&Dept=P"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E5%90%8D%E7%BB%98%E9%9B%86%E7%8F%8D%E5%86%8C_14_%E5%8D%97%E5%AE%8B_%E9%A9%AC%E9%BA%9F_%E8%8A%B3%E6%98%A5%E9%9B%A8%E9%9C%81.jpg/1280px-%E5%90%8D%E7%BB%98%E9%9B%86%E7%8F%8D%E5%86%8C_14_%E5%8D%97%E5%AE%8B_%E9%A9%AC%E9%BA%9F_%E8%8A%B3%E6%98%A5%E9%9B%A8%E9%9C%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E5%90%8D%E7%BB%98%E9%9B%86%E7%8F%8D%E5%86%8C_14_%E5%8D%97%E5%AE%8B_%E9%A9%AC%E9%BA%9F_%E8%8A%B3%E6%98%A5%E9%9B%A8%E9%9C%81.jpg/2560px-%E5%90%8D%E7%BB%98%E9%9B%86%E7%8F%8D%E5%86%8C_14_%E5%8D%97%E5%AE%8B_%E9%A9%AC%E9%BA%9F_%E8%8A%B3%E6%98%A5%E9%9B%A8%E9%9C%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 777,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (名绘集珍册 14 南宋 马麟 芳春雨霁.jpg)"
+  },
+  "archive": {
+    "wd": "Q121126152"
+  },
+  "phase": {
+    "label": "Under Emperor Ningzong (r. 1194–1224)",
+    "source": {
+      "label": "Wikidata: painted between 1195 and 1224, the reign of Emperor Ningzong",
+      "url": "https://www.wikidata.org/wiki/Q121126152"
+    }
+  },
+  "tags": [
+    {
+      "id": "album-leaf",
+      "source": {
+        "label": "James Cahill: “The Fragrance of Spring: Clearing After Rain. Album leaf. Ink and light colors on silk”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "ma-xia-school",
+      "source": {
+        "label": "James Cahill: “Much of the school manner is preserved—the rocks are Ma Yüan’s”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "From the pleasure parks of orthodox Ma-Hsia landscape (including most of Ma Lin’s own), we are brought back suddenly to the real, unkempt world. Much of the school manner is preserved—the rocks are [Ma Yüan’s], and the trees are obviously by the same hand that drew those in the Waiting for Guests by Lamplight …",
+        "lead": "James Cahill:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "87",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It remained for a different kind of painter to discover a new mode of self-expression, one that combined both word and image.",
+        "lead": "Wen Fong, on what lay beyond Ma Lin and the court Academy:",
+        "source": {
+          "author": "Wen C. Fong",
+          "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1992",
+          "page": "301",
+          "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+          "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "the exuberant regeneration of plants in spring is revealed as an unruly force, and no effort is made to idealize it. On the further shore of the stream, a splintered tree stump stands as just the stark memorial to death and decay that all standard landscapes of the school had diligently excluded.",
+        "lead": "Cahill, on an old plum tree putting out new buds among the rocks:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "87",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

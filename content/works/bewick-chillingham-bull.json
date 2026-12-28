@@ -1,0 +1,161 @@
+{
+  "id": "bewick-chillingham-bull",
+  "artist": "thomas-bewick",
+  "title": "The Wild Bull, of the Ancient Caledonian Breed, Now in the Park, at Chillingham-Castle, Northumberland.",
+  "date": "1789",
+  "year": 1789,
+  "medium": "engraving, wove paper on wood",
+  "dimensions": "18.6 × 23 cm",
+  "museum": {
+    "name": "Yale Center for British Art (B1980.2)",
+    "url": "https://www.wikidata.org/wiki/Q110242409"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Thomas_Bewick_-_The_Wild_Bull%2C_of_the_Ancient_Caledonian_Breed%2C_Now_in_the_Park%2C_at_Chillingham-Castle_-_B1980.2_-_Yale_Center_for_British_Art.jpg/1280px-Thomas_Bewick_-_The_Wild_Bull%2C_of_the_Ancient_Caledonian_Breed%2C_Now_in_the_Park%2C_at_Chillingham-Castle_-_B1980.2_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 955,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Bewick - The Wild Bull, of the Ancient Caledonian Breed, Now in the Park, at Chillingham-Castle - B1980.2 - Yale Center for British Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q110242409"
+  },
+  "phase": {
+    "label": "During the Quadrupeds, 1789",
+    "source": {
+      "label": "Bewick’s Memoir: “During the time I was busied with the figures of the ‘History of Quadrupeds,’ many jobs interfered … one of which was the wood cut of the Chillingham wild bull”",
+      "url": "https://www.gutenberg.org/ebooks/60075"
+    }
+  },
+  "tags": [
+    {
+      "id": "wood-engraving",
+      "source": {
+        "label": "Wikipedia: “The very large (7 1/4 × 9 3/4 inches) wood engraving by Thomas Bewick of a Chillingham Bull”",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Bewick"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "After a few copies had been struck off on parchment and paper, the block was thoughtlessly laid on a place where the rays of the sun fell so directly upon it that it split",
+          "lead": "The block’s fate, as Austin Dobson tells it:",
+          "source": {
+            "author": "Austin Dobson",
+            "title": "Thomas Bewick and his Pupils",
+            "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+            "year": "1884",
+            "url": "https://archive.org/details/thomasbewickhisp00dobs",
+            "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+            "tier": 2,
+            "license": "Public domain",
+            "accessed": "2026-12-28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "natural-history-illustration",
+      "source": {
+        "label": "Wikipedia: Simon Schama called Bewick’s woodcut “perhaps the greatest icon of British natural history”",
+        "url": "https://en.wikipedia.org/wiki/Chillingham_cattle"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "I could make no drawing of the bull, while he, along with the rest of the herd, was wheeling about, and then fronting us … I was under the necessity of creeping on my hands and knees, to leeward, and out of his sight; and I thus got my sketch or memorandum, from which I made my drawing on the wood.",
+        "lead": "Bewick on drawing the bull at Chillingham, Easter 1789:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is said that Bewick considered this block to be his masterpiece; and it is certain that the bull with its dark ears and muzzle, its black-tipped horns, its sensitive nostril, and milkwhite hide, is an exceedingly handsome beast.",
+        "source": {
+          "author": "Austin Dobson",
+          "title": "Thomas Bewick and his Pupils",
+          "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+          "year": "1884",
+          "url": "https://archive.org/details/thomasbewickhisp00dobs",
+          "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "But \"the best known of all Bewick's prints\" is said by The Bewick Society to be The Chillingham Bull, executed by Bewick on an exceptionally large woodblock for Marmaduke Tunstall, a gentleman who owned an estate at Wycliffe in the North Riding of Yorkshire.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Thomas Bewick",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Thomas_Bewick",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Simon Schama described the famous contemporary woodcut by Thomas Bewick as \"an image of massive power ... the great, perhaps the greatest icon of British natural history, and one loaded with moral, national and historical sentiment as well as purely zoological fascination\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Chillingham cattle",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Chillingham_cattle",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I was sorry my figure was made from one before he was furnished with his curled or shaggy neck and mane.",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The herd has remained remarkably genetically isolated for hundreds of years, surviving despite inbreeding depression due to the small population.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Chillingham cattle",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Chillingham_cattle",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

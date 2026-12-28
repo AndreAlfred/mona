@@ -1,0 +1,145 @@
+{
+  "id": "bewick-red-tailed-monkey",
+  "artist": "thomas-bewick",
+  "title": "Study for \"The Pinche or Red Tailed Monkey\" (formerly the Cottenhead Marmoset)",
+  "date": "c. 1787",
+  "year": 1787,
+  "medium": "ink, watercolor paint, laid paper",
+  "dimensions": "18.1 × 24.1 cm",
+  "museum": {
+    "name": "Yale Center for British Art (B1975.4.1021)",
+    "url": "https://www.wikidata.org/wiki/Q106860147"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Thomas_Bewick_-_Study_for_%22The_Pinche_or_Red_Tailed_Monkey%22_%28formerly_the_Cottenhead_Marmoset%29_-_B1975.4.1021_-_Yale_Center_for_British_Art.jpg/1280px-Thomas_Bewick_-_Study_for_%22The_Pinche_or_Red_Tailed_Monkey%22_%28formerly_the_Cottenhead_Marmoset%29_-_B1975.4.1021_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 916,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Bewick - Study for \"The Pinche or Red Tailed Monkey\" (formerly the Cottenhead Marmoset) - B1975.4.1021 - Yale Center for British Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q106860147"
+  },
+  "phase": {
+    "label": "The Quadrupeds, 1785–90",
+    "source": {
+      "label": "Bewick’s Memoir: he began cutting the blocks on 15 November 1785 and worked on “till the book was published in 1790”",
+      "url": "https://www.gutenberg.org/ebooks/60075"
+    }
+  },
+  "tags": [
+    {
+      "id": "watercolour",
+      "source": {
+        "label": "Wikidata/YCBA record: ink and watercolor paint on laid paper",
+        "url": "https://www.wikidata.org/wiki/Q106860147"
+      }
+    },
+    {
+      "id": "natural-history-illustration",
+      "source": {
+        "label": "Wikipedia: A General History of Quadrupeds (1790) “deals with 260 mammals from across the world”",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Bewick"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Such animals as I knew, I drew from memory on the wood; others which I did not know were copied from “Dr. Smellie’s Abridgement of Buffon,” and other naturalists",
+        "lead": "Bewick on how he gathered the animals for his Quadrupeds:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A General History of Quadrupeds appeared in 1790. It deals with 260 mammals from across the world, including animals from \"Adive\" to \"Zorilla\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Thomas Bewick",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Thomas_Bewick",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It was an energetic muddle, but it was at once greeted with enthusiasm by the British public. They liked the combination of vigorous woodcuts, simple and accurate descriptions, and all kinds of exotic animals alongside things they knew.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Thomas Bewick",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Thomas_Bewick",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As soon as the “History of Quadrupeds” appeared, I was surprised to find how rapidly it sold. Several other editions quickly followed, and a glut of praises was bestowed upon the book.",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I began this business of cutting the blocks with the figure of the dromedary, on the 15th November, 1785, the day on which my father died.",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The greater part of these wood cuts were drawn and engraved at night, after the day’s work of the shop was over.",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "bewick-fisherman",
+  "artist": "thomas-bewick",
+  "title": "Fisherman",
+  "date": "undated",
+  "year": 1800,
+  "medium": "engraving, wove paper on wood",
+  "dimensions": "9.8 × 11.9 cm",
+  "museum": {
+    "name": "Yale Center for British Art (B1994.4.674)",
+    "url": "https://www.wikidata.org/wiki/Q110242480"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Thomas_Bewick_-_Fisherman_-_B1994.4.674_-_Yale_Center_for_British_Art.jpg/1280px-Thomas_Bewick_-_Fisherman_-_B1994.4.674_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 994,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Bewick - Fisherman - B1994.4.674 - Yale Center for British Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q110242480"
+  },
+  "phase": {
+    "label": "The vignettes and tailpieces, 1790s–1820s",
+    "ai": true
+  },
+  "tags": [
+    {
+      "id": "tailpiece",
+      "source": {
+        "label": "Austin Dobson: angling is the subject “most richly represented” in Bewick’s tailpieces",
+        "url": "https://archive.org/details/thomasbewickhisp00dobs"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "But it is the angler's craft which is most richly represented, and Bewick has drawn a score of pictures of this, his favourite pastime.",
+          "source": {
+            "author": "Austin Dobson",
+            "title": "Thomas Bewick and his Pupils",
+            "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+            "year": "1884",
+            "url": "https://archive.org/details/thomasbewickhisp00dobs",
+            "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+            "tier": 2,
+            "license": "Public domain",
+            "accessed": "2026-12-28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-engraving",
+      "source": {
+        "label": "Wikidata/YCBA record: wood engraving print",
+        "url": "https://www.wikidata.org/wiki/Q110242480"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He shows us the steady-going old Waltonian “fettling” his hooks under a bank; the drenched fisherman watching his “set gads” in the shelter of a tree; the salmon-spearer with his many-pronged “leister.”",
+        "source": {
+          "author": "Austin Dobson",
+          "title": "Thomas Bewick and his Pupils",
+          "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+          "year": "1884",
+          "url": "https://archive.org/details/thomasbewickhisp00dobs",
+          "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Each account is closed with a miniature woodcut known from its position in the text as a tail-piece. These small artworks depict aspects of country life, often with humorous subjects, but all with Bewick's eye for detail, style, and precision.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "A History of British Birds",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/A_History_of_British_Birds",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "With an account of these hungry, stream-wading ramblings, and the days spent in angling, and with a description of the beautiful scenery of water-sides, and the renovating charms which these altogether inspired, a volume might be filled, in imitation of the patriarch of anglers, Izaac Walton",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The student of landscape can never consult the works of Bewick without improvement. The backgrounds to the figures of his Quadrupeds and his Birds, and his vignettes, have a charm of nature quite his own.",
+        "lead": "The painter C. R. Leslie:",
+        "source": {
+          "author": "C. R. Leslie",
+          "title": "A Hand-Book for Young Painters, quoted as the epigraph to Bewick’s Memoir",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1855; Memoir 1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "As soon as the bushes and trees began to put forth their buds, and make the face of nature look gay—this was the signal for the angler to prepare his fishing tackle. In doing this I was not behind hand.",
+        "lead": "Bewick on his boyhood by the Tyne:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I think, had I not begun so early to be an angler, and before feelings of tenderness had entered the mind, my eagerness for angling might have been, on this score, somewhat abated; but I argued myself into a belief that fish had little sense, and scarcely any feeling",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

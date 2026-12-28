@@ -1,0 +1,182 @@
+{
+  "id": "bewick-goshawk",
+  "artist": "thomas-bewick",
+  "title": "The Goshawk",
+  "date": "undated",
+  "year": 1797,
+  "medium": "engraving, wove paper on wood",
+  "dimensions": "11.4 × 12.6 cm",
+  "museum": {
+    "name": "Yale Center for British Art (B1994.4.672)",
+    "url": "https://www.wikidata.org/wiki/Q110242476"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Thomas_Bewick_-_The_Goshawk_-_B1994.4.672_-_Yale_Center_for_British_Art.jpg/1280px-Thomas_Bewick_-_The_Goshawk_-_B1994.4.672_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1081,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Bewick - The Goshawk - B1994.4.672 - Yale Center for British Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q110242476"
+  },
+  "phase": {
+    "label": "British Birds: Land Birds, 1791–97",
+    "source": {
+      "label": "Bewick’s Memoir: drawing birds at Wycliffe from July 1791; “the first volume of the book was at length finished at press in September, 1797”",
+      "url": "https://www.gutenberg.org/ebooks/60075"
+    }
+  },
+  "tags": [
+    {
+      "id": "wood-engraving",
+      "source": {
+        "label": "Wikidata/YCBA record: wood engraving print",
+        "url": "https://www.wikidata.org/wiki/Q110242476"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The execution of the plumage in Bewick's birds is the most masterly thing ever yet done in wood-cutting; it is worked just as Paul Veronese would have worked in wood, had he taken to it.",
+          "source": {
+            "author": "John Ruskin",
+            "title": "The Elements of Drawing, in Three Letters to Beginners",
+            "publisher": "Project Gutenberg",
+            "year": "1857",
+            "url": "https://www.gutenberg.org/ebooks/30325",
+            "readAt": "https://www.gutenberg.org/cache/epub/30325/pg30325.txt",
+            "tier": 3,
+            "license": "Public domain",
+            "accessed": "2026-12-28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "natural-history-illustration",
+      "source": {
+        "label": "Wikipedia: British Birds “was effectively the first ‘field guide’ for non-specialists”",
+        "url": "https://en.wikipedia.org/wiki/A_History_of_British_Birds"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "At the beginning of this undertaking I made up my mind to copy nothing from the works of others, but to stick to nature as closely as I could",
+        "lead": "Bewick on starting the History of British Birds:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I had not been long thus engaged till I found the very great difference between preserved specimens and those from Nature; no regard having been paid, at that time, to fix the former in their proper attitudes, nor to place the different series of the feathers so as to fall properly upon each other.",
+        "lead": "Back in Newcastle with his drawings of stuffed birds:",
+        "source": {
+          "author": "Thomas Bewick",
+          "title": "A Memoir of Thomas Bewick, written by himself",
+          "publisher": "Longman, Green, Longman, and Roberts, London (Project Gutenberg)",
+          "year": "1862",
+          "url": "https://www.gutenberg.org/ebooks/60075",
+          "readAt": "https://www.gutenberg.org/cache/epub/60075/pg60075.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "There is no doubt that the “Birds” are Bewick's highwater mark.",
+        "source": {
+          "author": "Austin Dobson",
+          "title": "Thomas Bewick and his Pupils",
+          "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+          "year": "1884",
+          "url": "https://archive.org/details/thomasbewickhisp00dobs",
+          "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The book was effectively the first \"field guide\" for non-specialists. Bewick provides an accurate illustration of each species, from life if possible, or from skins.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "A History of British Birds",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/A_History_of_British_Birds",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I have honoured this species with the name of BEWICK, a person too well known for his admirable talents as an engraver on wood, and for his beautiful work on the Birds of Great Britain, to need any eulogy of mine.",
+        "lead": "The American bird painter John James Audubon, naming a wren after him:",
+        "source": {
+          "author": "John James Audubon",
+          "title": "Ornithological Biography, vol. 1: “Bewick’s Wren”",
+          "publisher": "Adam Black, Edinburgh (Project Gutenberg)",
+          "year": "1831",
+          "url": "https://www.gutenberg.org/ebooks/56989",
+          "readAt": "https://www.gutenberg.org/cache/epub/56989/pg56989.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "the English nobles had left the history of birds to be written, and their spots to be drawn, by a printer's lad",
+        "lead": "John Ruskin, lecturing at Oxford:",
+        "source": {
+          "author": "John Ruskin",
+          "title": "Ariadne Florentina: Six Lectures on Wood and Metal Engraving",
+          "publisher": "Project Gutenberg",
+          "year": "1873–76",
+          "url": "https://www.gutenberg.org/ebooks/27268",
+          "readAt": "https://www.gutenberg.org/cache/epub/27268/pg27268.txt",
+          "tier": 3,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "These birds of Bewick, — those especially that he had seen and studied in their sylvan haunts, — are alive.",
+        "source": {
+          "author": "Austin Dobson",
+          "title": "Thomas Bewick and his Pupils",
+          "publisher": "James R. Osgood and Company, Boston (Internet Archive scan)",
+          "year": "1884",
+          "url": "https://archive.org/details/thomasbewickhisp00dobs",
+          "readAt": "https://archive.org/stream/thomasbewickhisp00dobs/thomasbewickhisp00dobs_djvu.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2026-12-28"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}

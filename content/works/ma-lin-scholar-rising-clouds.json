@@ -1,0 +1,166 @@
+{
+  "id": "ma-lin-scholar-rising-clouds",
+  "artist": "ma-lin",
+  "title": "Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei",
+  "date": "c. 1256",
+  "year": 1256,
+  "medium": "Album leaf; ink on silk",
+  "dimensions": "Image: 25.1 x 25.3 cm (9 7/8 x 9 15/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1961.421.1"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1961.421.1/1961.421.1_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1961.421.1/1961.421.1_print.jpg",
+    "width": 900,
+    "height": 747,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 136950
+  },
+  "phase": {
+    "label": "With Emperor Lizong, 1256",
+    "source": {
+      "label": "Wen Fong: “dated 1256 and accompanied by Emperor Li-tsung’s transcription of Wang’s couplet”",
+      "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury"
+    }
+  },
+  "tags": [
+    {
+      "id": "three-perfections",
+      "source": {
+        "label": "Cleveland Museum of Art: “Poem and painting, once mounted together as one fan”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/136950"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Poem and painting, once mounted together as one fan, exemplify the collaboration between imperial patron and court painter. Emperor Lizong’s calligraphy cites a verse from Wang Wei’s (701–761) poem, Walking to where the water ends, I sit and watch when clouds arise.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei",
+            "publisher": "Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/136950",
+            "accessed": "2026-12-28",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "album-leaf",
+      "source": {
+        "label": "Cleveland Museum of Art: “Album leaf; ink on silk”, once mounted as a fan",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/136950"
+      }
+    },
+    {
+      "id": "ink-wash-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “With sparse ink and subtly graded washes, Ma Lin visualizes the poetic verse”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/136950"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Ma Lin’s response is this painting. At the water’s edge, a scholar reclines by a large rock. The view leads across the empty middle ground to a distant mountain. With sparse ink and subtly graded washes, Ma Lin visualizes the poetic verse.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/136950",
+          "accessed": "2026-12-28",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Like [Ma Yüan’s] Viewing Plum Blossoms by Moonlight … Ma Lin's painting draws us into a psychological space by evoking the poetic vision with an abstract language of visual signs.",
+        "lead": "Wen Fong:",
+        "source": {
+          "author": "Wen C. Fong",
+          "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1992",
+          "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+          "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The couplet, listed by Kuo Hsi in his index of poetic subjects suitable for representation in painting, was one of the most widely illustrated T'ang poems in Sung landscape painting.",
+        "lead": "Fong, on Wang Wei’s lines; Kuo Hsi is the Northern Song master Guo Xi:",
+        "source": {
+          "author": "Wen C. Fong",
+          "title": "Beyond Representation: Chinese Painting and Calligraphy, Eighth–Fourteenth Century",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1992",
+          "url": "https://archive.org/details/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury",
+          "readAt": "https://archive.org/stream/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury/BeyondRepresentationChinesePaintingandCalligraphyEighthFourteenthCentury_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Rare examples of this format, combining painting and calligraphy, are preserved in the Cleveland Museum and the Museum of Fine Arts, Boston, but generally the paintings and their accompanying poems have been separated and preserved individually, so that today their original context and relationship are lost.",
+        "lead": "Richard M. Barnhart, on Southern Song fans:",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Along the Border of Heaven: Sung and Yüan Paintings from the C. C. Wang Family Collection",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection",
+          "readAt": "https://archive.org/stream/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "We can nonetheless say with some certainty that nearly every Southern Sung fan or album leaf is the visual equivalent of a poem or poetic couplet, a dimension of their original nature as art that deserves to be remembered.",
+        "source": {
+          "author": "Richard M. Barnhart",
+          "title": "Along the Border of Heaven: Sung and Yüan Paintings from the C. C. Wang Family Collection",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1983",
+          "url": "https://archive.org/details/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection",
+          "readAt": "https://archive.org/stream/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection/AlongtheBorderofHeavenSungandYuanPaintingsfromtheCCWangCollection_djvu.txt",
+          "accessed": "2026-12-28",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painting suggests the impact of Chan aesthetics through interaction between the palace, literati-officials, and monasteries around Hangzhou.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/136950",
+          "accessed": "2026-12-28",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-28",
+    "by": "claude-routine"
+  }
+}
