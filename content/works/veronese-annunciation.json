@@ -1,0 +1,130 @@
+{
+  "id": "veronese-annunciation",
+  "artist": "paolo-veronese",
+  "title": "The Annunciation",
+  "date": "c. 1580",
+  "year": 1575,
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 176 x 159.5 x 9.5 cm (69 5/16 x 62 13/16 x 3 3/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1950.251"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1950.251/1950.251_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1950.251/1950.251_print.jpg",
+    "width": 810,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of the Hanna Fund"
+  },
+  "archive": {
+    "cma": 127572
+  },
+  "phase": {
+    "label": "Late years, c. 1580",
+    "source": {
+      "label": "Cleveland Museum of Art record: c. 1580",
+      "url": "https://clevelandart.org/art/1950.251"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil on canvas",
+        "url": "https://clevelandart.org/art/1950.251"
+      }
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Veronese, “an Italian Renaissance painter based in Venice”",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Although Veronese is best known for his large-scale, pageant-like presentations, here the artist has taken the narrative of the Annunciation (the announcement of the angel Gabriel to the Virgin Mary that she would conceive and bear a son) and compressed the figures close to one another, creating a startling intimacy.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Annunciation",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1950.251",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/127572",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "With the exception of a picture in the Vienna Gallery, and one in the church of S. Sebastiano at Venice, it would be difficult to mention a simple Madonna and Child by Paul Veronese. He seemed to need a larger field than such a form of art afforded.",
+        "source": {
+          "author": "Franz Kugler",
+          "title": "Handbook of Painting: The Italian Schools, vol. 2 (revised by Sir Charles Eastlake and A. H. Layard)",
+          "publisher": "John Murray, London (Internet Archive scan)",
+          "year": "1887",
+          "url": "https://archive.org/details/handbookofpainti02east",
+          "readAt": "https://archive.org/stream/handbookofpainti02east/handbookofpainti02east_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "According to Nicholas Penny, \"The role of the workshop seems to have increased steadily, and after 1580 it is rare that we can feel confident that Veronese's was the sole hand involved\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paolo Veronese",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paolo_Veronese",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "According to a tradition established by the medieval writer Saint Bernard, Mary has been reading from the Old Testament prophecy of Isaiah (7:14), \"A young woman is with child and she will bear a son.\"",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Annunciation",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1950.251",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/127572",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "But Veronese was no longer young; he had entered well into the fifties; yet nothing in his craftsmanship betrayed fatigue or waning powers.",
+        "source": {
+          "author": "François Crastre",
+          "title": "Veronese (trans. Frederic Taber Cooper)",
+          "publisher": "Frederick A. Stokes Company, New York (Project Gutenberg)",
+          "year": "1912",
+          "url": "https://www.gutenberg.org/ebooks/41974",
+          "readAt": "https://www.gutenberg.org/cache/epub/41974/pg41974.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

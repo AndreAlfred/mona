@@ -1,0 +1,156 @@
+{
+  "id": "veronese-triumph-of-venice",
+  "artist": "paolo-veronese",
+  "title": "Triumph of Venice",
+  "date": "1585",
+  "year": 1585,
+  "medium": "oil paint on canvas",
+  "dimensions": "904 × 579 cm",
+  "museum": {
+    "name": "Doge's Palace",
+    "url": "https://www.wikidata.org/wiki/Q9158640"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Veronese-Triomphe_de_Venise.jpg/1280px-Veronese-Triomphe_de_Venise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1747,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Veronese-Triomphe de Venise.jpg)"
+  },
+  "archive": {
+    "wd": "Q9158640"
+  },
+  "phase": {
+    "label": "Late years: rebuilding the Doge’s Palace, c. 1585",
+    "source": {
+      "label": "Wikipedia (selected works): Apotheosis of Venice, 1585, Doge's Palace",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+    }
+  },
+  "tags": [
+    {
+      "id": "ceiling-painting",
+      "source": {
+        "label": "Crastre: “the great central oval of the ceiling” of the Hall of the Grand Council",
+        "url": "https://www.gutenberg.org/ebooks/41974"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Paul Veronese, though gloriously represented by the two great pictures in the Louvre, and many others throughout Europe, is yet not to be fully estimated until he is seen at play among the fantastic chequers of the Venetian ceilings.",
+          "source": {
+            "author": "John Ruskin",
+            "title": "The Stones of Venice, Vol. 3 (Venetian Index)",
+            "publisher": "Smith, Elder & Co. (Project Gutenberg)",
+            "year": "1853",
+            "url": "https://www.gutenberg.org/ebooks/30756",
+            "readAt": "https://www.gutenberg.org/cache/epub/30756/pg30756.txt",
+            "accessed": "2026-12-29",
+            "tier": 3,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Crastre: “Venice is here represented in the form of a superb and smiling woman”",
+        "url": "https://www.gutenberg.org/ebooks/41974"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q9158640"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Veronese was entrusted with the decoration of the great central oval of the ceiling, and the lateral panels. In these he painted the Defence of Scutari, the Taking of Smyrna, and the Triumph of Venice. This last named painting is considered by many as Veronese's crowning achievement.",
+        "source": {
+          "author": "François Crastre",
+          "title": "Veronese (trans. Frederic Taber Cooper)",
+          "publisher": "Frederick A. Stokes Company, New York (Project Gutenberg)",
+          "year": "1912",
+          "url": "https://www.gutenberg.org/ebooks/41974",
+          "readAt": "https://www.gutenberg.org/cache/epub/41974/pg41974.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "If you can get the complete series of Lefèbre's engravings from Titian and Veronese, they will be quite enough to teach you, in their dumb way, everything that is teachable of composition … and Veronese's Triumph of Venice.",
+        "source": {
+          "author": "John Ruskin",
+          "title": "Modern Painters, Vol. 5",
+          "publisher": "Smith, Elder & Co. (Project Gutenberg)",
+          "year": "1860",
+          "url": "https://www.gutenberg.org/ebooks/44329",
+          "readAt": "https://www.gutenberg.org/cache/epub/44329/pg44329.txt",
+          "accessed": "2026-12-29",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The same love of display led him to delight in allegory--not allegory of the deep and mystic kind, but of the pompous and processional, in which Venice appears enthroned among the deities",
+        "source": {
+          "author": "John Addington Symonds",
+          "title": "Renaissance in Italy, Vol. 3: The Fine Arts",
+          "publisher": "Smith, Elder & Co. (Project Gutenberg)",
+          "year": "1877",
+          "url": "https://www.gutenberg.org/ebooks/11559",
+          "readAt": "https://www.gutenberg.org/cache/epub/11559/pg11559.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Most of these works remain in situ, or at least in Venice, and his representation in most museums is mainly composed of smaller works such as portraits that do not always show him at his best or most typical.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paolo Veronese",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paolo_Veronese",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Veronese replied that it was not his business to seek for honours but to be deserving of them, and that he had less skill in soliciting work than in executing it.",
+        "lead": "After the fire of 1577, when painters courted the committee choosing who would redecorate the palace:",
+        "source": {
+          "author": "François Crastre",
+          "title": "Veronese (trans. Frederic Taber Cooper)",
+          "publisher": "Frederick A. Stokes Company, New York (Project Gutenberg)",
+          "year": "1912",
+          "url": "https://www.gutenberg.org/ebooks/41974",
+          "readAt": "https://www.gutenberg.org/cache/epub/41974/pg41974.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

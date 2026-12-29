@@ -1,0 +1,143 @@
+{
+  "id": "bellows-the-law-is-too-slow",
+  "artist": "george-bellows",
+  "title": "The Law is too Slow",
+  "date": "1923",
+  "year": 1923,
+  "medium": "lithograph",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1936.588"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1936.588/1936.588_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1936.588/1936.588_print.jpg",
+    "width": 742,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 115877
+  },
+  "phase": {
+    "label": "Late lithographs: illustration, 1923",
+    "source": {
+      "label": "Cleveland Museum of Art record: made to illustrate a story in Century Magazine, May 1923",
+      "url": "https://clevelandart.org/art/1936.588"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Museum record: lithograph",
+        "url": "https://clevelandart.org/art/1936.588"
+      }
+    },
+    {
+      "id": "social-realism",
+      "source": {
+        "label": "Museum record: an illustration for an anti-lynching story",
+        "url": "https://clevelandart.org/art/1936.588"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Bellows made this lithograph to illustrate \"Nemesis,\" a fictitious anti-lynching story written by Mary Johnston and published in Century Magazine in May 1923.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Law is too Slow",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1936.588",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115877",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "An illustration for a tragic story.",
+        "lead": "The catalogue of his lithographs compiled by Emma Bellows:",
+        "source": {
+          "author": "Emma S. Bellows",
+          "title": "Index of the lithographs, in George W. Bellows: His Lithographs (compiled by Emma S. Bellows)",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The title of the print may refer both to a twisted justification for lynching cited by racists during the Jim Crow era, as well as to the United States Congress's failure to pass anti-lynching laws.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Law is too Slow",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1936.588",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115877",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Law Is Too Slow, used in anti-lynching publications by the National Association for the Advancement of Colored People",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "George Bellows",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/George_Bellows",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A draughtsman was supplying literature with anecdotes.",
+        "lead": "Thomas Beer, on Bellows’s prints of American life:",
+        "source": {
+          "author": "Thomas Beer",
+          "title": "“George W. Bellows”, in George W. Bellows: His Lithographs",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Bellows portrays the gruesome lynching by highlighting the Black man's strong, illuminated body and surrounding it with an unfeeling mob of white men, some of whom watch as if at a sporting event.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Law is too Slow",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1936.588",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115877",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "bellows-business-mens-class",
+  "artist": "george-bellows",
+  "title": "Business Men's Class",
+  "date": "1916",
+  "year": 1916,
+  "medium": "lithograph",
+  "dimensions": "Sheet: 54.1 x 70 cm (21 5/16 x 27 9/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1936.630"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1936.630/1936.630_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1936.630/1936.630_print.jpg",
+    "width": 1263,
+    "height": 879,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 115925
+  },
+  "phase": {
+    "label": "First lithographs, 1916",
+    "source": {
+      "label": "Wikipedia: “He installed a lithography press in his studio in 1916”",
+      "url": "https://en.wikipedia.org/wiki/George_Bellows"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Museum record: lithograph",
+        "url": "https://clevelandart.org/art/1936.630"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In 1916 he took up lithography, against good advice, knowing that a decent market for etching had been established in the United States as lithography died out.",
+          "source": {
+            "author": "Thomas Beer",
+            "title": "“George W. Bellows”, in George W. Bellows: His Lithographs",
+            "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+            "year": "1927",
+            "url": "https://archive.org/details/georgewbellowshi02bell",
+            "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+            "accessed": "2026-12-29",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "satire",
+      "source": {
+        "label": "Museum record: “Here, we see the artist’s satirical eye”",
+        "url": "https://clevelandart.org/art/1936.630"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Business-men’s Class, Y.M.C.A.” is the first consideration of the animal since called Babbitt in his fatuousness and his pathos.",
+        "lead": "Thomas Beer:",
+        "source": {
+          "author": "Thomas Beer",
+          "title": "“George W. Bellows”, in George W. Bellows: His Lithographs",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Here, we see the artist’s satirical eye, as men of various body types and abilities attempt to mimic the graceful movements of the instructor.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Business Men's Class",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1936.630",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115925",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Worry about the potentially debilitating impact of sedentary office jobs inspired new forms of exercise, such as calisthenics.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Business Men's Class",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1936.630",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115925",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Hence his devotion to lithography rather than etching: lithography because it carried through more of the tactile complexity, subtlety and spontaneity of his stroke.",
+        "lead": "George W. Eggers, on Bellows as a draughtsman:",
+        "source": {
+          "author": "George W. Eggers",
+          "title": "George Bellows (American Artists Series)",
+          "publisher": "Whitney Museum of American Art, New York (Internet Archive scan)",
+          "year": "1931",
+          "url": "https://archive.org/details/in.ernet.dli.2015.86816",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.86816/2015.86816.George-Bellows_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This scene takes place at the West Side YMCA, where George Bellows lived when he arrived in New York City from Columbus, Ohio, in 1904.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Business Men's Class",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1936.630",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115925",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

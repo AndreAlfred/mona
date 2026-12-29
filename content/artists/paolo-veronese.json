@@ -1,0 +1,117 @@
+{
+  "id": "paolo-veronese",
+  "name": "Paolo Veronese",
+  "born": 1528,
+  "died": 1588,
+  "active": "c. 1544–1588",
+  "nationality": "Italian (Venetian Republic)",
+  "period": "late-renaissance",
+  "movements": [
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: “an Italian Renaissance painter based in Venice”",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “after an early period with Mannerism, Paolo Veronese developed a naturalist style”",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "titian",
+      "name": "Titian",
+      "source": {
+        "label": "Wikipedia: with Titian and Tintoretto, one of the “great trio that dominated Venetian painting of the cinquecento”",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      }
+    },
+    {
+      "id": "tintoretto",
+      "name": "Tintoretto",
+      "source": {
+        "label": "Wikipedia: with Titian and Tintoretto, one of the “great trio that dominated Venetian painting of the cinquecento”",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      }
+    },
+    {
+      "id": "giovanni-battista-tiepolo",
+      "name": "Giovanni Battista Tiepolo",
+      "source": {
+        "label": "Wikipedia: his admirers include “Rubens, Watteau, Tiepolo, Delacroix, and Renoir”",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      }
+    },
+    {
+      "id": "eugene-delacroix",
+      "name": "Eugène Delacroix",
+      "source": {
+        "label": "Wikipedia: Delacroix wrote that Veronese made light “without violent contrasts”",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      }
+    }
+  ],
+  "wikidata": "Q9440",
+  "archive": {
+    "aic": 27405,
+    "cma": [
+      2362
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "A Veronese, likewise, is one Paolino, a painter who is in very good repute in Venice at the present day, in that, although he is not yet more than thirty years of age, he has executed many works worthy of praise.",
+      "lead": "Vasari, writing while Veronese was still young:",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. VII (trans. Gaston du C. de Vere): Michele San Michele and others",
+        "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+        "year": "1568; trans. 1912–15",
+        "url": "https://archive.org/details/livesofmostemine07vasauoft",
+        "readAt": "https://archive.org/stream/livesofmostemine07vasauoft/livesofmostemine07vasauoft_djvu.txt",
+        "accessed": "2026-12-29",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "in Paolo Caliari we find all these fashions reflected, but health, simplicity, and unconsciousness as well. This combination of seemingly opposite qualities forms his great charm for us to-day",
+      "lead": "Bernard Berenson, on the painter from Verona:",
+      "source": {
+        "author": "Bernard Berenson",
+        "title": "The Venetian Painters of the Renaissance",
+        "publisher": "G. P. Putnam's Sons (Project Gutenberg)",
+        "year": "1894",
+        "url": "https://www.gutenberg.org/ebooks/22125",
+        "readAt": "https://www.gutenberg.org/cache/epub/22125/pg22125.txt",
+        "accessed": "2026-12-29",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Paolo Caliari (1528 – 19 April 1588), known as Paolo Veronese … was an Italian Renaissance painter based in Venice, known for extremely large history paintings of religion and mythology, such as The Wedding at Cana (1563) and The Feast in the House of Levi (1573).",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Paolo Veronese",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Paolo_Veronese",
+        "accessed": "2026-12-29",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

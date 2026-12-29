@@ -1,0 +1,153 @@
+{
+  "id": "veronese-mystic-marriage-st-catherine",
+  "artist": "paolo-veronese",
+  "title": "The Mystic Marriage of St. Catherine",
+  "date": "c. 1570",
+  "year": 1570,
+  "medium": "oil paint on canvas",
+  "dimensions": "377 × 241 cm",
+  "museum": {
+    "name": "Gallerie dell'Accademia (1324)",
+    "url": "https://www.gallerieaccademia.it/en/opera/matrimonio-mistico-di-santa-caterina-2/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Accademia_-_The_Mystic_Marriage_of_St._Catherine_by_Veronese.jpg/1280px-Accademia_-_The_Mystic_Marriage_of_St._Catherine_by_Veronese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Accademia_-_The_Mystic_Marriage_of_St._Catherine_by_Veronese.jpg/2560px-Accademia_-_The_Mystic_Marriage_of_St._Catherine_by_Veronese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1853,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Accademia - The Mystic Marriage of St. Catherine by Veronese.jpg)"
+  },
+  "archive": {
+    "wd": "Q16038642"
+  },
+  "phase": {
+    "label": "Venice: altarpieces of the 1570s",
+    "source": {
+      "label": "Museum record (Gallerie dell’Accademia, via Wikidata): c. 1570",
+      "url": "https://www.wikidata.org/wiki/Q16038642"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q16038642"
+      }
+    },
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Crastre: painted for the church of Santa Catarina in Venice",
+        "url": "https://www.gutenberg.org/ebooks/41974"
+      }
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Ruskin: in the Venetian church of St Catherine, “a chef-d'oeuvre of Paul Veronese”",
+        "url": "https://www.gutenberg.org/ebooks/30756"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Veronese himself has treated the same scene several times. The painting here reproduced is considered, in view of the picturesqueness of its composition, the beauty of the faces, and the brilliance of the colouring, to be one of the best works of the illustrious artist.",
+        "source": {
+          "author": "François Crastre",
+          "title": "Veronese (trans. Frederic Taber Cooper)",
+          "publisher": "Frederick A. Stokes Company, New York (Project Gutenberg)",
+          "year": "1912",
+          "url": "https://www.gutenberg.org/ebooks/41974",
+          "readAt": "https://www.gutenberg.org/cache/epub/41974/pg41974.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "CATTARINA, CHURCH OF ST., said to contain a chef-d'oeuvre of Paul Veronese, the \"Marriage of St. Catherine.\"",
+        "lead": "Ruskin’s guide to the churches of Venice:",
+        "source": {
+          "author": "John Ruskin",
+          "title": "The Stones of Venice, Vol. 3 (Venetian Index)",
+          "publisher": "Smith, Elder & Co. (Project Gutenberg)",
+          "year": "1853",
+          "url": "https://www.gutenberg.org/ebooks/30756",
+          "readAt": "https://www.gutenberg.org/cache/epub/30756/pg30756.txt",
+          "accessed": "2026-12-29",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His Christs and Maries and martyrs of all sorts are composed, serious, courtly, well-fed personages, who, like people of the world accidentally overtaken by some tragic misfortune, do not stoop to distortions or express more than a grave surprise, a decorous sense of pain.",
+        "source": {
+          "author": "John Addington Symonds",
+          "title": "Renaissance in Italy, Vol. 3: The Fine Arts",
+          "publisher": "Smith, Elder & Co. (Project Gutenberg)",
+          "year": "1877",
+          "url": "https://www.gutenberg.org/ebooks/11559",
+          "readAt": "https://www.gutenberg.org/cache/epub/11559/pg11559.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "to Santa Catarina, for which he painted his famous Marriage of St. Catherine, everywhere, in short, where they required him, he sent marvellous canvases, magic with colour and with life",
+        "source": {
+          "author": "François Crastre",
+          "title": "Veronese (trans. Frederic Taber Cooper)",
+          "publisher": "Frederick A. Stokes Company, New York (Project Gutenberg)",
+          "year": "1912",
+          "url": "https://www.gutenberg.org/ebooks/41974",
+          "readAt": "https://www.gutenberg.org/cache/epub/41974/pg41974.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The mystical marriage of Saint Catherine covers two different subjects often shown in Catholic art arising from visions received by either Catherine of Alexandria or Catherine of Siena (1347–1380), in which these virgin saints went through a mystical marriage wedding ceremony with Christ, in the presence of the Virgin Mary, consecrating themselves and their virginity to him.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mystical marriage of Saint Catherine",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mystical_marriage_of_Saint_Catherine",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Saint Catherine of Alexandria is invariably dressed as a princess in rich clothes, often with a crown, and normally with loose long blonde hair and carrying a martyr's palm, sometimes with her attribute of a wheel",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mystical marriage of Saint Catherine",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Mystical_marriage_of_Saint_Catherine",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

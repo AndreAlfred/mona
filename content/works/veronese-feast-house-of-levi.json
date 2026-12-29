@@ -1,0 +1,179 @@
+{
+  "id": "veronese-feast-house-of-levi",
+  "artist": "paolo-veronese",
+  "title": "The Feast in the House of Levi (Convito in casa di Levi)",
+  "date": "1573",
+  "year": 1573,
+  "medium": "oil paint on canvas",
+  "dimensions": "560 × 1309 cm",
+  "museum": {
+    "name": "Gallerie dell'Accademia (Cat. 203)",
+    "url": "https://www.wikidata.org/wiki/Q951105"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_%28edited_2%29.jpg/1280px-The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_%28edited_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_%28edited_2%29.jpg/2560px-The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_%28edited_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 503,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (The Feast in the House of Levi by Paolo Veronese (edited 2).jpg)"
+  },
+  "archive": {
+    "wd": "Q951105"
+  },
+  "phase": {
+    "label": "Venice, 1573: the Inquisition",
+    "source": {
+      "label": "Wikipedia: completed 1573; on 18 July 1573 Veronese was summoned before the Venetian Holy Inquisition",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q951105"
+      }
+    },
+    {
+      "id": "perspective",
+      "source": {
+        "label": "Wikipedia: “diagonals converging at different points instead of at a single vanishing point”",
+        "url": "https://en.wikipedia.org/wiki/The_Feast_in_the_House_of_Levi"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In this composition, Veronese did not use linear perspective but, rather, chose to have diagonals converging at different points instead of at a single vanishing point.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "The Feast in the House of Levi",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/The_Feast_in_the_House_of_Levi",
+            "accessed": "2026-12-29",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: painted for the refectory of Santi Giovanni e Paolo, Venice",
+        "url": "https://en.wikipedia.org/wiki/The_Feast_in_the_House_of_Levi"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "we have a number of the most charming episodes: the halberdiers hastily swallowing down their portion of the feast upon the stairs; the majordomo speaking with a Moorish servant; a dog watching a cat",
+        "source": {
+          "author": "Franz Kugler",
+          "title": "Handbook of Painting: The Italian Schools, vol. 2 (revised by Sir Charles Eastlake and A. H. Layard)",
+          "publisher": "John Murray, London (Internet Archive scan)",
+          "year": "1887",
+          "url": "https://archive.org/details/handbookofpainti02east",
+          "readAt": "https://archive.org/stream/handbookofpainti02east/handbookofpainti02east_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This painting was intended to be a Last Supper, to replace an earlier work by Titian of this subject destroyed by fire in 1571.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Feast in the House of Levi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Feast_in_the_House_of_Levi",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It is now necessary that I say some twenty words. We painters take the same liberty which is taken by poets and fools",
+        "lead": "Before the tribunal, asked about the figures in the picture:",
+        "source": {
+          "author": "Paolo Veronese",
+          "title": "Testimony before the Holy Office, Venice, 18 July 1573, as reported in “Veronese and the Inquisition” (from the Pall Mall Gazette)",
+          "publisher": "Watson's Art Journal (JSTOR Early Journal Content, Internet Archive)",
+          "year": "1868",
+          "url": "https://archive.org/details/jstor-20647852",
+          "readAt": "https://archive.org/stream/jstor-20647852/20647852_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 1,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It is the story of Esther, with its royal audiences, coronations, and processions; the marriage feast at Cana; the banquet in the house of Levi, that he selects by preference. Even these themes he removes into a region far from Biblical associations.",
+        "source": {
+          "author": "John Addington Symonds",
+          "title": "Renaissance in Italy, Vol. 3: The Fine Arts",
+          "publisher": "Smith, Elder & Co. (Project Gutenberg)",
+          "year": "1877",
+          "url": "https://www.gutenberg.org/ebooks/11559",
+          "readAt": "https://www.gutenberg.org/cache/epub/11559/pg11559.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "By painting The Feast in the House of Levi in this manner, Veronese had gone against the Council of Trent, which had been created as part of the Counter-Reformation.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Feast in the House of Levi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Feast_in_the_House_of_Levi",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I paint my pictures with all the considerations which are natural to my intelligence, and according as my intelligence understands them.",
+        "source": {
+          "author": "Paolo Veronese",
+          "title": "Testimony to the Inquisition in Venice, 18 July 1573 (trans. Charles Yriarte), via Wikiquote",
+          "publisher": "Wikiquote",
+          "readAt": "https://en.wikiquote.org/wiki/Paolo_Veronese",
+          "accessed": "2026-12-29",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Instead, he simply changed the title to The Feast in the House of Levi, still an episode from the Gospels, but less doctrinally central, and one in which the Gospels specified \"sinners\" as present.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Feast in the House of Levi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Feast_in_the_House_of_Levi",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

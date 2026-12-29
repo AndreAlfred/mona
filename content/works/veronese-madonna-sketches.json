@@ -1,0 +1,144 @@
+{
+  "id": "veronese-madonna-sketches",
+  "artist": "paolo-veronese",
+  "title": "Various Sketches of the Madonna and Child (recto)",
+  "date": "c. 1580",
+  "year": 1575,
+  "medium": "pen and brown ink (iron gall) and brush and brown wash",
+  "dimensions": "Sheet: 20.5 x 23.4 cm (8 1/16 x 9 3/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1939.670.a"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1939.670.a/1939.670.a_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1939.670.a/1939.670.a_print.jpg",
+    "width": 900,
+    "height": 701,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Robert Hays Gries"
+  },
+  "archive": {
+    "cma": 118664
+  },
+  "phase": {
+    "label": "Late years: the Holy Family in repose, c. 1570–80",
+    "source": {
+      "label": "Cleveland Museum of Art record: c. 1580; an interest in the subject “that began around 1570”",
+      "url": "https://clevelandart.org/art/1939.670.a"
+    }
+  },
+  "tags": [
+    {
+      "id": "drawing",
+      "source": {
+        "label": "Museum record: pen and brown ink and brush and brown wash",
+        "url": "https://clevelandart.org/art/1939.670.a"
+      }
+    },
+    {
+      "id": "pen-and-ink",
+      "source": {
+        "label": "Museum record: pen and brown ink (iron gall)",
+        "url": "https://clevelandart.org/art/1939.670.a"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "While the individual sketches may appear at first glance a mass of tangled lines and confused forms, such pen and ink drawings demonstrate the Venetian artist's restless creative energy.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Various Sketches of the Madonna and Child (recto)",
+            "publisher": "The Cleveland Museum of Art",
+            "url": "https://clevelandart.org/art/1939.670.a",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/118664",
+            "accessed": "2026-12-29",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The sheet shows two horizontal rows with eight versions of the seated Virgin holding the Christ Child, in some of the sketches accompanied by the infant John the Baptist or Joseph, and in one by a donkey. The sheet presents an unusual case of being preparatory not for paintings, but for finished chiaroscuro drawings, now in London, Berlin, and Cambridge, MA.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Various Sketches of the Madonna and Child (recto)",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1939.670.a",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/118664",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "From the outset, Veronese applied himself energetically to perfecting his skill in line drawing.",
+        "source": {
+          "author": "François Crastre",
+          "title": "Veronese (trans. Frederic Taber Cooper)",
+          "publisher": "Frederick A. Stokes Company, New York (Project Gutenberg)",
+          "year": "1912",
+          "url": "https://www.gutenberg.org/ebooks/41974",
+          "readAt": "https://www.gutenberg.org/cache/epub/41974/pg41974.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "A significant number of compositional sketches in pen, ink, and wash, figure studies in chalk, and chiaroscuro modelli and ricordi survive.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paolo Veronese",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paolo_Veronese",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Veronese was one of the first painters whose drawings were sought by collectors during his lifetime.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paolo Veronese",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paolo_Veronese",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In the last decades of his career, Paolo Veronese and his workshop produced a number of idyllic visions of the Holy Family in repose in the countryside during their flight into Egypt.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Various Sketches of the Madonna and Child (recto)",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1939.670.a",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/118664",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

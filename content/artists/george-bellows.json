@@ -1,0 +1,123 @@
+{
+  "id": "george-bellows",
+  "name": "George Bellows",
+  "born": 1882,
+  "died": 1925,
+  "active": "1906–1925",
+  "nationality": "American",
+  "period": "fin-de-siecle",
+  "movements": [
+    {
+      "id": "ashcan-school",
+      "source": {
+        "label": "Wikipedia: Bellows “became associated with Henri's \"The Eight\" and the Ashcan School”",
+        "url": "https://en.wikipedia.org/wiki/George_Bellows"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: “an American realist painter, known for his bold depictions of urban life in New York City”",
+        "url": "https://en.wikipedia.org/wiki/George_Bellows"
+      }
+    },
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Wikipedia: Bellows “made significant contributions to lithography”",
+        "url": "https://en.wikipedia.org/wiki/George_Bellows"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "winslow-homer",
+      "name": "Winslow Homer",
+      "source": {
+        "label": "Thomas Beer: “He preferred Homer and Eakins among the Americans”",
+        "url": "https://archive.org/details/georgewbellowshi02bell"
+      }
+    },
+    {
+      "id": "thomas-eakins",
+      "name": "Thomas Eakins",
+      "source": {
+        "label": "Thomas Beer: “He preferred Homer and Eakins among the Americans”",
+        "url": "https://archive.org/details/georgewbellowshi02bell"
+      }
+    },
+    {
+      "id": "francisco-de-goya",
+      "name": "Francisco de Goya",
+      "source": {
+        "label": "Thomas Beer: “He had learned to revere Velasquez, Rembrandt, Goya, Titian…”",
+        "url": "https://archive.org/details/georgewbellowshi02bell"
+      }
+    },
+    {
+      "id": "honore-daumier",
+      "name": "Honoré Daumier",
+      "source": {
+        "label": "Frank Crowninshield: critics “have, with singular persistence, pointed to Honoré Daumier”",
+        "url": "https://archive.org/details/memorialexhibiti00metr_0"
+      }
+    }
+  ],
+  "wikidata": "Q167132",
+  "archive": {
+    "aic": 33591,
+    "cma": [
+      3005
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "There are only three things demanded of a painter: to see things, to feel them and to dope them out for the public.",
+      "lead": "Bellows in 1917:",
+      "source": {
+        "author": "George Bellows",
+        "title": "“The Big Idea: George Bellows Talks About Patriotism for Beauty”, The Touchstone, vol. 1",
+        "publisher": "The Touchstone, New York (Internet Archive scan)",
+        "year": "1917",
+        "url": "https://archive.org/details/touchstone-1",
+        "readAt": "https://archive.org/stream/touchstone-1/Touchstone%201_djvu.txt",
+        "accessed": "2026-12-29",
+        "tier": 1,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "[George Bellows,] during his nineteen years of work, painted exactly as he pleased. He paid no heed to what, at the moment, was lucrative or fashionable; sought no distinguished patrons; adopted no clichés; and flew, with singular persistency, in the face of public taste.",
+      "lead": "Frank Crowninshield, months after Bellows’s death:",
+      "source": {
+        "author": "Frank Crowninshield",
+        "title": "Introduction, Memorial Exhibition of the Work of George Bellows",
+        "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+        "year": "1925",
+        "url": "https://archive.org/details/memorialexhibiti00metr_0",
+        "readAt": "https://archive.org/stream/memorialexhibiti00metr_0/memorialexhibiti00metr_0_djvu.txt",
+        "accessed": "2026-12-29",
+        "tier": 3
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "George Wesley Bellows (August 12 or August 19, 1882 – January 8, 1925) was an American realist painter, known for his bold depictions of urban life in New York City.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "George Bellows",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/George_Bellows",
+        "accessed": "2026-12-29",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

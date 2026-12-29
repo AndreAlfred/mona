@@ -1,0 +1,174 @@
+{
+  "id": "veronese-wedding-at-cana",
+  "artist": "paolo-veronese",
+  "title": "The Wedding at Cana (Les Noces de Cana)",
+  "date": "1562",
+  "year": 1562,
+  "medium": "oil paint on canvas",
+  "dimensions": "677 × 994 cm",
+  "museum": {
+    "name": "Department of Paintings of the Louvre (INV 142)",
+    "url": "https://www.analisidellopera.it/paolo-veronese-nozze-di-cana/"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_%3B_MR_384.jpg/1280px-Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_%3B_MR_384.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_%3B_MR_384.jpg/2560px-Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_%3B_MR_384.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 804,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Les Noces de Cana - Paolo Veronese - Musée du Louvre Peintures INV 142 ; MR 384.jpg)"
+  },
+  "archive": {
+    "wd": "Q185255"
+  },
+  "phase": {
+    "label": "Venice: the great refectory feasts, 1562–63",
+    "source": {
+      "label": "Wikipedia: The Wedding at Cana, painted in 1562–1563 for the San Giorgio Maggiore monastery",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q185255"
+      }
+    },
+    {
+      "id": "ultramarine",
+      "source": {
+        "label": "Wikipedia: “the contract specified that the blues should contain the precious mineral lapis-lazuli”",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The contract insisted on the huge size (to cover 66 square meters), and that the pigment and colors should be of premium quality. For example, the contract specified that the blues should contain the precious mineral lapis-lazuli.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Paolo Veronese",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Paolo_Veronese",
+            "accessed": "2026-12-29",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: painted for the Benedictine monastery of San Giorgio Maggiore, Venice",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "And in S. Giorgio Maggiore at Venice, at the head of a large apartment, he painted in oils the Marriage of Cana in Galilee, which was a marvellous work for its grandeur, the number of figures, the variety of costumes, and the invention; and, if I remember right, there are to be seen in it more than one hundred and fifty heads, all varied and executed with great diligence.",
+        "lead": "Vasari, a few years after it was finished:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. VII (trans. Gaston du C. de Vere): Michele San Michele and others",
+          "publisher": "Macmillan and The Medici Society (Internet Archive scan)",
+          "year": "1568; trans. 1912–15",
+          "url": "https://archive.org/details/livesofmostemine07vasauoft",
+          "readAt": "https://archive.org/stream/livesofmostemine07vasauoft/livesofmostemine07vasauoft_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Tintoret's power culminates in two great religious pictures: the Crucifixion, and the Paradise. Titian's in the Assumption, the Peter Martyr, and Presentation of the Virgin. Veronese's in the Marriage in Cana.",
+        "source": {
+          "author": "John Ruskin",
+          "title": "Modern Painters, Vol. 5",
+          "publisher": "Smith, Elder & Co. (Project Gutenberg)",
+          "year": "1860",
+          "url": "https://www.gutenberg.org/ebooks/44329",
+          "readAt": "https://www.gutenberg.org/cache/epub/44329/pg44329.txt",
+          "accessed": "2026-12-29",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The most remarkable feature is a group of musicians, in the centre in front, round a table; also portraits — Paul Veronese … himself is playing the violoncello, Tintoretto a similar instrument, the grey-haired Titian, in a red damask robe, the contra-bass.",
+        "source": {
+          "author": "Franz Kugler",
+          "title": "Handbook of Painting: The Italian Schools, vol. 2 (revised by Sir Charles Eastlake and A. H. Layard)",
+          "publisher": "John Murray, London (Internet Archive scan)",
+          "year": "1887",
+          "url": "https://archive.org/details/handbookofpainti02east",
+          "readAt": "https://archive.org/stream/handbookofpainti02east/handbookofpainti02east_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The great painters of Venice, contemporaries of Veronese, overwhelmed him with proofs of their admiration; even morose Tintoretto found some extremely amiable words in which to praise his rival in fame, and Titian embraced the happy painter when he chanced to meet him in the city streets.",
+        "source": {
+          "author": "François Crastre",
+          "title": "Veronese (trans. Frederic Taber Cooper)",
+          "publisher": "Frederick A. Stokes Company, New York (Project Gutenberg)",
+          "year": "1912",
+          "url": "https://www.gutenberg.org/ebooks/41974",
+          "readAt": "https://www.gutenberg.org/cache/epub/41974/pg41974.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "the chief purpose of it is, I believe, to express the pomp and pleasure of the world, pursued without thought of the presence of Christ; therefore the Fool with the bells is put in the centre, immediately underneath the Christ; and in front are the couple of dogs in leash, one gnawing a bone.",
+        "lead": "John Ruskin, reading the picture:",
+        "source": {
+          "author": "John Ruskin",
+          "title": "Modern Painters, Vol. 5",
+          "publisher": "Smith, Elder & Co. (Project Gutenberg)",
+          "year": "1860",
+          "url": "https://www.gutenberg.org/ebooks/44329",
+          "readAt": "https://www.gutenberg.org/cache/epub/44329/pg44329.txt",
+          "accessed": "2026-12-29",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was to be furnished with canvas and colours, to be entitled to take his meals at the convent and receive a cask of wine as additional recompense.",
+        "lead": "On the contract of 6 June 1562 with the monks of San Giorgio Maggiore:",
+        "source": {
+          "author": "François Crastre",
+          "title": "Veronese (trans. Frederic Taber Cooper)",
+          "publisher": "Frederick A. Stokes Company, New York (Project Gutenberg)",
+          "year": "1912",
+          "url": "https://www.gutenberg.org/ebooks/41974",
+          "readAt": "https://www.gutenberg.org/cache/epub/41974/pg41974.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}
