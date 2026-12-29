@@ -1,0 +1,128 @@
+{
+  "id": "bellows-love-of-winter",
+  "artist": "george-bellows",
+  "title": "Love of Winter",
+  "date": "1914",
+  "year": 1914,
+  "medium": "Oil on canvas",
+  "dimensions": "81.6 × 101.6 cm (32 1/2 × 40 1/2 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/109780"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/George_Wesley_Bellows_-_Love_of_Winter_-_1914.1018_-_Art_Institute_of_Chicago.jpg/1280px-George_Wesley_Bellows_-_Love_of_Winter_-_1914.1018_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/George_Wesley_Bellows_-_Love_of_Winter_-_1914.1018_-_Art_Institute_of_Chicago.jpg/2560px-George_Wesley_Bellows_-_Love_of_Winter_-_1914.1018_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 961,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (George Wesley Bellows - Love of Winter - 1914.1018 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 109780
+  },
+  "phase": {
+    "label": "New York, 1907–15: the snow pictures",
+    "source": {
+      "label": "Wikipedia: “From 1907 through 1915, he executed a series of paintings depicting New York City under snowfall.”",
+      "url": "https://en.wikipedia.org/wiki/George_Bellows"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil on canvas",
+        "url": "https://www.artic.edu/artworks/109780"
+      }
+    },
+    {
+      "id": "realism",
+      "source": {
+        "label": "Wikipedia: Bellows, “an American realist painter”",
+        "url": "https://en.wikipedia.org/wiki/George_Bellows"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In January 1914 George Bellows wrote to a friend, “There has been none of my favorite snow. I must always paint the snow at least once a year.” Soon after, on February 13, a major blizzard hit New York City, inspiring the artist to paint Love of Winter.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Love of Winter",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/109780",
+          "readAt": "https://api.artic.edu/api/v1/artworks/109780?fields=id,title,description",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In these paintings Bellows developed his strong sense of light and visual texture, exhibiting a stark contrast between the blue and white expanses of snow and the rough and grimy surfaces of city structures",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "George Bellows",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/George_Bellows",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He used bright reds, yellows, and greens to intensify the winter scene and broad, slashing brushstrokes to convey movement, wind, and speed.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Love of Winter",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/109780",
+          "readAt": "https://api.artic.edu/api/v1/artworks/109780?fields=id,title,description",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The energetic group of skaters and onlookers, composed of people of a range of ages and social classes, reflects the diverse populations who enjoyed the public parks and the leisure activities they offered in early 20th-century New York City.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Love of Winter",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/109780",
+          "readAt": "https://api.artic.edu/api/v1/artworks/109780?fields=id,title,description",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Bellows was blessed with the tastes of the simple, natural man. Those tastes included such widely diversified predilections as circuses, prayer meetings, basket-ball, picnics, old ladies, band concerts, swimming pools, ball games, river excursions, prize-fights, little children.",
+        "source": {
+          "author": "Frank Crowninshield",
+          "title": "Introduction, Memorial Exhibition of the Work of George Bellows",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "1925",
+          "url": "https://archive.org/details/memorialexhibiti00metr_0",
+          "readAt": "https://archive.org/stream/memorialexhibiti00metr_0/memorialexhibiti00metr_0_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 3
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

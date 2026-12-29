@@ -1,0 +1,147 @@
+{
+  "id": "bellows-self-portrait",
+  "artist": "george-bellows",
+  "title": "Self-Portrait",
+  "date": "1921",
+  "year": 1921,
+  "medium": "lithograph",
+  "dimensions": "Sheet: 29.7 x 22.6 cm (11 11/16 x 8 7/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1935.279"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1935.279/1935.279_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1935.279/1935.279_print.jpg",
+    "width": 660,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 115125
+  },
+  "phase": {
+    "label": "Lithographs with Bolton Brown, 1921–24",
+    "source": {
+      "label": "Wikipedia: “between 1921 and 1924 he collaborated with master printer Bolton Brown”",
+      "url": "https://en.wikipedia.org/wiki/George_Bellows"
+    }
+  },
+  "tags": [
+    {
+      "id": "lithography",
+      "source": {
+        "label": "Museum record: lithograph",
+        "url": "https://clevelandart.org/art/1935.279"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "between 1921 and 1924 he collaborated with master printer Bolton Brown on more than a hundred images.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "George Bellows",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/George_Bellows",
+            "accessed": "2026-12-29",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "self-portrait",
+      "source": {
+        "label": "Museum record: Self-Portrait",
+        "url": "https://clevelandart.org/art/1935.279"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Bellows’s Self-Portrait wittily presents himself in the very act of creating it. Reflected in a scallop-framed mirror, the artist intently studies his likeness while recording it on the thick lithographic stone that would be prepared and inked to make this print.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Self-Portrait",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1935.279",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115125",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "whirling from the lithographer’s stone or the canvas to gesticulate before a mirror and capture the line of a pose.",
+        "lead": "Thomas Beer, on Bellows as his own model:",
+        "source": {
+          "author": "Thomas Beer",
+          "title": "“George W. Bellows”, in George W. Bellows: His Lithographs",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "the two men were opposites and it is to the credit of both that they formed so fruitful and enduring a combination.",
+        "lead": "George W. Eggers, on Bellows and his printer Bolton Brown:",
+        "source": {
+          "author": "George W. Eggers",
+          "title": "George Bellows (American Artists Series)",
+          "publisher": "Whitney Museum of American Art, New York (Internet Archive scan)",
+          "year": "1931",
+          "url": "https://archive.org/details/in.ernet.dli.2015.86816",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.86816/2015.86816.George-Bellows_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Bellows frequently attempted to break his smoking habit, writing on one occasion to a friend, “. . . all winter I have been making evasive gestures at cigarettes usually with the left hand and lighting them with the right.”",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Self-Portrait",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1935.279",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/115125",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "These things make up the biography of George Bellows; this is his essence.",
+        "lead": "Thomas Beer, on the lithographs as a whole:",
+        "source": {
+          "author": "Thomas Beer",
+          "title": "“George W. Bellows”, in George W. Bellows: His Lithographs",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

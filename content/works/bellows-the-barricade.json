@@ -1,0 +1,158 @@
+{
+  "id": "bellows-the-barricade",
+  "artist": "george-bellows",
+  "title": "The Barricade",
+  "date": "1918",
+  "year": 1918,
+  "medium": "oil paint on canvas",
+  "dimensions": "124.78 × 211.46 cm",
+  "museum": {
+    "name": "Birmingham Museum of Art (1990.124)",
+    "url": "https://artsbma.org/pieces/the-barricade"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/The_Barricade_by_George_Wesley_Bellows_-_BMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 706,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (The Barricade by George Wesley Bellows - BMA.jpg)"
+  },
+  "archive": {
+    "wd": "Q18577898"
+  },
+  "phase": {
+    "label": "The war series, 1918",
+    "source": {
+      "label": "Wikipedia: “In 1918, he created a series of lithographs and paintings” on the German invasion of Belgium",
+      "url": "https://en.wikipedia.org/wiki/George_Bellows"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q18577898"
+      }
+    },
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: works that “graphically depicted atrocities” of the German invasion of Belgium",
+        "url": "https://en.wikipedia.org/wiki/George_Bellows"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In 1918, he created a series of lithographs and paintings that graphically depicted atrocities which the Allies said had been committed by Germany during its invasion of Belgium.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "George Bellows",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/George_Bellows",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The series War, which chronicled these crimes, consisted of 5 oil paintings, 20 lithographic prints, and more than 30 related drawings.",
+        "lead": "The Art Institute of Chicago, on the lithograph of the same composition:",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Barricade (lithograph, 1918)",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/73307",
+          "readAt": "https://api.artic.edu/api/v1/artworks/73307?fields=id,title,description",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Though he never saw war firsthand, Bellows’s engagement with the subject grew from documentary reports on the atrocities reported in the American press.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Barricade (lithograph, 1918)",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/73307",
+          "readAt": "https://api.artic.edu/api/v1/artworks/73307?fields=id,title,description",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The artist Joseph Pennell argued that because Bellows had not witnessed the events he painted firsthand, he had no right to paint them. Bellows responded that he had not been aware that Leonardo da Vinci \"had a ticket to paint the Last Supper\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "George Bellows",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/George_Bellows",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His emotional indignation with the German armies in Belgium is no more just, perhaps, than Honoré Daumier’s rage against Louis Philippe and this attack of anger sent him back, as it had sent Manet before him, to effects of Goya.",
+        "source": {
+          "author": "Thomas Beer",
+          "title": "“George W. Bellows”, in George W. Bellows: His Lithographs",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I hate the thought of fighting—but I am all for democracy. You see it tangles a fellow up pretty badly.",
+        "lead": "Bellows in 1917, as America entered the war:",
+        "source": {
+          "author": "George Bellows",
+          "title": "“The Big Idea: George Bellows Talks About Patriotism for Beauty”, The Touchstone, vol. 1",
+          "publisher": "The Touchstone, New York (Internet Archive scan)",
+          "year": "1917",
+          "url": "https://archive.org/details/touchstone-1",
+          "readAt": "https://archive.org/stream/touchstone-1/Touchstone%201_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 1,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I would go to war for an ideal—far more easily than I could for a country.",
+        "source": {
+          "author": "George Bellows",
+          "title": "“The Big Idea: George Bellows Talks About Patriotism for Beauty”, The Touchstone, vol. 1",
+          "publisher": "The Touchstone, New York (Internet Archive scan)",
+          "year": "1917",
+          "url": "https://archive.org/details/touchstone-1",
+          "readAt": "https://archive.org/stream/touchstone-1/Touchstone%201_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 1,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

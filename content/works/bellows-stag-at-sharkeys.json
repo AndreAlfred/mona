@@ -1,0 +1,144 @@
+{
+  "id": "bellows-stag-at-sharkeys",
+  "artist": "george-bellows",
+  "title": "Stag at Sharkey's",
+  "date": "1909",
+  "year": 1909,
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 110 x 140.5 x 8.5 cm (43 5/16 x 55 5/16 x 3 3/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1922.1133"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_print.jpg",
+    "width": 1194,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Hinman B. Hurlbut Collection"
+  },
+  "archive": {
+    "cma": 92937
+  },
+  "phase": {
+    "label": "First New York years: the prize-fight pictures, 1907–09",
+    "source": {
+      "label": "Wikipedia: “He painted the work in August 1909, as a part of a boxing series.”",
+      "url": "https://en.wikipedia.org/wiki/Stag_at_Sharkey%27s"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil on canvas",
+        "url": "https://clevelandart.org/art/1922.1133"
+      }
+    },
+    {
+      "id": "ashcan-school",
+      "source": {
+        "label": "Wikipedia: “It is part of the Ashcan School movement”",
+        "url": "https://en.wikipedia.org/wiki/Stag_at_Sharkey%27s"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Bellows used quick strokes to create a blurred image, simulating the two fighters in motion. He also chose a low point of view to situate the viewer among the crowd watching the fight, creating a sense of \"expressive involvement\" in the action.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Stag at Sharkey's",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Stag_at_Sharkey%27s",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "[I do not care] about the expression of a prize fighter’s mug. A prize fighter’s muscles are his e pluribus unum.",
+        "lead": "Bellows, writing to a friend in 1910:",
+        "source": {
+          "author": "George Bellows",
+          "title": "Letter of 1910, quoted by Thomas Beer in George W. Bellows: His Lithographs",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 1
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Because public boxing was illegal in New York at the time, a private event had to be arranged in order for a bout to take place. Participation was usually limited to members of a particular club, but whenever an outsider competed, he was given temporary membership and known as a “stag.”",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Stag at Sharkey's",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1922.1133",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/92937",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Around the time Bellows painted Stag at Sharkey’s, boxing was moving from a predominantly working-class enterprise to one with greater genteel appeal.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Stag at Sharkey's",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1922.1133",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/92937",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "[I am] not interested in the morality of prize fighting. But let me say that the atmosphere around the fighters is a lot more immoral than the fighters themselves.",
+        "lead": "In the same letter:",
+        "source": {
+          "author": "George Bellows",
+          "title": "Letter of 1910, quoted by Thomas Beer in George W. Bellows: His Lithographs",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 1
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1909 journalism caught up his prize-fight scenes and much was heard about the “brutal” George Bellows.",
+        "source": {
+          "author": "Thomas Beer",
+          "title": "“George W. Bellows”, in George W. Bellows: His Lithographs",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

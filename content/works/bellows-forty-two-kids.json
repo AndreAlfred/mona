@@ -1,0 +1,131 @@
+{
+  "id": "bellows-forty-two-kids",
+  "artist": "george-bellows",
+  "title": "Forty-two Kids",
+  "date": "1907",
+  "year": 1907,
+  "medium": "oil paint on canvas",
+  "dimensions": "106.7 × 153 cm",
+  "museum": {
+    "name": "National Gallery of Art (2014.79.2)",
+    "url": "https://www.nga.gov/collection/art-object-page.134485.html"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/George_Bellows_-_Forty-two_Kids%2C_1907.jpg/1280px-George_Bellows_-_Forty-two_Kids%2C_1907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/George_Bellows_-_Forty-two_Kids%2C_1907.jpg/2560px-George_Bellows_-_Forty-two_Kids%2C_1907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 831,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (George Bellows - Forty-two Kids, 1907.jpg)"
+  },
+  "archive": {
+    "wd": "Q20191086"
+  },
+  "phase": {
+    "label": "First New York years, 1906–09",
+    "source": {
+      "label": "Frank Crowninshield: Bellows “in 1906, began exhibiting his canvases”",
+      "url": "https://archive.org/details/memorialexhibiti00metr_0"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil paint on canvas",
+        "url": "https://www.wikidata.org/wiki/Q20191086"
+      }
+    },
+    {
+      "id": "ashcan-school",
+      "source": {
+        "label": "Wikipedia: the term was applied to painters “including George Bellows”",
+        "url": "https://en.wikipedia.org/wiki/Ashcan_School"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In the Forty Two Kids something flies out into the sunlight … it is a boy and not a gull.",
+        "lead": "George W. Eggers:",
+        "source": {
+          "author": "George W. Eggers",
+          "title": "George Bellows (American Artists Series)",
+          "publisher": "Whitney Museum of American Art, New York (Internet Archive scan)",
+          "year": "1931",
+          "url": "https://archive.org/details/in.ernet.dli.2015.86816",
+          "readAt": "https://archive.org/stream/in.ernet.dli.2015.86816/2015.86816.George-Bellows_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His sentiment for beauty, in this first period, is more likely to pass out in the minor drama of the tug battling under Blackwell’s Island Bridge or in “The Lone Tenement.”",
+        "source": {
+          "author": "Thomas Beer",
+          "title": "“George W. Bellows”, in George W. Bellows: His Lithographs",
+          "publisher": "Alfred A. Knopf, New York (Internet Archive scan)",
+          "year": "1927",
+          "url": "https://archive.org/details/georgewbellowshi02bell",
+          "readAt": "https://archive.org/stream/georgewbellowshi02bell/georgewbellowshi02bell_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Fortunately, however, the crusade did not need to be waged single-handed, as Henri, Sloan, Glackens and Luks had been waging it valiantly before the younger man’s arrival upon the scene.",
+        "source": {
+          "author": "Frank Crowninshield",
+          "title": "Introduction, Memorial Exhibition of the Work of George Bellows",
+          "publisher": "The Metropolitan Museum of Art, New York (Internet Archive scan)",
+          "year": "1925",
+          "url": "https://archive.org/details/memorialexhibiti00metr_0",
+          "readAt": "https://archive.org/stream/memorialexhibiti00metr_0/memorialexhibiti00metr_0_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 3
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The Ashcan School, also called the Ash Can School, was an artistic movement in the United States during the late 19th-early 20th century that produced works portraying scenes of daily life in New York, often in the city's poorer neighborhoods.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ashcan School",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ashcan_School",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Everywhere the difficulty that I have had, even when I was quite young was to stop long enough to do the thing.",
+        "lead": "Bellows in 1917, on finding subjects:",
+        "source": {
+          "author": "George Bellows",
+          "title": "“The Big Idea: George Bellows Talks About Patriotism for Beauty”, The Touchstone, vol. 1",
+          "publisher": "The Touchstone, New York (Internet Archive scan)",
+          "year": "1917",
+          "url": "https://archive.org/details/touchstone-1",
+          "readAt": "https://archive.org/stream/touchstone-1/Touchstone%201_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 1,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}

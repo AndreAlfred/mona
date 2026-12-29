@@ -1,0 +1,145 @@
+{
+  "id": "veronese-agostino-barbarigo",
+  "artist": "paolo-veronese",
+  "title": "Portrait of Agostino Barbarigo",
+  "date": "after c. 1571",
+  "year": 1571,
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 136.2 x 136.2 x 12.1 cm (53 5/8 x 53 5/8 x 4 3/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1928.16"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_print.jpg",
+    "width": 900,
+    "height": 882,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Mrs. L. E. Holden, Mr. and Mrs. Guerdon S. Holden, and the L. E. Holden Fund"
+  },
+  "archive": {
+    "cma": 109507
+  },
+  "phase": {
+    "label": "Venice, 1570s: after Lepanto",
+    "source": {
+      "label": "Cleveland Museum of Art record: after c. 1571; the sitter died at Lepanto, 7 October 1571",
+      "url": "https://clevelandart.org/art/1928.16"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Museum record: Portrait of Agostino Barbarigo",
+        "url": "https://clevelandart.org/art/1928.16"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In the 1500s, Venetian military portraits often portrayed the sitter in armor in a pose typical of a Roman emperor, creating a link to the valor and might of ancient armies.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Portrait of Agostino Barbarigo",
+            "publisher": "The Cleveland Museum of Art",
+            "url": "https://clevelandart.org/art/1928.16",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109507",
+            "accessed": "2026-12-29",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: oil on canvas",
+        "url": "https://clevelandart.org/art/1928.16"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He has left but few portraits, but they are of great merit.",
+        "source": {
+          "author": "Franz Kugler",
+          "title": "Handbook of Painting: The Italian Schools, vol. 2 (revised by Sir Charles Eastlake and A. H. Layard)",
+          "publisher": "John Murray, London (Internet Archive scan)",
+          "year": "1887",
+          "url": "https://archive.org/details/handbookofpainti02east",
+          "readAt": "https://archive.org/stream/handbookofpainti02east/handbookofpainti02east_djvu.txt",
+          "accessed": "2026-12-29",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Barbarigo’s identity is defined by his military prowess.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Portrait of Agostino Barbarigo",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1928.16",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109507",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "the wings were commanded by the Venetian Agostino Barbarigo and the Genoese Gianandrea Doria.",
+        "lead": "At Lepanto:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Battle of Lepanto",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The victory of the Holy League is of great importance in the history of Europe and of the Ottoman Empire, with the Ottoman fleet almost completely destroyed.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Battle of Lepanto",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+          "accessed": "2026-12-29",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Barbarigo served as second in command of the Venetian naval forces during the Battle of Lepanto, fighting against the Ottoman Empire on October 7, 1571. During the skirmish, Barbarigo was slain by a Turkish arrow, which he holds in the portrait.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Portrait of Agostino Barbarigo",
+          "publisher": "The Cleveland Museum of Art",
+          "url": "https://clevelandart.org/art/1928.16",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/109507",
+          "accessed": "2026-12-29",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-29",
+    "by": "claude-routine"
+  }
+}
