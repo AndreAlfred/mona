@@ -1,0 +1,122 @@
+{
+  "id": "gainsborough-herdsman-upland-pool",
+  "artist": "thomas-gainsborough",
+  "title": "A Herdsman with Three Cows by an Upland Pool",
+  "date": "mid-1780s",
+  "year": 1780,
+  "medium": "watercolor, ink and oil paint heightened with white chalk (\"Bristol lead white\")",
+  "dimensions": "Sheet: 21.9 x 31.3 cm (8 5/8 x 12 5/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2006.156"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2006.156/2006.156_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2006.156/2006.156_print.jpg",
+    "width": 1263,
+    "height": 884,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund"
+  },
+  "archive": {
+    "cma": 164753
+  },
+  "phase": {
+    "label": "Late landscape drawings, mid-1780s",
+    "source": {
+      "label": "Wikipedia: “In 1774, Gainsborough and his family moved to London to live in Schomberg House, Pall Mall”",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Gainsborough"
+    }
+  },
+  "tags": [
+    {
+      "id": "watercolour",
+      "source": {
+        "label": "Cleveland Museum of Art: “delicate layers of watercolor, ink, oil paint, and chalk”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/164753"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “landscape painting was Thomas Gainsborough’s love and lifelong pleasure”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/164753"
+      }
+    },
+    {
+      "id": "drawing",
+      "source": {
+        "label": "Cleveland Museum of Art: “a group of 14 landscape drawings”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/164753"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "…do you really think that a regular composition in the Landskip [landscape] way should ever be filled with History, or any figures but such as fill a place (I won't say stop a gap) or create a little business for the eye to be drawn from the trees in order to return to them with more glee.",
+        "lead": "Gainsborough, on figures in a landscape:",
+        "source": {
+          "author": "Thomas Gainsborough",
+          "title": "Letter to William Jackson, from Bath, 23 August 1767",
+          "publisher": "Wikiquote (citing Whitley, Thomas Gainsborough, 1915, p. 379)",
+          "year": "1767",
+          "readAt": "https://en.wikiquote.org/wiki/Thomas_Gainsborough",
+          "accessed": "2026-12-30",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although he was one of the most celebrated society portraitists of his day, landscape painting was Thomas Gainsborough’s love and lifelong pleasure. Here, delicate layers of watercolor, ink, oil paint, and chalk result in a jewel-like work on paper.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "A Herdsman with Three Cows by an Upland Pool",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/164753",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He even framed a kind of model of landscapes on his table; composed of broken stones, dried herbs, and pieces of looking-glass, which he magnified and improved into rocks, trees, and water.",
+        "lead": "Joshua Reynolds, on how Gainsborough invented landscapes:",
+        "source": {
+          "author": "Joshua Reynolds",
+          "title": "Discourse XIV, delivered to the Students of the Royal Academy",
+          "publisher": "Fifteen Discourses, ed. Ernest Rhys (Project Gutenberg)",
+          "year": "1788",
+          "url": "https://www.gutenberg.org/ebooks/52436",
+          "readAt": "https://www.gutenberg.org/cache/epub/52436/pg52436.txt",
+          "accessed": "2026-12-30",
+          "tier": 3
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The composition combines the rural scene of a herdsman and three cows with an imagined, majestic mountain view, mingling the pastoral with the sublime. The sheet was among a group of 14 landscape drawings that Gainsborough selected as a gift for a close friend.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "A Herdsman with Three Cows by an Upland Pool",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/164753",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

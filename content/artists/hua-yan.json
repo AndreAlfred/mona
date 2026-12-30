@@ -1,0 +1,106 @@
+{
+  "id": "hua-yan",
+  "name": "Hua Yan",
+  "born": 1682,
+  "died": 1756,
+  "active": "1705–1750s",
+  "nationality": "Chinese",
+  "period": "eighteenth-century",
+  "movements": [
+    {
+      "id": "yangzhou-eccentrics",
+      "source": {
+        "label": "Cahill: the Eight Eccentrics “properly includes three who can be recognized as major painters: Chin Nung, Hua Yen and Lo P’ing”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Cahill: Hua Yan’s “pictures of birds, flowers and animals were highly praised in his time”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "shitao",
+      "name": "Shitao",
+      "source": {
+        "label": "Cahill: “Tao-chi in Yang-chou” and the other individualists “had set persuasive examples” for the eighteenth-century Yangzhou painters",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "ren-yi",
+      "name": "Ren Yi (Ren Bonian)",
+      "source": {
+        "label": "Shan Guolin: “The loose and simple style of Hua Yan and the bold and severe manner of Zhu Da particularly attracted him”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    },
+    {
+      "id": "xugu",
+      "name": "Xugu",
+      "source": {
+        "label": "Shan Guolin on Xugu: “He also adopted Hua Yan's loose, free brush”",
+        "url": "https://archive.org/details/ost-art-centuryincrisism00andr"
+      }
+    }
+  ],
+  "wikidata": "Q1042125",
+  "archive": {
+    "aic": 12128,
+    "cma": [
+      23570
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Since I became an orphan, I set about to travel widely. Like an uprooted man, I was aimless. In the end, all I have left is but to heave a deep sigh.",
+      "lead": "Hua Yan, about 23, inscribing his own portrait:",
+      "source": {
+        "author": "Hua Yan",
+        "title": "Inscription on Layered Peaks and Splashing Waterfall: Portrait of Hua Yan as a Young Man",
+        "publisher": "Cleveland Museum of Art (translation)",
+        "year": "1705",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+        "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+        "accessed": "2026-12-30",
+        "tier": 1
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "The most versatile and technically accomplished of the Yang-chou masters was Hua Yen. His pictures of birds, flowers and animals were highly praised in his time; his landscapes received less attention.",
+      "source": {
+        "author": "James Cahill",
+        "title": "Chinese Painting (Treasures of Asia)",
+        "publisher": "Skira (Internet Archive scan)",
+        "year": "1960",
+        "page": "189",
+        "url": "https://archive.org/details/dli.ministry.27328",
+        "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+        "accessed": "2026-12-30",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He was born in Shanghang (上杭) Fujian province and lived in Yangzhou and later in Hangzhou. Yan's work is within the tradition of the Yangzhou school and is often named as one of the Eight Eccentrics of Yangzhou.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Hua Yan",
+        "readAt": "https://en.wikipedia.org/wiki/Hua_Yan",
+        "accessed": "2026-12-30",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

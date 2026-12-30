@@ -1,0 +1,141 @@
+{
+  "id": "gainsborough-morning-walk",
+  "artist": "thomas-gainsborough",
+  "title": "Mr and Mrs William Hallett ('The Morning Walk')",
+  "date": "1785",
+  "year": 1785,
+  "medium": "oil paint on canvas",
+  "dimensions": "236 × 179 cm",
+  "museum": {
+    "name": "National Gallery (NG6209)",
+    "url": "https://www.wikidata.org/wiki/Q12738203"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Thomas_Gainsborough_-_Mr_and_Mrs_William_Hallett_%28%27The_Morning_Walk%27%29_-_WGA8418.jpg/1280px-Thomas_Gainsborough_-_Mr_and_Mrs_William_Hallett_%28%27The_Morning_Walk%27%29_-_WGA8418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Thomas_Gainsborough_-_Mr_and_Mrs_William_Hallett_%28%27The_Morning_Walk%27%29_-_WGA8418.jpg/2560px-Thomas_Gainsborough_-_Mr_and_Mrs_William_Hallett_%28%27The_Morning_Walk%27%29_-_WGA8418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1568,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Gainsborough - Mr and Mrs William Hallett ('The Morning Walk') - WGA8418.jpg)"
+  },
+  "archive": {
+    "wd": "Q12738203"
+  },
+  "phase": {
+    "label": "London, 1785",
+    "source": {
+      "label": "Wikipedia: “In 1774, Gainsborough and his family moved to London to live in Schomberg House, Pall Mall”",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Gainsborough"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: Gainsborough “was commissioned by Hallett”",
+        "url": "https://en.wikipedia.org/wiki/Mr_and_Mrs_William_Hallett"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: “walking arm in arm along a path through some woods”",
+        "url": "https://en.wikipedia.org/wiki/Mr_and_Mrs_William_Hallett"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: “oil paint on canvas”",
+        "url": "https://www.wikidata.org/wiki/Q12738203"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The couple are captured with the typical feathery brushwork of Gainsborough's late career, walking arm in arm along a path through some woods, accompanied by a Pomeranian sheepdog",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mr and Mrs William Hallett",
+          "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_William_Hallett",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "During the 1770s and 1780s Gainsborough developed a type of portrait in which he integrated the sitter into the landscape.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Thomas Gainsborough",
+          "readAt": "https://en.wikipedia.org/wiki/Thomas_Gainsborough",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It must be allowed, that this hatching manner of Gainsborough did very much contribute to the lightness of effect which is so eminent a beauty in his pictures; as, on the contrary, much smoothness, and uniting the colours, is apt to produce heaviness.",
+        "lead": "Joshua Reynolds, on Gainsborough’s handling:",
+        "source": {
+          "author": "Joshua Reynolds",
+          "title": "Discourse XIV, delivered to the Students of the Royal Academy",
+          "publisher": "Fifteen Discourses, ed. Ernest Rhys (Project Gutenberg)",
+          "year": "1788",
+          "url": "https://www.gutenberg.org/ebooks/52436",
+          "readAt": "https://www.gutenberg.org/cache/epub/52436/pg52436.txt",
+          "accessed": "2026-12-30",
+          "tier": 3
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Gainsborough's composition was the inspiration for George Romney's portrait of Sir Christopher and Lady Sykes, known as The Evening Walk",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mr and Mrs William Hallett",
+          "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_William_Hallett",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Gainsborough painted the work in the summer of 1785, when the subjects, William Hallett (1764–1842) and Elizabeth Stephen (1763/4-1833) were both aged 21, shortly before their wedding at the church of St Lawrence in Little Stanmore on 30 July 1785.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mr and Mrs William Hallett",
+          "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_William_Hallett",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They were married for almost 48 years, with two sons and four daughters.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mr and Mrs William Hallett",
+          "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_William_Hallett",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

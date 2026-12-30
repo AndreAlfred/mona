@@ -1,0 +1,83 @@
+{
+  "id": "hua-yan-white-peony",
+  "artist": "hua-yan",
+  "title": "White Peony and Rocks",
+  "date": "1752",
+  "year": 1752,
+  "museum": {
+    "name": "Metropolitan Museum of Art (13.220.119)",
+    "url": "https://www.metmuseum.org/art/collection/search/49239"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Hua_Yan_-_White_Peony_and_Rocks_-_13.220.119_-_Metropolitan_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2517,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Hua Yan - White Peony and Rocks - 13.220.119 - Metropolitan Museum of Art.jpg)"
+  },
+  "archive": {
+    "wd": "Q78824913"
+  },
+  "phase": {
+    "label": "Late bird-and-flower paintings, 1750s",
+    "source": {
+      "label": "Wikidata: White Peony and Rocks, 1752, Metropolitan Museum of Art",
+      "url": "https://www.wikidata.org/wiki/Q78824913"
+    }
+  },
+  "tags": [
+    {
+      "id": "bird-and-flower-painting",
+      "source": {
+        "label": "Cahill: Hua Yan’s “pictures of birds, flowers and animals were highly praised in his time”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The most versatile and technically accomplished of the Yang-chou masters was Hua Yen. His pictures of birds, flowers and animals were highly praised in his time; his landscapes received less attention.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "189",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-30",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He is skilled in drawing from life, having encompassed all the feathered creatures and studied their [habits] in flight, calling, drinking and pecking. Consequently, his paintings in this genre are noted for lively exuberance. His landscapes are rarer.",
+        "lead": "Chen Wenshu, in 1825:",
+        "source": {
+          "author": "Chen Wenshu",
+          "title": "Colophon (1825) on Hua Yan’s Conversation in Autumn",
+          "publisher": "Cleveland Museum of Art (translation)",
+          "year": "1825",
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+          "accessed": "2026-12-30",
+          "tier": 3
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "ai",
+        "text": "Hua Yan painted this at about seventy. In China the peony was prized as the “king of flowers,” a sign of wealth and honour, and garden rocks stood for endurance — a pairing often given as a wish for lasting good fortune."
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}
