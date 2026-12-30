@@ -1,0 +1,127 @@
+{
+  "id": "gainsborough-market-cart",
+  "artist": "thomas-gainsborough",
+  "title": "The Market Cart",
+  "date": "1786",
+  "year": 1786,
+  "medium": "oil paint on canvas",
+  "dimensions": "184 × 153 cm",
+  "museum": {
+    "name": "National Gallery (NG80)",
+    "url": "https://www.wikidata.org/wiki/Q5966011"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Thomas_Gainsborough_002.jpg/1280px-Thomas_Gainsborough_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1453,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Gainsborough 002.jpg)"
+  },
+  "archive": {
+    "wd": "Q5966011"
+  },
+  "phase": {
+    "label": "Final landscapes, 1786–87",
+    "source": {
+      "label": "Wikipedia: “one of his final landscapes, painted about 18 months before his death”",
+      "url": "https://en.wikipedia.org/wiki/The_Market_Cart"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: “one of his final landscapes”",
+        "url": "https://en.wikipedia.org/wiki/The_Market_Cart"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: “oil paint on canvas”",
+        "url": "https://www.wikidata.org/wiki/Q5966011"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is one of his final landscapes, painted about 18 months before his death.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Market Cart",
+          "readAt": "https://en.wikipedia.org/wiki/The_Market_Cart",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painting depicts a horse-drawn cart, with two girls sat aboard, travelling along a woodland path. It was first exhibited at Gainsborough's own home in Pall Mall in 1786. He would later add a figure of a woodman gathering bundles of wood in 1787.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Market Cart",
+          "readAt": "https://en.wikipedia.org/wiki/The_Market_Cart",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The solitary shepherd with his flock, the peasant returning from the wood with his bundle of faggots, the dark-some lane or dell, the sweet little cottage-girl at the spring with her pitcher, were the things which he delighted to paint, and which he painted with exquisite refinement, yet not refinement beyond nature.",
+        "lead": "John Constable, who grew up in the same Suffolk country:",
+        "source": {
+          "author": "John Constable",
+          "title": "Remarks on Gainsborough",
+          "publisher": "Wikiquote (citing Lord Ronald Sutherland Gower, Thomas Gainsborough, 1903, p. 7)",
+          "year": "before 1830",
+          "readAt": "https://en.wikiquote.org/wiki/Thomas_Gainsborough",
+          "accessed": "2026-12-30",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "I can from a sincere Heart say that I always admired and sincerely loved Sir Joshua Reynolds.",
+        "lead": "Dying, Gainsborough asked his rival to visit:",
+        "source": {
+          "author": "Thomas Gainsborough",
+          "title": "Last letter to Sir Joshua Reynolds, July 1788",
+          "publisher": "Wikiquote (citing Whitley, Thomas Gainsborough, 1915, p. 307)",
+          "year": "1788",
+          "readAt": "https://en.wikiquote.org/wiki/Thomas_Gainsborough",
+          "accessed": "2026-12-30",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "…the impression of it upon my mind was, that his regret at losing life was principally the regret of leaving his art; and more especially as he now began, he said, to see what his deficiencies were; which, he said, he flattered himself in his last works were in some measure supplied.",
+        "lead": "Reynolds, on that last meeting:",
+        "source": {
+          "author": "Joshua Reynolds",
+          "title": "Discourse XIV, delivered to the Students of the Royal Academy",
+          "publisher": "Fifteen Discourses, ed. Ernest Rhys (Project Gutenberg)",
+          "year": "1788",
+          "url": "https://www.gutenberg.org/ebooks/52436",
+          "readAt": "https://www.gutenberg.org/cache/epub/52436/pg52436.txt",
+          "accessed": "2026-12-30",
+          "tier": 3
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

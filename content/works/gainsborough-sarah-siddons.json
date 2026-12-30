@@ -1,0 +1,131 @@
+{
+  "id": "gainsborough-sarah-siddons",
+  "artist": "thomas-gainsborough",
+  "title": "Mrs. Sarah Siddons",
+  "date": "1785",
+  "year": 1785,
+  "medium": "black chalk with extensive stump work with traces of white gouache",
+  "dimensions": "Sheet: 46.8 x 35.3 cm (18 7/16 x 13 7/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1976.6"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1976.6/1976.6_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1976.6/1976.6_print.jpg",
+    "width": 686,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 148811
+  },
+  "phase": {
+    "label": "London, 1785",
+    "source": {
+      "label": "Wikipedia: “In 1774, Gainsborough and his family moved to London to live in Schomberg House, Pall Mall”",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Gainsborough"
+    }
+  },
+  "tags": [
+    {
+      "id": "chalk-drawing",
+      "source": {
+        "label": "Cleveland Museum of Art: “black chalk with extensive stump work”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/148811"
+      }
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Cleveland Museum of Art: “the artist’s finished painting of the famous actress Mrs. Sarah Siddons”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/148811"
+      }
+    },
+    {
+      "id": "drawing",
+      "source": {
+        "label": "Cleveland Museum of Art: “This study”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/148811"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Although Thomas Gainsborough produced about a thousand portraits in oil, the artist typically worked directly on the canvas rather than making preparatory drawings of his sitters. This study, so closely related to the artist’s finished painting of the famous actress Mrs. Sarah Siddons, is highly unusual.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Mrs. Sarah Siddons",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/148811",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "One scholar has hypothesized that because the portrait was not made on commission but conceived for an exhibition in his studio, Gainsborough may have had only a single sitting with the celebrated actress",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Mrs. Sarah Siddons",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/148811",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Now Gainsborough's portraits were often little more, in regard to finishing, or determining the form of the features, than what generally attends a dead colour; but as he was always attentive to the general effect, or whole together, I have often imagined that this unfinished manner contributed even to that striking resemblance for which his portraits are so remarkable.",
+        "lead": "Joshua Reynolds, on Gainsborough’s likenesses:",
+        "source": {
+          "author": "Joshua Reynolds",
+          "title": "Discourse XIV, delivered to the Students of the Royal Academy",
+          "publisher": "Fifteen Discourses, ed. Ernest Rhys (Project Gutenberg)",
+          "year": "1788",
+          "url": "https://www.gutenberg.org/ebooks/52436",
+          "readAt": "https://www.gutenberg.org/cache/epub/52436/pg52436.txt",
+          "accessed": "2026-12-30",
+          "tier": 3
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Sarah Siddons (née Kemble; 5 July 1755 – 8 June 1831) was a Welsh actress, the best-known tragedienne of the 18th century.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sarah Siddons",
+          "readAt": "https://en.wikipedia.org/wiki/Sarah_Siddons",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Her most famous role was that of Lady Macbeth, which she first performed on 2 February 1785.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sarah Siddons",
+          "readAt": "https://en.wikipedia.org/wiki/Sarah_Siddons",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

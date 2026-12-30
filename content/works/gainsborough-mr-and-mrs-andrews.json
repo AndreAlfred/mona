@@ -1,0 +1,147 @@
+{
+  "id": "gainsborough-mr-and-mrs-andrews",
+  "artist": "thomas-gainsborough",
+  "title": "Mr and Mrs Andrews",
+  "date": "c. 1750",
+  "year": 1748,
+  "medium": "oil paint on canvas",
+  "dimensions": "69.8 × 119.4 cm",
+  "museum": {
+    "name": "National Gallery (NG6301)",
+    "url": "https://www.wikidata.org/wiki/Q1619527"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Thomas_Gainsborough_-_Mr._und_Mrs._Andrews_%28c._1750%29.jpg/1280px-Thomas_Gainsborough_-_Mr._und_Mrs._Andrews_%28c._1750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Thomas_Gainsborough_-_Mr._und_Mrs._Andrews_%28c._1750%29.jpg/2560px-Thomas_Gainsborough_-_Mr._und_Mrs._Andrews_%28c._1750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 704,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Thomas Gainsborough - Mr. und Mrs. Andrews (c. 1750).jpg)"
+  },
+  "archive": {
+    "wd": "Q1619527"
+  },
+  "phase": {
+    "label": "Back in Suffolk, c. 1750",
+    "source": {
+      "label": "Wikipedia: Gainsborough “returned to Sudbury, Suffolk, his home town as well as that of the Andrews”",
+      "url": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews"
+    }
+  },
+  "tags": [
+    {
+      "id": "conversation-piece",
+      "source": {
+        "label": "Wikipedia: “Conversation piece was the term for a group portrait that contained other elements and activities”",
+        "url": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Conversation piece was the term for a group portrait that contained other elements and activities, but these normally showed more figures, seen engaged in some activity or in an interior, rather than a landscape empty of people.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Mr and Mrs Andrews",
+            "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews",
+            "accessed": "2026-12-30",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “a double portrait, here of a recently married couple”",
+        "url": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews"
+      }
+    },
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: “as well as a landscape view of the English countryside”",
+        "url": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: “oil paint on canvas”",
+        "url": "https://www.wikidata.org/wiki/Q1619527"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The work is an unusual combination of two common types of painting of the period: a double portrait, here of a recently married couple, Robert and Frances Andrews, as well as a landscape view of the English countryside.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mr and Mrs Andrews",
+          "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Mr and Mrs Andrews contains the widest landscape of Gainsborough's portraits, and he would not return to such compositions.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mr and Mrs Andrews",
+          "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "…after an apprenticeship in London with the French artist Hubert-François Gravelot, from whom he learnt the French rococo style. There, he also picked up a love of landscapes in the Dutch style. However, landscape painting was far less prestigious and more poorly paid than portrait work",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mr and Mrs Andrews",
+          "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The neat parallel rows of corn produced by Jethro Tull's revolutionary and controversial seed drill show that this is a thoroughly modern and efficient farm.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mr and Mrs Andrews",
+          "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Soon the painting began to receive hostile scrutiny as a paradigm of the paternalist and capitalist society of 18th-century England, but it remains a firm popular favourite.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Mr and Mrs Andrews",
+          "readAt": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

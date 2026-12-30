@@ -1,0 +1,124 @@
+{
+  "id": "hua-yan-autumn-scene",
+  "artist": "hua-yan",
+  "title": "Autumn Scene",
+  "date": "1729",
+  "year": 1729,
+  "dimensions": "22.9 × 15.7 cm",
+  "museum": {
+    "name": "Freer Gallery of Art",
+    "url": "https://www.wikidata.org/wiki/Q116894490"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Hua_Yen_001.jpg/1280px-Hua_Yen_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1773,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Hua Yen 001.jpg)"
+  },
+  "archive": {
+    "wd": "Q116894490"
+  },
+  "phase": {
+    "label": "Album leaves of the late 1720s",
+    "source": {
+      "label": "Cahill: “Hua Yen (1682-1765): An Autumn Scene. Dated 1729. Album leaf. Ink and light color on paper”",
+      "url": "https://archive.org/details/dli.ministry.27328"
+    }
+  },
+  "tags": [
+    {
+      "id": "album-leaf",
+      "source": {
+        "label": "Cahill: “An Autumn Scene. Dated 1729. Album leaf”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Cahill: “the best of his landscapes, especially those in album-leaf form”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    },
+    {
+      "id": "dry-brush",
+      "source": {
+        "label": "Cahill on this leaf: “the dry-brush lineament, soft but never weak”",
+        "url": "https://archive.org/details/dli.ministry.27328"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Today the best of his landscapes, especially those in album-leaf form, can be admired as small masterpieces of abbreviation. They recapture something of the lyricism of Southern Sung album leaves, although they are very different in style and reflect a less serious approach both to nature and to the art of painting, treating familiar themes with a light, sometimes playful touch.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "189",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-30",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He revealed a new phase of art with wonderful skill. I have seen more than twenty pictures by him and there was not a single one among them which did not reveal something new and surprising; they all seemed so natural.",
+        "lead": "The nineteenth-century writer Qin Zuyong, as translated by Osvald Sirén:",
+        "source": {
+          "author": "Qin Zuyong (Ch‘in Tsu-yung)",
+          "title": "quoted in Osvald Sirén, Chinese Painting: Leading Masters and Principles, vol. V",
+          "publisher": "Lund Humphries (Internet Archive scan)",
+          "year": "1958",
+          "page": "248",
+          "url": "https://archive.org/details/in.gov.ignca.17931",
+          "readAt": "https://archive.org/stream/in.gov.ignca.17931/17931_djvu.txt",
+          "accessed": "2026-12-30",
+          "tier": 3
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "[The Eight Eccentrics of Yangzhou] refers to a group of eight Qing dynasty Chinese painters active in the eighteenth century who were known for rejecting the orthodox ideas about painting in favor of a style deemed expressive and individualist.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Eight Eccentrics of Yangzhou",
+          "readAt": "https://en.wikipedia.org/wiki/Eight_Eccentrics_of_Yangzhou",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "A strolling scholar pauses to look pensively across the water at a distant peak, his attitude of passive contemplation implicit in his stance. A few red leaves drift down from the branches of the tallest tree, delicately enhancing the mild melancholy of the scene.",
+        "lead": "James Cahill, on this leaf:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "189",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-30",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  },
+  "medium": "Album leaf; ink and light color on paper"
+}

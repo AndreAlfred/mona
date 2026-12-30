@@ -1,0 +1,110 @@
+{
+  "id": "hua-yan-album-chrysanthemums-at-fence",
+  "artist": "hua-yan",
+  "title": "Album of Landscape Paintings Illustrating Old Poems: Man with a Staff Admires Chrysanthemums at a Fence",
+  "date": "1745",
+  "year": 1745,
+  "medium": "Album leaf; ink and light color on paper",
+  "dimensions": "Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1982.68.3"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1982.68.3/1982.68.3_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1982.68.3/1982.68.3_print.jpg",
+    "width": 1092,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Edwin R. and Harriet Pelton Perkins Memorial Fund"
+  },
+  "archive": {
+    "cma": 151030
+  },
+  "phase": {
+    "label": "Album Illustrating Old Poems, 1745",
+    "source": {
+      "label": "Cleveland Museum of Art: Album of Landscape Painting Illustrating Old Poems, 1745, an “Album of twelve leaves”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/151024"
+    }
+  },
+  "tags": [
+    {
+      "id": "album-leaf",
+      "source": {
+        "label": "Cleveland Museum of Art: “Album leaf; ink and light color on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151030"
+      }
+    },
+    {
+      "id": "yangzhou-eccentrics",
+      "source": {
+        "label": "Cleveland Museum of Art: “Hua Yan is one of the Eight Eccentrics of Yangzhou”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151024"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: the leaf evokes a poem “by poet and recluse Tao Qian”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151030"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Today the best of his landscapes, especially those in album-leaf form, can be admired as small masterpieces of abbreviation. They recapture something of the lyricism of Southern Sung album leaves, although they are very different in style and reflect a less serious approach both to nature and to the art of painting, treating familiar themes with a light, sometimes playful touch.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "189",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-30",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "They gathered in the salons of rich merchants who had made their fortunes in the salt trade or some other variety of commerce, and who now competed as patrons of the arts, providing lavish entertainment for scholars, poets and painters. The special tone of Yang-chou culture in this period was set by such gatherings, at which wealth paid tribute to genius, and after genius, to eccentricity.",
+        "lead": "James Cahill, on Yangzhou in Hua Yan’s day:",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "188–89",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-30",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Hua Yan’s painting of a gentleman admiring orange chrysanthemums evokes a quote from the poem Drinking Wine by poet and recluse Tao Qian (also called Tao Yuanming, AD 365–427): \"I pluck chrysanthemums under the eastern fence, and serenely I gaze at the southern mountains.\"",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Album of Landscape Paintings Illustrating Old Poems: Man with a Staff Admires Chrysanthemums at a Fence",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/151030",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

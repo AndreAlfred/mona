@@ -1,0 +1,158 @@
+{
+  "id": "hua-yan-conversation-in-autumn",
+  "artist": "hua-yan",
+  "title": "Conversation in Autumn",
+  "date": "1732",
+  "year": 1732,
+  "medium": "Hanging scroll; ink and light color on paper",
+  "dimensions": "Overall: 218.5 x 71.7 cm (86 x 28 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1954.263"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1954.263/1954.263_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1954.263/1954.263_print.jpg",
+    "width": 363,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund"
+  },
+  "archive": {
+    "cma": 131673
+  },
+  "phase": {
+    "label": "Mature landscapes, 1732",
+    "source": {
+      "label": "Cleveland Museum of Art: the artist’s inscription is dated “the renzi year [1732]”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/131673"
+    }
+  },
+  "tags": [
+    {
+      "id": "painting-after-the-ancients",
+      "source": {
+        "label": "Hua Yan’s inscription: “I happened to have imitated the brush style of Yuan masters”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/131673"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "On a winter day in the renzi year [1732], while leisurely sitting in my mountain pavilion, I happened to have imitated the brush style of Yuan masters on the two verses: \"A guest came from the dusty world for a visit; in the small cottage we talked about the sound of autumn.\"",
+          "lead": "Hua Yan’s inscription on the scroll:",
+          "source": {
+            "author": "Hua Yan",
+            "title": "Inscription on Conversation in Autumn",
+            "publisher": "Cleveland Museum of Art (translation)",
+            "year": "1732",
+            "url": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+            "accessed": "2026-12-30",
+            "tier": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “Hanging scroll; ink and light color on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/131673"
+      }
+    },
+    {
+      "id": "three-perfections",
+      "source": {
+        "label": "Cleveland Museum of Art: “Artist's inscription, signature, and 2 seals” illustrating two poetic lines",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/131673"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Cleveland Museum of Art: “an intimate world—simple and rustic—amid a landscape”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/131673"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Two figures sit conversing in a thatched cottage. … Hua Yan presented an intimate world—simple and rustic—amid a landscape.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Conversation in Autumn",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The highest achievement in the art of painting is to penetrate deeply into the chamber of old masters, but at the same time transcend the bounds of conventional rules. … in addition to his own innovative ideas. Hence the distinctive style.",
+        "lead": "The painter Zhu Angzhi (1764–1841), in a colophon on the scroll:",
+        "source": {
+          "author": "Zhu Angzhi",
+          "title": "Colophon on Hua Yan’s Conversation in Autumn",
+          "publisher": "Cleveland Museum of Art (translation)",
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+          "accessed": "2026-12-30",
+          "tier": 3
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He is skilled in drawing from life, having encompassed all the feathered creatures and studied their [habits] in flight, calling, drinking and pecking. Consequently, his paintings in this genre are noted for lively exuberance. His landscapes are rarer. … The painting here is known for its aged elegance. In the chilling wilderness, it is fraught with an untrammeled spirit.",
+        "lead": "Chen Wenshu, in an 1825 colophon on the scroll:",
+        "source": {
+          "author": "Chen Wenshu",
+          "title": "Colophon (1825) on Hua Yan’s Conversation in Autumn",
+          "publisher": "Cleveland Museum of Art (translation)",
+          "year": "1825",
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+          "accessed": "2026-12-30",
+          "tier": 3
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The cool wilderness depicted in this work conveys an aloofness that may reveal the inner world of a scholar-artist who failed the civil service examination but preserved a sense of pride and endurance in his humble surroundings.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Conversation in Autumn",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "\"The Sound of Autumn\" is the title of a famous rhymed prose by the great Song scholar, Ouyang Xiu (1007–1072).",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Conversation in Autumn",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/131673",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

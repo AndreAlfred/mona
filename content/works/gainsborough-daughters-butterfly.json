@@ -1,0 +1,110 @@
+{
+  "id": "gainsborough-daughters-butterfly",
+  "artist": "thomas-gainsborough",
+  "title": "The Painter's Daughters chasing a Butterfly",
+  "date": "c. 1756",
+  "year": 1756,
+  "medium": "oil paint on canvas",
+  "dimensions": "113.5 × 105 cm",
+  "museum": {
+    "name": "National Gallery (NG1811)",
+    "url": "https://www.wikidata.org/wiki/Q26492701"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/File-Gainsborough_-_The_Painters_Daughters_Chasing_a_ButterflyHD.jpg/1280px-File-Gainsborough_-_The_Painters_Daughters_Chasing_a_ButterflyHD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/File-Gainsborough_-_The_Painters_Daughters_Chasing_a_ButterflyHD.jpg/2560px-File-Gainsborough_-_The_Painters_Daughters_Chasing_a_ButterflyHD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1294,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (File-Gainsborough - The Painters Daughters Chasing a ButterflyHD.jpg)"
+  },
+  "archive": {
+    "wd": "Q26492701"
+  },
+  "phase": {
+    "label": "Ipswich, 1752–1759",
+    "source": {
+      "label": "Wikipedia: “In 1752, he and his family, now including two daughters … moved to Ipswich”",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Gainsborough"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Wikipedia: “The painting depicts the artists daughters, Mary … and Margaret”",
+        "url": "https://en.wikipedia.org/wiki/The_Painter%27s_Daughters_Chasing_a_Butterfly"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: “oil paint on canvas”",
+        "url": "https://www.wikidata.org/wiki/Q26492701"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Painter's Daughters Chasing a Butterfly proved to be a pivotal moment in Gainsborough's artistry as Jonathan Jones writes that \"[it] was one of the first works in which Gainsborough developed from his early, Dutch-realist manner to the exuberant scale of his later portraits\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Painter's Daughters Chasing a Butterfly",
+          "readAt": "https://en.wikipedia.org/wiki/The_Painter%27s_Daughters_Chasing_a_Butterfly",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "I don't think it would be more ridiculous for a person to put his nose close to the canvas and say the colours smell offensive than to say how rough the paint lies; for one is just as material as the other with regard to hurting the effect and drawing of a picture.",
+        "lead": "Defending his rough paint surface to a client, from Ipswich in 1758:",
+        "source": {
+          "author": "Thomas Gainsborough",
+          "title": "Letter from Ipswich to a client in Colchester, March 1758",
+          "publisher": "Wikiquote (citing Whitley, Thomas Gainsborough, 1915, pp. 20–21)",
+          "year": "1758",
+          "readAt": "https://en.wikiquote.org/wiki/Thomas_Gainsborough",
+          "accessed": "2026-12-30",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In 1752, he and his family, now including two daughters, Mary (\"Molly\", 1750–1826) and Margaret (\"Peggy\", 1751–1820), moved to Ipswich. Commissions for portraits increased, but his clients included mainly local merchants and squires.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Thomas Gainsborough",
+          "readAt": "https://en.wikipedia.org/wiki/Thomas_Gainsborough",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The younger daughter reaching to grab the butterfly represents the fragility of life while the elder daughter's apprehensive facial expression reveals her edging towards maturity.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Painter's Daughters Chasing a Butterfly",
+          "readAt": "https://en.wikipedia.org/wiki/The_Painter%27s_Daughters_Chasing_a_Butterfly",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "hua-yan-portrait-as-young-man",
+  "artist": "hua-yan",
+  "title": "Layered Peaks and Splashing Waterfall: Portrait of Hua Yan as a Young Man",
+  "date": "1705",
+  "year": 1705,
+  "medium": "Hanging scroll; ink and color on silk",
+  "dimensions": "Painting: 130 x 47.2 cm (51 3/16 x 18 9/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2001.120"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2001.120/2001.120_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2001.120/2001.120_print.jpg",
+    "width": 380,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of various donors by exchange"
+  },
+  "archive": {
+    "cma": 161781
+  },
+  "phase": {
+    "label": "Early years: portrait at about 23, 1705",
+    "source": {
+      "label": "Cleveland Museum of Art: “Hua Yan is shown here at the age of about 23”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/161781"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Cleveland Museum of Art: “This portrait was jointly executed by Wei Shijie and Hua Yan himself”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/161781"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The sword at his back is a reference to his early desire for a military career, while the scholar’s robe suggests an opposing aspiration. Together these are signs of a complex personality.",
+          "source": {
+            "author": "Cleveland Museum of Art",
+            "title": "Layered Peaks and Splashing Waterfall: Portrait of Hua Yan as a Young Man",
+            "publisher": "Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+            "accessed": "2026-12-30",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-scroll",
+      "source": {
+        "label": "Cleveland Museum of Art: “Hanging scroll; ink and color on silk”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/161781"
+      }
+    },
+    {
+      "id": "shan-shui",
+      "source": {
+        "label": "Cleveland Museum of Art: Hua Yan “painted the landscape in the background”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/161781"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This portrait was jointly executed by Wei Shijie and Hua Yan himself who painted the landscape in the background. Hua Yan is shown here at the age of about 23.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Layered Peaks and Splashing Waterfall: Portrait of Hua Yan as a Young Man",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The painting also reveals Hua Yan’s early talent in painting. While Wei Shijie is little known, Hua Yan would later become a well-known painter.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Layered Peaks and Splashing Waterfall: Portrait of Hua Yan as a Young Man",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "I am not so skilled in portraiture; You are far superior in composing pictures. By chance we had a piece of silk cut to size.",
+        "lead": "The portraitist Wei Shijie, in a poem on the painting:",
+        "source": {
+          "author": "Wei Shijie",
+          "title": "Poem inscribed on Layered Peaks and Splashing Waterfall",
+          "publisher": "Cleveland Museum of Art (translation)",
+          "year": "1705",
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+          "accessed": "2026-12-30",
+          "tier": 3
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In addition to Wei Shijie and Hua Yan, nine of Hua Yan’s contemporary friends left inscriptions on the painting.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Layered Peaks and Splashing Waterfall: Portrait of Hua Yan as a Young Man",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "My kind mother has been longing for me. It’s utterly senseless that I should travel so far. Listen to the call of the cuckoo; more than ever it is time to return. … I was uncouth indeed. You may portray me as a wild eccentric!",
+        "lead": "Hua Yan’s own inscription on the portrait:",
+        "source": {
+          "author": "Hua Yan",
+          "title": "Inscription on Layered Peaks and Splashing Waterfall: Portrait of Hua Yan as a Young Man",
+          "publisher": "Cleveland Museum of Art (translation)",
+          "year": "1705",
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/161781",
+          "accessed": "2026-12-30",
+          "tier": 1
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

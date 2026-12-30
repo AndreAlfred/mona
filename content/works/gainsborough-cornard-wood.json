@@ -1,0 +1,139 @@
+{
+  "id": "gainsborough-cornard-wood",
+  "artist": "thomas-gainsborough",
+  "title": "Cornard Wood, near Sudbury, Suffolk",
+  "date": "1748",
+  "year": 1748,
+  "medium": "oil paint on canvas",
+  "dimensions": "122 × 155 cm",
+  "museum": {
+    "name": "National Gallery (NG925)",
+    "url": "https://www.wikidata.org/wiki/Q4233234"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Cornard_Wood.png/1280px-Cornard_Wood.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Cornard_Wood.png/2560px-Cornard_Wood.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 940,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Cornard Wood.png)"
+  },
+  "archive": {
+    "wd": "Q4233234"
+  },
+  "phase": {
+    "label": "Sudbury, 1748",
+    "source": {
+      "label": "Gainsborough: “this picture was actually painted at Sudbury in the year 1748”",
+      "url": "https://en.wikiquote.org/wiki/Thomas_Gainsborough"
+    }
+  },
+  "tags": [
+    {
+      "id": "landscape-painting",
+      "source": {
+        "label": "Wikipedia: “an oil on canvas landscape painting by English artist Thomas Gainsborough, from 1748”",
+        "url": "https://en.wikipedia.org/wiki/Cornard_Wood,_near_Sudbury,_Suffolk"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "…he appears to have found a preferable school in sequestered nooks, woody uplands, retired cottages, the avenues of a forest, sheep, cattle, villagers, and woodmen.",
+          "lead": "The journalist Henry Bate, on this picture, in 1788:",
+          "source": {
+            "author": "Henry Bate",
+            "title": "“Mr. Gainsborough”, on Cornard Wood",
+            "publisher": "Wikiquote (citing Whitley, Thomas Gainsborough, 1915, p. 297)",
+            "year": "1788",
+            "readAt": "https://en.wikiquote.org/wiki/Thomas_Gainsborough",
+            "accessed": "2026-12-30",
+            "tier": 3,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record: “oil paint on canvas”",
+        "url": "https://www.wikidata.org/wiki/Q4233234"
+      }
+    },
+    {
+      "id": "dutch-golden-age",
+      "source": {
+        "label": "Wikipedia (Mr and Mrs Andrews): in London Gainsborough “picked up a love of landscapes in the Dutch style”",
+        "url": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It [the painting] is in some respects a little in the schoolboy stile - but I do not reflect on this without a secret gratification; for, as an early instance how strong my inclination stood for Landskip [landscape], this picture was actually painted at Sudbury in the year 1748; it was begun before I left school; - and was the means of my Father's sending me to London.",
+        "lead": "Forty years later, a few months before his death:",
+        "source": {
+          "author": "Thomas Gainsborough",
+          "title": "Letter to Henry Bate, from Pall Mall, 11 March 1788",
+          "publisher": "Wikiquote (citing Whitley, Thomas Gainsborough, 1915, p. 298)",
+          "year": "1788",
+          "readAt": "https://en.wikiquote.org/wiki/Thomas_Gainsborough",
+          "accessed": "2026-12-30",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It may be worth remark that though there is very little idea of composition in the picture, the touch and closeness to nature in the study of the parts and minutia are equal to any of my latter productions.",
+        "source": {
+          "author": "Thomas Gainsborough",
+          "title": "Letter to Henry Bate, from Pall Mall, 11 March 1788",
+          "publisher": "Wikiquote (citing Whitley, Thomas Gainsborough, 1915, p. 298)",
+          "year": "1788",
+          "readAt": "https://en.wikiquote.org/wiki/Thomas_Gainsborough",
+          "accessed": "2026-12-30",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Gainsborough's sketches improved the general taste for English landscape composition; he taught the artists and amateurs how to select, and those who, before the appearance of his rude oaks and deep-rutted lanes, his rustic figures and moss-grown cottages and beams, were content to amuse themselves by making landscape compositions from prints, now left their painting-rooms to explore the scenery of their own country and to work from nature.",
+        "lead": "A writer in the Repository of Arts, 1813:",
+        "source": {
+          "author": "Anonymous writer in the Repository of Arts",
+          "title": "Repository of Arts",
+          "publisher": "Wikiquote (citing Whitley, Thomas Gainsborough, 1915, p. 356)",
+          "year": "1813",
+          "readAt": "https://en.wikiquote.org/wiki/Thomas_Gainsborough",
+          "accessed": "2026-12-30",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Two-thirds of the painting depict a group of deciduous trees displaying autumnal colors, and this mass of trees is surmounted by cloud-laden skies. A path runs through the wooded area, where four peasants and some animals (a cow and two mules) can be seen.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Cornard Wood, near Sudbury, Suffolk",
+          "readAt": "https://en.wikipedia.org/wiki/Cornard_Wood,_near_Sudbury,_Suffolk",
+          "accessed": "2026-12-30",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

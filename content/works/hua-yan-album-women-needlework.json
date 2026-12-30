@@ -1,0 +1,107 @@
+{
+  "id": "hua-yan-album-women-needlework",
+  "artist": "hua-yan",
+  "title": "Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden",
+  "date": "1745",
+  "year": 1745,
+  "medium": "Album leaf; ink and light color on paper",
+  "dimensions": "Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1982.68.6"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1982.68.6/1982.68.6_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1982.68.6/1982.68.6_print.jpg",
+    "width": 1101,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Edwin R. and Harriet Pelton Perkins Memorial Fund"
+  },
+  "archive": {
+    "cma": 151033
+  },
+  "phase": {
+    "label": "Album Illustrating Old Poems, 1745",
+    "source": {
+      "label": "Cleveland Museum of Art: Album of Landscape Painting Illustrating Old Poems, 1745, an “Album of twelve leaves”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/151024"
+    }
+  },
+  "tags": [
+    {
+      "id": "album-leaf",
+      "source": {
+        "label": "Cleveland Museum of Art: “Album leaf; ink and light color on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151033"
+      }
+    },
+    {
+      "id": "yangzhou-eccentrics",
+      "source": {
+        "label": "Cleveland Museum of Art: “Hua Yan is one of the Eight Eccentrics of Yangzhou”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151024"
+      }
+    },
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Cleveland Museum of Art: “Two women doing needlework are confined in an interior space”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151033"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Two women doing needlework are confined in an interior space. The other 11 paintings in this Hua Yan album show men in nature. The women may experience the natural world only through the large moon-shaped window open to a garden.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/151033",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The group known as the Eight Eccentrics properly includes three who can be recognized as major painters: Chin Nung, Hua Yen and Lo P’ing, and five of lesser rank, all of whom lived in Yang-chou for some portion of their lives.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "188–89",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-30",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Taihu stones are valued for their natural shapes and sculptural qualities and are a cultural peculiarity. These perforated limestones were originally sourced from Lake Tai in southeast China from where they got their names. Large ones were set up like sculptures in gardens, like the one in this painting.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/151033",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

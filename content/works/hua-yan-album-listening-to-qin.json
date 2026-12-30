@@ -1,0 +1,109 @@
+{
+  "id": "hua-yan-album-listening-to-qin",
+  "artist": "hua-yan",
+  "title": "Album of Landscape Paintings Illustrating Old Poems: Listening to the Qin",
+  "date": "1745",
+  "year": 1745,
+  "medium": "album leaf; ink and light color on paper",
+  "dimensions": "Album, closed: 15.4 x 18.5 x 3.1 cm (6 1/16 x 7 5/16 x 1 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1982.68.11"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1982.68.11/1982.68.11_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1982.68.11/1982.68.11_print.jpg",
+    "width": 1060,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Edwin R. and Harriet Pelton Perkins Memorial Fund"
+  },
+  "archive": {
+    "cma": 151027
+  },
+  "phase": {
+    "label": "Album Illustrating Old Poems, 1745",
+    "source": {
+      "label": "Cleveland Museum of Art: Album of Landscape Painting Illustrating Old Poems, 1745, an “Album of twelve leaves”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/151024"
+    }
+  },
+  "tags": [
+    {
+      "id": "album-leaf",
+      "source": {
+        "label": "Cleveland Museum of Art: “Album leaf; ink and light color on paper”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151027"
+      }
+    },
+    {
+      "id": "yangzhou-eccentrics",
+      "source": {
+        "label": "Cleveland Museum of Art: “Hua Yan is one of the Eight Eccentrics of Yangzhou”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151024"
+      }
+    },
+    {
+      "id": "literati-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: “literati are often depicted playing qin in landscape settings”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/151027"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The figure in pink is playing a qin, a seven-stringed zither. The sound of the musical instrument symbolizes the harmony between humanity and nature; literati are often depicted playing qin in landscape settings.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Album of Landscape Paintings Illustrating Old Poems: Listening to the Qin",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/151027",
+          "accessed": "2026-12-30",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The intensely conceived and sometimes somber visions of the [seventeenth-century] individualists have given way to less ambitious creations in a warmer, gentler spirit.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "189",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-30",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The artist seems no longer driven by any urge to set forth his private understanding of the world at large, or to remake it according to some grand design as a manifestation of his personal temperament, but is satisfied to muse quietly, a bit distantly, on small aspects of nature and human experience.",
+        "source": {
+          "author": "James Cahill",
+          "title": "Chinese Painting (Treasures of Asia)",
+          "publisher": "Skira (Internet Archive scan)",
+          "year": "1960",
+          "page": "189",
+          "url": "https://archive.org/details/dli.ministry.27328",
+          "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+          "accessed": "2026-12-30",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-30",
+    "by": "claude-routine"
+  }
+}

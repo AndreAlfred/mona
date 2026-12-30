@@ -1,0 +1,36 @@
+{
+  "id": "yangzhou-eccentrics",
+  "kind": "movement",
+  "name": "Eight Eccentrics of Yangzhou",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Eight Eccentrics of Yangzhou (simplified Chinese: 扬州八怪; traditional Chinese: 揚州八怪; pinyin: Yángzhōu Bā Guài) refers to a group of eight Qing dynasty Chinese painters active in the eighteenth century who were known for rejecting the orthodox ideas about painting in favor of a style deemed expressive and individualist.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Eight Eccentrics of Yangzhou",
+        "readAt": "https://en.wikipedia.org/wiki/Eight_Eccentrics_of_Yangzhou",
+        "accessed": "2026-12-30",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "They gathered in the salons of rich merchants who had made their fortunes in the salt trade or some other variety of commerce, and who now competed as patrons of the arts, providing lavish entertainment for scholars, poets and painters. The special tone of Yang-chou culture in this period was set by such gatherings, at which wealth paid tribute to genius, and after genius, to eccentricity.",
+      "lead": "James Cahill, on Yangzhou’s salt-merchant patrons:",
+      "source": {
+        "author": "James Cahill",
+        "title": "Chinese Painting (Treasures of Asia)",
+        "publisher": "Skira (Internet Archive scan)",
+        "year": "1960",
+        "page": "188–89",
+        "url": "https://archive.org/details/dli.ministry.27328",
+        "readAt": "https://archive.org/stream/dli.ministry.27328/ignca-469-rb_djvu.txt",
+        "accessed": "2026-12-30",
+        "tier": 2
+      }
+    }
+  ],
+  "archiveTerm": "Yangzhou"
+}
