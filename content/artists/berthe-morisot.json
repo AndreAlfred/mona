@@ -1,0 +1,132 @@
+{
+  "id": "berthe-morisot",
+  "name": "Berthe Morisot",
+  "born": 1841,
+  "died": 1895,
+  "active": "1864–1895",
+  "nationality": "French",
+  "period": "modern-life",
+  "movements": [
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Wikipedia: “a member of the circle of painters in Paris who became known as the Impressionists”",
+        "url": "https://en.wikipedia.org/wiki/Berthe_Morisot"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "edouard-manet",
+      "name": "Édouard Manet",
+      "source": {
+        "label": "Cleveland Museum of Art: “Between 1868 and 1874, Manet made 10 portraits of Morisot”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/135336"
+      }
+    },
+    {
+      "id": "edgar-degas",
+      "name": "Edgar Degas",
+      "source": {
+        "label": "Duret: the principal friends of Morisot and Eugène Manet were “the painters Degas, Renoir, Pissarro, Claude Monet”",
+        "url": "https://archive.org/details/manetfrenchimpre00dure_0"
+      }
+    },
+    {
+      "id": "claude-monet",
+      "name": "Claude Monet",
+      "source": {
+        "label": "Duret: the principal friends of Morisot and Eugène Manet were “the painters Degas, Renoir, Pissarro, Claude Monet”",
+        "url": "https://archive.org/details/manetfrenchimpre00dure_0"
+      }
+    },
+    {
+      "id": "pierre-auguste-renoir",
+      "name": "Pierre-Auguste Renoir",
+      "source": {
+        "label": "Toronto 1952 catalogue: “Renoir’s friendship with Berthe Morisot became a very close one”",
+        "url": "https://archive.org/details/micro_IA40244323_0553"
+      }
+    },
+    {
+      "id": "camille-pissarro",
+      "name": "Camille Pissarro",
+      "source": {
+        "label": "Duret: the principal friends of Morisot and Eugène Manet were “the painters Degas, Renoir, Pissarro, Claude Monet”",
+        "url": "https://archive.org/details/manetfrenchimpre00dure_0"
+      }
+    },
+    {
+      "id": "mary-cassatt",
+      "name": "Mary Cassatt",
+      "source": {
+        "label": "Cleveland Museum of Art: “Encouraged by the Impressionist Mary Cassatt … Morisot experimented with printmaking”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/107039"
+      }
+    },
+    {
+      "id": "jean-baptiste-camille-corot",
+      "name": "Camille Corot",
+      "source": {
+        "label": "Wikipedia: “Under Corot's influence, she took up the plein air (outdoors) method of working”",
+        "url": "https://en.wikipedia.org/wiki/Berthe_Morisot"
+      }
+    }
+  ],
+  "wikidata": "Q105320",
+  "archive": {
+    "aic": 35834,
+    "cma": [
+      1865
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "my own ambition has been confined to a desire to fix something of all that passes, oh! Something, the least little thing, well! That ambition, too, is overblown.",
+      "lead": "In a late notebook:",
+      "source": {
+        "author": "Berthe Morisot",
+        "title": "Late note, c. 1892–95, as cited in Jean-Dominique Rey, Berthe Morisot (Flammarion)",
+        "publisher": "Wikiquote",
+        "readAt": "https://en.wikiquote.org/wiki/Berthe_Morisot",
+        "accessed": "2026-12-31",
+        "tier": 1,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "She was a painter first and foremost, sensitive to the play of light upon the life around her, wherein she found the source of her inspiration.",
+      "source": {
+        "author": "Denis Rouart",
+        "title": "Introduction, Berthe Morisot (trans. Gabriel White)",
+        "publisher": "Arts Council of Great Britain (Internet Archive microfiche scan)",
+        "year": "1950",
+        "url": "https://archive.org/details/micro_IA40244323_0185",
+        "readAt": "https://archive.org/stream/micro_IA40244323_0185/micro_IA40244323_0185_djvu.txt",
+        "accessed": "2026-12-31",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "In virtue of her early studies, and her assiduous pursuit of art, into which she threw her whole soul, she knew herself to be the equal of any other artist, and she was secretly hurt at being treated as an amateur.",
+      "source": {
+        "author": "Théodore Duret",
+        "title": "Manet and the French Impressionists (trans. J. E. Crawford Flitch)",
+        "publisher": "Internet Archive scan",
+        "year": "1910",
+        "url": "https://archive.org/details/manetfrenchimpre00dure_0",
+        "readAt": "https://archive.org/stream/manetfrenchimpre00dure_0/manetfrenchimpre00dure_0_djvu.txt",
+        "accessed": "2026-12-31",
+        "tier": 3,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-31",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "id": "morisot-woman-at-her-toilette",
+  "artist": "berthe-morisot",
+  "title": "Woman at Her Toilette",
+  "date": "1875–80",
+  "year": 1870,
+  "medium": "Oil on canvas",
+  "dimensions": "60.3 × 80.4 cm (23 3/4 × 31 5/8 in.); Framed: 85.8 × 105.5 × 10.5 cm (33 3/4 × 41 1/2 × 4 1/8 in.)",
+  "museum": {
+    "name": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/11723"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Berthe_Morisot_-_Woman_at_Her_Toilette_-_1924.127_-_Art_Institute_of_Chicago.jpg/1280px-Berthe_Morisot_-_Woman_at_Her_Toilette_-_1924.127_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Berthe_Morisot_-_Woman_at_Her_Toilette_-_1924.127_-_Art_Institute_of_Chicago.jpg/2560px-Berthe_Morisot_-_Woman_at_Her_Toilette_-_1924.127_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 898,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Berthe Morisot - Woman at Her Toilette - 1924.127 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "aic": 11723
+  },
+  "phase": {
+    "label": "Impressionist exhibition years: the fifth group show, 1880",
+    "source": {
+      "label": "Art Institute of Chicago: “in 1880 this painting was included in the fifth exhibition”",
+      "url": "https://www.artic.edu/artworks/11723"
+    }
+  },
+  "tags": [
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Art Institute of Chicago: “domestic interiors such as this one”",
+        "url": "https://www.artic.edu/artworks/11723"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "In addition to domestic interiors such as this one, Morisot’s pictorial realm included studies of women and children, gardens, ﬁelds, and vacation homes by the sea.",
+          "source": {
+            "author": "Art Institute of Chicago",
+            "title": "Woman at Her Toilette",
+            "publisher": "Art Institute of Chicago",
+            "readAt": "https://api.artic.edu/api/v1/artworks/11723?fields=id,title,description",
+            "accessed": "2026-12-31",
+            "tier": 4,
+            "license": "CC BY 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Duret: she painted “genre pictures depicting young girls undressed or at their toilette”",
+        "url": "https://archive.org/details/manetfrenchimpre00dure_0"
+      }
+    },
+    {
+      "id": "impressionism",
+      "source": {
+        "label": "Art Institute of Chicago: “the Impressionist aesthetic that Morisot fervently espoused”",
+        "url": "https://www.artic.edu/artworks/11723"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Art Institute of Chicago: Woman at Her Toilette, oil on canvas",
+        "url": "https://www.artic.edu/artworks/11723"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In the background, Morisot’s soft, feathery brushstrokes suggest a [floral-patterned] bedspread and wallpaper. The artist applied the same gauzy technique to the mirror, obscuring the [figure’s] reﬂection and thus disrupting the trope of women gazing into mirrors as a symbol of vanity.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Woman at Her Toilette",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/11723?fields=id,title,description",
+          "accessed": "2026-12-31",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Thus in bright and delicate tones she painted portraits, genre pictures depicting young girls undressed or at their toilette",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists (trans. J. E. Crawford Flitch)",
+          "publisher": "Internet Archive scan",
+          "year": "1910",
+          "url": "https://archive.org/details/manetfrenchimpre00dure_0",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dure_0/manetfrenchimpre00dure_0_djvu.txt",
+          "accessed": "2026-12-31",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Morisot exhibited in seven of the eight Impressionist group shows; in 1880 this painting was included in the ﬁfth exhibition, where her work received high acclaim.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Woman at Her Toilette",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/11723?fields=id,title,description",
+          "accessed": "2026-12-31",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The colours on her canvases assume a remarkable delicacy, softness and velvet-like texture. … The artist gives the finishing touch to her canvases by adding slight brush-strokes here and there — it is as if she were shedding flowers.",
+        "lead": "Théodore Duret, quoting what he had written of her in 1878:",
+        "source": {
+          "author": "Théodore Duret",
+          "title": "Manet and the French Impressionists (trans. J. E. Crawford Flitch)",
+          "publisher": "Internet Archive scan",
+          "year": "1910",
+          "url": "https://archive.org/details/manetfrenchimpre00dure_0",
+          "readAt": "https://archive.org/stream/manetfrenchimpre00dure_0/manetfrenchimpre00dure_0_djvu.txt",
+          "accessed": "2026-12-31",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In Woman at Her Toilette, Berthe Morisot provided a glimpse into the private life of a Parisienne—one of the fashionable, urban women who epitomized modernity in late nineteenth-century France.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "Woman at Her Toilette",
+          "publisher": "Art Institute of Chicago",
+          "readAt": "https://api.artic.edu/api/v1/artworks/11723?fields=id,title,description",
+          "accessed": "2026-12-31",
+          "tier": 4,
+          "license": "CC BY 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the truth is that our value [of woman] lies in feeling, in intuition, in our vision that is subtler than that of men, and we can accomplish a great deal provided that affectation, pedantry and sentimentalism do not come to spoil everything.",
+        "lead": "Morisot in 1885:",
+        "source": {
+          "author": "Berthe Morisot",
+          "title": "Letter, 1885, as cited in Jeffrey Meyers, Impressionist Quartet",
+          "publisher": "Wikiquote",
+          "readAt": "https://en.wikiquote.org/wiki/Berthe_Morisot",
+          "accessed": "2026-12-31",
+          "tier": 1,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-31",
+    "by": "claude-routine"
+  }
+}
