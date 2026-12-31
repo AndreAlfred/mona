@@ -1,0 +1,162 @@
+{
+  "id": "morisot-sewing-near-window",
+  "artist": "berthe-morisot",
+  "title": "Sewing near the Window",
+  "date": "about 1885",
+  "year": 1880,
+  "medium": "watercolor and graphite on paper",
+  "dimensions": "Sheet: 28.6 x 22.9 cm (11 1/4 x 9 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2025.209"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/2025.209/2025.209_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/2025.209/2025.209_print.jpg",
+    "width": 723,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Sundry Art - Miscellaneous Fund"
+  },
+  "archive": {
+    "cma": 703436
+  },
+  "phase": {
+    "label": "Mature Impressionism, 1879–89",
+    "source": {
+      "label": "Denis Rouart: “This manner is at its best from 1879 to 1889”",
+      "url": "https://archive.org/details/micro_IA40244323_0553"
+    }
+  },
+  "tags": [
+    {
+      "id": "watercolour",
+      "source": {
+        "label": "Cleveland Museum of Art: watercolor and graphite on paper",
+        "url": "https://clevelandart.org/art/2025.209"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The high place of water-colour painting in the work of Berthe Morisot must be emphasized. It was a medium which particularly suited her style of painting … A few simple and transparent touches, boldly placed, were all she needed to express herself completely.",
+          "source": {
+            "author": "Denis Rouart",
+            "title": "Introduction, Berthe Morisot and Her Circle (trans. Gabriel White)",
+            "publisher": "Art Gallery of Toronto (Internet Archive microfiche scan)",
+            "year": "1952",
+            "url": "https://archive.org/details/micro_IA40244323_0553",
+            "readAt": "https://archive.org/stream/micro_IA40244323_0553/micro_IA40244323_0553_djvu.txt",
+            "accessed": "2026-12-31",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "interior-scene",
+      "source": {
+        "label": "Cleveland Museum of Art: “Pasie appears in the artist’s apartment, sewing before a window”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/703436"
+      }
+    },
+    {
+      "id": "genre-painting",
+      "source": {
+        "label": "Cleveland Museum of Art: the nanny sewing “during a contemplative moment”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/703436"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "As with many of Morisot’s works in the medium, she used this example to develop the composition of a future painting into which she added Julie and more tightly cropped the scene.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sewing near the Window",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/703436",
+          "accessed": "2026-12-31",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Watercolor was a constant interest for Morisot, and she practiced it from around 1870 throughout the rest of her career, creating both finished and preparatory works.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sewing near the Window",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/703436",
+          "accessed": "2026-12-31",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Her water-colours, particularly, belong to a superior art: some notes of colour suffice to indicate sky, sea, or a forest background, and everything shows a sure and masterly fancy, for which our time can offer no analogy.",
+        "source": {
+          "author": "Camille Mauclair",
+          "title": "The French Impressionists (1860–1900)",
+          "publisher": "Project Gutenberg",
+          "year": "1903",
+          "url": "https://www.gutenberg.org/ebooks/14056",
+          "readAt": "https://www.gutenberg.org/cache/epub/14056/pg14056.txt",
+          "accessed": "2026-12-31",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "When it became inconvenient to paint outdoors, the highly finished watercolours done in the preparatory stages allowed her to continue painting indoors later.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Berthe Morisot",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Berthe_Morisot",
+          "accessed": "2026-12-31",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This watercolor depicts Euphrasie, or Pasie, the nanny for Berthe Morisot’s young daughter Julie. Pasie appears in the artist’s apartment, sewing before a window during a contemplative moment.",
+        "source": {
+          "author": "Cleveland Museum of Art",
+          "title": "Sewing near the Window",
+          "publisher": "Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/703436",
+          "accessed": "2026-12-31",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Morisot painted what she experienced on a daily basis. Most of her paintings include domestic scenes of family, children, ladies, and flowers, depicting what women's life was like in the late nineteenth century.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Berthe Morisot",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Berthe_Morisot",
+          "accessed": "2026-12-31",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-31",
+    "by": "claude-routine"
+  }
+}

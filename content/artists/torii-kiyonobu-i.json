@@ -1,0 +1,144 @@
+{
+  "id": "torii-kiyonobu-i",
+  "name": "Torii Kiyonobu I",
+  "born": 1664,
+  "died": 1729,
+  "active": "1687–1727",
+  "nationality": "Japanese",
+  "period": "baroque",
+  "movements": [
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: “a Japanese painter and printmaker in the ukiyo-e style”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonobu_I"
+      }
+    },
+    {
+      "id": "torii-school",
+      "source": {
+        "label": "Ficke: “With Kiyonobu begins that school of painters, the Torii”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    },
+    {
+      "id": "yakusha-e",
+      "source": {
+        "label": "Binyon and Sexton: “Kiyonobu, who came to Yedo just before Genroku opened, created the actor-print”",
+        "url": "https://archive.org/details/japanesecolourpr01biny"
+      }
+    },
+    {
+      "id": "sumizuri-e",
+      "source": {
+        "label": "Ficke: “About 1700 Kiyonobu produced the first single-sheet actor-print in black and white only”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    },
+    {
+      "id": "urushi-e",
+      "source": {
+        "label": "Ficke: “A few years later he adopted the urushi-ye technique”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "hishikawa-moronobu",
+      "name": "Hishikawa Moronobu",
+      "source": {
+        "label": "Ficke: “it is evident that he studied the Moronobu style”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    },
+    {
+      "id": "torii-kiyomasu-i",
+      "name": "Torii Kiyomasu I",
+      "source": {
+        "label": "Ficke: “the two kinsmen worked side by side in the same studio for many years producing work of precisely the same type”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    },
+    {
+      "id": "okumura-masanobu",
+      "name": "Okumura Masanobu",
+      "source": {
+        "label": "Binyon and Sexton: Masanobu’s “youthful productions follow pretty closely the style of Kiyonobu and Kiyomasu”",
+        "url": "https://archive.org/details/japanesecolourpr01biny"
+      }
+    },
+    {
+      "id": "torii-kiyonobu-ii",
+      "name": "Torii Kiyonobu II",
+      "source": {
+        "label": "Wikipedia: Kiyonobu II “headed the Torii artistic school from possibly as early as 1725, when its founder Torii Kiyonobu I retired”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonobu_II"
+      }
+    },
+    {
+      "id": "torii-kiyonaga",
+      "name": "Torii Kiyonaga",
+      "source": {
+        "label": "Ficke: the Torii school “was to have the honour of claiming as its head Kiyonaga, in whom the whole art culminated”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    }
+  ],
+  "wikidata": "Q3179022",
+  "archive": {
+    "aic": 35275,
+    "cma": [
+      32756
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Torii Shobei Kiyonobu I was the son of an Osaka actor of female roles who also painted sign-boards for the theatres of Dotombori in that city, and whose name was Torii Shoshichi Kiyomoto.",
+      "source": {
+        "author": "Laurence Binyon and J. J. O'Brien Sexton",
+        "title": "Japanese Colour Prints",
+        "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+        "year": "1923",
+        "url": "https://archive.org/details/japanesecolourpr01biny",
+        "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+        "accessed": "2026-12-31",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "His bold and gigantic style of drawing lends some probability to the story that he was, when he first came to Yedo, a painter of huge theatrical sign-boards or posters for the exteriors of theatres. The same manner that would be appropriate for these is found in his prints--arresting, forceful, highly exaggerated.",
+      "source": {
+        "author": "Arthur Davison Ficke",
+        "title": "Chats on Japanese Prints",
+        "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+        "year": "1915",
+        "url": "https://www.gutenberg.org/ebooks/46753",
+        "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+        "accessed": "2026-12-31",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Guided by the need to attract attention, Kiyonobu's style tended towards bold, colorful exuberance. In addition to a distinctive use of color, details, and various other aesthetic elements, the Torii style is especially distinguished by the use of thick, bold line.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Torii Kiyonobu I",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Torii_Kiyonobu_I",
+        "accessed": "2026-12-31",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2026-12-31",
+    "by": "claude-routine"
+  }
+}

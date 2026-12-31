@@ -1,0 +1,181 @@
+{
+  "id": "kiyonobu-professional-buffoon",
+  "artist": "torii-kiyonobu-i",
+  "title": "A Professional Baffoon, from a untitled series of 12 prints",
+  "date": "c. 1710",
+  "year": 1710,
+  "dimensions": "26 × 36.8 cm",
+  "museum": {
+    "name": "Art Institute of Chicago (1925.1717)",
+    "url": "https://www.artic.edu/artworks/19112"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Torii_Kiyonobu_I_-_A_Professional_Baffoon%2C_from_a_untitled_series_of_12_prints_-_1925.1717_-_Art_Institute_of_Chicago.jpg/1280px-Torii_Kiyonobu_I_-_A_Professional_Baffoon%2C_from_a_untitled_series_of_12_prints_-_1925.1717_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Torii_Kiyonobu_I_-_A_Professional_Baffoon%2C_from_a_untitled_series_of_12_prints_-_1925.1717_-_Art_Institute_of_Chicago.jpg/2560px-Torii_Kiyonobu_I_-_A_Professional_Baffoon%2C_from_a_untitled_series_of_12_prints_-_1925.1717_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 844,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Torii Kiyonobu I - A Professional Baffoon, from a untitled series of 12 prints - 1925.1717 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "wd": "Q58025295",
+    "aic": 19112
+  },
+  "phase": {
+    "label": "Black-and-white single sheets, c. 1700–1715",
+    "source": {
+      "label": "Ficke: “About 1700 Kiyonobu produced the first single-sheet actor-print in black and white only”",
+      "url": "https://www.gutenberg.org/ebooks/46753"
+    }
+  },
+  "tags": [
+    {
+      "id": "sumizuri-e",
+      "source": {
+        "label": "Art Institute of Chicago: “Woodblock print; oban, sumizuri-e”",
+        "url": "https://www.artic.edu/artworks/19112"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The prints, many of them of large size, are for the most part left in black and white ; and their occasional coloring by hand was probably confined to the artist's treatment of individual impressions, not lavished upon a whole edition.",
+          "lead": "Fenollosa, on the prints of about 1700–1715:",
+          "source": {
+            "author": "Ernest F. Fenollosa",
+            "title": "The Masters of Ukioye",
+            "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+            "year": "1896",
+            "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+            "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+            "accessed": "2026-12-31",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Art Institute of Chicago: “Woodblock print; oban, sumizuri-e”",
+        "url": "https://www.artic.edu/artworks/19112"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Kiyonobu I, “a Japanese painter and printmaker in the ukiyo-e style”",
+        "url": "https://en.wikipedia.org/wiki/Torii_Kiyonobu_I"
+      }
+    },
+    {
+      "id": "torii-school",
+      "source": {
+        "label": "Ficke: “Kiyonobu I, the founder of the Torii line”",
+        "url": "https://www.gutenberg.org/ebooks/46753"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The prints which appear to be Kiyonobu's earliest are marked by an extraordinary development of line, handled in great sweeping strokes. The brushwork is indicated with much dash and bravura, in the manner of the painter as distinct from the print-designer.",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2026-12-31",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The influence of Moronobu is obvious, but there is a stronger element of caligraphy in the drawing, which sweeps in the outline of a figure with a few ample curves, and the patterns on the dresses are big, bold, and simple",
+        "lead": "Binyon and Sexton, on Kiyonobu’s style around 1700:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-31",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Under Moronobu such prints had been rare ; now they were issued in editions of hundreds and thousands, and exported to the provinces.",
+        "lead": "Fenollosa, on the single-sheet print after Moronobu:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye",
+          "publisher": "W. H. Ketcham, New York (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersukioyeac00ketcgoog",
+          "readAt": "https://archive.org/stream/mastersukioyeac00ketcgoog/mastersukioyeac00ketcgoog_djvu.txt",
+          "accessed": "2026-12-31",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "They were hawked about the streets ; and being cheap found ready purchasers, not only among the townfolk, but also among provincials by whom, like Moronobu's early prints, they were called Yedo-ye.",
+        "lead": "Binyon and Sexton, on Kiyonobu’s first ink-printed sheets:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr01biny",
+          "readAt": "https://archive.org/stream/japanesecolourpr01biny/japanesecolourpr01biny_djvu.txt",
+          "accessed": "2026-12-31",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Japanese version of the jester, taikomochi were once attendants to daimyō (feudal lords) from the 13th century",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Taikomochi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Taikomochi",
+          "accessed": "2026-12-31",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A time of peace began in the 17th century and the otogishu and hanashishu no longer were required by their lords, and so they had to take on a new role. They changed from being advisors to becoming pure entertainers, and a number of them found employment with the oiran, high-class Japanese courtesans.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Taikomochi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Taikomochi",
+          "accessed": "2026-12-31",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2026-12-31",
+    "by": "claude-routine"
+  },
+  "medium": "Woodblock print; oban, sumizuri-e"
+}
