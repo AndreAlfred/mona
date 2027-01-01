@@ -1,0 +1,128 @@
+{
+  "id": "paolo-veneziano-crucifixion-washington",
+  "artist": "paolo-veneziano",
+  "title": "The Crucifixion",
+  "date": "c. 1340",
+  "year": 1340,
+  "medium": "tempera on panel",
+  "dimensions": "31.8 × 37.5 cm",
+  "museum": {
+    "name": "National Gallery of Art (1939.1.143)",
+    "url": "https://www.nga.gov/collection/art-object-page.284.html"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Paolo_Veneziano_-_The_Crucifixion_-_WGA17002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1000,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Paolo Veneziano - The Crucifixion - WGA17002.jpg)"
+  },
+  "archive": {
+    "wd": "Q20173137"
+  },
+  "phase": {
+    "label": "Venice, c. 1340",
+    "source": {
+      "label": "Museum record (National Gallery of Art, via Wikidata): c. 1340",
+      "url": "https://www.wikidata.org/wiki/Q20173137"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Museum record (via Wikidata): tempera on panel",
+        "url": "https://www.wikidata.org/wiki/Q20173137"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "ai": true
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Paolo Veneziano, the 'founder of the Venetian School' of painting",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veneziano"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "the tragic action [which] is rendered in a manner very superior to what one would expect from an artist [purely] inspired [by] the Byzantines.",
+        "lead": "Van Marle, on the small narrative scenes in Paolo's altarpieces:",
+        "source": {
+          "author": "Raimond van Marle",
+          "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+          "publisher": "Martinus Nijhoff",
+          "year": "1924",
+          "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Venice, like Sicily, preserved her relations with the East, and thus kept alive the traditions of Byzantine art to the exclusion of the influence of Giotto",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A New History of Painting in Italy, vol. 2",
+          "publisher": "John Murray",
+          "year": "1864",
+          "readAt": "https://archive.org/stream/newhistoryofpain02crow/newhistoryofpain02crow_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Besides, when Maestro Paolo executed them, Giotto's frescoes at Padua, almost at the gates of Venice, were [already] thirty or [forty] years old; naturally Maestro Paolo knew them and considering Giotto's universal fame had probably studied them.",
+        "lead": "Van Marle, on Paolo's small narrative scenes:",
+        "source": {
+          "author": "Raimond van Marle",
+          "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+          "publisher": "Martinus Nijhoff",
+          "year": "1924",
+          "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In the Gothic period more elaborate narrative depictions developed, including many extra figures of Mary Magdalene, disciples, especially The Three Marys behind the Virgin Mary … and angels in the sky.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Crucifixion in the arts",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Crucifixion_in_the_arts",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "These works of the primitives are adored by the devout in religion and in art, not so much for their intrinsic value as for a certain air of mystery and suggestiveness which they possess.",
+        "source": {
+          "author": "Pompeo Molmenti",
+          "title": "Venice: Its Individual Growth from the Earliest Beginnings to the Fall of the Republic, Part I: The Middle Ages, vol. 2 (trans. Horatio F. Brown)",
+          "year": "1906",
+          "readAt": "https://archive.org/stream/cu31924027050057/cu31924027050057_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "id": "paolo-veneziano-pala-feriale",
+  "artist": "paolo-veneziano",
+  "title": "Pala feriale (weekday cover of the Pala d'Oro)",
+  "date": "1345",
+  "year": 1345,
+  "museum": {
+    "name": "Treasury of San Marco",
+    "url": "https://www.wikidata.org/wiki/Q132247338"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Paolo_Veneziano_-_Altarpiece_-_WGA16996.jpg/1280px-Paolo_Veneziano_-_Altarpiece_-_WGA16996.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 447,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Paolo Veneziano - Altarpiece - WGA16996.jpg)"
+  },
+  "archive": {
+    "wd": "Q132247338"
+  },
+  "phase": {
+    "label": "Official painter to Doge Andrea Dandolo, 1345",
+    "source": {
+      "label": "Wikipedia: he was the official painter of Andrea Dandolo, for whom he and his sons painted the Pala Feriale",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Veneziano"
+    }
+  },
+  "tags": [
+    {
+      "id": "polyptych",
+      "source": {
+        "label": "Wikipedia: the cover's upper plank holds seven saints around the Man of Sorrows, the lower plank scenes of St Mark",
+        "url": "https://en.wikipedia.org/wiki/Pala_d%27Oro"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "These transferred to painting the form of the huge, jewel-encrusted and very famous Pala d'Oro behind the main altar in San Marco, the enamel panels for which had been made in, and later looted from, Constantinople for successive doges.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Venetian painting",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Venetian_painting",
+            "accessed": "2027-01-01",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "altarpiece",
+      "source": {
+        "label": "Wikipedia: Paolo painted wood panels as a cover for the Pala d'Oro altarpiece",
+        "url": "https://en.wikipedia.org/wiki/Pala_d%27Oro"
+      }
+    },
+    {
+      "id": "byzantine-art",
+      "source": {
+        "label": "Crowe & Cavalcaselle: the artists of the Pala cover were followers of the Byzantine style",
+        "url": "https://archive.org/stream/cu31924015617388/cu31924015617388_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Veneziano was commissioned between 1342-4 to make this cover, where it was dated 1345 and signed by him along with his sons, Luca and Giovanni. … The top plank features the Man of Sorrows in the center, who is surrounded by the Virgin and Sts. John, George, Mark, Peter, and Nicholas.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Pala d'Oro",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Pala_d%27Oro",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Yet this production of Venetian art is a mere date, and gives no clue to the artists' ability, because of the complete repainting of the old surface. One may still see generally that the artists were followers of the Byzantine style.",
+        "source": {
+          "author": "J. A. Crowe and G. B. Cavalcaselle",
+          "title": "A New History of Painting in Italy, vol. 2 (ed. Edward Hutton)",
+          "publisher": "J. M. Dent",
+          "year": "1909",
+          "readAt": "https://archive.org/stream/cu31924015617388/cu31924015617388_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "we should not forget that the artist was assisted [by] his sons and, furthermore, that the panel was [entirely] repainted in 1847.",
+        "lead": "Van Marle, on the change of manner visible here:",
+        "source": {
+          "author": "Raimond van Marle",
+          "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+          "publisher": "Martinus Nijhoff",
+          "year": "1924",
+          "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In fact, one of Veneziano's commissions was to paint \"weekday\" panels to fit over the Pala, which was only revealed for feast-days.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Venetian painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Venetian_painting",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "we have a panel at the back of the Pala d'oro in San Marco; this picture he and his sons, Luca and Giovanni, executed … The painter is evidently still trammelled by the [traditions] of rigid ritual.",
+        "source": {
+          "author": "Pompeo Molmenti",
+          "title": "Venice: Its Individual Growth from the Earliest Beginnings to the Fall of the Republic, Part I: The Middle Ages, vol. 2 (trans. Horatio F. Brown)",
+          "year": "1906",
+          "readAt": "https://archive.org/stream/cu31924027050057/cu31924027050057_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Perhaps the first painting we can discover which shows any sign of independent effort is the series which Paolo da Venezia painted on the back of the Pala d' Oro, over the high altar of St. Mark, when it was restored in the fourteenth century. This reveals an artist with some pictorial aptitude and one alive to the subjects that surround him.",
+        "source": {
+          "author": "Evelyn March Phillipps",
+          "title": "The Venetian School of Painting",
+          "year": "1912",
+          "readAt": "https://www.gutenberg.org/cache/epub/30098/pg30098.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The scene of the guards watching the imprisoned Saint through the window and seeing the shadow of two heads, as the Saviour visits him, imparts a distinct emotion; and there is force as well as feeling for decorative composition in the panel in which the Saint's body lies at the feet of the sailors, while his vision appears shining upon the sails.",
+        "source": {
+          "author": "Evelyn March Phillipps",
+          "title": "The Venetian School of Painting",
+          "year": "1912",
+          "readAt": "https://www.gutenberg.org/cache/epub/30098/pg30098.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

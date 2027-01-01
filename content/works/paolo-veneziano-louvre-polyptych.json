@@ -1,0 +1,153 @@
+{
+  "id": "paolo-veneziano-louvre-polyptych",
+  "artist": "paolo-veneziano",
+  "title": "Madonna and Child with Saints Francis, John the Baptist, John the Evangelist and Anthony of Padua",
+  "date": "1354",
+  "year": 1354,
+  "medium": "tempera and gold on poplar panel",
+  "dimensions": "100 × 60.5 cm",
+  "museum": {
+    "name": "Department of Paintings of the Louvre (MI 396 BIS)",
+    "url": "http://cartelfr.louvre.fr/cartelfr/visite?srv=car_not_frame&idNotice=1223"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/La_Vierge_et_l%27Enfant%2C_Saints_Fran%C3%A7ois_d%27Assise%2C_Jean_Baptiste%2C_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/La_Vierge_et_l%27Enfant%2C_Saints_Fran%C3%A7ois_d%27Assise%2C_Jean_Baptiste%2C_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg/2560px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 726,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (La Vierge et l'Enfant, Saints François d'Assise, Jean Baptiste, Jean l'Evangéliste et Antoine de Padoue - Paolo Veneziano - Musée du Louvre Peintures MI 396.jpg)"
+  },
+  "archive": {
+    "wd": "Q21340348"
+  },
+  "phase": {
+    "label": "Late work, 1354",
+    "source": {
+      "label": "Wikipedia: Virgin Mary and Child, central panel of a polyptych, Louvre Museum, 1354",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Veneziano"
+    }
+  },
+  "tags": [
+    {
+      "id": "polyptych",
+      "source": {
+        "label": "Wikipedia: central panel of a polyptych, Louvre Museum, 1354",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veneziano"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Large polyptychs were most commonly created as altarpieces in churches and cathedrals, although smaller diptychs and triptychs could be personal works for the rich",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Polyptych",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Polyptych",
+            "accessed": "2027-01-01",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Museum record (via Wikidata): tempera, gold ground on poplar panel",
+        "url": "https://www.wikidata.org/wiki/Q21340348"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Museum record (via Wikidata): tempera, gold ground on poplar panel",
+        "url": "https://www.wikidata.org/wiki/Q21340348"
+      }
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Paolo Veneziano, the 'founder of the Venetian School' of painting",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veneziano"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Maestro Paolo created a type which was to be widely [disseminated] in Venice",
+        "lead": "Van Marle, on the enthroned Madonna Paolo signed at Carpineta in 1347:",
+        "source": {
+          "author": "Raimond van Marle",
+          "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+          "publisher": "Martinus Nijhoff",
+          "year": "1924",
+          "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In his late years he had many assistants, including his sons Luca and Giovanni, and it is difficult to determine which pictures are by the master himself, and which were painted by members of his workshop",
+        "source": {
+          "author": "Federico Zeri",
+          "title": "Italian Paintings: A Catalogue of the Collection of The Metropolitan Museum of Art, vol. 2: Venetian School (with Elizabeth E. Gardner)",
+          "publisher": "Metropolitan Museum of Art",
+          "year": "1973",
+          "readAt": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "He led the development in Venice of the elaborately framed polyptych or \"composite altarpiece\" form, which became popular all over Italy during the 13th century",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paolo Veneziano",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paolo_Veneziano",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The ancona was a gilded framework, having a compartment containing a picture of the Madonna and Child, and others with single figures of the saints, and these were the only pictures proper produced at this date.",
+        "source": {
+          "author": "Evelyn March Phillipps",
+          "title": "The Venetian School of Painting",
+          "year": "1912",
+          "readAt": "https://www.gutenberg.org/cache/epub/30098/pg30098.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "partly in response to liturgical changes (only reversed in the 20th century) which placed the priest celebrating mass on the same side of the altar as the congregation, so with his back to them for much of the time. This encouraged the creation of altarpieces behind and above the altar, as a visual devotional focus.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paolo Veneziano",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paolo_Veneziano",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

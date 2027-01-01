@@ -1,0 +1,141 @@
+{
+  "id": "paolo-veneziano-coronation-frick",
+  "artist": "paolo-veneziano",
+  "title": "The Coronation of the Virgin",
+  "date": "1358",
+  "year": 1358,
+  "museum": {
+    "name": "The Frick Collection (1930.1.124)",
+    "url": "http://collections.frick.org/view/objects/asitem/items$0040:272"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Paolo_Veneziano_-_Coronation_of_Mary_-_The_Frick_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1931,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Paolo Veneziano - Coronation of Mary - The Frick Collection.jpg)"
+  },
+  "archive": {
+    "wd": "Q19857396"
+  },
+  "phase": {
+    "label": "Last dated work, painted with his son Giovanni, 1358",
+    "source": {
+      "label": "Van Marle: signed 'MCCCLVIII Paulus cum Johannino' (Paolo with his son)",
+      "url": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "byzantine-art",
+      "source": {
+        "label": "Van Marle: here the artist is less inspired by the Byzantine style",
+        "url": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "It is, however, very clear that in the latter the artist is less inspired by the Byzantine style; this is evident in the technique of the faces which besides are much less dark, and in the generally less austere spirit of the whole work.",
+          "lead": "Van Marle, comparing it with Paolo's earlier Coronation, then in the Brera:",
+          "source": {
+            "author": "Raimond van Marle",
+            "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+            "publisher": "Martinus Nijhoff",
+            "year": "1924",
+            "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "gold-ground",
+      "ai": true
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Paolo Veneziano, the 'founder of the Venetian School' of painting",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veneziano"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "It is quite probable that the change in this artist's style is due to the collaboration of his son Giovannino but perhaps a certain evolution towards an Occidental supremacy took place in [Maestro] Paolo's own art.",
+        "source": {
+          "author": "Raimond van Marle",
+          "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+          "publisher": "Martinus Nijhoff",
+          "year": "1924",
+          "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "His many signed and dated works, some in collaboration with his sons, range between 1333 and 1358.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paolo Veneziano",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paolo_Veneziano",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His style is \"still Byzantine\", that is to say Italo-Byzantine, but increasingly influenced by the Gothic art developing north of the Alps, and personal elements.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paolo Veneziano",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paolo_Veneziano",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "He is the oldest Venetian painter whose name is known, and the earliest to paint the new subject of the Coronation of the Virgin.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Paolo Veneziano",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Paolo_Veneziano",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In earlier versions, Mary and Christ often sit side-by-side on a wide throne, and typically are only accompanied by angels in smaller altarpieces, although these were often in polyptych form, and had saints on side-panels, now often separated.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Coronation of the Virgin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

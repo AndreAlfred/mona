@@ -1,0 +1,150 @@
+{
+  "id": "raimondi-orpheus",
+  "artist": "marcantonio-raimondi",
+  "title": "Orpheus Charming the Animals",
+  "date": "c. 1505",
+  "year": 1505,
+  "medium": "engraving",
+  "dimensions": "Plate: 21.4 x 17.3 cm (8 7/16 x 6 13/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1930.579"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1930.579/1930.579_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1930.579/1930.579_print.jpg",
+    "width": 730,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Dudley P. Allen Fund"
+  },
+  "archive": {
+    "cma": 112103
+  },
+  "phase": {
+    "label": "Bologna, in Francia’s workshop, c. 1504–06",
+    "source": {
+      "label": "Hind places “the Orpheus (B. 314)” among Marcantonio’s early Bologna prints",
+      "url": "https://archive.org/details/shorthistoryofen00hinduoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/112103"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "He carried the dark color of niello into his earliest copper engravings.",
+          "lead": "A. Hyatt Mayor, on his training as a goldsmith under Francia:",
+          "source": {
+            "author": "A. Hyatt Mayor",
+            "title": "Prints & People: A Social History of Printed Pictures",
+            "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+            "year": "1971",
+            "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+            "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "printmaking",
+      "source": {
+        "label": "Cleveland Museum of Art record: engraving, a print",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/112103"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Still about the same time, but more ambitious in composition, and nearer to the [Pyramus] and Thisbe in the close and more goldsmith-like shading, should be placed … the Orpheus (B. 314), where the same delicate manner is carried to even greater finesse.",
+        "lead": "Arthur M. Hind, on the earliest prints:",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "92"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The instrument depicted here is a lira da braccio, an instrument played by Leonardo da Vinci at the time when this engraving was made.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Orpheus Charming the Animals",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/112103",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "As early as 1504 the praises of the young engraver were sung by the Bolognese theologian, jurisconsult, litterateur, and musician, Giovanni Philotheo Achillini, in his Viridario",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "92"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This Marc' Antonio, who was more able in design than his master, handled the burin with facility and grace, and executed in niello girdles and many other things much in favour at that time, which were very beautiful",
+        "lead": "Vasari, on the young engraver in Francesco Francia’s Bologna workshop:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 6 (Lives of Marc' Antonio Bolognese and of Other Engravers of Prints)",
+          "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In Greek mythology, Orpheus was a singer and poet. He was given a lyre by Apollo, the god of music, and was taught to play by the Muses. His songs, melodiously accompanied by his instrument, were so beautiful that they pacified wild animals, calmed the seas, and animated trees and rocks.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Orpheus Charming the Animals",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/112103",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "raimondi-quos-ego",
+  "artist": "marcantonio-raimondi",
+  "title": "Neptune Calming the Tempest That Aeolus Raised Against Aeneas's Fleet",
+  "date": "c. 1515–16",
+  "year": 1515,
+  "medium": "engraving",
+  "dimensions": "Sheet: 22.5 x 15.1 cm (8 7/8 x 5 15/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1930.580"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1930.580/1930.580_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1930.580/1930.580_print.jpg",
+    "width": 607,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Dudley P. Allen Fund"
+  },
+  "archive": {
+    "cma": 112105
+  },
+  "phase": {
+    "label": "Rome, with Raphael, c. 1515–16",
+    "source": {
+      "label": "Vasari lists “the Neptune, with little stories of AEneas around it” among Marcantonio’s first engravings after Raphael",
+      "url": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/112105"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The design is doubtless of Raffaele, and the engraving, which is executed with great delicacy of burin, and at the same time force of effect, is justly esteemed one of Marc' Antonio's most capital productions",
+          "lead": "William Young Ottley, 1816:",
+          "source": {
+            "author": "William Young Ottley",
+            "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+            "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+            "year": "1816",
+            "url": "https://archive.org/details/inquiryintoorigi02ottl",
+            "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "high-renaissance",
+      "source": {
+        "label": "Cleveland Museum of Art record: after Raphael",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/112105"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Neptune appeasing the [Tempest], which Eolus had raised against the Fleet of [Aeneas]; commonly called the 'quos-ego.' The principal subject, above mentioned, is surrounded by several smaller [representations] of different parts of the story of [Aeneas], accompanied by inscriptions.",
+        "source": {
+          "author": "William Young Ottley",
+          "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+          "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+          "year": "1816",
+          "url": "https://archive.org/details/inquiryintoorigi02ottl",
+          "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "After them was engraved the drawing of the Massacre of the Innocents … and then the Neptune, with little stories of AEneas around it",
+        "lead": "Vasari, listing the first prints after Raphael:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 6 (Lives of Marc' Antonio Bolognese and of Other Engravers of Prints)",
+          "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "that master became so excellent, that Raffaello commissioned him to make prints of his first works, such as the drawing of the Innocents, a Last Supper, the Neptune, and the S. Cecilia being boiled in oil.",
+        "lead": "In his Life of Raphael, Vasari says that once Marcantonio had studied Dürer’s method,",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 4 (Life of Raffaello da Urbino)",
+          "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/28420/pg28420.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In 1509/10 he established himself in Rome, where he perfected his taste by engraving after Raphael's drawings, sometimes reproducing a composition even before Raphael had readjusted the design on the wall.",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This engraving depicts an episode in the epic Aeneid by the Roman poet Virgil (70–19 BC). Skimming the ocean waves in a seashell chariot, Neptune raises his trident as he confronts the cherub-faced winds sent by their master, Aeolus.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Neptune Calming the Tempest That Aeolus Raised Against Aeneas's Fleet",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/112105",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Quos ego (Latin, literally 'Whom I') are the words, in Virgil's Aeneid (I, 135), uttered by Neptune, the Roman god of the Sea, in threat to the disobedient and rebellious winds.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Quos ego",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Quos_ego",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

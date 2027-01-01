@@ -1,0 +1,80 @@
+{
+  "id": "paolo-veneziano",
+  "name": "Paolo Veneziano",
+  "active": "c. 1321–1358",
+  "nationality": "Italian (Venetian)",
+  "period": "medieval",
+  "movements": [
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Paolo Veneziano, the 'founder of the Venetian School' of painting",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veneziano"
+      }
+    },
+    {
+      "id": "maniera-greca",
+      "source": {
+        "label": "Wikipedia: Paolo Veneziano led the development of the Italo-Byzantine polyptych in Venice, in a style 'still Byzantine'",
+        "url": "https://en.wikipedia.org/wiki/Italo-Byzantine"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "giotto",
+      "name": "Giotto di Bondone",
+      "source": {
+        "label": "Van Marle: Paolo knew Giotto's Padua frescoes, 'almost at the gates of Venice', and had probably studied them",
+        "url": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt"
+      }
+    }
+  ],
+  "wikidata": "Q741062",
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "the Venetian school of which Maestro Paolo is the most important figure, if not the veritable founder.",
+      "lead": "Van Marle places him at the head of Venice's first school of painting:",
+      "source": {
+        "author": "Raimond van Marle",
+        "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+        "publisher": "Martinus Nijhoff",
+        "year": "1924",
+        "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+        "accessed": "2027-01-01",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Paolo's style was based on the late Byzantine tradition; he seems to have had some [knowledge] of contemporary Riminese painting, and his more advanced works indicate that he was profoundly affected by Gothic art.",
+      "source": {
+        "author": "Federico Zeri",
+        "title": "Italian Paintings: A Catalogue of the Collection of The Metropolitan Museum of Art, vol. 2: Venetian School (with Elizabeth E. Gardner)",
+        "publisher": "Metropolitan Museum of Art",
+        "year": "1973",
+        "readAt": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt",
+        "accessed": "2027-01-01",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He has been called 'the most important Venetian painter of the 14th century'.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Paolo Veneziano",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Paolo_Veneziano",
+        "accessed": "2027-01-01",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "paolo-veneziano-magdalene-and-baptist",
+  "artist": "paolo-veneziano",
+  "title": "Saints Mary Magdalene and John the Baptist",
+  "date": "c. 1350",
+  "year": 1350,
+  "museum": {
+    "name": "Yale University Art Gallery (1959.15.4a-b)",
+    "url": "https://www.wikidata.org/wiki/Q49343691"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Paolo_Veneziano_-_Saints_Mary_Magdalene_and_John_the_Baptist_-_1959.15.4a-b_-_Yale_University_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 2606,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Paolo Veneziano - Saints Mary Magdalene and John the Baptist - 1959.15.4a-b - Yale University Art Gallery.jpg)"
+  },
+  "archive": {
+    "wd": "Q49343691"
+  },
+  "phase": {
+    "label": "Late phase, c. 1350",
+    "source": {
+      "label": "Zeri: the Yale panels are of the right size and date to belong with the Met Madonna of c. 1350",
+      "url": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "polyptych",
+      "source": {
+        "label": "Zeri: the two panels may have belonged to the left side of a polyptych",
+        "url": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "When the altarpieces later came out of use, for a variety of reasons, they were often broken up and individual panels dispersed into the art trade, to be treated as easel paintings.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Polyptych",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Polyptych",
+            "accessed": "2027-01-01",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Zeri: surviving panels from Paolo's dismembered polyptychs share identical tooling of the gold ground",
+        "url": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt"
+      }
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Paolo Veneziano, the 'founder of the Venetian School' of painting",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veneziano"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Two panels representing Saint John the Baptist and Saint Mary Magdalen in the Yale University Museum, New Haven … may have belonged to the left side of the same polyptych which included our Madonna. They are of the right size and date",
+        "lead": "Zeri, cataloguing Paolo's enthroned Madonna at the Metropolitan Museum:",
+        "source": {
+          "author": "Federico Zeri",
+          "title": "Italian Paintings: A Catalogue of the Collection of The Metropolitan Museum of Art, vol. 2: Venetian School (with Elizabeth E. Gardner)",
+          "publisher": "Metropolitan Museum of Art",
+          "year": "1973",
+          "readAt": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "it would be difficult to reconstruct the entire work, owing to the fact that many other panels from dismembered polyptychs have survived, panels of the same shape, with identical tooling of the gold ground.",
+        "source": {
+          "author": "Federico Zeri",
+          "title": "Italian Paintings: A Catalogue of the Collection of The Metropolitan Museum of Art, vol. 2: Venetian School (with Elizabeth E. Gardner)",
+          "publisher": "Metropolitan Museum of Art",
+          "year": "1973",
+          "readAt": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The ancona was a gilded framework, having a compartment containing a picture of the Madonna and Child, and others with single figures of the saints, and these were the only pictures proper produced at this date.",
+        "source": {
+          "author": "Evelyn March Phillipps",
+          "title": "The Venetian School of Painting",
+          "year": "1912",
+          "readAt": "https://www.gutenberg.org/cache/epub/30098/pg30098.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Pictures were habitually painted upon a gold ground, but the painters were forbidden to gild the backgrounds themselves. \"Gilding is the business of the gilder, painting that of the painter,\" says a contemporary record.",
+        "source": {
+          "author": "Evelyn March Phillipps",
+          "title": "The Venetian School of Painting",
+          "year": "1912",
+          "readAt": "https://www.gutenberg.org/cache/epub/30098/pg30098.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

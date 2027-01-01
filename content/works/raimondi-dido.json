@@ -1,0 +1,164 @@
+{
+  "id": "raimondi-dido",
+  "artist": "marcantonio-raimondi",
+  "title": "Dido",
+  "date": "c. 1510–12",
+  "year": 1510,
+  "medium": "engraving",
+  "museum": {
+    "name": "National Gallery of Art, Washington",
+    "url": "https://www.nga.gov/collection/art-object-page.638.html",
+    "accession": "1941.1.60"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Marcantonio_Raimondi_after_Raphael%2C_Dido%2C_NGA_638.jpg/1280px-Marcantonio_Raimondi_after_Raphael%2C_Dido%2C_NGA_638.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Marcantonio_Raimondi_after_Raphael%2C_Dido%2C_NGA_638.jpg/2560px-Marcantonio_Raimondi_after_Raphael%2C_Dido%2C_NGA_638.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1510,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Marcantonio Raimondi after Raphael, Dido, NGA 638.jpg)"
+  },
+  "archive": {
+    "wd": "Q47534707"
+  },
+  "phase": {
+    "label": "First years in Rome, c. 1510–12",
+    "source": {
+      "label": "Hind: “The prints of the first two or three years in Rome … the Death of Dido (B. 187)”",
+      "url": "https://archive.org/details/shorthistoryofen00hinduoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Ottley: “An exquisitely finished engraving, from a design of Raffaele”",
+        "url": "https://archive.org/details/inquiryintoorigi02ottl"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Marcantonio's cutting is now perfectly clean, and the tendency to exaggerated depth of tone in the darker portions has quite disappeared.",
+          "source": {
+            "author": "Arthur M. Hind",
+            "title": "A Short History of Engraving and Etching",
+            "publisher": "Archibald Constable (Internet Archive scan)",
+            "year": "1908",
+            "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+            "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2,
+            "license": "Public domain",
+            "page": "96"
+          }
+        }
+      ]
+    },
+    {
+      "id": "high-renaissance",
+      "source": {
+        "label": "Ottley: engraved “from a design of Raffaele; probably executed soon after Marc' Antonio's arrival at Rome”",
+        "url": "https://archive.org/details/inquiryintoorigi02ottl"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The prints of the first two or three years in Rome are, as a group, perhaps the most charming of all Marcantonio's work, the … [Death] of Dido (B. 187) … being unsurpassed … for grace of design and delicacy of workmanship.",
+        "lead": "Arthur M. Hind:",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "95–96"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Dido, standing with a poniard in her right hand, about to kill herself … An exquisitely finished engraving, from a design of [Raffaele]; probably executed soon after Marc' Antonio's arrival at Rome. The trees in the distance are [evidently] in imitation of Lucas van Leyden.",
+        "lead": "William Young Ottley, 1816:",
+        "source": {
+          "author": "William Young Ottley",
+          "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+          "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+          "year": "1816",
+          "url": "https://archive.org/details/inquiryintoorigi02ottl",
+          "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Raphael made no prints himself, but entered into a collaboration with Marcantonio Raimondi to produce engravings to Raphael's designs, which created many of the most famous Italian prints of the century, and was important in the rise of the reproductive print.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Raphael",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Raphael",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Reproduction is hardly the word for an [engraver] who had the ability to invent harmonious draperies for Raphael's nudes … to blend his groups into landscapes adapted from [Dürer] and Lucas of Leiden",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "When Aeneas eventually has to leave Carthage, the love-sick Dido commits suicide upon a pyre.",
+        "lead": "In Virgil’s Aeneid, Dido is the queen of Carthage.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Dido",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Dido",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Dido then ascended the pyre, laid again on the couch, and stabbed herself with Aeneas' sword.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Dido",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Dido",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "raimondi-climbers",
+  "artist": "marcantonio-raimondi",
+  "title": "The Climbers (Three Figures from Michelangelo's Battle of Cascina)",
+  "date": "1510",
+  "year": 1510,
+  "medium": "engraving",
+  "dimensions": "Sheet: 28.6 x 22.9 cm (11 1/4 x 9 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1922.142"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1922.142/1922.142_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1922.142/1922.142_print.jpg",
+    "width": 721,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 103949
+  },
+  "phase": {
+    "label": "Florence, on the way to Rome, 1510",
+    "source": {
+      "label": "Hind: “Marcantonio left Venice for Rome about 1509-10, visiting Florence on his way”",
+      "url": "https://archive.org/details/shorthistoryofen00hinduoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/103949"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "A group of three figures, — one of them the Man [climbing] out of the water before mentioned, — from the celebrated Cartoon of [Pisa] by Michelangiolo: engraved in Marc' Antonio's most delicate manner, and dated 1510.",
+          "lead": "William Young Ottley, 1816:",
+          "source": {
+            "author": "William Young Ottley",
+            "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+            "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+            "year": "1816",
+            "url": "https://archive.org/details/inquiryintoorigi02ottl",
+            "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Cleveland Museum of Art: “Michelangelo’s heroic male figures”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/103949"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "making drawings from Michelangelo's lost cartoon of the Bathers … he used in an engraving dated in this year. His treatment of the subject has an added interest from the [compliment] he paid to the young Lucas van Leyden (who, if tradition is correct, was still only some sixteen years old) by copying the [landscape] from the latter's Mahomet and the Monk [Sergius].",
+        "lead": "Passing through Florence, Marcantonio was, in Arthur M. Hind’s words,",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "94"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In this print made just six years after the commission, engraver Marcantonio Raimondi directly quoted three figures from the left side of the cartoon, demonstrating his superior ability in accurately rendering Michelangelo’s heroic male figures.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Climbers (Three Figures from Michelangelo's Battle of Cascina)",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/103949",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Although Michelangelo’s 1504 commission to paint the monumental Battle of Cascina fresco in Florence’s city hall was never completed, his cartoon (full-scale drawing) for the composition was studied by many artists in Florence before being destroyed.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Climbers (Three Figures from Michelangelo's Battle of Cascina)",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/103949",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "On leaving Venice, Marcantonio stopped in Florence long enough to make one of the very few records of Michelangelo's grandest drawing, the huge cartoon of the Battle of Pisa",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "At 14 he engraved his first dated plate … with such mastery that the landscape was copied two years later in Rome when Marcantonio needed a background for figures from Michelangelo's cartoon of the Battle of Pisa",
+        "lead": "Mayor, on Lucas van Leyden:",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Bathers on the edge of a river, or The Climbers, an important print of 1510, based on a detail of Michelangelo's Battle of Cascina; this was the last print he dated.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Marcantonio Raimondi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "the style in which the figures in that engraving are drawn so nearly resembles that of Raffaele, at an early period of his career, that I cannot help suspecting Marc' Antonio's engraving to have been copied after a drawing which Raffaele had made from the said Cartoon",
+        "lead": "Ottley’s hunch about how the engraver knew the cartoon:",
+        "source": {
+          "author": "William Young Ottley",
+          "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+          "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+          "year": "1816",
+          "url": "https://archive.org/details/inquiryintoorigi02ottl",
+          "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

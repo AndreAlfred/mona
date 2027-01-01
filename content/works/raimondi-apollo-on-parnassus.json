@@ -1,0 +1,167 @@
+{
+  "id": "raimondi-apollo-on-parnassus",
+  "artist": "marcantonio-raimondi",
+  "title": "Apollo on Parnassus",
+  "date": "c. 1517–20",
+  "year": 1517,
+  "medium": "engraving",
+  "dimensions": "Sheet: 35.5 x 46.9 cm (14 x 18 7/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1963.231"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1963.231/1963.231_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1963.231/1963.231_print.jpg",
+    "width": 900,
+    "height": 689,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 138857
+  },
+  "phase": {
+    "label": "Rome, the Raphael partnership, c. 1517–20",
+    "source": {
+      "label": "Cleveland Museum of Art: “During their eight-year collaboration, Raphael provided drawings to Marcantonio Raimondi”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/138857"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/138857"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Marcantonio’s technique is exemplifed here, consisting of curved, parallel lines crossed with hatching and punctuated with short flicks. Broad areas of blank space, printing as white, create strong chiaroscuro (light and shadow) effects.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Apollo on Parnassus",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/138857",
+            "accessed": "2027-01-01",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reproductive-print",
+      "source": {
+        "label": "Cleveland Museum of Art: “This print reproduces Raphael’s fresco in the pope’s living quarters at the Vatican”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/138857"
+      }
+    },
+    {
+      "id": "high-renaissance",
+      "source": {
+        "label": "Wikipedia: the print “records a drawing for the fresco” of Raphael’s Parnassus",
+        "url": "https://en.wikipedia.org/wiki/The_Parnassus"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Marcantonio printed this unique working proof (such proofs are exceptionally rare), before finishing Apollo’s hands and instrument, some leaves, and the door below, perhaps to test light and shadow prior to filling in further details.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Apollo on Parnassus",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/138857",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The composition of this piece differs considerably from the frescoe of the same subject painted by Raffaele in the Vatican: notwithstanding which it is thus inscribed: Raphael pinxit in VATICANO. It was probably engraved from Raffaele's original [design], several years after the picture was executed",
+        "lead": "William Young Ottley, 1816:",
+        "source": {
+          "author": "William Young Ottley",
+          "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+          "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+          "year": "1816",
+          "url": "https://archive.org/details/inquiryintoorigi02ottl",
+          "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Sappho is the only female poet shown, presumably identified so that she is not confused with a muse; she is a late addition who does not appear in the print by Marcantonio Raimondi that records a drawing for the fresco.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Parnassus",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Parnassus",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Outside Italy, reproductive prints by Raimondi and others were the main way that Raphael's art was experienced until the twentieth century.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Raphael",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Raphael",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Of these sheets Raffaello sent some into Flanders to Albrecht Duerer, who praised Marc' Antonio highly, and sent in return to Raffaello, in addition to many other sheets, his own portrait",
+        "lead": "Vasari:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 6 (Lives of Marc' Antonio Bolognese and of Other Engravers of Prints)",
+          "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "On Monday after Michaelmas 1520, I gave Thomas of Bologna a … whole set of prints to send for me to Rome to another painter who should send me Raphael's work in return.",
+        "lead": "Dürer’s Netherlands diary, 1520; his editor glosses “Raphael’s work” as Marcantonio’s engravings after Raphael:",
+        "source": {
+          "author": "Albrecht Dürer",
+          "title": "Diary of the Journey to the Netherlands, in Literary Remains of Albrecht Dürer (trans. William Martin Conway)",
+          "publisher": "Cambridge University Press (Internet Archive scan)",
+          "year": "1520",
+          "url": "https://archive.org/details/literaryremainso00conw",
+          "readAt": "https://archive.org/stream/literaryremainso00conw/literaryremainso00conw_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 3,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

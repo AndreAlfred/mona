@@ -1,0 +1,146 @@
+{
+  "id": "paolo-veneziano-coronation-1324",
+  "artist": "paolo-veneziano",
+  "title": "Coronation of the Virgin",
+  "date": "1324",
+  "year": 1324,
+  "medium": "tempera on panel",
+  "dimensions": "99 × 78 cm",
+  "museum": {
+    "name": "National Gallery of Art",
+    "url": "https://www.wikidata.org/wiki/Q120486004"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Paolo_Veneziano_-_Coronation_of_the_Virgin_-_WGA17001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1668,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Paolo Veneziano - Coronation of the Virgin - WGA17001.jpg)"
+  },
+  "archive": {
+    "wd": "Q120486004"
+  },
+  "phase": {
+    "label": "Venice, 1324: the earliest dated work of the group once given to Paolo (attribution now debated)",
+    "source": {
+      "label": "Wikipedia: the 1324 Washington Coronation and associated works were previously accepted as Paolo's; some now assign them to a 'Master of the Washington Coronation'",
+      "url": "https://en.wikipedia.org/wiki/Master_of_the_Washington_Coronation"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Museum record (via Wikidata): tempera on panel",
+        "url": "https://www.wikidata.org/wiki/Q120486004"
+      }
+    },
+    {
+      "id": "maniera-greca",
+      "source": {
+        "label": "Wikipedia: Paolo's style is 'still Byzantine', that is to say Italo-Byzantine",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veneziano"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "[The characteristics of the Gothico-Byzantine school] are the outcome of an intermingling of Gothic forms and design with the general conception and technique of Byzantine art.",
+          "source": {
+            "author": "Raimond van Marle",
+            "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+            "publisher": "Martinus Nijhoff",
+            "year": "1924",
+            "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Van Marle: if its signature is genuine, the 1324 Coronation is the oldest dated monument of the Venetian school",
+        "url": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His name is derived from a panel painting of the Coronation of the Virgin, dated to that year and held in the collections of the National Gallery of Art in Washington, D.C. This and an associated group of other works were previously accepted to be by Paolo Veneziano, however the Gallery does not officially list them as such anymore.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Master of the Washington Coronation",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Master_of_the_Washington_Coronation",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Some authorities have distinguished the paintings from Paolo's output on stylistic grounds; one has even suggested that they may be by Marco di Martino da Venezia, Paolo's brother, who was active from 1335 to 1345 but from whom no documented work is known to have survived.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Master of the Washington Coronation",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Master_of_the_Washington_Coronation",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "it would be very [important] to find this picture again in order to establish the authenticity of its signature; for if genuine we should have in this [panel] the oldest dated monument of the [Venetian] school.",
+        "lead": "Van Marle in 1924 knew this Coronation, with its eight angels behind the throne, only from a photograph:",
+        "source": {
+          "author": "Raimond van Marle",
+          "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+          "publisher": "Martinus Nijhoff",
+          "year": "1924",
+          "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In early versions, the setting is a Heaven imagined as an earthly court, staffed by saints and angels",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Coronation of the Virgin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In general, the art of this period, often paid for by royalty and the nobility, increasingly regarded the heavenly court as a mirror of earthly ones.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Coronation of the Virgin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}
