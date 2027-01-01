@@ -1,0 +1,152 @@
+{
+  "id": "paolo-veneziano-coronation-polyptych",
+  "artist": "paolo-veneziano",
+  "title": "Coronation of the Virgin Polyptych",
+  "date": "c. 1330",
+  "year": 1330,
+  "medium": "tempera, gold leaf on panel",
+  "dimensions": "167 × 285 cm",
+  "museum": {
+    "name": "Gallerie dell'Accademia (Cat. 21)",
+    "url": "http://www.gallerieaccademia.it/polittico-dellincoronazione-della-vergine"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Paolo_Veneziano_-_Polyptych_-_WGA17007.jpg/1280px-Paolo_Veneziano_-_Polyptych_-_WGA17007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 701,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Paolo Veneziano - Polyptych - WGA17007.jpg)"
+  },
+  "archive": {
+    "wd": "Q15974350"
+  },
+  "phase": {
+    "label": "Mature narrative altarpieces, close to the Pala feriale scenes",
+    "source": {
+      "label": "Van Marle: the execution of the small scenes is very analogous to the second row of scenes on the cover of the Pala d'Oro",
+      "url": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "polyptych",
+      "source": {
+        "label": "Wikipedia: Paolo Veneziano, polyptych altarpiece with Coronation of the Virgin",
+        "url": "https://en.wikipedia.org/wiki/Venetian_painting"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Most larger Italo-Byzantine paintings were altarpieces, for which the elaborately framed polyptych or \"composite altarpiece\" form soon developed. … These were especially common in Venice, where large mural schemes in fresco were rare; mosaic was greatly preferred, but too expensive for most churches.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Italo-Byzantine",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Italo-Byzantine",
+            "accessed": "2027-01-01",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Museum record (via Wikidata): tempera, gold leaf on panel",
+        "url": "https://www.wikidata.org/wiki/Q15974350"
+      }
+    },
+    {
+      "id": "gold-leaf",
+      "source": {
+        "label": "Museum record (via Wikidata): tempera, gold leaf on panel",
+        "url": "https://www.wikidata.org/wiki/Q15974350"
+      }
+    },
+    {
+      "id": "venetian-school",
+      "source": {
+        "label": "Wikipedia: Paolo Veneziano, 'the founder of the Venetian school'",
+        "url": "https://en.wikipedia.org/wiki/Venetian_painting"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "He seems to have introduced the \"composite altarpiece\" of many small scenes within an elaborate gilded wooden frame, which remained dominant in churches for two centuries.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Venetian painting",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Venetian_painting",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "I certainly think that these small paintings … [are] from the same hand as the Coronation in the [Brera] and consequently are works of Maestro Paolo's.",
+        "lead": "Van Marle in 1924, when these small scenes surrounded another painter's Coronation:",
+        "source": {
+          "author": "Raimond van Marle",
+          "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+          "publisher": "Martinus Nijhoff",
+          "year": "1924",
+          "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In some of the small scenes on the lid of [the Pala d'Oro] and the altar-piece … in the Gallery of [Venice], there are certain details which are reminiscent of Giotto.",
+        "source": {
+          "author": "Raimond van Marle",
+          "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+          "publisher": "Martinus Nijhoff",
+          "year": "1924",
+          "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "as we pass into the Hall of the Primitives in the Venetian Academy, we see at once that Venetian art, in its earlier stages, has more to do with the gilder than the painter. The Holy Personages are merely accessories to the gorgeous framework",
+        "source": {
+          "author": "Evelyn March Phillipps",
+          "title": "The Venetian School of Painting",
+          "year": "1912",
+          "readAt": "https://www.gutenberg.org/cache/epub/30098/pg30098.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The subject became common as part of a general increase in devotion to Mary in the Early Gothic period, and is one of the commonest subjects in surviving 14th-century Italian panel paintings, mostly made to go on a side-altar in a church.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Coronation of the Virgin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

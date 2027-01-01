@@ -1,0 +1,182 @@
+{
+  "id": "raimondi-massacre-of-the-innocents",
+  "artist": "marcantonio-raimondi",
+  "title": "The Massacre of the Innocents (Without the Fir Tree)",
+  "date": "c. 1511–12",
+  "year": 1511,
+  "medium": "engraving",
+  "dimensions": "Sheet: 28 x 42.6 cm (11 x 16 3/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1964.23"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1964.23/1964.23_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1964.23/1964.23_print.jpg",
+    "width": 900,
+    "height": 602,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of The Print Club of Cleveland"
+  },
+  "archive": {
+    "cma": 140248
+  },
+  "phase": {
+    "label": "Rome, with Raphael, c. 1511–12",
+    "source": {
+      "label": "Cleveland Museum of Art: “Raphael drew this composition to be engraved by Marcantonio Raimondi while working in the Vatican apartments”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/140248"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/140248"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "A [repetition] of the above; probably engraved by Marc' Antonio some years afterwards, in consequence of the original plate being worn out. Independent of the omission of the tree above noticed",
+          "lead": "Ottley, on this version without the fir tree:",
+          "source": {
+            "author": "William Young Ottley",
+            "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+            "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+            "year": "1816",
+            "url": "https://archive.org/details/inquiryintoorigi02ottl",
+            "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Vasari: “the Massacre of the Innocents, with most beautiful nudes”",
+        "url": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt"
+      }
+    },
+    {
+      "id": "high-renaissance",
+      "source": {
+        "label": "Cleveland Museum of Art: designed by Raphael while Michelangelo “was then painting the Sistine Chapel ceiling”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/140248"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "After them was engraved the drawing of the Massacre of the Innocents, with most beautiful nudes, women and children, which was a rare work",
+        "lead": "Vasari, listing the first prints after Raphael:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 6 (Lives of Marc' Antonio Bolognese and of Other Engravers of Prints)",
+          "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "There is little difference in artistic value between the two versions, and it is possible that Marcantonio [himself] repeated the composition.",
+        "lead": "Of the two plates, with and without the fir tree, Arthur M. Hind writes:",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "96"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Raphael drew this composition to be engraved by Marcantonio Raimondi while working in the Vatican apartments adjacent to Michelangelo, who was then painting the Sistine Chapel ceiling.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Massacre of the Innocents (Without the Fir Tree)",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/140248",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Known for the clarity and balance of his forms and compositions, the younger Raphael may have found inspiration for this composition in Michelangelo’s narrative intensity and active, twisting nude forms.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Massacre of the Innocents (Without the Fir Tree)",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/140248",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The most famous original prints to result from the collaboration were Lucretia, the Judgement of Paris and The Massacre of the Innocents (of which two virtually identical versions were engraved).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Raphael",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Raphael",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The emotive scene portrays a moment from the biblical Book of Matthew when King Herod, hearing of the birth of a savior, ordered the execution of all male children under two years of age.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Massacre of the Innocents (Without the Fir Tree)",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/140248",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "These works acquired such fame for Marc' Antonio, that his engravings were held in much higher estimation, on account of their good design, than those of the Flemings; and the merchants made very large profits out of them.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 6 (Lives of Marc' Antonio Bolognese and of Other Engravers of Prints)",
+          "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

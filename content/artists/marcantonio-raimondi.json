@@ -1,0 +1,113 @@
+{
+  "id": "marcantonio-raimondi",
+  "name": "Marcantonio Raimondi",
+  "born": 1480,
+  "died": 1534,
+  "active": "c. 1504–1527",
+  "nationality": "Italian",
+  "period": "renaissance",
+  "movements": [
+    {
+      "id": "high-renaissance",
+      "source": {
+        "label": "Wikipedia: he played “a large part in spreading High Renaissance styles across Europe”",
+        "url": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi"
+      }
+    },
+    {
+      "id": "reproductive-print",
+      "source": {
+        "label": "Wikipedia: “He is therefore a key figure in the rise of the reproductive print”",
+        "url": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "albrecht-durer",
+      "name": "Albrecht Dürer",
+      "source": {
+        "label": "Wikipedia: Marcantonio copied Dürer’s Life of the Virgin, and “Dürer made a complaint to the Venetian Government”",
+        "url": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi"
+      }
+    },
+    {
+      "id": "lucas-van-leyden",
+      "name": "Lucas van Leyden",
+      "source": {
+        "label": "Hind: Marcantonio copied the landscape of Lucas’s Mahomet and the Monk Sergius; from 1528 Lucas changed “his technique to the simpler system of Marcantonio”",
+        "url": "https://archive.org/details/shorthistoryofen00hinduoft"
+      }
+    },
+    {
+      "id": "andrea-mantegna",
+      "name": "Andrea Mantegna",
+      "source": {
+        "label": "Cleveland Museum of Art: “Marcantonio Raimondi studied works by both Andrea Mantegna and Albrecht Dürer”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/106241"
+      }
+    },
+    {
+      "id": "hans-sebald-beham",
+      "name": "Hans Sebald Beham",
+      "source": {
+        "label": "Wikipedia: the Little Masters, led by the Behams, combined “in miniature elements from Dürer and from Marcantonio Raimondi”",
+        "url": "https://en.wikipedia.org/wiki/Old_master_print"
+      }
+    }
+  ],
+  "wikidata": "Q728375",
+  "archive": {
+    "cma": [
+      4579
+    ]
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "Marcantonio Raimondi, often called simply Marcantonio (c. 1470/82 – c. 1534), … was an Italian engraver, known for being the first important printmaker whose body of work consists largely of prints copying paintings. He is therefore a key figure in the rise of the reproductive print. He also systematized a technique of engraving that became dominant in Italy and elsewhere.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Marcantonio Raimondi",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi",
+        "accessed": "2027-01-01",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "They found their printmaker in Marcantonio Raimondi. A man without genius but with receptive intelligence, he absorbed and harmonized trends as smoothly as Raphael himself. … he became the most widely imitated of all engravers anywhere, for he was as imitable as [Dürer] was inimitable. If [Dürer] created the new doctrine of printmaking, Marcantonio was the Saint Paul who gave it currency.",
+      "source": {
+        "author": "A. Hyatt Mayor",
+        "title": "Prints & People: A Social History of Printed Pictures",
+        "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+        "year": "1971",
+        "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+        "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+        "accessed": "2027-01-01",
+        "tier": 2
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Our arts are much indebted to Marc' Antonio, in that he made a beginning with engraving in Italy, to the advantage and profit of art and to the convenience of her followers",
+      "lead": "Giorgio Vasari, in the only Life he gave to a printmaker:",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 6 (Lives of Marc' Antonio Bolognese and of Other Engravers of Prints)",
+        "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+        "year": "1568",
+        "readAt": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt",
+        "accessed": "2027-01-01",
+        "tier": 2,
+        "license": "Public domain"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "polyptych",
+  "kind": "subject",
+  "name": "Polyptych",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "A polyptych … is a work of art (usually a panel painting) which is divided into sections, or panels.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Polyptych",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Polyptych",
+        "accessed": "2027-01-01",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Historically, polyptychs were panel paintings that typically displayed one \"central\" or \"main\" panel that was usually the largest; the other panels are called \"side\" panels, or if hinged, \"wings\".",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Polyptych",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Polyptych",
+        "accessed": "2027-01-01",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "polyptych"
+}

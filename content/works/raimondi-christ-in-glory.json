@@ -1,0 +1,174 @@
+{
+  "id": "raimondi-christ-in-glory",
+  "artist": "marcantonio-raimondi",
+  "title": "Christ, the Virgin, and St. John the Baptist with Saints Paul and Catherine",
+  "date": "c. 1520–25",
+  "year": 1520,
+  "medium": "engraving",
+  "dimensions": "Sheet: 42.1 x 29.1 cm (16 9/16 x 11 7/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1953.353"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1953.353/1953.353_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1953.353/1953.353_print.jpg",
+    "width": 619,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Dudley P. Allen Fund"
+  },
+  "archive": {
+    "cma": 130633
+  },
+  "phase": {
+    "label": "Rome, after Raphael’s death, c. 1520–25",
+    "source": {
+      "label": "Cleveland Museum of Art record: dated c. 1520–25, after Raphael (d. 1520)",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/130633"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/130633"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Finally Marcantonio turns to a far bolder and more open manner … engraving, perhaps gaining in strength, by the simplification of his system of shading, but sometimes sacrificing far more virtue than he gained in his attempt at a summary method.",
+          "lead": "Arthur M. Hind, on the later engravings:",
+          "source": {
+            "author": "Arthur M. Hind",
+            "title": "A Short History of Engraving and Etching",
+            "publisher": "Archibald Constable (Internet Archive scan)",
+            "year": "1908",
+            "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+            "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2,
+            "license": "Public domain",
+            "page": "96"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reproductive-print",
+      "source": {
+        "label": "Vasari: an engraving “of a drawing that Raffaello had executed”",
+        "url": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt"
+      }
+    },
+    {
+      "id": "high-renaissance",
+      "source": {
+        "label": "Cleveland Museum of Art record: after Raphael",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/130633"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "and also one of a drawing that Raffaello had executed of a Christ in the air, with Our Lady, S. John the Baptist, and S. Catharine kneeling on the ground, and S. Paul the Apostle standing, which was a large and very lovely engraving.",
+        "lead": "Vasari lists, among the prints after Raphael,",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 6 (Lives of Marc' Antonio Bolognese and of Other Engravers of Prints)",
+          "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This is one of Marc' Antonio's most capital productions, and was probably [engraved] by him some years after his arrival at Rome, from a studied design of Raffaele.",
+        "lead": "William Young Ottley, 1816:",
+        "source": {
+          "author": "William Young Ottley",
+          "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+          "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+          "year": "1816",
+          "url": "https://archive.org/details/inquiryintoorigi02ottl",
+          "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Marcantonio and his pupils continued to make engravings based upon Raphael's work, even after Raphael's death in 1520. In many instances, Marcantonio would not copy the finished painting, but instead worked from early sketches and drafts.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Marcantonio Raimondi",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "A certain number of the prints after Raphael were no doubt executed after the painter's death in 1520; and prints in the later manner, after Raphael and other masters (such as the large Martyrdom of St. Laurence after Bandinelli), show a deterioration, which may be partly due to the lack of the personal direction which had meant so much to the engraver.",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "96"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "This and the others, after becoming spoiled and almost worn out through being too much used, were carried away by Germans and others in the sack of Rome.",
+        "lead": "Of this plate, Vasari adds:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 6 (Lives of Marc' Antonio Bolognese and of Other Engravers of Prints)",
+          "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The shop ran until the German and Spanish sack of Rome in 1527 killed one of the engravers and scattered the rest",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

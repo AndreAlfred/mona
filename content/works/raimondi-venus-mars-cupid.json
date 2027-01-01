@@ -1,0 +1,148 @@
+{
+  "id": "raimondi-venus-mars-cupid",
+  "artist": "marcantonio-raimondi",
+  "title": "Venus, Mars and Cupid",
+  "date": "1508",
+  "year": 1508,
+  "medium": "engraving",
+  "dimensions": "Sheet: 28.9 x 20.9 cm (11 3/8 x 8 1/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1924.333"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1924.333/1924.333_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1924.333/1924.333_print.jpg",
+    "width": 637,
+    "height": 893,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Gift of Leonard C. Hanna Jr."
+  },
+  "archive": {
+    "cma": 106241
+  },
+  "phase": {
+    "label": "Bologna, last years with Francia, 1508",
+    "source": {
+      "label": "Cleveland Museum of Art: “Created while he was working under goldsmith Francesco Francia”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/106241"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Cleveland Museum of Art record: medium engraving",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/106241"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The dark, bold outlines resemble engravings by Mantegna’s followers, but the fine hatching on the figures shows familiarity with prints by Dürer and Lucas van Leyden.",
+          "source": {
+            "author": "The Cleveland Museum of Art",
+            "title": "Venus, Mars and Cupid",
+            "publisher": "The Cleveland Museum of Art",
+            "readAt": "https://openaccess-api.clevelandart.org/api/artworks/106241",
+            "accessed": "2027-01-01",
+            "tier": 4,
+            "license": "CC0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Ottley: “Mars, seated naked, on the left of the print”",
+        "url": "https://archive.org/details/inquiryintoorigi02ottl"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Marcantonio Raimondi studied works by both Andrea Mantegna and Albrecht Dürer, blending them into a unified style that became highly influential in the emerging print publishing industry.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Venus, Mars and Cupid",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/106241",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Mars, seated naked, on the left of the print, and Venus, attended by Cupid, holding in [both] her hands a torch. This piece is marked [with] the cypher of Marc' Antonio, and is dated 1508.",
+        "lead": "William Young Ottley’s catalogue, 1816:",
+        "source": {
+          "author": "William Young Ottley",
+          "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+          "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+          "year": "1816",
+          "url": "https://archive.org/details/inquiryintoorigi02ottl",
+          "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In the trees and landscape of his compositions he soon began to … borrow largely from [Dürer], whose work was at this time beginning to be widely known and copied in Italy.",
+        "lead": "Arthur M. Hind:",
+        "source": {
+          "author": "Arthur M. Hind",
+          "title": "A Short History of Engraving and Etching",
+          "publisher": "Archibald Constable (Internet Archive scan)",
+          "year": "1908",
+          "url": "https://archive.org/details/shorthistoryofen00hinduoft",
+          "readAt": "https://archive.org/stream/shorthistoryofen00hinduoft/shorthistoryofen00hinduoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain",
+          "page": "92"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Marcantonio’s mature technique would become a “how-to” for engravers tackling complex compositions.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Venus, Mars and Cupid",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/106241",
+          "accessed": "2027-01-01",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "It is probable that Marc' Antonio resided in Bologna until the middle of the year 1509. One of the plates which, from its style of design, there is every reason to believe he engraved at Bologna, is dated in December, 1508",
+        "source": {
+          "author": "William Young Ottley",
+          "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+          "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+          "year": "1816",
+          "url": "https://archive.org/details/inquiryintoorigi02ottl",
+          "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

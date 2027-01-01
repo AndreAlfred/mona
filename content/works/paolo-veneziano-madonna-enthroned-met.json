@@ -1,0 +1,144 @@
+{
+  "id": "paolo-veneziano-madonna-enthroned-met",
+  "artist": "paolo-veneziano",
+  "title": "Madonna and Child Enthroned",
+  "date": "c. 1350",
+  "year": 1350,
+  "medium": "tempera, gold leaf on wood",
+  "dimensions": "81.9 × 50.2 cm",
+  "museum": {
+    "name": "Metropolitan Museum of Art (1971.115.5)",
+    "url": "https://www.metmuseum.org/art/collection/search/437249"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Madonna_and_Child_Enthroned_MET_EP178.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1892,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Madonna and Child Enthroned MET EP178.jpg)"
+  },
+  "archive": {
+    "wd": "Q19905388"
+  },
+  "phase": {
+    "label": "Late phase, c. 1350",
+    "source": {
+      "label": "Zeri: characteristic of Paolo's late phase; to be dated 1350 or somewhat later",
+      "url": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "tempera",
+      "source": {
+        "label": "Zeri: tempera on wood; gold ground",
+        "url": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt"
+      }
+    },
+    {
+      "id": "gold-ground",
+      "source": {
+        "label": "Zeri: tempera on wood; gold ground",
+        "url": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt"
+      }
+    },
+    {
+      "id": "byzantine-art",
+      "source": {
+        "label": "Zeri: Byzantine forms subdued to a Gothic linear rhythm",
+        "url": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Every thing in Venice bore so completely an Oriental character, not only in edifices and mosaics, but in the luxury and fondness for show of the inhabitants",
+          "source": {
+            "author": "J. A. Crowe and G. B. Cavalcaselle",
+            "title": "A New History of Painting in Italy, vol. 2",
+            "publisher": "John Murray",
+            "year": "1864",
+            "readAt": "https://archive.org/stream/newhistoryofpain02crow/newhistoryofpain02crow_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "This painting is characteristic of Paolo's late phase, in which Byzantine forms are subdued to a certain Gothic linear rhythm, and it should be dated 1350 or somewhat later.",
+        "source": {
+          "author": "Federico Zeri",
+          "title": "Italian Paintings: A Catalogue of the Collection of The Metropolitan Museum of Art, vol. 2: Venetian School (with Elizabeth E. Gardner)",
+          "publisher": "Metropolitan Museum of Art",
+          "year": "1973",
+          "readAt": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "in the structure of the bodies and the [drapery] there are traces of a thoroughly Northern Gothicism",
+        "lead": "Van Marle, on what besides Byzantium shaped Paolo's figures:",
+        "source": {
+          "author": "Raimond van Marle",
+          "title": "The Development of the Italian Schools of Painting, vol. 4: The Local Schools of North Italy of the 14th Century",
+          "publisher": "Martinus Nijhoff",
+          "year": "1924",
+          "readAt": "https://archive.org/stream/developmentofita04marluoft/developmentofita04marluoft_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It is, however, remarkable that these early pictures, in spite of their childlike ignorance of drawing, are ablaze with a colour as rich and deep as we could expect to find in a school of painting already well developed.",
+        "source": {
+          "author": "Pompeo Molmenti",
+          "title": "Venice: Its Individual Growth from the Earliest Beginnings to the Fall of the Republic, Part I: The Middle Ages, vol. 2 (trans. Horatio F. Brown)",
+          "year": "1906",
+          "readAt": "https://archive.org/stream/cu31924027050057/cu31924027050057_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The demand for anconæ was, however, large, and they were very early placed, not only in the churches, but in the houses of patricians and burghers.",
+        "source": {
+          "author": "Evelyn March Phillipps",
+          "title": "The Venetian School of Painting",
+          "year": "1912",
+          "readAt": "https://www.gutenberg.org/cache/epub/30098/pg30098.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "The Madonna, seated on a marble throne, holds the standing Child on her left knee; perched on her right hand is a green parrot, a medieval symbol of the virgin birth of Christ.",
+        "source": {
+          "author": "Federico Zeri",
+          "title": "Italian Paintings: A Catalogue of the Collection of The Metropolitan Museum of Art, vol. 2: Venetian School (with Elizabeth E. Gardner)",
+          "publisher": "Metropolitan Museum of Art",
+          "year": "1973",
+          "readAt": "https://archive.org/stream/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol2VenetianSchool_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}

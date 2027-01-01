@@ -1,0 +1,155 @@
+{
+  "id": "raimondi-judgment-of-paris",
+  "artist": "marcantonio-raimondi",
+  "title": "The Judgment of Paris",
+  "date": "c. 1510–20",
+  "year": 1515,
+  "medium": "engraving",
+  "dimensions": "29.1 × 43.2 cm",
+  "museum": {
+    "name": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/art/collection/search/337058",
+    "accession": "19.74.1"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_Judgment_of_Paris_MET_DP-18212-001.jpg/1280px-The_Judgment_of_Paris_MET_DP-18212-001.jpg",
+    "width": 1280,
+    "height": 867,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (The Judgment of Paris MET DP-18212-001.jpg)"
+  },
+  "archive": {
+    "wd": "Q18579333"
+  },
+  "phase": {
+    "label": "Rome, with Raphael, c. 1510–20",
+    "source": {
+      "label": "Hind: the subtlety of “the earliest works of the Roman period” is “seen in large plates like the Judgment of Paris”",
+      "url": "https://archive.org/details/shorthistoryofen00hinduoft"
+    }
+  },
+  "tags": [
+    {
+      "id": "engraving",
+      "source": {
+        "label": "Ottley: “This admirable engraving”",
+        "url": "https://archive.org/details/inquiryintoorigi02ottl"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The Judgment of Paris. This admirable engraving, which is finished with the greatest force, and at the same time softness of effect, has been already spoken of",
+          "lead": "William Young Ottley, 1816:",
+          "source": {
+            "author": "William Young Ottley",
+            "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+            "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+            "year": "1816",
+            "url": "https://archive.org/details/inquiryintoorigi02ottl",
+            "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+            "accessed": "2027-01-01",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Wikipedia: “All three goddesses were usually shown nude”",
+        "url": "https://en.wikipedia.org/wiki/Judgement_of_Paris"
+      }
+    },
+    {
+      "id": "high-renaissance",
+      "source": {
+        "label": "Wikipedia: Marcantonio’s engraving was “probably based on a drawing by Raphael”",
+        "url": "https://en.wikipedia.org/wiki/Judgement_of_Paris"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "a drawing that he had formerly made of the Judgment of Paris, wherein, to please himself, he had drawn the Chariot of the Sun, the nymphs of the woods, those of the fountains, and those of the rivers, with vases, the helms of ships, and other beautiful things of fancy all around; and when he had made up his mind, these were engraved by Marc' Antonio in such a manner as amazed all Rome.",
+        "lead": "After the Lucretia, Vasari says, Raphael decided to have engraved",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Lives of the Most Eminent Painters, Sculptors and Architects, Vol. 6 (Lives of Marc' Antonio Bolognese and of Other Engravers of Prints)",
+          "publisher": "Translated by Gaston du C. de Vere (Project Gutenberg)",
+          "year": "1568",
+          "readAt": "https://www.gutenberg.org/cache/epub/28422/pg28422.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The marks of this particular superintendence are, I think, clearly to be discovered in the print of 'the Judgment of Paris,' 'the Adam and Eve,' and several other pieces, which there is reason to believe were engraved by Marc' Antonio soon after his arrival at Rome",
+        "lead": "Ottley believed Raphael oversaw the engraving himself:",
+        "source": {
+          "author": "William Young Ottley",
+          "title": "An Inquiry into the Origin and Early History of Engraving, vol. 2",
+          "publisher": "John and Arthur Arch, London (Internet Archive scan)",
+          "year": "1816",
+          "url": "https://archive.org/details/inquiryintoorigi02ottl",
+          "readAt": "https://archive.org/stream/inquiryintoorigi02ottl/inquiryintoorigi02ottl_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Marcantonio Raimondi's engraving of c. 1515, probably based on a drawing by Raphael, and using a composition derived from a Roman sarcophagus, was a highly influential treatment, which made Paris's Phrygian cap an attribute in most later versions.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Judgement of Paris",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Judgement_of_Paris",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Marcantonio's Judgment of Paris …, after a lost Raphael drawing, has been copied or adapted in 34 or more works of art, of which the most notorious is Manet's Lunch on the Grass … The French public who screamed at the girl's indecency would not have noticed her if her gentleman friends had stripped off their morning coats and gray trousers to join her in the everyday undress of Parnassus.",
+        "source": {
+          "author": "A. Hyatt Mayor",
+          "title": "Prints & People: A Social History of Printed Pictures",
+          "publisher": "The Metropolitan Museum of Art (Internet Archive scan)",
+          "year": "1971",
+          "url": "https://archive.org/details/PrintsandPeopleASocialHistoryofPrintedPictures",
+          "readAt": "https://archive.org/stream/PrintsandPeopleASocialHistoryofPrintedPictures/PrintsandPeopleASocialHistoryofPrintedPictures_djvu.txt",
+          "accessed": "2027-01-01",
+          "tier": 2
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "As with the later Olympia (1863) and other works, Manet's composition reveals his study of the old masters, as the disposition of the main figures is derived from Marcantonio Raimondi's engraving The Judgment of Paris (c. 1515) after a drawing by Raphael.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Le Déjeuner sur l'herbe",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Le_D%C3%A9jeuner_sur_l%27herbe",
+          "accessed": "2027-01-01",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-01",
+    "by": "claude-routine"
+  }
+}
