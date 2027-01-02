@@ -1,0 +1,151 @@
+{
+  "id": "vasari-alessandro-de-medici",
+  "artist": "giorgio-vasari",
+  "title": "Portrait of Alessandro de' Medici",
+  "date": "c. 1534",
+  "year": 1534,
+  "dimensions": "157 × 114 cm",
+  "museum": {
+    "name": "Uffizi Gallery (00021976)",
+    "url": "https://www.wikidata.org/wiki/Q16670765"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Alessandro_de_Medici_Ruestung.jpg/1280px-Alessandro_de_Medici_Ruestung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Alessandro_de_Medici_Ruestung.jpg/2560px-Alessandro_de_Medici_Ruestung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1657,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Alessandro de Medici Ruestung.jpg)"
+  },
+  "archive": {
+    "wd": "Q16670765"
+  },
+  "phase": {
+    "label": "Early years in Medici service, Florence, 1532–37",
+    "source": {
+      "label": "Vasari’s autobiography: Duke Alessandro “gave me a salary of six crowns a month, a place at table for myself and a servant”",
+      "url": "https://www.gutenberg.org/ebooks/33203"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Vasari’s autobiography: “Duke Alessandro himself in armour, portrayed from life”",
+        "url": "https://www.gutenberg.org/ebooks/33203"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Had all his works perished but some of those in the old palace, the Conception, in S. Apostolo at Florence … some of his portraits, which Bottari scruples not to compare with those of Giorgione, and some of his other pictures that demonstrate his ability, his reputation would have been much greater than it is.",
+          "lead": "The historian Luigi Lanzi:",
+          "source": {
+            "author": "Luigi Lanzi",
+            "title": "The History of Painting in Italy, Vol. 1 (trans. Thomas Roscoe)",
+            "publisher": "W. Simpkin and R. Marshall, London (Project Gutenberg)",
+            "year": "1795–96 (trans. 1828)",
+            "url": "https://www.gutenberg.org/ebooks/34479",
+            "readAt": "https://www.gutenberg.org/cache/epub/34479/pg34479.txt",
+            "tier": 2,
+            "license": "Public domain",
+            "accessed": "2027-01-02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “Vasari was a Mannerist painter highly regarded both as a painter and architect in his day”",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "I painted, then, in a picture three braccia high, Duke Alessandro himself in armour, portrayed from life, with a new invention in a seat formed of captives bound together, and with other fantasies. … in seeking to make the burnished surface of the armour bright, shining, and natural, I was not very far from losing my wits, so much did I exert myself in copying every least thing from the reality.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "My son, as long as this real lustrous armour stands beside the picture, your armour will always appear to you as painted, for, although lead-white is the most brilliant pigment that art employs, the iron is yet more brilliant and lustrous. Take away the real armour, and you will then see that your counterfeit armour is not such poor stuff as you think it.",
+        "lead": "Vasari recalls the advice of Jacopo da Pontormo, whom he brought to see the picture:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "During which time, although I was but little more than eighteen years of age, the Duke gave me a salary of six crowns a month, a place at table for myself and a servant, and rooms to live in, with many other conveniences.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was also a patron of the arts, commissioning notable works by Giorgio Vasari, Jacopo Pontormo, Benvenuto Cellini, and Antonio da Sangallo the Younger.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Alessandro de' Medici, Duke of Florence",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Alessandro_de%27_Medici,_Duke_of_Florence",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Now, while I was going on winning for myself honour, name, and wealth under the protection of Duke Alessandro, that poor lord was cruelly murdered, and there was snatched away from me all hope of that which I was promising to myself from Fortune by means of his favour … I resolved at the advice of M. Ottaviano that I would never again follow the fortune of Courts, but only art",
+        "lead": "On Alessandro’s assassination in January 1537:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

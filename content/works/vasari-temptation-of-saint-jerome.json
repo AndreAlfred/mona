@@ -1,0 +1,174 @@
+{
+  "id": "vasari-temptation-of-saint-jerome",
+  "artist": "giorgio-vasari",
+  "title": "The Temptation of Saint Jerome",
+  "date": "1541–48",
+  "year": 1541,
+  "medium": "Oil on panel",
+  "dimensions": "166.5 × 121.9 cm",
+  "museum": {
+    "name": "Art Institute of Chicago (1964.64)",
+    "url": "https://www.artic.edu/artworks/110242"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Giorgio_Vasari_-_The_Temptation_of_Saint_Jerome_-_1964.64_-_Art_Institute_of_Chicago.jpg/1280px-Giorgio_Vasari_-_The_Temptation_of_Saint_Jerome_-_1964.64_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1678,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Giorgio Vasari - The Temptation of Saint Jerome - 1964.64 - Art Institute of Chicago.jpg)"
+  },
+  "archive": {
+    "wd": "Q20267612",
+    "aic": 110242
+  },
+  "phase": {
+    "label": "Altarpieces and allegories of the 1540s",
+    "source": {
+      "label": "Art Institute of Chicago record: dated 1541–48",
+      "url": "https://www.artic.edu/artworks/110242"
+    }
+  },
+  "tags": [
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Art Institute of Chicago record: oil on panel",
+        "url": "https://www.artic.edu/artworks/110242"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The work is unfinished: The black-chalk grid, used as an aid in enlarging and transferring the preparatory drawing onto the panel, is still visible through the thinly applied initial paint layers.",
+          "source": {
+            "author": "Art Institute of Chicago",
+            "title": "The Temptation of Saint Jerome (1964.64), collection description",
+            "publisher": "Art Institute of Chicago",
+            "url": "https://www.artic.edu/artworks/110242",
+            "readAt": "https://api.artic.edu/api/v1/artworks/110242?fields=id,title,description,artist_display,date_display",
+            "tier": 4,
+            "license": "CC BY 4.0",
+            "accessed": "2027-01-02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Art Institute of Chicago: tempting visions “here personified as Venus, the Roman goddess of love”",
+        "url": "https://www.artic.edu/artworks/110242"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “Vasari was a Mannerist painter highly regarded both as a painter and architect in his day”",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "in a large picture a S. Jerome in Penitence of the size of life, who, contemplating the death of Christ, whom he has before him on the Cross, is beating his breast in order to drive from his mind the thoughts of Venus and the temptations of the flesh",
+        "lead": "Vasari describes the version he painted for Ottaviano de' Medici around 1541:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "To demonstrate which I made a Venus who with Love in her arms is flying from that contemplation, and holding Play by the hand, while the quiver and arrows have fallen to the ground; besides which, the shafts shot by Cupid against that Saint return to him all broken, and some that fall are brought back to him by the doves of Venus in their beaks.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Here, he depicted an episode from the life of Saint Jerome, a scholar, translator of the Bible, and advocate of monasticism, an ascetic lifestyle dedicated to spiritual contemplation. While meditating in the desert, he was assailed by tempting visions, here personified as Venus, the Roman goddess of love, accompanied by cupids.",
+        "source": {
+          "author": "Art Institute of Chicago",
+          "title": "The Temptation of Saint Jerome (1964.64), collection description",
+          "publisher": "Art Institute of Chicago",
+          "url": "https://www.artic.edu/artworks/110242",
+          "readAt": "https://api.artic.edu/api/v1/artworks/110242?fields=id,title,description,artist_display,date_display",
+          "tier": 4,
+          "license": "CC BY 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "At the same time that I painted that picture, which was placed, as I have said, in S. Apostolo, I executed for M. Ottaviano de' Medici a Venus and a Leda from the cartoons of Michelagnolo",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "And in that period of two months I proved how much more one is assisted in studies by sweet tranquillity and honest solitude than by the noises of public squares and courts; I recognized, I say, my error in having in the past placed my hopes in men and in the follies and intrigues of this world.",
+        "lead": "On his first stay at the hermitage of Camaldoli, 1537:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "All these pictures, although perhaps at that time they pleased me, and were made by me as best I knew, I know not how much they please me at my present age; but, since art in herself is difficult, it is necessary to take from him who paints the best that he can do.",
+        "lead": "Looking back, at fifty-five:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

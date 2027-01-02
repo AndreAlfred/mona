@@ -1,0 +1,164 @@
+{
+  "id": "kunisada-rustic-genji-muraogi",
+  "artist": "utagawa-kunisada",
+  "title": "Muraogi, from the series The False Murasaki's Rustic Genji (Nise Murasaki Inaka Genji)",
+  "date": "1830s",
+  "year": 1830,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 36 x 24.8 cm (14 3/16 x 9 3/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1985.334"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1985.334/1985.334_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1985.334/1985.334_print.jpg",
+    "width": 627,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith"
+  },
+  "archive": {
+    "cma": 152514
+  },
+  "phase": {
+    "label": "The Rustic Genji years, 1830s–40s",
+    "source": {
+      "label": "Wikipedia (Nise Murasaki Inaka Genji): illustrations by Kunisada, published 1829–1842",
+      "url": "https://en.wikipedia.org/wiki/Nise_Murasaki_Inaka_Genji"
+    }
+  },
+  "tags": [
+    {
+      "id": "genji-e",
+      "source": {
+        "label": "Cleveland Museum of Art: from the series The False Murasaki's Rustic Genji",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152514"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "For a long time (1835–1850) he had an almost complete monopoly on the genre of prints related to The Tale of Genji; it was only after 1850 that other artists began to produce similar designs.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Utagawa Kunisada",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kunisada",
+            "accessed": "2027-01-02",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art record: “color woodblock print”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/152514"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Kunisada “was a Japanese ukiyo-e artist”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kunisada"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "is a late-Edo period Japanese literary parody of the Tale of Genji by Murasaki Shikibu. The work, by Ryūtei Tanehiko (柳亭種彦) (1783–1842) with illustrations by Utagawa Kunisada, was published in a woodblock edition between 1829 and 1842 by Senkakudō.",
+        "lead": "Nise Murasaki inaka Genji, “The Rustic Genji”,",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nise Murasaki Inaka Genji",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nise_Murasaki_Inaka_Genji",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Kunisada is at his best when working in a sort of version of the old Tosa style. [A set of illustrations] in this manner, made for the favourite romance, \"The Adventures of Prince Genji,\" are among the most successful of his efforts.",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+          "year": "1931 (6th ed.; first published 1904)",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "By far the most studied and best-selling example of gōkan is Ryūtei Tanehiko's Nise Murasaski Inaka Genji.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Gōkan",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/G%C5%8Dkan",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The parody shifts the time-frame from the Heian period to the Muromachi period, and replaces inserted waka poetry with haiku.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Nise Murasaki Inaka Genji",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nise_Murasaki_Inaka_Genji",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The content of ukiyo-e prints and popular literature was also regulated.",
+        "lead": "Under the Tenpō Reforms of 1841–43:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Tenpō Reforms",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Tenp%C5%8D_Reforms",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "When I first began to write The Rustic Genji an aged friend said to me: \"You should try to the best of your ability to preserve the language of the original and not alter the story. …\" But a young friend said, \"You should vary the plot. Weave in effects from Kabuki and the puppet theatre. Surely there can't be anyone who hasn't read Genji.\"",
+        "lead": "Kunisada's author, Tanehiko, on what the book should be:",
+        "source": {
+          "author": "Ryūtei Tanehiko",
+          "title": "Nise Murasaki Inaka Genji, preface to the tenth chapter (English translation quoted in Wikipedia)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Nise_Murasaki_Inaka_Genji",
+          "accessed": "2027-01-02",
+          "tier": 3,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "vasari-saint-luke-painting-the-virgin",
+  "artist": "giorgio-vasari",
+  "title": "St Luke Painting the Virgin",
+  "date": "1565",
+  "year": 1565,
+  "medium": "fresco",
+  "museum": {
+    "name": "Santissima Annunziata",
+    "url": "https://www.wikidata.org/wiki/Q17354909"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Giorgio_Vasari_-_St_Luke_Painting_the_Virgin_-_WGA24311.jpg/960px-Giorgio_Vasari_-_St_Luke_Painting_the_Virgin_-_WGA24311.jpg",
+    "width": 960,
+    "height": 1044,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Giorgio Vasari - St Luke Painting the Virgin - WGA24311.jpg)"
+  },
+  "archive": {
+    "wd": "Q17354909"
+  },
+  "phase": {
+    "label": "Founding the Accademia del Disegno, 1563–65",
+    "source": {
+      "label": "Wikipedia: the Cappella di San Luca “has belonged to the artists confraternity or the Accademia delle Arti del Disegno since 1565”",
+      "url": "https://en.wikipedia.org/wiki/Santissima_Annunziata,_Florence"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Museum record via Wikidata: fresco",
+        "url": "https://www.wikidata.org/wiki/Q17354909"
+      }
+    },
+    {
+      "id": "florentine-school",
+      "source": {
+        "label": "Wikipedia: the chapel belongs to the Florentine artists’ Accademia delle Arti del Disegno, whose members included Michelangelo, Bronzino and Vasari",
+        "url": "https://en.wikipedia.org/wiki/Accademia_delle_Arti_del_Disegno"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "that Academy, which may be said to have received its origin from him in the manner that has been described, and which is now under the protection of the Lord Duke Cosimo, and assembles by his command in the new sacristy of S. Lorenzo, where there are so many works in sculpture by Michelagnolo",
+          "lead": "Vasari on the new Academy of Design:",
+          "source": {
+            "author": "Giorgio Vasari",
+            "title": "Life of Fra Giovanni Agnolo Montorsoli, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. VIII (trans. Gaston du C. de Vere)",
+            "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+            "year": "1568 (trans. 1912–15)",
+            "url": "https://www.gutenberg.org/ebooks/31938",
+            "readAt": "https://www.gutenberg.org/cache/epub/31938/pg31938.txt",
+            "tier": 1,
+            "license": "Public domain",
+            "accessed": "2027-01-02"
+          }
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Capella di San Luca, which opens off it, has belonged to the artists confraternity or the Accademia delle Arti del Disegno since 1565. Many artists are buried in its vault, including Benvenuto Cellini, Pontormo, Franciabigio, Giovanni Angelo Montorsoli and Lorenzo Bartolini. … murals by Alessandro Allori: Trinity; Vasari: St. Luke paints Madonna; and Santi di Tito: Solomon directs the construction of the temple of Jerusalem.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Santissima Annunziata, Florence",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Santissima_Annunziata,_Florence",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Traditionally, the donor of the painting to the chapel is the Guild of Saint Luke, which often appointed its best painter for the job. If the painting never found its way into a church, it was hung in the Guildhall. This painter then painted a self-portrait, although in some cases St. Luke is accompanied by a helper or admirer, and sometimes this is the self-portrait.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Saint Luke painting the Virgin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Saint_Luke_Painting_the_Virgin",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "It was founded on 13 January 1563 by Cosimo I de' Medici, under the influence of Giorgio Vasari. It was initially known as the Accademia e Compagnia delle Arti del Disegno (\"Academy and Company of the Arts of Drawing\") and consisted of two parts: the company was a kind of guild for all working artists, while the academy was for more eminent artistic figures of the Medici court",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Accademia delle Arti del Disegno",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Accademia_delle_Arti_del_Disegno",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "In the Late Middle Ages and the Renaissance, Luke's ascendancy paralleled a rise in status of painters themselves, whereas before the Renaissance, sculptors' guilds and their associated craftsmen—which also included masons and architects, as all worked with stone—tended to be regarded more highly than painters.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Saint Luke painting the Virgin",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Saint_Luke_Painting_the_Virgin",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "when the morning of the most Holy Trinity came, all the most noble and excellent craftsmen of the arts of design, to the number of forty-eight, were assembled in the above-named chapter-house, where a most beautiful festival had been prepared",
+        "lead": "Vasari on the artists’ first gathering in the chapter-house of the Annunziata:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Fra Giovanni Agnolo Montorsoli, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. VIII (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/31938",
+          "readAt": "https://www.gutenberg.org/cache/epub/31938/pg31938.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "since the old seal and arms, or rather, device of the Company, which was a winged ox lying down, the animal of S. Luke the Evangelist, displeased many of them, it was ordained that each one should give in words his suggestion for a new one, or show it in a drawing",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Fra Giovanni Agnolo Montorsoli, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. VIII (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/31938",
+          "readAt": "https://www.gutenberg.org/cache/epub/31938/pg31938.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

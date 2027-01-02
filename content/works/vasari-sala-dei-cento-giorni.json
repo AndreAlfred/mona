@@ -1,0 +1,212 @@
+{
+  "id": "vasari-sala-dei-cento-giorni",
+  "artist": "giorgio-vasari",
+  "title": "Paul III Directing the Continuance of St Peter's (Sala dei Cento Giorni)",
+  "date": "1546",
+  "year": 1546,
+  "medium": "fresco",
+  "museum": {
+    "name": "Palazzo della Cancelleria, Rome",
+    "url": "https://www.wikidata.org/wiki/Q7403335"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Giorgio_Vasari_-_Paul_III_Farnese_Directing_the_Continuance_of_St_Peter%27s_-_WGA24304.jpg/960px-Giorgio_Vasari_-_Paul_III_Farnese_Directing_the_Continuance_of_St_Peter%27s_-_WGA24304.jpg",
+    "width": 960,
+    "height": 661,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Giorgio Vasari - Paul III Farnese Directing the Continuance of St Peter's - WGA24304.jpg)"
+  },
+  "archive": {
+    "wd": "Q7403335"
+  },
+  "phase": {
+    "label": "Rome: the Cancelleria frescoes for Cardinal Farnese, 1546",
+    "source": {
+      "label": "Wikipedia: “In March 1546, Cardinal Alessandro Farnese … commissions Vasari to paint a fresco a hall of the chancery”",
+      "url": "https://en.wikipedia.org/wiki/Sala_dei_Cento_Giorni"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Vasari’s autobiography: “the Cardinal finally resolved that it should be painted in fresco”",
+        "url": "https://www.gutenberg.org/ebooks/33203"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Nevertheless the Cardinal finally resolved that it should be painted in fresco, and with the greatest rapidity that might be possible, so that he might be able to use it at a certain time determined by himself.",
+          "source": {
+            "author": "Giorgio Vasari",
+            "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+            "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+            "year": "1568 (trans. 1912–15)",
+            "url": "https://www.gutenberg.org/ebooks/33203",
+            "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+            "tier": 1,
+            "license": "Public domain",
+            "accessed": "2027-01-02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "history-painting",
+      "source": {
+        "label": "Wikipedia: the scheme is “framed into quadro riportato, or independent framed scenes of history”",
+        "url": "https://en.wikipedia.org/wiki/Sala_dei_Cento_Giorni"
+      }
+    },
+    {
+      "id": "quadro-riportato",
+      "source": {
+        "label": "Wikipedia: “The decorative scheme in the Sala dei Cento Giorni is systematized and framed into quadro riportato”",
+        "url": "https://en.wikipedia.org/wiki/Sala_dei_Cento_Giorni"
+      }
+    },
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia: “an unusual illusionist space flooded with allegoric ornamentation”",
+        "url": "https://en.wikipedia.org/wiki/Sala_dei_Cento_Giorni"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “The frescoes by Giorgio Vasari and his studio in 1547, epitomize the Mannerist style”",
+        "url": "https://en.wikipedia.org/wiki/Sala_dei_Cento_Giorni"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In the other scene the same Pope Paul is seen all intent on his buildings, and in particular on that of S. Pietro upon the Vatican, and therefore there are kneeling before the Pope Painting, Sculpture, and Architecture, who, having unfolded a design of the ground-plan of that S. Pietro, are receiving orders to execute the work and to carry it to completion.",
+        "lead": "Vasari describes this wall of the hall:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "And not wishing to make a base, as had been the custom up to that time with the craftsmen in all their scenes, in order to introduce variety and do something new I caused flights of steps to rise from the floor to a height of at least nine palms",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The execution of the Sala dei Cento Giorni is invaluable for Vasari. It is, in fact, the beginning of a formalized, complex painting program that is to undergo further elaboration in the decorative cycles of the Palazzo Vecchio.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sala dei Cento Giorni",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Sala_dei_Cento_Giorni",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "In March 1546, Cardinal Alessandro Farnese (1520–1589), at the suggestion of Paolo Giovio, commissions Vasari to paint a fresco a hall of the chancery in the Palazzo of San Giorgio, which was remodeled and rebuilt as the massive Palazzo della Cancelleria. The purpose of the frescoes was to celebrate the life of Pope Paul III, Alessandro's grandfather.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sala dei Cento Giorni",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Sala_dei_Cento_Giorni",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Legend has it that Michelangelo, known for his plodding meticulous style, was shown the work and Vasari bragged about the rapid execution, Michelangelo is reputed to have tartly replied: si vede! (\"it shows!\").",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sala dei Cento Giorni",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Sala_dei_Cento_Giorni",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He was principally induced, I believe, to offer such apologies for his practice, from the strictures on his paintings contained in the hall of the Chancery, which were finished in a hundred days, according to their author, in order to please the cardinal",
+        "lead": "Luigi Lanzi:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, Vol. 1 (trans. Thomas Roscoe)",
+          "publisher": "W. Simpkin and R. Marshall, London (Project Gutenberg)",
+          "year": "1795–96 (trans. 1828)",
+          "url": "https://www.gutenberg.org/ebooks/34479",
+          "readAt": "https://www.gutenberg.org/cache/epub/34479/pg34479.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "But in truth, although I exerted myself greatly in making cartoons and studying that work, I confess that I did wrong in putting it afterwards in the hands of assistants, in order to execute it more quickly, as I was obliged to do; for it would have been better to toil over it a hundred months and do it with my own hand",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "One evening among others the conversation turned to the museum of Giovio … Monsignor Giovio said that he had always had and still had a great desire to add to his museum and his book of Eulogies a treatise with an account of the men who had been illustrious in the art of design from Cimabue down to our own times.",
+        "lead": "In these same months, at Cardinal Farnese’s supper table, the idea of the Lives was born:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}
