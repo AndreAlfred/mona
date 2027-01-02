@@ -1,0 +1,159 @@
+{
+  "id": "vasari-last-judgement",
+  "artist": "giorgio-vasari",
+  "title": "The Last Judgement",
+  "date": "1572–79",
+  "year": 1572,
+  "medium": "fresco",
+  "museum": {
+    "name": "Florence Cathedral",
+    "url": "https://www.wikidata.org/wiki/Q111181652"
+  },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Giorgio_Vasari_-_The_Last_Judgment_-_WGA24313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 945,
+    "height": 1010,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Giorgio Vasari - The Last Judgment - WGA24313.jpg)"
+  },
+  "archive": {
+    "wd": "Q111181652"
+  },
+  "phase": {
+    "label": "Last commission: the cupola of Florence Cathedral, 1572–74",
+    "source": {
+      "label": "Wikipedia: “commenced in 1572 by Giorgio Vasari … finished by Vasari before his death in 1574”",
+      "url": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+    }
+  },
+  "tags": [
+    {
+      "id": "fresco",
+      "source": {
+        "label": "Wikipedia: “Vasari had used true fresco, while Zuccari had painted in secco”",
+        "url": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "But the quality of the work is uneven because of the input of different artists and the different techniques. Vasari had used true fresco, while Zuccari had painted in secco.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Florence Cathedral",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+            "tier": 5,
+            "license": "CC BY-SA 4.0",
+            "accessed": "2027-01-02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ceiling-painting",
+      "source": {
+        "label": "Wikipedia: “The ceiling of the dome is decorated with a representation of The Last Judgment”",
+        "url": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "His last major commission was a vast The Last Judgement fresco on the ceiling of the cupola of the Florence Cathedral that he began in 1572 with the assistance of the Bolognese painter Lorenzo Sabatini. Unfinished at the time of Vasari's death, it was completed by Federico Zuccari.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Giorgio Vasari",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Giorgio_Vasari",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The upper portion, near the lantern, representing The 24 Elders of Apocalypse was finished by Vasari before his death in 1574.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Florence Cathedral",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Originally left whitewashed following its completion it was the Grand Duke Cosimo I de' Medici who decided to have the ceiling of the dome painted. … was commenced in 1572 by Giorgio Vasari and would not be completed until 1579.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Florence Cathedral",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Federigo Zuccaro may be reckoned among the instructors of the artists of this epoch; for whilst employed in painting the cupola of the cathedral, where Vasari had only finished a few figures at his death, he taught painting to Bartolommeo Carducci",
+        "lead": "Luigi Lanzi:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, Vol. 1 (trans. Thomas Roscoe)",
+          "publisher": "W. Simpkin and R. Marshall, London (Project Gutenberg)",
+          "year": "1795–96 (trans. 1828)",
+          "url": "https://www.gutenberg.org/ebooks/34479",
+          "readAt": "https://www.gutenberg.org/cache/epub/34479/pg34479.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "to the full satisfaction of my Lords, who already for a period of thirteen years have given me opportunities to execute vast works with honour and profit for myself; after which, weary, aged, and outworn, I may be at rest.",
+        "lead": "Writing in 1568 of the labours still before him:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "\"Treatises by the Cav. Giorgio Vasari, painter and architect of Arezzo, upon the designs painted by him at Florence, in the palace of their Serene Highnesses, &c.; together with the design of the painting commenced by him in the cupola.\" It is a posthumous work, supplied by his nephew Giorgio Vasari, who published it in 1588 at Florence.",
+        "lead": "Lanzi on Vasari’s last writings, published after his death:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, Vol. 1 (trans. Thomas Roscoe)",
+          "publisher": "W. Simpkin and R. Marshall, London (Project Gutenberg)",
+          "year": "1795–96 (trans. 1828)",
+          "url": "https://www.gutenberg.org/ebooks/34479",
+          "readAt": "https://www.gutenberg.org/cache/epub/34479/pg34479.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

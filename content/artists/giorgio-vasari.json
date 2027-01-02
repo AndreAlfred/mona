@@ -1,0 +1,114 @@
+{
+  "id": "giorgio-vasari",
+  "name": "Giorgio Vasari",
+  "born": 1511,
+  "died": 1574,
+  "active": "1528–1574",
+  "nationality": "Italian",
+  "period": "late-renaissance",
+  "movements": [
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “Vasari was a Mannerist painter highly regarded both as a painter and architect in his day”",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari"
+      }
+    },
+    {
+      "id": "florentine-school",
+      "source": {
+        "label": "Luigi Lanzi, History of Painting in Italy, Florentine school: “We shall commence with Vasari, who not only belongs to this epoch…”",
+        "url": "https://www.gutenberg.org/ebooks/34479"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "id": "bronzino",
+      "name": "Agnolo Bronzino",
+      "source": {
+        "label": "Vasari, Life of Montorsoli: the Academy’s statutes were drawn up by reformers including “Agnolo Bronzino, Giorgio Vasari”",
+        "url": "https://www.gutenberg.org/ebooks/31938"
+      }
+    },
+    {
+      "id": "titian",
+      "name": "Titian",
+      "source": {
+        "label": "Vasari’s autobiography: he went to Venice in 1541–42 “to see on that journey the works of Tiziano and of other painters”",
+        "url": "https://www.gutenberg.org/ebooks/33203"
+      }
+    },
+    {
+      "id": "leonardo-da-vinci",
+      "name": "Leonardo da Vinci",
+      "source": {
+        "label": "Wikipedia (Palazzo Vecchio): when Vasari enlarged the Great Hall, works were lost “including … the Battle of Anghiari by Leonardo da Vinci”",
+        "url": "https://en.wikipedia.org/wiki/Palazzo_Vecchio"
+      }
+    },
+    {
+      "id": "giotto",
+      "name": "Giotto",
+      "source": {
+        "label": "Wikipedia: Vasari’s “text in print about Giotto's new manner of painting as a rinascita (rebirth)”",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari"
+      }
+    }
+  ],
+  "wikidata": "Q128027",
+  "archive": {
+    "aic": 37130
+  },
+  "bio": [
+    {
+      "kind": "quote",
+      "text": "I used to say to myself at times: \"Why should it not be in my power to obtain by assiduous study and labour some of that grandeur and rank that so many others have acquired? They, also, were of flesh and bones, as I am.\"",
+      "lead": "Vasari on his student years in Rome, drawing beside his young rivals:",
+      "source": {
+        "author": "Giorgio Vasari",
+        "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+        "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+        "year": "1568 (trans. 1912–15)",
+        "url": "https://www.gutenberg.org/ebooks/33203",
+        "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+        "tier": 1,
+        "license": "Public domain",
+        "accessed": "2027-01-02"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "Vasari was a Mannerist painter highly regarded both as a painter and architect in his day, but rather less so in later centuries. He was effectively what would later be called the minister of culture to the Medici court in Florence, and the Lives promoted, with enduring success, the idea of Florentine superiority in the visual arts.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Giorgio Vasari",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Giorgio_Vasari",
+        "tier": 5,
+        "license": "CC BY-SA 4.0",
+        "accessed": "2027-01-02"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "He could unaided direct the construction of a grand fabric, adorn it with figures, with grotesques, with landscapes, with stuccos, with gilding, and whatever else was required to ornament it in a princely style.",
+      "lead": "The historian Luigi Lanzi, in the 1790s:",
+      "source": {
+        "author": "Luigi Lanzi",
+        "title": "The History of Painting in Italy, Vol. 1 (trans. Thomas Roscoe)",
+        "publisher": "W. Simpkin and R. Marshall, London (Project Gutenberg)",
+        "year": "1795–96 (trans. 1828)",
+        "url": "https://www.gutenberg.org/ebooks/34479",
+        "readAt": "https://www.gutenberg.org/cache/epub/34479/pg34479.txt",
+        "tier": 2,
+        "license": "Public domain",
+        "accessed": "2027-01-02"
+      }
+    }
+  ],
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

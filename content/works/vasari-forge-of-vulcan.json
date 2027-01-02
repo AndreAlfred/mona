@@ -1,0 +1,170 @@
+{
+  "id": "vasari-forge-of-vulcan",
+  "artist": "giorgio-vasari",
+  "title": "The Forge of Vulcan",
+  "date": "c. 1564",
+  "year": 1564,
+  "medium": "oil on copper",
+  "dimensions": "40 × 29 cm",
+  "museum": {
+    "name": "Uffizi Gallery (00021980)",
+    "url": "https://www.wikidata.org/wiki/Q15974337"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Giorgio_Vasari_002.jpg/1280px-Giorgio_Vasari_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Giorgio_Vasari_002.jpg/2560px-Giorgio_Vasari_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1632,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Giorgio Vasari 002.jpg)"
+  },
+  "archive": {
+    "wd": "Q15974337"
+  },
+  "phase": {
+    "label": "The Medici court and the new Academy, 1560s",
+    "source": {
+      "label": "Wikipedia: “a cultured reference to the Accademia delle Arti del Disegno that Vasari had founded in 1563”",
+      "url": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)"
+    }
+  },
+  "tags": [
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “The nudes with contorted poses are typical of Mannerism”",
+        "url": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "The nudes with contorted poses are typical of Mannerism. Vasari's particular backlighting and emphasis on richness of details have parallels in the works of Stradano and Jacopo Zucchi.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "The Forge of Vulcan (Vasari)",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)",
+            "tier": 5,
+            "license": "CC BY-SA 4.0",
+            "accessed": "2027-01-02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Wikipedia: Vulcan is “here a personification of ingenuity”; “The mythological theme, enriched by messages and metaphors”",
+        "url": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-copper painting by the Italian artist Giorgio Vasari”",
+        "url": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)"
+      }
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Wikipedia: “a swarm of naked workers in motion”",
+        "url": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The Forge of Vulcan or Vulcan's Forge is an oil-on-copper painting by the Italian artist Giorgio Vasari, executed c. 1564, now in the Uffizi in Florence. … The technique and the small format combine to create an exquisitely crafted work, rich in characters and details.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Forge of Vulcan (Vasari)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The underground forge of the god Vulcan (here a personification of ingenuity), represented as a swarm of naked workers in motion, is the backdrop to a meeting between the goddess Minerva, who has come to bring a drawing to be reproduced, and the god Vulcan himself, intent on chiseling a precious shield held up by playful cherubs.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Forge of Vulcan (Vasari)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Influenced by the Medici court under Cosimo I and Francesco I, its themes and composition are similar to panels from the studiolo of the Palazzo Vecchio. Like them it derives from a letter to Vasari by Vincenzo Borghini, in which the writer recommended he paint not just a forge but also \"an Academy of certain virtues\" led by Minerva.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Forge of Vulcan (Vasari)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "It was completed for the duke from 1570 to 1572, by teams of artists under the supervision of Giorgio Vasari and the scholars Giovanni Batista Adriani and Vincenzo Borghini.",
+        "lead": "On the Studiolo of Francesco I, whose panels it resembles:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Studiolo of Francesco I",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Studiolo_of_Francesco_I",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "they were to make a selection of the best and create an Academy, with the assistance of which those without knowledge might learn, and those with knowledge, spurred by honourable and praiseworthy emulation, might proceed to make greater proficience.",
+        "lead": "Vasari on the aims of the Academy of Design he helped to found:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Life of Fra Giovanni Agnolo Montorsoli, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. VIII (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/31938",
+          "readAt": "https://www.gutenberg.org/cache/epub/31938/pg31938.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "On the left, a group of four naked artists, watched over by a statue of the Three Graces (modelled on the example of the Sienese ones in the Libreria Piccolomini) receives illumination from the flames of the chandelier to arrive at the supreme act of creation, which made art a noble and intellectual practice, as theorized by Vasari himself in his treatises.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "The Forge of Vulcan (Vasari)",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/The_Forge_of_Vulcan_(Vasari)",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

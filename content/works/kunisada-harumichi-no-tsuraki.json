@@ -1,0 +1,162 @@
+{
+  "id": "kunisada-harumichi-no-tsuraki",
+  "artist": "utagawa-kunisada",
+  "title": "Harumichi no Tsuraki from the series A Pictorial Commentary on One Hundred Poems by One Hundred Poets, no. 31",
+  "date": "1844–47",
+  "year": 1844,
+  "medium": "color woodblock print",
+  "dimensions": "Image: 36.2 x 24.8 cm (14 1/4 x 9 3/4 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1940.714"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1940.714/1940.714_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1940.714/1940.714_print.jpg",
+    "width": 643,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of James Parmelee"
+  },
+  "archive": {
+    "cma": 119912
+  },
+  "phase": {
+    "label": "As Toyokuni III, from 1844",
+    "source": {
+      "label": "Strange: “In Tempo XV (1844) [he] took his master's name”",
+      "url": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "utagawa-school",
+      "source": {
+        "label": "Cleveland Museum of Art record: signed “Kunisada the Second Toyokuni”, taking the Utagawa head's name",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/119912"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "When Kunisada I proclaimed himself head of the school (c. 1842), he started signing as Toyokuni, and the next most senior member, Kochoro (a name also previously used by Kunisada I, but not as his chief gō), started signing as Kunisada (Kunisada II, in this case).",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Utagawa school",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Utagawa_school",
+            "accessed": "2027-01-02",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art record: “color woodblock print”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/119912"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Kunisada “was a Japanese ukiyo-e artist”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kunisada"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "In Tempo XV (1844) took his master's name, and on this occasion he sent to his friends a surimono (see Chap. X), consisting of a portrait of himself with the signature \"Gototei Kunisada,\" and the inscription, \"From this year I take the name of Toyokuni the second, 7th Day of the New Year.\"",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+          "year": "1931 (6th ed.; first published 1904)",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Although Kunisada referred to himself as \"Toyokuni II\", he must be regarded, however, as \"Toyokuni III\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kunisada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kunisada",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The Tenpō Reforms of the 1840s suppressed the depiction of actors and courtesans. Aside from landscapes and kachō-e, artists turned to depictions of historical scenes, such as of ancient warriors or of scenes from legend, literature, and religion.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ukiyo-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Ukiyo-e",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Hishikawa Moronobu (1618–1694) provided woodblock portraits for each of the poets included in the anthology. Katsukawa Shunshō (1726–1793) designed prints for a full-color edition published in 1775.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hyakunin Isshu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hyakunin_Isshu",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "is a classical Japanese anthology of one hundred Japanese waka by one hundred poets.",
+        "lead": "Hyakunin Isshu, the source of this series,",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hyakunin Isshu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hyakunin_Isshu",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Teika's anthology is the basis for many karuta games (card games), which have been popular since the Edo period.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Hyakunin Isshu",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Hyakunin_Isshu",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

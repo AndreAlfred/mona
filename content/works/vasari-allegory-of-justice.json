@@ -1,0 +1,168 @@
+{
+  "id": "vasari-allegory-of-justice",
+  "artist": "giorgio-vasari",
+  "title": "Allegory of Justice and Truth",
+  "date": "1543",
+  "year": 1543,
+  "medium": "oil paint on panel",
+  "dimensions": "352 × 252 cm",
+  "museum": {
+    "name": "Museo di Capodimonte (Q 101)",
+    "url": "https://www.wikidata.org/wiki/Q31881231"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Giorgio_Vasari_-_Allegory_of_Justice_and_Truth_%281543%29_-_Google_Arts_and_Culture.jpg/1280px-Giorgio_Vasari_-_Allegory_of_Justice_and_Truth_%281543%29_-_Google_Arts_and_Culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Giorgio_Vasari_-_Allegory_of_Justice_and_Truth_%281543%29_-_Google_Arts_and_Culture.jpg/2560px-Giorgio_Vasari_-_Allegory_of_Justice_and_Truth_%281543%29_-_Google_Arts_and_Culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1685,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Giorgio Vasari - Allegory of Justice and Truth (1543) - Google Arts and Culture.jpg)"
+  },
+  "archive": {
+    "wd": "Q31881231"
+  },
+  "phase": {
+    "label": "Rome and the Farnese circle, 1543–46",
+    "source": {
+      "label": "Vasari’s autobiography: “I became known to the most illustrious Cardinal Farnese … and at his desire I made for him … a Justice”",
+      "url": "https://www.gutenberg.org/ebooks/33203"
+    }
+  },
+  "tags": [
+    {
+      "id": "allegory",
+      "source": {
+        "label": "Vasari’s autobiography: Justice with “the seven Vices that are opposed to her” and Truth “offered by Time to Justice”",
+        "url": "https://www.gutenberg.org/ebooks/33203"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "She is wholly nude from the waist upwards, and she has bound to her girdle with chains of gold, as captives, the seven Vices that are opposed to her, Corruption, Ignorance, Cruelty, Fear, Treachery, Falsehood, and Calumny. Above these, upon their shoulders, is placed Truth wholly nude, offered by Time to Justice, with a present of two doves representing Innocence.",
+          "source": {
+            "author": "Giorgio Vasari",
+            "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+            "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+            "year": "1568 (trans. 1912–15)",
+            "url": "https://www.gutenberg.org/ebooks/33203",
+            "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+            "tier": 1,
+            "license": "Public domain",
+            "accessed": "2027-01-02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Museum record via Wikidata: oil paint on panel",
+        "url": "https://www.wikidata.org/wiki/Q31881231"
+      }
+    },
+    {
+      "id": "nude",
+      "source": {
+        "label": "Vasari’s autobiography: Justice “wholly nude from the waist upwards” and “Truth wholly nude”",
+        "url": "https://www.gutenberg.org/ebooks/33203"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “Vasari was a Mannerist painter highly regarded both as a painter and architect in his day”",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "By means of that picture, also, I became known to the most illustrious Cardinal Farnese, to whom it was shown by Giovio and Messer Bindo; and at his desire I made for him, in a picture eight braccia high and four broad, a Justice who is embracing an ostrich laden with the twelve Tables",
+        "lead": "In Rome in 1543, a Deposition painted for the banker Bindo Altoviti won Vasari a new patron:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "And upon the head of that Truth Justice is placing a crown of oak, signifying fortitude of mind; which whole work I executed with all care and diligence, according to the best of my ability.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "At that time I went often in the evening, at the end of the day's work, to see the above-named most illustrious Cardinal Farnese at supper, where there were always present, to entertain him with beautiful and honourable discourse, Molza, Annibale Caro, M. Gandolfo, M. Claudio Tolomei, M. Romolo Amaseo, Monsignor Giovio, and many other men of learning and distinction",
+        "lead": "The circle Vasari frequented at Cardinal Farnese’s court in Rome:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "At this same time I paid constant attention to Michelagnolo Buonarroti, and took his advice in all my works, and he in his goodness conceived much more affection for me",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "his counsel, after he had seen some of my designs, was the reason that I gave myself anew and with better method to the study of the matters of architecture, which probably I would never have done if that most excellent man had not said to me what he did say, which out of modesty I forbear to tell.",
+        "lead": "On Michelangelo’s advice in Rome, 1543:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

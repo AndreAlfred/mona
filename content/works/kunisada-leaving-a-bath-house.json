@@ -1,0 +1,183 @@
+{
+  "id": "kunisada-leaving-a-bath-house",
+  "artist": "utagawa-kunisada",
+  "title": "Woman Leaving a Bath House (from the series Pictures from Otsu)",
+  "date": "c. mid 1820s",
+  "year": 1823,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 37.5 x 23.2 cm (14 3/4 x 9 1/8 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1940.711"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1940.711/1940.711_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1940.711/1940.711_print.jpg",
+    "width": 628,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of James Parmelee"
+  },
+  "archive": {
+    "cma": 119909
+  },
+  "phase": {
+    "label": "Bijin-ga series of the 1820s",
+    "source": {
+      "label": "Cleveland Museum of Art record: c. mid 1820s, from the series Pictures from Ōtsu",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/119909"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Cleveland Museum of Art: a woman leaving a bath house",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/119909"
+      }
+    },
+    {
+      "id": "otsu-e",
+      "source": {
+        "label": "Cleveland Museum of Art: the inset image “was a popular subject of otsu-e folk paintings”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/119909"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Some have claimed Ōtsu-e as an ancestor of the ukiyo-e woodblock prints that replaced them nationally, but such printing techniques were not employed there until the 19th century, well after the ukiyo-e style had become popular. However, several artists in the Utagawa school incorporated Ōtsu-e elements into their prints.",
+          "source": {
+            "author": "Wikipedia contributors",
+            "title": "Ōtsu-e",
+            "publisher": "Wikipedia",
+            "readAt": "https://en.wikipedia.org/wiki/Otsu-e",
+            "accessed": "2027-01-02",
+            "tier": 5,
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art record: “color woodblock print”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/119909"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Kunisada “was a Japanese ukiyo-e artist”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kunisada"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "The image of a horse emerging from a gourd in the upper-right corner alludes to the story of the Daoist immortal Chokaro. It was a popular subject of otsu-e folk paintings.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Woman Leaving a Bath House (from the series Pictures from Otsu)",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/119909",
+          "accessed": "2027-01-02",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Occasionally one finds a print, or group of prints, in which Kunisada's gift is acceptable both as composition and as colour, especially those in which he has chosen small patterns for the dresses.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "[From] the start, the style was produced by and aimed at commoners.",
+        "lead": "On the Ōtsu pictures the series plays on:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ōtsu-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Otsu-e",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "During the 18th century, illustrations were given a moral didactic purpose and explanatory text was introduced about the picture. Often, though, there was a satirical bite: demons were portrayed as monks on alms round, or as taking a bath with a comment inscribed such as \"Many wash the body but not the mind\".",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ōtsu-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Otsu-e",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Kuniyoshi went further in the series he created under the name Hodomoyoshi, each of which incorporated an Ōtsu-e image in one corner, accompanying his own more dynamic imitation of the scene depicted there.",
+        "lead": "Kunisada's fellow pupil used the same device:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Ōtsu-e",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Otsu-e",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In Edo (present-day Tokyo), bathhouses contained sizable pools and were called yuya (湯屋, lit. hot water shop).",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sentō",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Sent%C5%8D",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "At the end of the Edo period, the Tokugawa shogunate (1603–1868) at different times required baths to segregate by sex in order to ensure public moral standards.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Sentō",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Sent%C5%8D",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

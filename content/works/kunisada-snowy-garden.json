@@ -1,0 +1,189 @@
+{
+  "id": "kunisada-snowy-garden",
+  "artist": "utagawa-kunisada",
+  "title": "The Snowy Garden",
+  "date": "1854",
+  "year": 1854,
+  "medium": "Triptych of color woodblock prints, ink and color on paper",
+  "dimensions": "Sheet: 35.6 x 75 cm (14 x 29 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1940.989"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1940.989/1940.989_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1940.989/1940.989_print.jpg",
+    "width": 900,
+    "height": 440,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of James Parmelee"
+  },
+  "archive": {
+    "cma": 120228
+  },
+  "phase": {
+    "label": "Late collaborations with Hiroshige, 1850s",
+    "source": {
+      "label": "Wikipedia: in the mid-1840s and early 1850s “Kunisada collaborated with one of or both Hiroshige and Kuniyoshi”",
+      "url": "https://en.wikipedia.org/wiki/Utagawa_Kunisada"
+    }
+  },
+  "tags": [
+    {
+      "id": "multi-sheet-print",
+      "source": {
+        "label": "Cleveland Museum of Art record: “Triptych of color woodblock prints”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/120228"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Kunisada often collaborated with Hiroshige in the design of triptyches, in which the landscape is done by the latter and the large figures in the foreground by [Kunisada]. Or, again, the left and right panels will be the work of one artist and the centre panel that of the other.",
+          "source": {
+            "author": "Basil Stewart",
+            "title": "Japanese Colour-Prints and the Subjects They Illustrate",
+            "publisher": "Internet Archive scan",
+            "year": "1920",
+            "url": "https://archive.org/details/japanesecolourpr00stew",
+            "readAt": "https://archive.org/stream/japanesecolourpr00stew/japanesecolourpr00stew_djvu.txt",
+            "accessed": "2027-01-02",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "genji-e",
+      "source": {
+        "label": "Cleveland Museum of Art: “These prints depict an episode from A Rustic Genji”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/120228"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Kunisada “was a Japanese ukiyo-e artist”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kunisada"
+      }
+    },
+    {
+      "id": "utagawa-school",
+      "source": {
+        "label": "Wikipedia (Utagawa school): “Hiroshige, Kunisada, Kuniyoshi and Yoshitoshi were Utagawa students”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_school"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "These prints depict an episode from A Rustic Genji, a Japanese graphic novel based on the 11th-century classic The Tale of Genji. Three maidservants are making a giant snow rabbit while the protagonist of A Rustic Genji, Ashikaga Jiro Mitsuuji, stands in the snow with a woman who is possibly his lover.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Snowy Garden",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/120228",
+          "accessed": "2027-01-02",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Stylistic hallmarks tell us that Utagawa Kunisada was responsible for the figures and the giant snow rabbit and Utagawa Hiroshige designed the background landscape.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Snowy Garden",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/120228",
+          "accessed": "2027-01-02",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Kunisada, during Ansei, produced a series of diptychs illustrating the Romance of Genji, which, coarse in type as they are compared with Yeishi's triptychs on the same theme, are original and sometimes distinguished in colouring, and are marvels of fine printing.",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "During this time Kunisada collaborated with one of or both Hiroshige and Kuniyoshi in three major series as well as on a number of smaller projects. This co-operation was in large part politically motivated in order to demonstrate solidarity against the intensified censorship regulations of the Tenpō Reforms.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kunisada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kunisada",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "This collaboration—both artists signed the prints—on a Genji-related work targeted a broader audience by capitalizing on each artist’s individual strengths.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "The Snowy Garden",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/120228",
+          "accessed": "2027-01-02",
+          "tier": 4,
+          "license": "CC0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Even to the end, these two of our triumvirate remain co-workers. How fine late Ukioye work can be, this piece shows.",
+        "lead": "Fenollosa, on another Hiroshige–Kunisada triptych of about 1850:",
+        "source": {
+          "author": "Ernest F. Fenollosa",
+          "title": "The Masters of Ukioye: A Complete Historical Description of Japanese Paintings and Color Prints of the Genre School",
+          "publisher": "Knickerbocker Press (Internet Archive scan)",
+          "year": "1896",
+          "url": "https://archive.org/details/mastersofukioyec00feno",
+          "readAt": "https://archive.org/stream/mastersofukioyec00feno/mastersofukioyec00feno_djvu.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The only figure work of Kunisada's that I am able to recall with any pleasure is his really notable Memorial Portrait of Hiroshige, a dignified and impressive print.",
+        "lead": "When Hiroshige died in 1858, Kunisada designed his memorial portrait; even a hostile critic admired it:",
+        "source": {
+          "author": "Arthur Davison Ficke",
+          "title": "Chats on Japanese Prints",
+          "publisher": "Frederick A. Stokes (Project Gutenberg edition)",
+          "year": "1915",
+          "url": "https://www.gutenberg.org/ebooks/46753",
+          "readAt": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

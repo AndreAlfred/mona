@@ -1,0 +1,150 @@
+{
+  "id": "kunisada-first-bonito",
+  "artist": "utagawa-kunisada",
+  "title": "First Bonito of the Year",
+  "date": "1844–48",
+  "year": 1844,
+  "medium": "color woodblock print",
+  "dimensions": "35.3 x 24.2 cm (13 7/8 x 9 1/2 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1940.1013"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1940.1013/1940.1013_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1940.1013/1940.1013_print.jpg",
+    "width": 619,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of James Parmelee"
+  },
+  "archive": {
+    "cma": 118812
+  },
+  "phase": {
+    "label": "As Toyokuni III, from 1844",
+    "source": {
+      "label": "Cleveland Museum of Art record: dated 1844–48, signed “Kunisada - second generation Toyokuni”",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/118812"
+    }
+  },
+  "tags": [
+    {
+      "id": "woodblock-printing",
+      "source": {
+        "label": "Cleveland Museum of Art record: “color woodblock print”",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/118812"
+      }
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Kunisada “was a Japanese ukiyo-e artist”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kunisada"
+      }
+    },
+    {
+      "id": "utagawa-school",
+      "source": {
+        "label": "Cleveland Museum of Art record: signed as the second-generation Toyokuni, the Utagawa head's name",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/118812"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "From the time of his assuming the surname Toyokuni II.—in the year 1844—his style became more careless and his colouring gayer and cruder.",
+        "source": {
+          "author": "Woldemar von Seidlitz",
+          "title": "A History of Japanese Colour-Prints (English translation)",
+          "publisher": "William Heinemann (Project Gutenberg edition)",
+          "year": "1910",
+          "url": "https://www.gutenberg.org/ebooks/79936",
+          "readAt": "https://www.gutenberg.org/cache/epub/79936/pg79936.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The mid-1840s and early 1850s, were a period of expansion when woodblock prints were in high demand in Japan.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kunisada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kunisada",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "Historically, the year's first bonito was available in the fourth lunar month, or around May.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "First Bonito of the Year",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/118812",
+          "accessed": "2027-01-02",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "When they migrate north in summer, they are called hatsugatsuo (\"first katsuo\") or noborigatsuo (\"ascending katsuo\"), and have a lesser amount of fat.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Skipjack tuna",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Skipjack_tuna",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "In the year Kokwa IV (1847) he nominally retired, shaved his head, and took the religious name [Shōyō].",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+          "year": "1931 (6th ed.; first published 1904)",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "in spite of a reputation for gambling and other forms of dissipation, he had maintained his skill to the last",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+          "year": "1931 (6th ed.; first published 1904)",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

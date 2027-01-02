@@ -1,0 +1,187 @@
+{
+  "id": "kunisada-putting-out-a-light",
+  "artist": "utagawa-kunisada",
+  "title": "Woman Putting Out a Light (from the series Modern Customs: Frost Beneath the Stars)",
+  "date": "c. 1820",
+  "year": 1815,
+  "medium": "color woodblock print",
+  "dimensions": "Sheet: 38.8 x 26.8 cm (15 1/4 x 10 9/16 in.)",
+  "museum": {
+    "name": "Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1930.201"
+  },
+  "image": {
+    "url": "https://openaccess-cdn.clevelandart.org/1930.201/1930.201_web.jpg",
+    "large": "https://openaccess-cdn.clevelandart.org/1930.201/1930.201_print.jpg",
+    "width": 634,
+    "height": 900,
+    "license": "CC0",
+    "credit": "Cleveland Museum of Art, Bequest of Edward L. Whittemore"
+  },
+  "archive": {
+    "cma": 111671
+  },
+  "phase": {
+    "label": "Beauties in the latest fashions, c. 1816–20",
+    "source": {
+      "label": "Binyon and Sexton: Kunisada “soon enlarged his range and produced many prints of beauties”; this design dated c. 1816",
+      "url": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt"
+    }
+  },
+  "tags": [
+    {
+      "id": "bijin-ga",
+      "source": {
+        "label": "Cleveland Museum of Art: a woman from the series Modern Customs",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/111671"
+      }
+    },
+    {
+      "id": "nishiki-e",
+      "source": {
+        "label": "Binyon and Sexton single out this design as a print “worthy of the name” nishiki-ye",
+        "url": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt"
+      },
+      "highlight": [
+        {
+          "kind": "quote",
+          "text": "Nishiki-ye in the true meaning of the word practically ceased after Utamaro's death, and it is rare indeed that we find a print worthy of the name after 1806. One of these rare examples is to be seen in Kunisada's \"Girl trimming an andon,\" reproduced on Plate 43",
+          "source": {
+            "author": "Laurence Binyon and J. J. O'Brien Sexton",
+            "title": "Japanese Colour Prints",
+            "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+            "year": "1923",
+            "url": "https://archive.org/details/japanesecolourpr00biny_1",
+            "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+            "accessed": "2027-01-02",
+            "tier": 2,
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ukiyo-e",
+      "source": {
+        "label": "Wikipedia: Kunisada “was a Japanese ukiyo-e artist”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_Kunisada"
+      }
+    },
+    {
+      "id": "utagawa-school",
+      "source": {
+        "label": "Wikipedia (Utagawa school): the school's main styles included bijin-ga; “Hiroshige, Kunisada, Kuniyoshi and Yoshitoshi were Utagawa students”",
+        "url": "https://en.wikipedia.org/wiki/Utagawa_school"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "Hoshi no shimo ; Tosei fuzoku, \"Starry frost; present-day customs.\" A girl in night attire trimming an andon. Printed in pink, green, blue, and light grey (c. 1816)",
+        "lead": "Binyon and Sexton's caption for this design, which they reproduce:",
+        "source": {
+          "author": "Laurence Binyon and J. J. O'Brien Sexton",
+          "title": "Japanese Colour Prints",
+          "publisher": "Charles Scribner's Sons (Internet Archive scan)",
+          "year": "1923",
+          "url": "https://archive.org/details/japanesecolourpr00biny_1",
+          "readAt": "https://archive.org/stream/japanesecolourpr00biny_1/japanesecolourpr00biny_1_djvu.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The woman's under robe has a painted collar signed Gototei, the secondary name of Kunisada.",
+        "source": {
+          "author": "The Cleveland Museum of Art",
+          "title": "Woman Putting Out a Light (from the series Modern Customs: Frost Beneath the Stars)",
+          "publisher": "The Cleveland Museum of Art",
+          "readAt": "https://openaccess-api.clevelandart.org/api/artworks/111671",
+          "accessed": "2027-01-02",
+          "tier": 4,
+          "license": "CC0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Beginning around 1810 Kunisada used the studio name \"Gototei\", which refers cryptically to his father's ferry-boat business.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kunisada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kunisada",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "His early productions are closely allied in merit and style to those of his master, with a tendency to a not ungraceful slenderness in the figures.",
+        "source": {
+          "author": "Edward F. Strange",
+          "title": "Japanese Colour Prints",
+          "publisher": "Victoria and Albert Museum (Internet Archive scan)",
+          "year": "1931 (6th ed.; first published 1904)",
+          "url": "https://archive.org/details/japanesecolourpr00stra",
+          "readAt": "https://archive.org/stream/japanesecolourpr00stra/japanesecolourpr00stra_djvu.txt",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "Public domain"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "However he was also highly active in the area of bijin-ga prints (comprising about 15% of his complete works), and their total number was far higher than any other artist of his time.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kunisada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kunisada",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "Accurately portraying women of different ages and occupations, from Yoshiwara courtesans to daughters of middle-class families, he allows us to sense their inner world through their lively facial expressions, in pictures of convincing realism.",
+        "source": {
+          "author": "Masato Matsushima",
+          "title": "Kuniyoshi x Kunisada (MFA Publications, Boston, 2017), as quoted in Wikipedia",
+          "publisher": "Wikipedia",
+          "year": "2017",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kunisada",
+          "accessed": "2027-01-02",
+          "tier": 2,
+          "license": "CC BY-SA 4.0"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "The works dated with quickly-changing fashions, and there was a constant demand for new prints to replace the outdated ones.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Utagawa Kunisada",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kunisada",
+          "accessed": "2027-01-02",
+          "tier": 5,
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}

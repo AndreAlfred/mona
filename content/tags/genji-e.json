@@ -1,0 +1,35 @@
+{
+  "id": "genji-e",
+  "kind": "subject",
+  "name": "Genji-e (Tale of Genji pictures)",
+  "summary": [
+    {
+      "kind": "quote",
+      "text": "Other notable illustrated scrolls of Genji are by Tosa Mitsuoki, who lived from 1617 to 1691. His paintings are closely based on Heian style from the existing scrolls from the 12th century and are fully complete. The tale was also a popular theme in ukiyo-e prints from the Edo period.",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "The Tale of Genji",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+        "accessed": "2027-01-02",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "For a long time (1835–1850) he had an almost complete monopoly on the genre of prints related to The Tale of Genji; it was only after 1850 that other artists began to produce similar designs.",
+      "lead": "On Kunisada:",
+      "source": {
+        "author": "Wikipedia contributors",
+        "title": "Utagawa Kunisada",
+        "publisher": "Wikipedia",
+        "readAt": "https://en.wikipedia.org/wiki/Utagawa_Kunisada",
+        "accessed": "2027-01-02",
+        "tier": 5,
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "archiveTerm": "Genji"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "vasari-six-tuscan-poets",
+  "artist": "giorgio-vasari",
+  "title": "Six Tuscan Poets",
+  "date": "1544",
+  "year": 1544,
+  "medium": "oil paint on panel",
+  "dimensions": "132.1 × 131.1 cm",
+  "museum": {
+    "name": "Minneapolis Institute of Art (71.24)",
+    "url": "https://www.wikidata.org/wiki/Q20891155"
+  },
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Giorgio_Vasari_-_Six_Tuscan_Poets_-_Google_Art_Project.jpg/1280px-Giorgio_Vasari_-_Six_Tuscan_Poets_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Giorgio_Vasari_-_Six_Tuscan_Poets_-_Google_Art_Project.jpg/2560px-Giorgio_Vasari_-_Six_Tuscan_Poets_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1200,
+    "height": 1211,
+    "license": "Public domain",
+    "credit": "Photograph via Wikimedia Commons (Giorgio Vasari - Six Tuscan Poets - Google Art Project.jpg)"
+  },
+  "archive": {
+    "wd": "Q20891155"
+  },
+  "phase": {
+    "label": "Between Rome, Florence and Naples, 1543–45",
+    "source": {
+      "label": "Vasari’s autobiography: “I was forced to return to Florence. There I executed some pictures, and among others one in which were Dante, Petrarca…”",
+      "url": "https://www.gutenberg.org/ebooks/33203"
+    }
+  },
+  "tags": [
+    {
+      "id": "portraiture",
+      "source": {
+        "label": "Vasari’s autobiography: the poets “accurately copied from their ancient portraits”",
+        "url": "https://www.gutenberg.org/ebooks/33203"
+      }
+    },
+    {
+      "id": "oil-painting",
+      "source": {
+        "label": "Wikipedia: “an oil-on-panel painting by the Florentine visual artist and writer Giorgio Vasari”",
+        "url": "https://en.wikipedia.org/wiki/Six_Tuscan_Poets"
+      }
+    },
+    {
+      "id": "mannerism",
+      "source": {
+        "label": "Wikipedia: “Vasari was a Mannerist painter highly regarded both as a painter and architect in his day”",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari"
+      }
+    }
+  ],
+  "sections": {
+    "work": [
+      {
+        "kind": "quote",
+        "text": "There I executed some pictures, and among others one in which were Dante, Petrarca, Guido Cavalcanti, Boccaccio, Cino da Pistoia, and Guittone d'Arezzo, accurately copied from their ancient portraits; and of that picture, which afterwards belonged to Luca Martini, many copies have since been made.",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Six Tuscan Poets is an oil-on-panel painting by the Florentine visual artist and writer Giorgio Vasari, created in 1544. The poets depicted in the painting from left to right are Guittone d'Arezzo, Cino da Pistoia, Petrarch, Giovanni Boccaccio, Dante Alighieri, and Guido Cavalcanti.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Six Tuscan Poets",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Six_Tuscan_Poets",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "moment": [
+      {
+        "kind": "quote",
+        "text": "The work was commissioned from Vasari by the Tuscan arts patron Luca Martini.",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Six Tuscan Poets",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Six_Tuscan_Poets",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "Vasari introduced the term \"Rinascita\" (\"rebirth\" in Italian) in printed works – although an awareness of an ongoing \"rebirth\" in the arts had been in the air since the time of Alberti.",
+        "lead": "The painter of poets was also the future historian of the arts:",
+        "source": {
+          "author": "Wikipedia contributors",
+          "title": "Giorgio Vasari",
+          "publisher": "Wikipedia",
+          "readAt": "https://en.wikipedia.org/wiki/Giorgio_Vasari",
+          "tier": 5,
+          "license": "CC BY-SA 4.0",
+          "accessed": "2027-01-02"
+        }
+      }
+    ],
+    "matters": [
+      {
+        "kind": "quote",
+        "text": "feeling indisposed and wearied by my infinite labours, I was forced to return to Florence.",
+        "lead": "In 1544, worn out by work in Rome:",
+        "source": {
+          "author": "Giorgio Vasari",
+          "title": "Description of the Works of Giorgio Vasari, in Lives of the Most Eminent Painters, Sculptors and Architects, Vol. X (trans. Gaston du C. de Vere)",
+          "publisher": "Macmillan and The Medici Society (Project Gutenberg)",
+          "year": "1568 (trans. 1912–15)",
+          "url": "https://www.gutenberg.org/ebooks/33203",
+          "readAt": "https://www.gutenberg.org/cache/epub/33203/pg33203.txt",
+          "tier": 1,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      },
+      {
+        "kind": "quote",
+        "text": "He had been well imbued with literature at Arezzo, and, when a youth at Florence, \"he spent two hours every day along with Ippolito and Alessandro de' Medici, under their master Pierio.\"",
+        "lead": "Luigi Lanzi on Vasari’s education:",
+        "source": {
+          "author": "Luigi Lanzi",
+          "title": "The History of Painting in Italy, Vol. 1 (trans. Thomas Roscoe)",
+          "publisher": "W. Simpkin and R. Marshall, London (Project Gutenberg)",
+          "year": "1795–96 (trans. 1828)",
+          "url": "https://www.gutenberg.org/ebooks/34479",
+          "readAt": "https://www.gutenberg.org/cache/epub/34479/pg34479.txt",
+          "tier": 2,
+          "license": "Public domain",
+          "accessed": "2027-01-02"
+        }
+      }
+    ]
+  },
+  "curated": {
+    "on": "2027-01-02",
+    "by": "claude-routine"
+  }
+}
